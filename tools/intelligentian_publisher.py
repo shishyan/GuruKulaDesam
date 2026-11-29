@@ -139,19 +139,20 @@ def infer_track(manifest: dict, ep_id: str, mode: str) -> str:
 
 def infer_curriculum_sort_key(manifest: dict, ep_id: str) -> tuple[int, int, int, int, str]:
     """
-    Prioritizes explicit `priorityOrder` (< 50, such as interactive flagship episodes EP11..EP15 = 11..15)
-    ahead of general `L1 -> L2 -> L3 -> L4` roadmap items, then rotates across the 7 AI companies.
+    Prioritizes explicit `priorityOrder` (< 50, such as flagship/motion-graphics episodes EP11..EP16 = 11..16)
+    in exact `priorityOrder` order first, then general `L1 -> L2 -> L3 -> L4` roadmap items rotating across the 7 AI companies.
     """
     prio = int(manifest.get("priorityOrder", 50))
-    prio_bucket = 0 if prio < 50 else 1
+    if prio < 50:
+        return (0, prio, 0, 0, ep_id)
     lvl_raw = str(manifest.get("level") or manifest.get("curriculumLevel") or manifest.get("complexityLevel") or "").upper()
     m_lvl = re.search(r"(L[1-4])", lvl_raw) or re.search(r"(?:^|[_\-])(L[1-4])(?:[_\-]|$)", ep_id.upper())
     lvl_str = m_lvl.group(1) if m_lvl else "L1"
     lvl_rank = LEVEL_ORDER.get(lvl_str, 9)
     comp = infer_company(manifest, ep_id)
     comp_rank = COMPANIES_ROTATION.index(comp) if comp in COMPANIES_ROTATION else 99
-    seq_order = prio if prio < 50 else int(manifest.get("curriculumOrder", manifest.get("seriesOrder", 999)))
-    return (prio_bucket, lvl_rank, comp_rank, seq_order, ep_id)
+    seq_order = int(manifest.get("curriculumOrder", manifest.get("seriesOrder", 999)))
+    return (1, lvl_rank, comp_rank, seq_order, ep_id)
 
 
 def build_intelligentian_description(manifest: dict, ep_id: str, company: str, track: str) -> str:

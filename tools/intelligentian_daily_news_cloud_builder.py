@@ -472,226 +472,338 @@ def synthesize_beat_audio(
     return max(4.0, float(probe.stdout.strip()))
 
 
-def render_beat_slide_1080p(manifest: dict, beat: dict, beat_idx: int, total_beats: int, out_png: Path) -> None:
+def render_motion_frame_1080p(
+    manifest: dict,
+    beat: dict,
+    beat_idx: int,
+    total_beats: int,
+    t_sec: float,
+    dur_sec: float,
+) -> bytes:
     """
-    Renders a crisp 1920x1080 interactive podcast & architectural briefing slide:
-      - `COHOST_DUO` beats feature the **"MAYA & ALEX · AI BRIEFING DESK"** studio header, dual host speaker pills,
-        architecture flow diagram nodes, and key engineering bullets.
-      - `AUDIENCE_Q` beats feature a vibrant glassmorphic **"LIVE VIEWER CALL-IN · <Name> (<Role>)"** question card,
-        waveform pulse bars, and the exact viewer question in cinema-clarity typography!
+    Pure Faceless Topic-Specific Motion Graphics Frame Renderer (30fps raw RGB24):
+      - ZERO static filler photos (`visualPlate` ignored), ZERO AI-generated human avatars.
+      - Moving blueprint coordinate grid, traveling signal packets along architecture edges,
+        sequential node activation (`FLOW_PIPELINE`), animated split trade-off / terminal panels,
+        audio-reactive speaker waveform pills (`MAYA · CO-HOST`, `ALEX · ARCHITECT`, `CALLER`),
+        and progressive word-highlighted lower caption pill!
     """
-    from PIL import Image, ImageDraw, ImageEnhance
+    from PIL import Image, ImageDraw
 
     W, H = 1920, 1080
+    progress = max(0.0, min(1.0, t_sec / max(0.1, dur_sec)))
     is_audience = beat.get("speakerRole") == "AUDIENCE_Q"
     accent = hex_to_rgb(beat.get("accentHex", "#34D399" if is_audience else "#38BDF8"))
     comp_name = manifest.get("companyDisplayName") or manifest.get("company", "AI")
 
-    base = Image.new("RGB", (W, H), (10, 16, 30))
-
-    plate_ref = beat.get("visualPlate", "")
-    if plate_ref and os.path.exists(plate_ref):
-        try:
-            plate_img = Image.open(plate_ref).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
-            plate_img = ImageEnhance.Brightness(plate_img).enhance(0.28)
-            base = Image.blend(base, plate_img, 0.55)
-        except Exception:
-            pass
-
+    base = Image.new("RGB", (W, H), (8, 13, 25))
     draw = ImageDraw.Draw(base, "RGBA")
 
-    # Subtle blueprint engineering grid
-    for gx in range(0, W, 80):
-        draw.line([(gx, 0), (gx, H)], fill=(148, 163, 184, 18), width=1)
-    for gy in range(0, H, 80):
-        draw.line([(0, gy), (W, gy)], fill=(148, 163, 184, 18), width=1)
+    # 1. Animated Moving Blueprint Coordinate Grid (zero static photo plates!)
+    drift_x = int((t_sec * 22.0) % 80)
+    drift_y = int((t_sec * 14.0) % 80)
+    for gx in range(-80 + drift_x, W + 80, 80):
+        draw.line([(gx, 0), (gx, H)], fill=(56, 189, 248, 17), width=1)
+    for gy in range(-80 + drift_y, H + 80, 80):
+        draw.line([(0, gy), (W, gy)], fill=(56, 189, 248, 17), width=1)
 
-    # Ambient studio glow
-    glow_cx = 960 if is_audience else W - 360
-    glow_cy = 440 if is_audience else 180
-    for r in range(460, 40, -30):
-        alpha = int(22 * (1.0 - r / 460.0))
+    # Breathing ambient radial glow
+    pulse = 0.85 + 0.15 * math.sin(t_sec * 3.2)
+    glow_cx = int(960 + 110 * math.sin(t_sec * 0.7)) if is_audience else int(W - 380 + 70 * math.cos(t_sec * 0.6))
+    glow_cy = 430 if is_audience else 210
+    for r in range(440, 40, -40):
+        alpha = int(20 * pulse * (1.0 - r / 440.0))
         draw.ellipse((glow_cx - r, glow_cy - r, glow_cx + r, glow_cy + r), fill=(accent[0], accent[1], accent[2], alpha))
 
-    f_badge = load_font(25, bold=True)
-    f_stamp = load_font(26, bold=True)
-    f_title = load_font(52, bold=True)
-    f_node = load_font(25, bold=True)
-    f_bullet = load_font(31, bold=False)
-    f_quote = load_font(42, bold=True)
-    f_caller = load_font(32, bold=True)
-    f_caption = load_font(27, bold=False)
+    f_badge = load_font(24, bold=True)
+    f_stamp = load_font(25, bold=True)
+    f_title = load_font(48, bold=True)
+    f_node = load_font(24, bold=True)
+    f_bullet = load_font(29, bold=False)
+    f_quote = load_font(38, bold=True)
+    f_caller = load_font(30, bold=True)
+    f_caption = load_font(29, bold=True)
+
+    # Determine active speaker from beat progress across dialogueTurns
+    turns = beat.get("dialogueTurns") or []
+    active_speaker = "Maya"
+    if turns:
+        t_idx = min(len(turns) - 1, int(progress * len(turns)))
+        active_speaker = str(turns[t_idx].get("speaker", "Maya"))
 
     if is_audience:
         caller = beat.get("audienceCaller") or {}
         c_name = caller.get("name", "Viewer")
         c_role = caller.get("roleTitle", "AI Builder")
-        banner_label = f"LIVE VIEWER CALL-IN · {c_name} ({c_role})"
-        assert_zero_cta(banner_label, "slide.audience_banner")
+        banner_label = f"LIVE VIEWER Q&A · {c_name} ({c_role})"
+        assert_zero_cta(banner_label, "motion.audience_banner")
 
-        # Top Left Live Call-In Pill
+        # Top Left Live Call-In Pill with pulsing green indicator
         b_bbox = draw.textbbox((0, 0), banner_label[:54], font=f_badge)
-        pill_w = min(1160, max(620, (b_bbox[2] - b_bbox[0]) + 96))
-        draw.rounded_rectangle((84, 58, 84 + pill_w, 118), radius=30, fill=(accent[0], accent[1], accent[2], 58), outline=(*accent, 235), width=3)
-        draw.ellipse((110, 77, 132, 99), fill=(52, 211, 153, 255))
-        draw.text((148, 73), banner_label[:54], font=f_badge, fill=(248, 250, 252, 255))
+        pill_w = min(1140, max(600, (b_bbox[2] - b_bbox[0]) + 96))
+        draw.rounded_rectangle((84, 52, 84 + pill_w, 112), radius=30, fill=(accent[0], accent[1], accent[2], 56), outline=(*accent, 235), width=3)
+        dot_r = int(10 + 3 * math.sin(t_sec * 7.5))
+        draw.ellipse((121 - dot_r, 82 - dot_r, 121 + dot_r, 82 + dot_r), fill=(52, 211, 153, 255))
+        draw.text((148, 67), banner_label[:54], font=f_badge, fill=(248, 250, 252, 255))
 
-        # Top Right Company Stamp
-        punch = f"{comp_name.upper()} · Q&A"[:22]
-        draw.rounded_rectangle((W - 460, 58, W - 84, 118), radius=30, fill=(15, 23, 42, 225), outline=(*accent, 200), width=2)
-        draw.text((W - 432, 73), punch, font=f_stamp, fill=(*accent, 255))
+        punch = f"{comp_name.upper()} · Q&A"[:20]
+        p_bb = draw.textbbox((0, 0), punch, font=f_stamp)
+        p_w = max(340, (p_bb[2] - p_bb[0]) + 72)
+        draw.rounded_rectangle((W - 84 - p_w, 52, W - 84, 112), radius=30, fill=(15, 23, 42, 230), outline=(*accent, 205), width=2)
+        draw.text((W - 84 - p_w + (p_w - (p_bb[2] - p_bb[0])) // 2, 67), punch, font=f_stamp, fill=(*accent, 255))
 
-        # Chapter Title
-        ch_title = beat.get("chapterTitle", f"Viewer Question from {c_name}")
-        draw.text((88, 148), ch_title[:52], font=f_title, fill=(248, 250, 252, 255))
+        ch_title = beat.get("chapterTitle", f"Engineering Question from {c_name}")
+        draw.text((88, 136), ch_title[:54], font=f_title, fill=(248, 250, 252, 255))
 
-        # Centerpiece Glassmorphic Live Question Card
-        card_x1, card_y1, card_x2, card_y2 = 84, 244, W - 84, 720
-        draw.rounded_rectangle(
-            (card_x1, card_y1, card_x2, card_y2),
-            radius=34,
-            fill=(19, 30, 52, 224),
-            outline=(*accent, 225),
-            width=3,
-        )
-        # Inner frosted highlight strip
-        draw.rounded_rectangle(
-            (card_x1 + 28, card_y1 + 26, card_x2 - 28, card_y1 + 104),
-            radius=22,
-            fill=(accent[0], accent[1], accent[2], 38),
-            outline=(*accent, 140),
-            width=1,
-        )
-        draw.text(
-            (card_x1 + 56, card_y1 + 46),
-            f"INCOMING VOICE QUESTION  ·  {c_name.upper()}  ({c_role})",
-            font=f_caller,
-            fill=(*accent, 255),
-        )
+        # Centerpiece Animated Diagnostic Question Card (faceless live waveform + progressive reveal)
+        card_x1, card_y1, card_x2, card_y2 = 84, 224, W - 84, 650
+        draw.rounded_rectangle((card_x1, card_y1, card_x2, card_y2), radius=30, fill=(16, 26, 46, 232), outline=(*accent, 225), width=3)
+        draw.rounded_rectangle((card_x1 + 26, card_y1 + 24, card_x2 - 26, card_y1 + 98), radius=20, fill=(accent[0], accent[1], accent[2], 38), outline=(*accent, 145), width=1)
+        draw.text((card_x1 + 52, card_y1 + 44), f"CALLER AUDIO STREAM  ·  {c_name.upper()}  ({c_role})", font=f_caller, fill=(*accent, 255))
 
-        # Acoustic Call-In Waveform Bars on Right of Header Strip
-        bar_heights = [18, 36, 24, 46, 30, 42, 20, 34, 26, 16]
-        wx = card_x2 - 260
-        for bh in bar_heights:
-            wy1 = card_y1 + 65 - bh // 2
-            wy2 = card_y1 + 65 + bh // 2
-            draw.rounded_rectangle((wx, wy1, wx + 10, wy2), radius=4, fill=(*accent, 235))
-            wx += 18
+        # Live oscillating 14-bar caller voice waveform (faceless!)
+        wx = card_x2 - 310
+        for bi in range(14):
+            bh = int(14 + 28 * abs(math.sin(t_sec * 8.5 + bi * 0.65)))
+            wy1 = card_y1 + 61 - bh // 2
+            wy2 = card_y1 + 61 + bh // 2
+            draw.rounded_rectangle((wx, wy1, wx + 11, wy2), radius=4, fill=(*accent, 240))
+            wx += 19
 
-        # Spoken Question Transcript inside Glassmorphic Card
-        turns = beat.get("dialogueTurns") or []
         q_raw = strip_inline_tts_tags(turns[0].get("text", "") if turns else caller.get("questionSummary", beat.get("narration", "")))
-        q_wrapped = textwrap.wrap(f'"{q_raw}"', width=52)[:4]
-        qy = card_y1 + 148
-        for ln in q_wrapped:
-            draw.text((card_x1 + 60, qy), ln, font=f_quote, fill=(248, 250, 252, 255))
-            qy += 64
+        q_wrapped = textwrap.wrap(f'"{q_raw}"', width=54)[:4]
+        qy = card_y1 + 136
+        for li, ln in enumerate(q_wrapped):
+            reveal_alpha = int(255 * max(0.0, min(1.0, (progress * 3.2) - li * 0.35)))
+            draw.text((card_x1 + 56, qy), ln, font=f_quote, fill=(248, 250, 252, reveal_alpha))
+            qy += 58
 
-        # Bottom Context Flow Strip (3 nodes)
+        # Animated 3-Step Diagnostic Trace Strip with traveling signal orb
         nodes = beat.get("diagramNodes", [])[:4]
         if nodes:
             n_count = len(nodes)
-            box_w = min(360, (W - 220 - (n_count - 1) * 40) // max(1, n_count))
-            box_h = 92
-            total_row_w = n_count * box_w + (n_count - 1) * 40
+            box_w = min(370, (W - 220 - (n_count - 1) * 48) // max(1, n_count))
+            box_h = 104
+            total_row_w = n_count * box_w + (n_count - 1) * 48
             sx = (W - total_row_w) // 2
-            ry = 758
+            ry = 696
+            active_node = min(n_count - 1, int(progress * n_count))
             for i, nd in enumerate(nodes):
-                bx = sx + i * (box_w + 40)
-                draw.rounded_rectangle((bx, ry, bx + box_w, ry + box_h), radius=18, fill=(30, 41, 59, 215), outline=(*accent, 175), width=2)
+                bx = sx + i * (box_w + 48)
+                is_hi = i == active_node
+                fill_c = (accent[0], accent[1], accent[2], 78 if is_hi else 30)
+                out_c = (*accent, 255) if is_hi else (148, 163, 184, 155)
+                draw.rounded_rectangle((bx, ry, bx + box_w, ry + box_h), radius=20, fill=fill_c, outline=out_c, width=3 if is_hi else 2)
                 lbl = str(nd.get("label", ""))[:22]
                 bbox = draw.textbbox((0, 0), lbl, font=f_node)
                 lw = bbox[2] - bbox[0]
-                draw.text((bx + (box_w - lw) // 2, ry + 30), lbl, font=f_node, fill=(241, 245, 249, 255))
+                draw.text((bx + (box_w - lw) // 2, ry + 36), lbl, font=f_node, fill=(248, 250, 252, 255))
                 if i < n_count - 1:
-                    ax1, ax2, ay = bx + box_w + 6, bx + box_w + 34, ry + box_h // 2
-                    draw.line([(ax1, ay), (ax2, ay)], fill=(*accent, 220), width=3)
-
-        cit_text = f"Maya & Alex Respond Next  ·  Live Viewer Call-In ({c_name} · {c_role})  ·  Beat {beat_idx} of {total_beats}"
-        draw.rounded_rectangle((84, 885, W - 84, 965), radius=22, fill=(30, 41, 59, 225), outline=(*accent, 150), width=2)
-        draw.text((120, 908), cit_text[:98], font=f_caption, fill=(226, 232, 240, 255))
+                    ax1, ax2, ay = bx + box_w + 6, bx + box_w + 42, ry + box_h // 2
+                    draw.line([(ax1, ay), (ax2, ay)], fill=(*accent, 185), width=3)
+                    pkt_u = (t_sec * 1.35 + i * 0.33) % 1.0
+                    px = int(ax1 + pkt_u * (ax2 - ax1))
+                    draw.ellipse((px - 6, ay - 6, px + 6, ay + 6), fill=(255, 255, 255, 255), outline=(*accent, 255), width=2)
 
     else:
-        # COHOST_DUO: "MAYA & ALEX · AI BRIEFING DESK"
-        desk_banner = f"MAYA & ALEX · AI BRIEFING DESK  |  {comp_name.upper()}"
+        # COHOST_DUO: Faceless Pure Architecture Motion Graphics
+        desk_banner = f"{comp_name.upper()} · ARCHITECTURE MOTION BRIEF"
         b_bbox = draw.textbbox((0, 0), desk_banner[:54], font=f_badge)
-        pill_w = min(1140, max(660, (b_bbox[2] - b_bbox[0]) + 84))
-        draw.rounded_rectangle((84, 58, 84 + pill_w, 118), radius=30, fill=(accent[0], accent[1], accent[2], 46), outline=(*accent, 220), width=2)
-        draw.text((116, 73), desk_banner[:54], font=f_badge, fill=(248, 250, 252, 255))
+        pill_w = min(1100, max(620, (b_bbox[2] - b_bbox[0]) + 84))
+        draw.rounded_rectangle((84, 52, 84 + pill_w, 112), radius=30, fill=(accent[0], accent[1], accent[2], 48), outline=(*accent, 225), width=2)
+        draw.text((116, 67), desk_banner[:54], font=f_badge, fill=(248, 250, 252, 255))
 
-        # Top-right punch metric badge
-        punch = str(beat.get("punchMetric") or beat.get("yearStamp") or f"0{beat_idx}/0{total_beats}")
-        draw.rounded_rectangle((W - 470, 58, W - 84, 118), radius=30, fill=(15, 23, 42, 225), outline=(*accent, 195), width=2)
-        draw.text((W - 442, 72), punch[:22], font=f_stamp, fill=(*accent, 255))
+        punch = str(beat.get("punchMetric") or beat.get("actTag") or f"0{beat_idx}/0{total_beats}")
+        draw.rounded_rectangle((W - 470, 52, W - 84, 112), radius=30, fill=(15, 23, 42, 230), outline=(*accent, 200), width=2)
+        draw.text((W - 442, 66), punch[:22], font=f_stamp, fill=(*accent, 255))
 
-        # Chapter Headline
         ch_title = beat.get("chapterTitle", "Technical Architecture")
-        wrapped_title = textwrap.wrap(ch_title, width=42)[:2]
-        ty = 144
+        wrapped_title = textwrap.wrap(ch_title, width=40)[:2]
+        ty = 134
         for line in wrapped_title:
             draw.text((88, ty), line, font=f_title, fill=(248, 250, 252, 255))
-            ty += 62
+            ty += 56
 
-        # Co-Host Studio Avatar Badges (Maya · Host + Alex · Systems Architect) on Top-Right below punch pill
-        draw.rounded_rectangle((W - 610, 144, W - 355, 198), radius=24, fill=(236, 72, 153, 48), outline=(244, 114, 182, 210), width=2)
-        draw.text((W - 584, 157), "MAYA · CO-HOST", font=load_font(21, bold=True), fill=(253, 242, 248, 255))
-        draw.rounded_rectangle((W - 340, 144, W - 84, 198), radius=24, fill=(56, 189, 248, 48), outline=(56, 189, 248, 210), width=2)
-        draw.text((W - 316, 157), "ALEX · ARCHITECT", font=load_font(21, bold=True), fill=(240, 249, 255, 255))
+        # Audio-Reactive Faceless Speaker Waveform Pills on Top-Right (zero human avatars!)
+        maya_active = active_speaker.lower().startswith("maya")
+        alex_active = not maya_active
 
-        # Architecture Flow Diagram Nodes Row (Center Canvas)
+        m_fill = (236, 72, 153, 86 if maya_active else 28)
+        m_out = (244, 114, 182, 255 if maya_active else 110)
+        draw.rounded_rectangle((W - 650, 132, W - 375, 190), radius=26, fill=m_fill, outline=m_out, width=3 if maya_active else 1)
+        draw.text((W - 626, 148), "MAYA · HOST", font=load_font(20, bold=True), fill=(253, 242, 248, 255 if maya_active else 165))
+        for wi in range(5):
+            wh = int((8 + 16 * abs(math.sin(t_sec * 9.0 + wi * 0.9))) if maya_active else 6)
+            wx = W - 455 + wi * 13
+            draw.rounded_rectangle((wx, 161 - wh // 2, wx + 7, 161 + wh // 2), radius=3, fill=(244, 114, 182, 245 if maya_active else 95))
+
+        a_fill = (56, 189, 248, 86 if alex_active else 28)
+        a_out = (56, 189, 248, 255 if alex_active else 110)
+        draw.rounded_rectangle((W - 368, 132, W - 76, 190), radius=26, fill=a_fill, outline=a_out, width=3 if alex_active else 1)
+        draw.text((W - 348, 148), "ALEX · ARCH", font=load_font(20, bold=True), fill=(240, 249, 255, 255 if alex_active else 165))
+        for wi in range(5):
+            wh = int((8 + 16 * abs(math.sin(t_sec * 8.4 + wi * 1.1))) if alex_active else 6)
+            wx = W - 166 + wi * 14
+            draw.rounded_rectangle((wx, 161 - wh // 2, wx + 7, 161 + wh // 2), radius=3, fill=(56, 189, 248, 245 if alex_active else 95))
+
+        # Animated Flow Pipeline Row (Sequential node highlight + live traveling data packets)
         nodes = beat.get("diagramNodes", [])[:5]
         if nodes:
             n_count = len(nodes)
-            box_w = min(300, (W - 220 - (n_count - 1) * 44) // max(1, n_count))
-            box_h = 118
-            total_row_w = n_count * box_w + (n_count - 1) * 44
+            box_w = min(304, (W - 220 - (n_count - 1) * 48) // max(1, n_count))
+            box_h = 124
+            total_row_w = n_count * box_w + (n_count - 1) * 48
             start_x = (W - total_row_w) // 2
-            row_y = 320
+            row_y = 282
+            active_idx = min(n_count - 1, int((progress * 1.15) * n_count) % max(1, n_count))
 
             for i, nd in enumerate(nodes):
-                bx = start_x + i * (box_w + 44)
-                is_core = nd.get("role") == "core"
-                fill_c = (accent[0], accent[1], accent[2], 62) if is_core else (30, 41, 59, 215)
-                border_c = (*accent, 255) if is_core else (148, 163, 184, 155)
-                draw.rounded_rectangle((bx, row_y, bx + box_w, row_y + box_h), radius=20, fill=fill_c, outline=border_c, width=3)
+                bx = start_x + i * (box_w + 48)
+                is_active = i == active_idx
+                is_done = i < active_idx
+                pad = 5 if is_active else 0
+                fill_c = (accent[0], accent[1], accent[2], 82 if is_active else (44 if is_done else 24))
+                border_c = (*accent, 255) if (is_active or is_done) else (148, 163, 184, 140)
+                draw.rounded_rectangle(
+                    (bx - pad, row_y - pad, bx + box_w + pad, row_y + box_h + pad),
+                    radius=22,
+                    fill=fill_c,
+                    outline=border_c,
+                    width=4 if is_active else 2,
+                )
+                step_tag = f"STAGE 0{i+1}"
+                draw.text((bx + 18, row_y + 12), step_tag, font=load_font(16, bold=True), fill=(*accent, 230 if is_active else 160))
 
                 lbl_lines = textwrap.wrap(str(nd.get("label", "")), width=16)[:2]
-                ly = row_y + (38 if len(lbl_lines) == 1 else 24)
+                ly = row_y + (50 if len(lbl_lines) == 1 else 38)
                 for ln in lbl_lines:
                     bbox = draw.textbbox((0, 0), ln, font=f_node)
                     lw = bbox[2] - bbox[0]
                     draw.text((bx + (box_w - lw) // 2, ly), ln, font=f_node, fill=(248, 250, 252, 255))
-                    ly += 34
+                    ly += 32
 
                 if i < n_count - 1:
                     ax1 = bx + box_w + 6
-                    ax2 = bx + box_w + 38
+                    ax2 = bx + box_w + 42
                     ay = row_y + box_h // 2
-                    draw.line([(ax1, ay), (ax2, ay)], fill=(*accent, 235), width=4)
-                    draw.polygon([(ax2, ay), (ax2 - 12, ay - 8), (ax2 - 12, ay + 8)], fill=(*accent, 235))
+                    draw.line([(ax1, ay), (ax2, ay)], fill=(*accent, 195), width=4)
+                    draw.polygon([(ax2, ay), (ax2 - 11, ay - 7), (ax2 - 11, ay + 7)], fill=(*accent, 235))
+                    pkt_u = (t_sec * 1.45 + i * 0.28) % 1.0
+                    px = int(ax1 + pkt_u * (ax2 - ax1))
+                    draw.ellipse((px - 6, ay - 6, px + 6, ay + 6), fill=(255, 255, 255, 255), outline=(*accent, 255), width=2)
 
-        # Key Engineering Bullets + Dialogue Highlights Card
+        # Progressive Telemetry / Engineering Rule Cards (staggered entrance + live metric bar)
         bullets = beat.get("keyBullets", [])[:3]
-        card_y = 492
-        draw.rounded_rectangle((84, card_y, W - 84, card_y + 345), radius=26, fill=(15, 23, 42, 214), outline=(71, 85, 105, 165), width=2)
-        by = card_y + 38
-        for btxt in bullets:
-            clean_b = textwrap.shorten(str(btxt), width=92, placeholder="...")
-            draw.ellipse((118, by + 10, 136, by + 28), fill=(*accent, 255))
-            draw.text((158, by), clean_b, font=f_bullet, fill=(226, 232, 240, 255))
-            by += 96
+        card_y = 452
+        for b_idx, btxt in enumerate(bullets):
+            appear = max(0.0, min(1.0, (progress - b_idx * 0.18) * 3.8))
+            if appear <= 0.02:
+                continue
+            slide_dx = int((1.0 - appear) * 46)
+            alpha_b = int(235 * appear)
+            ry1 = card_y + b_idx * 112
+            ry2 = ry1 + 96
+            draw.rounded_rectangle(
+                (84 + slide_dx, ry1, W - 84 + slide_dx, ry2),
+                radius=20,
+                fill=(15, 23, 42, int(218 * appear)),
+                outline=(accent[0], accent[1], accent[2], int(185 * appear)),
+                width=2,
+            )
+            badge_str = f"0{b_idx + 1}"
+            draw.rounded_rectangle((108 + slide_dx, ry1 + 22, 162 + slide_dx, ry1 + 74), radius=14, fill=(accent[0], accent[1], accent[2], int(75 * appear)), outline=(*accent, alpha_b), width=2)
+            draw.text((120 + slide_dx, ry1 + 33), badge_str, font=f_node, fill=(*accent, alpha_b))
+            clean_b = textwrap.shorten(str(btxt), width=88, placeholder="...")
+            draw.text((186 + slide_dx, ry1 + 30), clean_b, font=f_bullet, fill=(241, 245, 249, alpha_b))
 
-        cit = beat.get("citation", {})
-        cit_text = f"Maya & Alex · AI Briefing Desk  |  Source: {cit.get('sourceName', comp_name)}  ·  Beat {beat_idx} of {total_beats}"
-        draw.rounded_rectangle((84, 885, W - 84, 965), radius=22, fill=(30, 41, 59, 225), outline=(*accent, 135), width=2)
-        draw.text((120, 908), cit_text[:98], font=f_caption, fill=(203, 213, 225, 255))
+    # Word-Synchronized Bottom Caption Pill (6-word rolling chunk with active word highlight)
+    narration_words = strip_inline_tts_tags(beat.get("narration", "")).split()
+    if narration_words:
+        w_idx = min(len(narration_words) - 1, int(progress * len(narration_words)))
+        chunk_start = (w_idx // 7) * 7
+        chunk = narration_words[chunk_start : chunk_start + 7]
+        active_in_chunk = w_idx - chunk_start
 
-    # Subtle Progress Bar along bottom edge
-    prog_w = int((W - 168) * (beat_idx / max(1, total_beats)))
+        draw.rounded_rectangle((140, 868, W - 140, 962), radius=28, fill=(10, 16, 30, 232), outline=(*accent, 175), width=2)
+        total_w = 0
+        word_widths = []
+        space_w = 16
+        for w_str in chunk:
+            bb = draw.textbbox((0, 0), w_str, font=f_caption)
+            ww = bb[2] - bb[0]
+            word_widths.append(ww)
+            total_w += ww
+        total_w += space_w * max(0, len(chunk) - 1)
+        cx = max(170, (W - total_w) // 2)
+        for ci, (w_str, ww) in enumerate(zip(chunk, word_widths)):
+            if ci == active_in_chunk:
+                draw.rounded_rectangle((cx - 8, 888, cx + ww + 8, 942), radius=10, fill=(accent[0], accent[1], accent[2], 70))
+                w_col = (*accent, 255)
+            else:
+                w_col = (241, 245, 249, 235)
+            draw.text((cx, 896), w_str, font=f_caption, fill=w_col)
+            cx += ww + space_w
+
+    # Smooth Live Timeline Progress Bar along bottom edge
+    overall_u = ((beat_idx - 1) + progress) / max(1, total_beats)
+    prog_w = int((W - 168) * overall_u)
     draw.rounded_rectangle((84, 1002, W - 84, 1014), radius=6, fill=(30, 41, 59, 200))
-    draw.rounded_rectangle((84, 1002, 84 + prog_w, 1014), radius=6, fill=(*accent, 255))
+    if prog_w > 8:
+        draw.rounded_rectangle((84, 1002, 84 + prog_w, 1014), radius=6, fill=(*accent, 255))
 
-    base.save(out_png, format="PNG", optimize=True)
+    return base.tobytes()
+
+
+def render_beat_slide_1080p(manifest: dict, beat: dict, beat_idx: int, total_beats: int, out_png: Path) -> None:
+    """Saves a mid-beat 1080p proof frame from the pure motion-graphics renderer for `--poster-only` inspection."""
+    from PIL import Image
+
+    raw = render_motion_frame_1080p(manifest, beat, beat_idx, total_beats, t_sec=2.4, dur_sec=6.0)
+    img = Image.frombytes("RGB", (1920, 1080), raw)
+    img.save(out_png, format="PNG", optimize=True)
+
+
+def render_beat_motion_mp4(manifest: dict, beat: dict, beat_idx: int, total_beats: int, dur_sec: float, out_mp4: Path) -> None:
+    """Streams 15fps animated motion-graphics frames directly into FFmpeg (interpolated cleanly to 30fps H.264)."""
+    render_fps = 15
+    n_frames = max(15, int(math.ceil(dur_sec * render_fps)))
+    fade_out_st = max(0.2, dur_sec - 0.30)
+    cmd = [
+        "ffmpeg",
+        "-y",
+        "-f",
+        "rawvideo",
+        "-pix_fmt",
+        "rgb24",
+        "-s",
+        "1920x1080",
+        "-r",
+        str(render_fps),
+        "-i",
+        "-",
+        "-vf",
+        f"fps=30,fade=t=in:st=0:d=0.25,fade=t=out:st={fade_out_st:.2f}:d=0.25,format=yuv420p",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "20",
+        "-pix_fmt",
+        "yuv420p",
+        str(out_mp4),
+    ]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    assert proc.stdin is not None
+    try:
+        for fi in range(n_frames):
+            t_sec = fi / float(render_fps)
+            proc.stdin.write(render_motion_frame_1080p(manifest, beat, beat_idx, total_beats, t_sec, dur_sec))
+    finally:
+        proc.stdin.close()
+        ret = proc.wait()
+        if ret != 0:
+            raise RuntimeError(f"FFmpeg motion encode failed with code {ret} for {out_mp4}")
 
 
 def render_poster_16x9(manifest: dict, out_jpg: Path) -> None:
@@ -819,45 +931,8 @@ def build_episode_package(ep_dir: Path, stage_drive_remote: str = "") -> Path:
         cursor_sec += dur
         seg_wavs.append(wav_path)
 
-        slide_png = work_dir / f"slide_{idx:02d}.png"
-        render_beat_slide_1080p(manifest, beat, idx, len(beats), slide_png)
-
         seg_mp4 = work_dir / f"seg_{idx:02d}.mp4"
-        frames = max(30, int(math.ceil(dur * 30.0)))
-        fade_out_st = max(0.2, dur - 0.35)
-        vf = (
-            f"scale=2060:1158,zoompan=z='min(zoom+0.00022,1.035)':"
-            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1920x1080:fps=30,"
-            f"fade=t=in:st=0:d=0.30,fade=t=out:st={fade_out_st:.2f}:d=0.30,format=yuv420p"
-        )
-        subprocess.run(
-            [
-                "ffmpeg",
-                "-y",
-                "-loop",
-                "1",
-                "-i",
-                str(slide_png),
-                "-t",
-                f"{dur:.3f}",
-                "-vf",
-                vf,
-                "-r",
-                "30",
-                "-c:v",
-                "libx264",
-                "-preset",
-                "veryfast",
-                "-crf",
-                "20",
-                "-pix_fmt",
-                "yuv420p",
-                str(seg_mp4),
-            ],
-            check=True,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
+        render_beat_motion_mp4(manifest, beat, idx, len(beats), dur, seg_mp4)
         seg_mp4s.append(seg_mp4)
 
     manifest["totalDurationSec"] = round(cursor_sec, 3)

@@ -60,17 +60,30 @@ def build_pure_utility_description(manifest: dict) -> str:
     chapters = []
     citations = []
     if "beats" in manifest:
-        for beat in manifest.get("beats", []):
-            if beat.get("yearStamp"):
+        for idx, beat in enumerate(manifest.get("beats", []), 1):
+            label = beat.get("yearStamp") or beat.get("punchCallout")
+            if label or idx == 1:
                 ts = fmt_mmss(beat.get("startSec", 0))
-                chapters.append(f"{ts} {beat['yearStamp']}")
-        aud = manifest.get("audience", "Future Builders, Families & Visionary Leaders")
+                chapters.append(f"{ts} {label or 'Overview'}")
+            cit = beat.get("citation")
+            if isinstance(cit, dict) and cit.get("sourceName"):
+                ts = fmt_mmss(beat.get("startSec", 0))
+                citations.append(
+                    f"• [{ts}] {cit.get('sourceName', '')} ({cit.get('year', '')}) — {cit.get('sourceDetail', '')}"
+                )
+        aud = manifest.get("audience", "Practitioners, Builders & Families")
         cat = manifest.get("category", "MIND")
-        desc = (
-            f"{manifest['title']}\n\n"
-            f"Year-by-Year Timeline:\n" + "\n".join(chapters) + "\n\n"
-            f"{CATEGORY_HASHTAGS.get(cat, '#FutureTimeline #2026to2050 #Leadership #Abundance')}"
-        )
+        parts = [
+            f"{manifest['title']}",
+            f"Target Operating Brief · {aud}",
+            "",
+            "Chapters:",
+            "\n".join(chapters[:12]),
+        ]
+        if citations:
+            parts.extend(["", "Primary Research & Empirical Citations:", "\n".join(citations[:10])])
+        parts.extend(["", CATEGORY_HASHTAGS.get(cat, "#FutureTimeline #2026to2050 #Leadership #Abundance")])
+        desc = "\n".join(parts)
     else:
         for sc in manifest.get("scenes", []):
             ts = fmt_mmss(sc.get("startSec", 0))
