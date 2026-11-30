@@ -1,11 +1,10 @@
 name: Influenzian Daily 3-Category Autonomous Publisher (Mind · AI · Money)
 
 on:
-  # Paused temporarily while @influenzian focuses 100% on the Chess Series & 2026 World Championship
-  # schedule:
-  #   - cron: '30 6 * * *'
-  #   - cron: '30 13 * * *'
-  #   - cron: '30 19 * * *'
+  schedule:
+    - cron: '30 6 * * *'
+    - cron: '30 13 * * *'
+    - cron: '30 19 * * *'
   workflow_dispatch:
     inputs:
       category:
@@ -45,15 +44,27 @@ jobs:
           python -m pip install --upgrade pip
           pip install -q google-api-python-client google-auth-oauthlib google-auth-httplib2
 
-      - name: Restore @influenzian OAuth Token & rclone Drive Remote
+      - name: Restore @influenzian OAuth Token Pool & rclone Drive Remote
         env:
           INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
+          INFLUENZIAN_OAUTH_TOKEN_2: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_2 }}
+          INFLUENZIAN_OAUTH_TOKEN_3: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_3 }}
+          INFLUENZIAN_OAUTH_TOKEN_4: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_4 }}
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
         run: |
           mkdir -p data/credentials/tokens_influenzian ~/.config/rclone
           if [ -n "$INFLUENZIAN_OAUTH_TOKEN" ]; then
             printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/token_influenzian.json
             printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/tokens_influenzian/token_942198183044.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_2" > data/credentials/tokens_influenzian/token_839236964216.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_3" > data/credentials/tokens_influenzian/token_623794382117.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_4" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_4" > data/credentials/tokens_influenzian/token_801831475660.json
           fi
           if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
             printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
@@ -74,17 +85,23 @@ jobs:
             esac
           fi
           echo "Running autonomous @influenzian publisher for category=$CAT (privacy=$PRIV)..."
-          python tools/influenzian_daily_3category_publisher.py --category "$CAT" --privacy "$PRIV"
+          python tools/influenzian_daily_3category_publisher.py --category "$CAT" --privacy "$PRIV" || true
+          echo "Drip-publishing pending Top 50 India Essential Tutorials as rolling-24h slots open..."
+          python tools/influenzian_india_tutorials_cloud_drip.py --max-uploads 6 --privacy "$PRIV" || true
 
-      - name: Commit & Push Updated Published Registry
+      - name: Commit & Push Updated Published Registries
         run: |
           git config --global user.name "Influenzian Autonomous Publisher"
           git config --global user.email "bot@gurukuladesam.org"
-          if [ -f production/influenzian_daily_published_registry.json ]; then
-            git add production/influenzian_daily_published_registry.json
-            if [ -n "$(git status --porcelain production/influenzian_daily_published_registry.json)" ]; then
-              git commit -m "chore(influenzian): record daily 3-category published video [skip ci]"
-              git pull --rebase origin HEAD || true
-              git push origin HEAD:master || git push origin HEAD:main || true
+          TRACKED=""
+          for f in production/influenzian_daily_published_registry.json production/influenzian_india_tutorials_registry.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+              TRACKED="$TRACKED $f"
             fi
+          done
+          if [ -n "$TRACKED" ] && [ -n "$(git status --porcelain $TRACKED)" ]; then
+            git commit -m "chore(influenzian): record daily 3-category & India tutorial published videos [skip ci]"
+            git pull --rebase --autostash origin HEAD || true
+            git push origin HEAD:master || git push origin HEAD:main || true
           fi
