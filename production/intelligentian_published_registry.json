@@ -375,6 +375,50 @@
       "thumbnailApplied": false,
       "publishedAt": "2026-11-30T08:41:38.447437+00:00",
       "publishAt": "2026-12-05T13:30:00Z"
+    },
+    "NEWS_20261130_NVIDIA_Trump_Backs_Jensen_Huang_Ahead_of_Cong": {
+      "youtubeVideoId": "NQGF-pBvr7k",
+      "url": "https://youtu.be/NQGF-pBvr7k",
+      "title": "Nvidia AI Briefing: Trump Backs Jensen Huang Ahead of Congressional Testimony, Predicts...",
+      "company": "NVIDIA",
+      "track": "TRACK_NEWS",
+      "companyPlaylistId": "PLdNTOKtZPIik",
+      "trackPlaylistId": "PLU7_JQHlqYIQ",
+      "privacyStatus": "public",
+      "channelId": "UCjVbL7GE3cHLOWRYAxZH65A",
+      "oauthTokenUsed": "token_intelligentian.json",
+      "thumbnailApplied": false,
+      "publishedAt": "2026-11-30T12:11:18.525542+00:00"
+    },
+    "EP20_LEARN_L2_META_QUANTIZATION_LOCAL_LLAMA": {
+      "youtubeVideoId": "aD7YeAnqbu4",
+      "url": "https://youtu.be/aD7YeAnqbu4",
+      "title": "FP16 vs INT8 vs 4-Bit GGUF Quantization: Running 70B Llama Models on Consumer Hardware",
+      "company": "META",
+      "track": "TRACK_LEARNING",
+      "companyPlaylistId": "PLLLy0ZgAISYk",
+      "trackPlaylistId": "PLJXwy-Q2sMy4",
+      "privacyStatus": "scheduled",
+      "channelId": "UCjVbL7GE3cHLOWRYAxZH65A",
+      "oauthTokenUsed": "token_intelligentian.json",
+      "thumbnailApplied": false,
+      "publishedAt": "2026-11-30T12:11:35.730450+00:00",
+      "publishAt": "2026-12-06T13:30:00Z"
+    },
+    "EP21_LEARN_L2_XAI_EVALS_BENCHMARK_SATURATION": {
+      "youtubeVideoId": "cic6RMcSEdw",
+      "url": "https://youtu.be/cic6RMcSEdw",
+      "title": "Why Public AI Leaderboards Lie: Building Private Evals & LLM-as-a-Judge Pipelines",
+      "company": "XAI",
+      "track": "TRACK_LEARNING",
+      "companyPlaylistId": "PLYbSzuoz0MQE",
+      "trackPlaylistId": "PLJXwy-Q2sMy4",
+      "privacyStatus": "scheduled",
+      "channelId": "UCjVbL7GE3cHLOWRYAxZH65A",
+      "oauthTokenUsed": "token_intelligentian.json",
+      "thumbnailApplied": false,
+      "publishedAt": "2026-11-30T12:11:44.186077+00:00",
+      "publishAt": "2026-12-07T13:30:00Z"
     }
   }
 }
