@@ -452,6 +452,7 @@ def upload_single_episode(
     company: str,
     track: str,
     privacy: str,
+    publish_at_iso: str = "",
 ) -> tuple[str, bool]:
     from googleapiclient.http import MediaFileUpload
 
@@ -470,6 +471,13 @@ def upload_single_episode(
     # Category 28 = Science & Technology (or 27 = Education for curriculum)
     category_id = "27" if track == "TRACK_LEARNING" else "28"
 
+    status_obj: dict = {
+        "privacyStatus": "private" if publish_at_iso else privacy,
+        "selfDeclaredMadeForKids": False,
+    }
+    if publish_at_iso:
+        status_obj["publishAt"] = publish_at_iso
+
     body = {
         "snippet": {
             "title": raw_title,
@@ -479,10 +487,7 @@ def upload_single_episode(
             "defaultLanguage": "en",
             "defaultAudioLanguage": "en",
         },
-        "status": {
-            "privacyStatus": privacy,
-            "selfDeclaredMadeForKids": False,
-        },
+        "status": status_obj,
     }
 
     req = yt.videos().insert(
@@ -495,7 +500,8 @@ def upload_single_episode(
         _, resp = req.next_chunk()
 
     vid = resp["id"]
-    print(f"[Published -> @intelligentian ({privacy})] {ep_id} -> https://youtu.be/{vid}")
+    sched_note = f"scheduled -> {publish_at_iso}" if publish_at_iso else privacy
+    print(f"[Published -> @intelligentian ({sched_note})] {ep_id} -> https://youtu.be/{vid}")
 
     thumb_path = find_thumbnail(ep_dir, ep_id)
     thumb_applied = False
@@ -535,6 +541,16 @@ def main() -> None:
     ap.add_argument("--playlists-file", default=str(repo_root / "production" / "intelligentian_playlists.json"))
     ap.add_argument("--registry", default=str(repo_root / "production" / "intelligentian_published_registry.json"))
     ap.add_argument("--privacy", choices=["public", "unlisted", "private"], default="public")
+    ap.add_argument(
+        "--schedule-daily-ist",
+        default="",
+        help="Optional HH:MM in IST (e.g. '19:00') to natively schedule batch across consecutive IST days via publishAt",
+    )
+    ap.add_argument(
+        "--start-date-ist",
+        default="",
+        help="Optional YYYY-MM-DD start date in IST for --schedule-daily-ist (defaults to today or tomorrow if slot passed)",
+    )
     ap.add_argument("--max-uploads", type=int, default=24, help="Maximum episodes to publish in immediate-batch mode")
     ap.add_argument("--only-episode", default="", help="Optional exact episodeId filter")
     ap.add_argument("--dry-run", action="store_true", help="Verify queue order, Zero-CTA, and OAuth without uploading")
@@ -581,12 +597,43 @@ def main() -> None:
         print(f"[{args.mode}] Queue clean — no unpublished @intelligentian episodes pending.")
         return
 
+    # Compute consecutive daily IST publishAt timestamps when `--schedule-daily-ist` is set
+    ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    schedule_slots: list[str] = []
+    if args.schedule_daily_ist:
+        hh, mm = [int(x) for x in args.schedule_daily_ist.strip().split(":", 1)]
+        now_ist = datetime.datetime.now(ist_tz)
+        if args.start_date_ist:
+            y, m, d = [int(x) for x in args.start_date_ist.strip().split("-")]
+            base_date = datetime.date(y, m, d)
+        else:
+            cand_dt = datetime.datetime(now_ist.year, now_ist.month, now_ist.day, hh, mm, tzinfo=ist_tz)
+            base_date = now_ist.date() if cand_dt > now_ist + datetime.timedelta(minutes=15) else (now_ist.date() + datetime.timedelta(days=1))
+        # Also skip any dates already occupied by previously scheduled TRACK_LEARNING videos
+        occupied_dates: set[str] = set()
+        for prev in registry.get("published", {}).values():
+            pa = str(prev.get("publishAt") or "")
+            if prev.get("track") == "TRACK_LEARNING" and pa:
+                try:
+                    dt_u = datetime.datetime.fromisoformat(pa.replace("Z", "+00:00"))
+                    occupied_dates.add(dt_u.astimezone(ist_tz).strftime("%Y-%m-%d"))
+                except Exception:
+                    pass
+        cur_date = base_date
+        while len(schedule_slots) < len(batch):
+            ds = cur_date.strftime("%Y-%m-%d")
+            dt_ist = datetime.datetime(cur_date.year, cur_date.month, cur_date.day, hh, mm, tzinfo=ist_tz)
+            if ds not in occupied_dates and dt_ist > now_ist + datetime.timedelta(minutes=10):
+                schedule_slots.append(dt_ist.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+            cur_date += datetime.timedelta(days=1)
+
     print(f"[{args.mode}] Selected {len(batch)} episode(s) for {CHANNEL_HANDLE} ({EXPECTED_CHANNEL_ID}):")
     for idx, (ep_id, mf, _) in enumerate(batch, 1):
         comp = infer_company(mf, ep_id)
         trk = infer_track(mf, ep_id, args.mode)
         assert_zero_cta(json.dumps(mf), ep_id)
-        print(f"  {idx:02d}. {ep_id}  [Company={comp} | Track={trk} | Privacy={args.privacy}]")
+        slot_lbl = f"Scheduled={schedule_slots[idx - 1]}" if schedule_slots else f"Privacy={args.privacy}"
+        print(f"  {idx:02d}. {ep_id}  [Company={comp} | Track={trk} | {slot_lbl}]")
 
     clients = get_youtube_clients(Path(args.cred_dir))
     if args.dry_run:
@@ -608,24 +655,27 @@ def main() -> None:
     client_idx = 0
     uploaded_total = 0
 
-    for ep_id, mf, ep_dir in batch:
+    for b_idx, (ep_id, mf, ep_dir) in enumerate(batch):
         if not use_local and not ensure_drive_media(drive_remote, ep_dir.name, ep_dir):
             print(f"[Skip] {ep_id} media not yet available on {drive_remote}/{ep_dir.name}")
             continue
 
         company = infer_company(mf, ep_id)
         track = infer_track(mf, ep_id, args.mode)
+        pub_at_iso = schedule_slots[b_idx] if schedule_slots else ""
 
         while client_idx < len(clients):
             tname, yt = clients[client_idx]
             try:
-                vid, thumb_ok = upload_single_episode(yt, ep_id, mf, ep_dir, company, track, args.privacy)
+                vid, thumb_ok = upload_single_episode(
+                    yt, ep_id, mf, ep_dir, company, track, args.privacy, publish_at_iso=pub_at_iso
+                )
                 company_pl = playlist_map.get(company, "")
                 track_pl = playlist_map.get(track, "")
                 insert_into_playlist_idempotent(clients, client_idx, company_pl, vid, company)
                 insert_into_playlist_idempotent(clients, client_idx, track_pl, vid, track)
 
-                registry.setdefault("published", {})[ep_id] = {
+                rec_entry = {
                     "youtubeVideoId": vid,
                     "url": f"https://youtu.be/{vid}",
                     "title": sanitize_yt_text(mf.get("youtubeTitle") or mf.get("title") or ep_id)[:98],
@@ -633,12 +683,15 @@ def main() -> None:
                     "track": track,
                     "companyPlaylistId": company_pl,
                     "trackPlaylistId": track_pl,
-                    "privacyStatus": args.privacy,
+                    "privacyStatus": "scheduled" if pub_at_iso else args.privacy,
                     "channelId": EXPECTED_CHANNEL_ID,
                     "oauthTokenUsed": tname,
                     "thumbnailApplied": thumb_ok,
                     "publishedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                 }
+                if pub_at_iso:
+                    rec_entry["publishAt"] = pub_at_iso
+                registry.setdefault("published", {})[ep_id] = rec_entry
                 reg_path.write_text(json.dumps(registry, indent=2, ensure_ascii=False), encoding="utf-8")
                 uploaded_total += 1
                 break

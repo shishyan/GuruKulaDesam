@@ -169,7 +169,10 @@ jobs:
             $DRY_FLAG
 
           NEEDS_BUILD=$(python -c "import json; print('true' if json.load(open('/tmp/intelligentian_daily_curriculum/latest_episode.json')).get('needsBuild') else 'false')")
-          if [ "$NEEDS_BUILD" = "true" ]; then
+          ALREADY_SCHED=$(python -c "import json; print('true' if json.load(open('/tmp/intelligentian_daily_curriculum/latest_episode.json')).get('alreadyScheduledToday') else 'false')")
+          if [ "$ALREADY_SCHED" = "true" ]; then
+            echo "Today's @intelligentian Curriculum episode is already natively scheduled in YouTube Studio; skipping Slot 2 upload."
+          elif [ "$NEEDS_BUILD" = "true" ]; then
             python tools/intelligentian_daily_news_cloud_builder.py \
               --news-root /tmp/intelligentian_daily_curriculum \
               --stage-drive-remote "gdrive:Intelligentian/CurriculumArchive" \
@@ -189,9 +192,14 @@ jobs:
               $DRY_FLAG
           fi
 
-      - name: Opportunistically Drip Any Staged Queue Episodes & Backfill Pending Custom Thumbnails
+      - name: Opportunistically Schedule Pending CurriculumQueue & Drip Queue Episodes
         if: steps.resolve_slot.outputs.dry_run != 'true'
         run: |
+          python tools/intelligentian_publisher.py \
+            --mode immediate-batch \
+            --drive-remote "gdrive:Intelligentian/CurriculumQueue" \
+            --schedule-daily-ist "19:00" \
+            --max-uploads 6 || true
           python tools/intelligentian_publisher.py \
             --mode immediate-batch \
             --drive-remote "gdrive:Intelligentian/Queue" \

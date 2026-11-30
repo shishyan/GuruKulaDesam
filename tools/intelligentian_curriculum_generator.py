@@ -613,6 +613,32 @@ def main() -> None:
     status_ptr = out_root / "latest_episode.json"
 
     if not args.force_generate and not args.dry_run:
+        # Check if a TRACK_LEARNING episode is already natively scheduled on YouTube for today's IST date
+        ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+        today_ist_str = datetime.datetime.now(ist_tz).strftime("%Y-%m-%d")
+        for ep_key, meta_rec in reg.get("published", {}).items():
+            pub_at = str(meta_rec.get("publishAt") or "")
+            if meta_rec.get("track") == "TRACK_LEARNING" and pub_at:
+                try:
+                    dt_utc = datetime.datetime.fromisoformat(pub_at.replace("Z", "+00:00"))
+                    if dt_utc.astimezone(ist_tz).strftime("%Y-%m-%d") == today_ist_str:
+                        status_ptr.write_text(
+                            json.dumps(
+                                {
+                                    "needsBuild": False,
+                                    "alreadyScheduledToday": True,
+                                    "scheduledEpisode": ep_key,
+                                    "publishAt": pub_at,
+                                },
+                                indent=2,
+                            ),
+                            encoding="utf-8",
+                        )
+                        print(f"[Already Scheduled on YouTube] `{ep_key}` goes live today at {pub_at} -> skipping duplicate build.")
+                        return
+                except Exception:
+                    pass
+
         queued_ep = has_unpublished_drive_curriculum_mp4(args.drive_queue, published_ids)
         if queued_ep:
             status_ptr.write_text(
