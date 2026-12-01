@@ -293,10 +293,28 @@ function escapeHtml(str) {
     .replace(/'/g, '&#039;');
 }
 
+var GKD_CARDS_PER_PAGE = 9;
+var gkdCurrentCardsPage = 1;
+var gkdLastCardsSignature = '';
+
+window.goToCardsPage = function(pg) {
+  gkdCurrentCardsPage = pg;
+  renderCards(window._gkdLastOverrideItems || undefined);
+  const grid = document.getElementById('cardsGrid');
+  if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+};
+
 function renderCards(overrideItems) {
+  window._gkdLastOverrideItems = Array.isArray(overrideItems) ? overrideItems : null;
   const items = Array.isArray(overrideItems) ? overrideItems.map(enrichItem) : getFilteredItems();
   const grid = document.getElementById('cardsGrid');
   const countBadge = document.getElementById('itemCountBadge');
+
+  const sig = `${items.length}:${items[0] ? items[0].id : ''}:${items[items.length - 1] ? items[items.length - 1].id : ''}`;
+  if (sig !== gkdLastCardsSignature) {
+    gkdCurrentCardsPage = 1;
+    gkdLastCardsSignature = sig;
+  }
 
   if (countBadge) {
     countBadge.innerText = `காட்டப்படும் பாடல்கள்: ${items.length}`;
@@ -304,12 +322,20 @@ function renderCards(overrideItems) {
 
   if (!grid) return;
 
+  let pagerEl = document.getElementById('gkdCardsGridPager');
   if (items.length === 0) {
     grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 70px 20px; color: var(--text-muted); font-size: 1.15rem;">பொருத்தமான பாடல்கள் காணப்படவில்லை (No matching items found)</div>';
+    if (pagerEl) pagerEl.innerHTML = '';
     return;
   }
 
-  grid.innerHTML = items.map(it => {
+  const totalPages = Math.max(1, Math.ceil(items.length / GKD_CARDS_PER_PAGE));
+  if (gkdCurrentCardsPage < 1) gkdCurrentCardsPage = 1;
+  if (gkdCurrentCardsPage > totalPages) gkdCurrentCardsPage = totalPages;
+  const startIdx = (gkdCurrentCardsPage - 1) * GKD_CARDS_PER_PAGE;
+  const pagedItems = items.slice(startIdx, startIdx + GKD_CARDS_PER_PAGE);
+
+  grid.innerHTML = pagedItems.map(it => {
     const safeTitle = escapeHtml(it.title);
     const safeAuthor = escapeHtml(it.author);
     const safeSource = escapeHtml(it.source);
@@ -377,6 +403,23 @@ function renderCards(overrideItems) {
     </div>
     `;
   }).join('');
+
+  if (!pagerEl) {
+    pagerEl = document.createElement('div');
+    pagerEl.id = 'gkdCardsGridPager';
+    grid.insertAdjacentElement('afterend', pagerEl);
+  }
+  if (totalPages > 1) {
+    pagerEl.innerHTML = `
+      <div class="gkd-subpage-turn-bar" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin:20px 0 10px; padding:12px 18px;">
+        <button type="button" class="gkd-pager-btn" onclick="window.goToCardsPage(${gkdCurrentCardsPage - 1})" ${gkdCurrentCardsPage <= 1 ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>&larr; முந்தைய பக்கம்</button>
+        <span style="color:#ffd700; font-weight:800; font-size:0.9rem;">பக்கம் ${gkdCurrentCardsPage} / ${totalPages} <span style="color:#94a3b8; font-weight:600; font-size:0.82rem;">(மொத்தம் ${items.length} காணொளிகள்)</span></span>
+        <button type="button" class="gkd-pager-btn next" onclick="window.goToCardsPage(${gkdCurrentCardsPage + 1})" ${gkdCurrentCardsPage >= totalPages ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>அடுத்த பக்கம் &rarr;</button>
+      </div>
+    `;
+  } else {
+    pagerEl.innerHTML = '';
+  }
 }
 
 function toggleCardLyrics(e, itemId) {
@@ -4904,3 +4947,223 @@ window.prevGurukulaDiscographyTrack = prevGurukulaDiscographyTrack;
 window.setGurukulaDiscographyVolume = setGurukulaDiscographyVolume;
 window.toggleGurukulaDiscographyMute = toggleGurukulaDiscographyMute;
 window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
+
+/* ==========================================================================
+   UNIVERSAL SLOW-REVEAL SUB-PAGE & SECTION PAGINATION ENGINE
+   Enforces <= 4-5x viewport scroll height across all content & course pages!
+   ========================================================================== */
+(function() {
+  'use strict';
+
+  function extractShortLabel(el, idx) {
+    const h = el.querySelector('h1, h2, h3, .section-main-title, .tier-title-group h2');
+    if (h) {
+      let txt = h.textContent.replace(/\s+/g, ' ').trim();
+      txt = txt.split('(')[0].split('—')[0].trim();
+      if (txt.length > 28) txt = txt.slice(0, 26) + '…';
+      if (txt) return `${idx}. ${txt}`;
+    }
+    return `பகுதி ${idx}`;
+  }
+
+  function paginateTallInnerBlocks(container) {
+    if (!container) return;
+    const candidates = Array.from(container.querySelectorAll(
+      '.degree-tier-section, .sb-phases-container, .pat-framework-container, .prajapati-grid, .manus-grid, .virtues-grid, .sannidhi-grid, .timeline-container, .visual-heritage-split-section, table tbody'
+    ));
+    candidates.forEach((box, bIdx) => {
+      if (box.dataset.gkdInnerPaged === '1') return;
+      if (box.tagName === 'TBODY') {
+        const rows = Array.from(box.querySelectorAll(':scope > tr'));
+        if (rows.length <= 6) return;
+        box.dataset.gkdInnerPaged = '1';
+        let curPg = 1;
+        const perPg = 6;
+        const tot = Math.ceil(rows.length / perPg);
+        const pager = document.createElement('div');
+        pager.className = 'gkd-subpage-turn-bar';
+        pager.style.cssText = 'display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:12px; padding:10px 16px;';
+        const tableWrap = box.closest('div') || box.closest('table');
+        if (tableWrap && tableWrap.parentNode) tableWrap.insertAdjacentElement('afterend', pager);
+
+        const renderRows = (p) => {
+          curPg = Math.max(1, Math.min(tot, p));
+          const s = (curPg - 1) * perPg;
+          rows.forEach((r, i) => { r.style.display = (i >= s && i < s + perPg) ? '' : 'none'; });
+          pager.innerHTML = `
+            <button type="button" class="gkd-pager-btn" ${curPg <= 1 ? 'disabled style="opacity:0.4;"' : ''}>&larr; முந்தைய வரிசைகள்</button>
+            <span style="color:#ffd700; font-weight:800; font-size:0.86rem;">அட்டவணைப் பக்கம் ${curPg} / ${tot}</span>
+            <button type="button" class="gkd-pager-btn next" ${curPg >= tot ? 'disabled style="opacity:0.4;"' : ''}>அடுத்த வரிசைகள் &rarr;</button>
+          `;
+          const btns = pager.querySelectorAll('button');
+          if (btns[0]) btns[0].onclick = () => renderRows(curPg - 1);
+          if (btns[1]) btns[1].onclick = () => renderRows(curPg + 1);
+        };
+        renderRows(1);
+        return;
+      }
+
+      const items = Array.from(box.querySelectorAll(':scope > article, :scope > .pat-level-card, :scope > .prajapati-card, :scope > .manu-card, :scope > .degree-program-card, :scope > .sb-phase-card, :scope > .virtue-card, :scope > .sannidhi-card'));
+      if (items.length <= 2) return;
+      box.dataset.gkdInnerPaged = '1';
+      let curPg = 1;
+      const perPg = 2;
+      const tot = Math.ceil(items.length / perPg);
+      const pager = document.createElement('div');
+      pager.className = 'gkd-subpage-turn-bar';
+      pager.style.cssText = 'display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:14px; padding:10px 16px; grid-column: 1 / -1;';
+      box.appendChild(pager);
+
+      const renderItems = (p) => {
+        curPg = Math.max(1, Math.min(tot, p));
+        const s = (curPg - 1) * perPg;
+        items.forEach((it, i) => { it.style.display = (i >= s && i < s + perPg) ? '' : 'none'; });
+        pager.innerHTML = `
+          <button type="button" class="gkd-pager-btn" ${curPg <= 1 ? 'disabled style="opacity:0.4;"' : ''}>&larr; முந்தையவை</button>
+          <span style="color:#ffd700; font-weight:800; font-size:0.86rem;">உட்பக்கம் ${curPg} / ${tot}</span>
+          <button type="button" class="gkd-pager-btn next" ${curPg >= tot ? 'disabled style="opacity:0.4;"' : ''}>அடுத்தவை &rarr;</button>
+        `;
+        const btns = pager.querySelectorAll('button');
+        if (btns[0]) btns[0].onclick = () => { renderItems(curPg - 1); box.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+        if (btns[1]) btns[1].onclick = () => { renderItems(curPg + 1); box.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+      };
+      renderItems(1);
+    });
+  }
+
+  function initGlobalSlowRevealSubPages() {
+    const path = (window.location.pathname || '').split('/').pop() || 'index.html';
+    // Skip pages that already implement bespoke sub-page/deck turning
+    if (path === 'index.html' || path === '' || path === 'puranas.html' || path === 'books.html' || /^tharam-\d+\.html$/.test(path)) {
+      return;
+    }
+
+    const mainEl = document.querySelector('main');
+    if (!mainEl || mainEl.dataset.gkdSlowReveal === '1') return;
+
+    // First paginate any huge inner card/row lists
+    paginateTallInnerBlocks(mainEl);
+
+    const totalH = document.documentElement.scrollHeight;
+    const vh = window.innerHeight || 900;
+    if (totalH <= vh * 5.0) return; // Already <= 5.0x scrolls!
+
+    const rawChildren = Array.from(mainEl.children).filter(el => {
+      if (el.tagName === 'SCRIPT' || el.tagName === 'STYLE') return false;
+      if (el.classList.contains('inpage-content-nav') || el.classList.contains('degree-nav-filters')) return false;
+      if (getComputedStyle(el).display === 'none') return false;
+      return true;
+    });
+
+    if (rawChildren.length < 2) return;
+    mainEl.dataset.gkdSlowReveal = '1';
+
+    // Hide legacy duplicate filter/inpage nav bars since our Sub-Page Navigator handles all sections cleanly
+    Array.from(mainEl.querySelectorAll(':scope > .inpage-content-nav, :scope > .degree-nav-filters')).forEach(n => {
+      n.style.display = 'none';
+    });
+
+    // Group children into calm Sub-Pages (max ~2050px height per sub-page!)
+    const MAX_GROUP_PX = 2050;
+    const groups = [];
+    let curGroup = [];
+    let curH = 0;
+
+    rawChildren.forEach((el) => {
+      const h = el.offsetHeight || 400;
+      if (curGroup.length > 0 && (curH + h > MAX_GROUP_PX)) {
+        groups.push(curGroup);
+        curGroup = [el];
+        curH = h;
+      } else {
+        curGroup.push(el);
+        curH += h;
+      }
+    });
+    if (curGroup.length > 0) groups.push(curGroup);
+    if (groups.length < 2) return;
+
+    let activeSubPage = 1;
+
+    const topNav = document.createElement('nav');
+    topNav.className = 'gkd-slowreveal-top-nav no-print';
+    topNav.setAttribute('aria-label', 'பக்க உட்பிரிவுகள்');
+
+    const botNav = document.createElement('div');
+    botNav.className = 'gkd-subpage-turn-bar no-print';
+    botNav.style.cssText = 'display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin:24px 0 8px; padding:14px 18px;';
+
+    mainEl.insertBefore(topNav, mainEl.firstChild);
+    mainEl.appendChild(botNav);
+
+    const labels = groups.map((grp, idx) => extractShortLabel(grp[0], idx + 1));
+
+    function showSubPage(pgNum, doScroll) {
+      activeSubPage = Math.max(1, Math.min(groups.length, pgNum));
+      groups.forEach((grp, gIdx) => {
+        const vis = (gIdx + 1 === activeSubPage);
+        grp.forEach(el => { el.style.display = vis ? '' : 'none'; });
+      });
+
+      topNav.innerHTML = groups.map((_, gIdx) => {
+        const p = gIdx + 1;
+        return `<button type="button" class="gkd-lesson-part-tab ${p === activeSubPage ? 'active' : ''}" data-sp="${p}">${labels[gIdx]}</button>`;
+      }).join('');
+
+      topNav.querySelectorAll('button').forEach(b => {
+        b.onclick = () => showSubPage(parseInt(b.dataset.sp, 10), true);
+      });
+
+      botNav.innerHTML = `
+        <button type="button" class="gkd-pager-btn" id="gkdSpPrev" ${activeSubPage <= 1 ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>&larr; முந்தைய பகுதி</button>
+        <span style="color:#ffd700; font-weight:800; font-size:0.9rem;">பகுதி ${activeSubPage} / ${groups.length}</span>
+        <button type="button" class="gkd-pager-btn next" id="gkdSpNext" ${activeSubPage >= groups.length ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>அடுத்த பகுதி: ${activeSubPage < groups.length ? labels[activeSubPage] : ''} &rarr;</button>
+      `;
+      const prevB = botNav.querySelector('#gkdSpPrev');
+      const nextB = botNav.querySelector('#gkdSpNext');
+      if (prevB && activeSubPage > 1) prevB.onclick = () => showSubPage(activeSubPage - 1, true);
+      if (nextB && activeSubPage < groups.length) nextB.onclick = () => showSubPage(activeSubPage + 1, true);
+
+      if (doScroll) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function jumpToElementSubPage(targetId) {
+      if (!targetId) return false;
+      const cleanId = targetId.replace(/^#/, '');
+      const el = document.getElementById(cleanId);
+      if (!el) return false;
+      for (let i = 0; i < groups.length; i++) {
+        if (groups[i].some(rootEl => rootEl === el || rootEl.contains(el))) {
+          showSubPage(i + 1, false);
+          setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+          return true;
+        }
+      }
+      return false;
+    }
+
+    // Hook global scrollToId & hash navigation so deep links open the exact sub-page!
+    const origScrollToId = window.scrollToId;
+    window.scrollToId = function(id) {
+      if (!jumpToElementSubPage(id) && typeof origScrollToId === 'function') {
+        origScrollToId(id);
+      }
+    };
+    window.addEventListener('hashchange', () => {
+      if (window.location.hash) jumpToElementSubPage(window.location.hash);
+    });
+
+    showSubPage(1, false);
+    if (window.location.hash) {
+      jumpToElementSubPage(window.location.hash);
+    } else if (path === 'moola-nool.html' && window.location.search.includes('text=')) {
+      jumpToElementSubPage('canonViewer');
+    }
+  }
+
+  window.addEventListener('load', () => {
+    setTimeout(initGlobalSlowRevealSubPages, 120);
+  });
+})();

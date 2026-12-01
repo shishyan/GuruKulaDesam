@@ -8,8 +8,9 @@
 (function () {
   'use strict';
 
+  let activeExplorerMode = 'branches'; // 'branches' | 'ages' | 'cosmology'
   let activeTreeNeri = 'illara_neri';
-  let activeAgeId = '4-6';
+  let activeAgeId = '6-9';
 
   function getSubCountsFromCatalog() {
     const counts = {};
@@ -65,28 +66,34 @@
       `;
     }).join('');
 
-    // 3. 7 Sub-Categories Grid for Active Neri (with expandable/visible sub-more leaf topics)
-    const subCardsHtml = activeNeriObj.sub_categories.map(sc => {
+    // 3. 7 Sub-Categories Grid for Active Neri (progressive reveal <details> for leaf topics)
+    const subCardsHtml = activeNeriObj.sub_categories.map((sc, sIdx) => {
       const vCount = subCounts[sc.code] || 0;
       const ageBadges = (sc.ages || []).map(a => `<a href="youtube.html?sub=${encodeURIComponent(sc.code)}&age=${encodeURIComponent(a)}#allChannelVideosSection" class="gkd-sub-age-pill">${a} வயது</a>`).join('');
       const leavesHtml = (sc.sub_more || []).map(lf => `<li>${lf}</li>`).join('');
       return `
-        <article class="gkd-sub28-card" style="--neri-accent: ${activeNeriObj.color};">
+        <article class="gkd-sub28-card" style="--neri-accent: ${activeNeriObj.color}; padding:14px 16px !important;">
           <div>
             <div class="gkd-sub28-head">
               <span class="gkd-sub28-code">${sc.code}</span>
-              <a href="youtube.html?neri=${activeNeriObj.id}&sub=${encodeURIComponent(sc.code)}#allChannelVideosSection" class="gkd-sub28-vlink">
-                🎬 ${vCount} காணொளிகள் &rarr;
-              </a>
+              <div style="display:flex; gap:8px; align-items:center;">
+                <a href="tharam-1.html?neri=${activeNeriObj.id}&sub=${sIdx + 1}" class="gkd-sub28-vlink" style="color:#5eead4 !important;">📖 பாடம்</a>
+                <a href="youtube.html?neri=${activeNeriObj.id}&sub=${encodeURIComponent(sc.code)}#allChannelVideosSection" class="gkd-sub28-vlink">
+                  🎬 ${vCount} &rarr;
+                </a>
+              </div>
             </div>
-            <h4 class="gkd-sub28-title">${sc.title_ta}</h4>
-            <div class="gkd-sub28-veda">📜 ${sc.veda_mapping_ta}</div>
-            <ul class="gkd-sub28-leaves">
-              ${leavesHtml}
-            </ul>
+            <h4 class="gkd-sub28-title" style="font-size:1rem !important; margin:6px 0 4px !important;">${sc.title_ta}</h4>
+            <div class="gkd-sub28-veda" style="margin-bottom:6px !important;">📜 ${sc.veda_mapping_ta}</div>
+            <details style="margin-top:6px;">
+              <summary style="cursor:pointer; font-size:0.78rem; font-weight:700; color:#fde68a; list-style:none;">▸ உட்பிரிவுத் தலைப்புகள் காண்க (${(sc.sub_more || []).length})</summary>
+              <ul class="gkd-sub28-leaves" style="margin-top:6px !important;">
+                ${leavesHtml}
+              </ul>
+            </details>
           </div>
-          <div class="gkd-sub28-foot">
-            <span class="gkd-sub28-agelbl">வயதுப் பொருத்தம்:</span>
+          <div class="gkd-sub28-foot" style="margin-top:8px !important; padding-top:8px !important;">
+            <span class="gkd-sub28-agelbl">வயது:</span>
             <div class="gkd-sub28-ages">${ageBadges}</div>
           </div>
         </article>
@@ -124,94 +131,97 @@
       <a href="${lk.href}" class="gkd-age-launch-btn">${lk.label} &rarr;</a>
     `).join('');
 
-    root.innerHTML = `
-      <!-- PART A: 7 COSMIC PLANES -> 4 EARTHLY NERIS -->
-      <div class="gkd-cosmo-box">
-        <div class="gkd-cosmo-header">
-          <div>
-            <span class="gkd-eyebrow-pill">🌌 சப்த ஞான பூமிகள் (7) &rarr; பூவுலக சதுர்நெறி (4)</span>
-            <h3 class="gkd-explorer-h3">${tax.cosmology_7_to_4.headline_ta}</h3>
-          </div>
-          <a href="moola-nool.html" class="gkd-sec-ActionLink">26 மூல நூல்கள் &rarr;</a>
-        </div>
-        <p class="gkd-cosmo-lead">${tax.cosmology_7_to_4.summary_ta}</p>
-        <div class="gkd-planes-7-grid">
-          ${planesHtml}
-        </div>
-      </div>
-
-      <!-- PART B: 4 NERIS x 7 SUB-CATEGORIES = 28 VEDIC & TAMIL BRANCHES -->
-      <div class="gkd-tree-box" id="vedic28TreeBranches">
-        <div class="gkd-cosmo-header">
-          <div>
-            <span class="gkd-eyebrow-pill">🌳 4 &times; 7 = 28 வேத-ஆகம-தமிழ் உட்பிரிவுகள் &amp; 112 நுண்கலைத் தலைப்புகள்</span>
-            <h3 class="gkd-explorer-h3">முழு வேத மரபையும் உள்ளடக்கிய 28 உட்பிரிவுக் களஞ்சியம்</h3>
-          </div>
-          <div style="display:flex; gap:12px; flex-wrap:wrap;">
-            <a href="puranas.html" class="gkd-sec-ActionLink">24 புராண நூல்கள் &rarr;</a>
-            <a href="youtube.html?neri=${activeNeriObj.id}#allChannelVideosSection" class="gkd-sec-ActionLink">${activeNeriObj.title_ta} காணொளிகள் &rarr;</a>
-          </div>
-        </div>
-
-        <div class="gkd-neri-tabs-row">
-          ${neriTabsHtml}
-        </div>
-
-        <div class="gkd-active-neri-banner" style="--neri-accent: ${activeNeriObj.color};">
-          <div>
-            <div class="gkd-active-neri-title">${activeNeriObj.icon} ${activeNeriObj.num}. ${activeNeriObj.title_ta} — 7 வேத உட்பிரிவுகள்</div>
-            <div class="gkd-active-neri-anchor"><strong>வேத-தமிழ் அடித்தளம்:</strong> ${activeNeriObj.vedic_anchor_ta}</div>
-            <p class="gkd-active-neri-desc">${activeNeriObj.summary_ta}</p>
-          </div>
-        </div>
-
-        <div class="gkd-sub28-grid">
-          ${subCardsHtml}
-        </div>
-      </div>
-
-      <!-- PART C: AGES 4-18 DEVELOPMENTAL CHILD GROWTH MATRIX -->
-      <div class="gkd-age-matrix-box" id="ages4to18GrowthMatrix">
-        <div class="gkd-cosmo-header">
-          <div>
-            <span class="gkd-eyebrow-pill" style="color:#5eead4; border-color:rgba(45,212,191,0.4); background:rgba(45,212,191,0.12);">🌱 4 முதல் 18 வயது வரை • குழந்தை வளர்ச்சிப் பாடத்திட்டம் (Ages 4–18 Growth Matrix)</span>
-            <h3 class="gkd-explorer-h3">வயதுக்கேற்ற 4-நெறி வளர்ச்சித் தலைப்புகள் (மழலை முதல் மேல்நிலை வரை)</h3>
-          </div>
-          <a href="books.html" class="gkd-sec-ActionLink">7 பாடநூல்கள் வாசிக்க &rarr;</a>
-        </div>
-
-        <div class="gkd-age-tabs-row">
-          ${ageTabsHtml}
-        </div>
-
-        <div class="gkd-age-stage-panel" style="--age-accent: ${activeAgeObj.color};">
-          <div class="gkd-age-stage-top">
-            <div>
-              <span class="gkd-age-stage-badge" style="color:${activeAgeObj.color};">${activeAgeObj.badge_ta} • ${activeAgeObj.grades_ta}</span>
-              <h4 class="gkd-age-stage-title">${activeAgeObj.stage_ta}</h4>
-              <p class="gkd-age-stage-psych">🧠 <strong>வளர்ச்சி உளவியல்:</strong> ${activeAgeObj.psychology_ta}</p>
-            </div>
-          </div>
-
-          <div class="gkd-age-quad-grid">
-            ${ageQuadrantsHtml}
-          </div>
-
-          <div class="gkd-age-links-row">
-            ${ageLinksHtml}
-          </div>
-        </div>
+    const modeTabsHtml = `
+      <div class="gkd-explorer-mode-bar" style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+        <button type="button" onclick="window.selectGkdExplorerMode('branches')" style="padding:9px 16px !important; border-radius:12px !important; font-weight:800; font-size:0.86rem; cursor:pointer; background:${activeExplorerMode === 'branches' ? 'linear-gradient(135deg, rgba(212,175,55,0.28), rgba(15,23,42,0.95))' : 'rgba(15,23,42,0.82)'} !important; border:1px solid ${activeExplorerMode === 'branches' ? '#ffd700' : 'rgba(255,255,255,0.14)'} !important; color:${activeExplorerMode === 'branches' ? '#ffd700' : '#cbd5e1'} !important;">
+          🌳 1. 4 நெறிகள் &times; 7 வேத உட்பிரிவுகள் (28)
+        </button>
+        <button type="button" onclick="window.selectGkdExplorerMode('ages')" style="padding:9px 16px !important; border-radius:12px !important; font-weight:800; font-size:0.86rem; cursor:pointer; background:${activeExplorerMode === 'ages' ? 'linear-gradient(135deg, rgba(45,212,191,0.28), rgba(15,23,42,0.95))' : 'rgba(15,23,42,0.82)'} !important; border:1px solid ${activeExplorerMode === 'ages' ? '#2dd4bf' : 'rgba(255,255,255,0.14)'} !important; color:${activeExplorerMode === 'ages' ? '#5eead4' : '#cbd5e1'} !important;">
+          🌱 2. 4–18 வயது வளர்ச்சிப் பாதை
+        </button>
+        <button type="button" onclick="window.selectGkdExplorerMode('cosmology')" style="padding:9px 16px !important; border-radius:12px !important; font-weight:800; font-size:0.86rem; cursor:pointer; background:${activeExplorerMode === 'cosmology' ? 'linear-gradient(135deg, rgba(192,132,252,0.28), rgba(15,23,42,0.95))' : 'rgba(15,23,42,0.82)'} !important; border:1px solid ${activeExplorerMode === 'cosmology' ? '#c084fc' : 'rgba(255,255,255,0.14)'} !important; color:${activeExplorerMode === 'cosmology' ? '#e9d5ff' : '#cbd5e1'} !important;">
+          🌌 3. சப்த பூமி (7 &rarr; 4) தத்துவம்
+        </button>
       </div>
     `;
+
+    let activePanelHtml = '';
+    if (activeExplorerMode === 'cosmology') {
+      activePanelHtml = `
+        <div class="gkd-cosmo-box">
+          <div class="gkd-cosmo-header">
+            <div>
+              <span class="gkd-eyebrow-pill">🌌 சப்த ஞான பூமிகள் (7) &rarr; பூவுலக சதுர்நெறி (4)</span>
+              <h3 class="gkd-explorer-h3">${tax.cosmology_7_to_4.headline_ta}</h3>
+            </div>
+            <a href="moola-nool.html" class="gkd-sec-ActionLink">26 மூல நூல்கள் &rarr;</a>
+          </div>
+          <p class="gkd-cosmo-lead">${tax.cosmology_7_to_4.summary_ta}</p>
+          <div class="gkd-planes-7-grid">
+            ${planesHtml}
+          </div>
+        </div>
+      `;
+    } else if (activeExplorerMode === 'ages') {
+      activePanelHtml = `
+        <div class="gkd-age-matrix-box" id="ages4to18GrowthMatrix">
+          <div class="gkd-cosmo-header">
+            <div>
+              <span class="gkd-eyebrow-pill" style="color:#5eead4; border-color:rgba(45,212,191,0.4); background:rgba(45,212,191,0.12);">🌱 4 முதல் 18 வயது வரை • குழந்தை வளர்ச்சிப் பாடத்திட்டம்</span>
+              <h3 class="gkd-explorer-h3">வயதுக்கேற்ற 4-நெறி வளர்ச்சித் தலைப்புகள் (மழலை முதல் மேல்நிலை வரை)</h3>
+            </div>
+            <a href="books.html" class="gkd-sec-ActionLink">4 நெறிப் பாடங்கள் &rarr;</a>
+          </div>
+          <div class="gkd-age-tabs-row">${ageTabsHtml}</div>
+          <div class="gkd-age-stage-panel" style="--age-accent: ${activeAgeObj.color};">
+            <div class="gkd-age-stage-top">
+              <div>
+                <span class="gkd-age-stage-badge" style="color:${activeAgeObj.color};">${activeAgeObj.badge_ta} • ${activeAgeObj.grades_ta}</span>
+                <h4 class="gkd-age-stage-title">${activeAgeObj.stage_ta}</h4>
+                <p class="gkd-age-stage-psych">🧠 <strong>வளர்ச்சி உளவியல்:</strong> ${activeAgeObj.psychology_ta}</p>
+              </div>
+            </div>
+            <div class="gkd-age-quad-grid">${ageQuadrantsHtml}</div>
+            <div class="gkd-age-links-row">${ageLinksHtml}</div>
+          </div>
+        </div>
+      `;
+    } else {
+      activePanelHtml = `
+        <div class="gkd-tree-box" id="vedic28TreeBranches">
+          <div class="gkd-cosmo-header">
+            <div>
+              <span class="gkd-eyebrow-pill">🌳 4 &times; 7 = 28 வேத உட்பிரிவுகள்</span>
+              <h3 class="gkd-explorer-h3">${activeNeriObj.icon} ${activeNeriObj.num}. ${activeNeriObj.title_ta} — 7 உட்பிரிவுகள்</h3>
+            </div>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="puranas.html?neri=${activeNeriObj.id}" class="gkd-sec-ActionLink">புராணக் கதைகள் &rarr;</a>
+              <a href="youtube.html?neri=${activeNeriObj.id}#allChannelVideosSection" class="gkd-sec-ActionLink">${activeNeriObj.title_ta} காணொளிகள் &rarr;</a>
+            </div>
+          </div>
+          <div class="gkd-neri-tabs-row">${neriTabsHtml}</div>
+          <div class="gkd-sub28-grid">${subCardsHtml}</div>
+        </div>
+      `;
+    }
+
+    root.innerHTML = modeTabsHtml + activePanelHtml;
   }
+
+  window.selectGkdExplorerMode = function (mode) {
+    activeExplorerMode = mode || 'branches';
+    renderVedic28Explorer();
+  };
 
   window.selectGkdTreeNeri = function (neriId) {
     activeTreeNeri = neriId;
+    activeExplorerMode = 'branches';
     renderVedic28Explorer();
   };
 
   window.selectGkdAgeBand = function (ageId) {
     activeAgeId = ageId;
+    activeExplorerMode = 'ages';
     renderVedic28Explorer();
   };
 

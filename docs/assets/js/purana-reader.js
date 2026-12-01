@@ -156,17 +156,49 @@
       return chap.pages;
     }
     const raw = chap.exposition || '';
-    const matches = raw.match(/<p[^>]*>.*?<\/p>/gs);
-    if (matches && matches.length > 0) {
-      const perPage = matches.length <= 6 ? 2 : 3;
-      const pages = [];
-      for (let i = 0; i < matches.length; i += perPage) {
-        pages.push(matches.slice(i, i + perPage).join(''));
-      }
-      return pages;
+    let blocks = raw.match(/<p[^>]*>.*?<\/p>/gis);
+    if (!blocks || blocks.length === 0) {
+      blocks = raw.split(/\n\n+/).map(s => s.trim()).filter(Boolean).map(s => `<p>${s.replace(/\n/g, '<br>')}</p>`);
     }
-    return [raw];
+    if (!blocks || blocks.length === 0) return [raw];
+
+    // Group paragraphs into calm, short book pages (~950 chars or max 2 paragraphs per page)
+    const pages = [];
+    let curBuf = [];
+    let curLen = 0;
+    blocks.forEach(b => {
+      const plainLen = b.replace(/<[^>]+>/g, '').length;
+      if (curBuf.length > 0 && (curLen + plainLen > 950 || curBuf.length >= 2)) {
+        pages.push(curBuf.join(''));
+        curBuf = [b];
+        curLen = plainLen;
+      } else {
+        curBuf.push(b);
+        curLen += plainLen;
+      }
+    });
+    if (curBuf.length > 0) pages.push(curBuf.join(''));
+    return pages.length > 0 ? pages : [raw];
   }
+
+  window.readAloudPuranaPage = function() {
+    if (!('speechSynthesis' in window)) return;
+    const btn = document.getElementById('puranaSpeechBtn');
+    if (window.speechSynthesis.speaking) {
+      window.speechSynthesis.cancel();
+      if (btn) btn.innerText = '🔊 இப்பக்கம் கேட்க';
+      return;
+    }
+    const el = document.querySelector('#puranaReadingArea .book-story-content');
+    if (!el) return;
+    const u = new SpeechSynthesisUtterance(el.innerText.trim());
+    u.lang = 'ta-IN';
+    u.rate = 0.90;
+    u.onend = () => { if (btn) btn.innerText = '🔊 இப்பக்கம் கேட்க'; };
+    u.onerror = () => { if (btn) btn.innerText = '🔊 இப்பக்கம் கேட்க'; };
+    if (btn) btn.innerText = '⏹️ நிறுத்துக';
+    window.speechSynthesis.speak(u);
+  };
 
   function renderCurrentPageContent() {
     const readingArea = document.getElementById('puranaReadingArea');
@@ -225,8 +257,11 @@
           <div class="book-title-sub">
             📖 ${currentPuranaData.title.split('(')[0].trim()} &bull; கதை ${chap.chapterNumber} / ${totalChapters}
           </div>
-          <div class="book-page-counter">
-            பக்கம் ${currentPageNum} / ${totalPages}
+          <div style="display:flex; align-items:center; gap:10px;">
+            <button type="button" id="puranaSpeechBtn" onclick="window.readAloudPuranaPage()" style="padding:4px 10px; border-radius:8px; font-size:0.78rem; font-weight:700; cursor:pointer; background:rgba(180,83,9,0.14) !important; border:1px solid rgba(180,83,9,0.35) !important; color:#78350f !important;">🔊 இப்பக்கம் கேட்க</button>
+            <div class="book-page-counter">
+              பக்கம் ${currentPageNum} / ${totalPages}
+            </div>
           </div>
         </div>
 

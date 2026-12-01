@@ -11939,3 +11939,77 @@ html body section#gradeCourseExplorer div.gkd-grade-book-course-card {
   gap: 10px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4) !important;
 }
+
+/* ==========================================================================
+   SLOW-REVEAL SUB-PAGE NAVIGATORS, LESSON STEPPERS & DECK BUTTONS
+   ========================================================================== */
+html body nav.gkd-lesson-part-nav,
+html body nav.gkd-slowreveal-top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 18px !important;
+  padding: 10px 12px !important;
+  background: rgba(9, 16, 32, 0.82) !important;
+  border: 1px solid rgba(212, 175, 55, 0.28) !important;
+  border-radius: 14px !important;
+}
+
+html body button.gkd-lesson-part-tab,
+html body div#homeDeckTabs button.gkd-home-deck-btn {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 10px !important;
+  padding: 8px 14px !important;
+  color: #cbd5e1 !important;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+html body button.gkd-lesson-part-tab.active,
+html body button.gkd-lesson-part-tab:hover,
+html body div#homeDeckTabs button.gkd-home-deck-btn.active,
+html body div#homeDeckTabs button.gkd-home-deck-btn:hover {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.28), rgba(45, 212, 191, 0.18)) !important;
+  border-color: #ffd700 !important;
+  color: #ffd700 !important;
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.26) !important;
+}
+
+html body div.gkd-subpage-turn-bar {
+  background: linear-gradient(135deg, rgba(11, 20, 38, 0.92), rgba(15, 28, 48, 0.88)) !important;
+  border: 1px solid rgba(212, 175, 55, 0.35) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45) !important;
+}
+
+html body button.gkd-pager-btn {
+  background: rgba(30, 41, 59, 0.92) !important;
+  border: 1px solid rgba(212, 175, 55, 0.42) !important;
+  border-radius: 10px !important;
+  padding: 8px 16px !important;
+  color: #fde68a !important;
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+html body button.gkd-pager-btn.next {
+  background: linear-gradient(135deg, rgba(13, 148, 136, 0.38), rgba(15, 23, 42, 0.95)) !important;
+  border-color: rgba(45, 212, 191, 0.55) !important;
+  color: #5eead4 !important;
+}
+
+@media (max-width: 780px) {
+  html body div#booksShelfTabs .gkd-4neri-tabs-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Keep collapsed left-strip submenu hidden until hovered/expanded */
+html body .left-strip-bar:not(:hover):not(.expanded):not(.mobile-open) .strip-sub-menu {
+  display: none !important;
+}
