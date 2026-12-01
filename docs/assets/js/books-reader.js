@@ -9,14 +9,22 @@ let currentChapter = 1;
 let loadedBookData = {};
 
 const ALL_BOOKS_CATALOG = {
-  narcheyal: { id: 'narcheyal', name: 'நற்செய்கை', en: 'கடமையும் இல்லற வாழ்வியலும்', icon: 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z', color: '#ffd700', desc: '3 Ds (கடமை, கட்டுப்பாடு, கண்ணியம்), விளையாட்டும் பகிர்தலும், அன்றாட வாழ்வியல் நெறி' },
-  narpanbu: { id: 'narpanbu', name: 'நற்பண்பு', en: 'வாய்மையும் நற்பண்பும்', icon: 'M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z', color: '#facc15', desc: 'பெரியோர் பணிவு, வாய்மை, நாவடக்கம், இன்சொல், நேர்மை வழி & நற்பண்புகள்' },
-  nanneri: { id: 'nanneri', name: 'நன்னெறி', en: 'ஒழுக்கமும் பணிவும்', icon: 'M12 2v3M7 5h10l-1.5 4H8.5L7 5z', color: '#38bdf8', desc: 'பணிவு, ஆசிரிய பக்தி, பெற்றோர் மரியாதை மற்றும் தூய உள்ளொழுக்கம்' },
-  nallaram: { id: 'nallaram', name: 'நல்லறம்', en: 'ஈகையும் இல்லற தர்மமும்', icon: 'M11 20A7 7 0 0 1 4 13a8.9 8.9 0 0 1 8.2-8.9 7 7 0 0 1 7.8 7.8A8.9 8.9 0 0 1 11 20z', color: '#10b981', desc: 'ஈகை, விருந்தோம்பல், ஜீவகாருண்யம் மற்றும் சமுதாயத் தொண்டு' },
-  narthunai: { id: 'narthunai', name: 'நற்துணை', en: 'இறைத்துதியும் சரணாகதியும்', icon: 'M12 2a9.5 9.5 0 0 0-9.5 9.5c0 7 9.5 12.5 9.5 12.5s9.5-5.5 9.5-12.5A9.5 9.5 0 0 0 12 2z', color: '#c084fc', desc: 'இறைத் திருவருள், திருமுறைகள், பக்தி மற்றும் அபய சரணாகதி' },
-  narchol: { id: 'narchol', name: 'நற்சொல்', en: 'இன்சொல்லும் நாவடக்கமும்', icon: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z', color: '#34d399', desc: 'இன்சொல் பேசுதல், நாவடக்கம், திருக்குறள் இன்சொல் & வாக்குச் சுத்தி' },
-  narchinthanai: { id: 'narchinthanai', name: 'நற்சிந்தனை', en: 'மெய்யறிவும் தத்துவமும்', icon: 'M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z', color: '#fb923c', desc: 'விஞ்ஞான-மெய்ஞ்ஞான சங்கமம், குவாண்டம் இயற்பியல், வேதாந்தம் & தத்துவ ஆய்வு' }
+  narcheyal: { id: 'narcheyal', name: 'நற்செய்கை', neriTa: 'இல்லற நெறி', en: 'கடமையும் இல்லற வாழ்வியலும்', icon: 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z', color: '#ffd700', desc: '3 Ds (கடமை, கட்டுப்பாடு, கண்ணியம்), விளையாட்டும் பகிர்தலும், அன்றாட வாழ்வியல் நெறி' },
+  nalvazhi: { id: 'nalvazhi', name: 'நற்பண்பு', neriTa: 'தர்ம நெறி', en: 'வாய்மையும் நற்பண்பும்', icon: 'M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z', color: '#facc15', desc: 'பெரியோர் பணிவு, வாய்மை, நாவடக்கம், இன்சொல், நேர்மை வழி & நற்பண்புகள்' },
+  nanneri: { id: 'nanneri', name: 'நன்னெறி', neriTa: 'இல்லற நெறி', en: 'ஒழுக்கமும் பணிவும்', icon: 'M12 2v3M7 5h10l-1.5 4H8.5L7 5z', color: '#38bdf8', desc: 'பணிவு, ஆசிரிய பக்தி, பெற்றோர் மரியாதை மற்றும் தூய உள்ளொழுக்கம்' },
+  nallaram: { id: 'nallaram', name: 'நல்லறம்', neriTa: 'தர்ம நெறி', en: 'ஈகையும் இல்லற தர்மமும்', icon: 'M11 20A7 7 0 0 1 4 13a8.9 8.9 0 0 1 8.2-8.9 7 7 0 0 1 7.8 7.8A8.9 8.9 0 0 1 11 20z', color: '#10b981', desc: 'ஈகை, விருந்தோம்பல், ஜீவகாருண்யம் மற்றும் சமுதாயத் தொண்டு' },
+  narthunai: { id: 'narthunai', name: 'நற்துணை', neriTa: 'பக்தி நெறி', en: 'இறைத்துதியும் சரணாகதியும்', icon: 'M12 2a9.5 9.5 0 0 0-9.5 9.5c0 7 9.5 12.5 9.5 12.5s9.5-5.5 9.5-12.5A9.5 9.5 0 0 0 12 2z', color: '#c084fc', desc: 'இறைத் திருவருள், திருமுறைகள், பக்தி மற்றும் அபய சரணாகதி' },
+  narchol: { id: 'narchol', name: 'நற்சொல்', neriTa: 'இல்லற நெறி', en: 'இன்சொல்லும் நாவடக்கமும்', icon: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z', color: '#34d399', desc: 'இன்சொல் பேசுதல், நாவடக்கம், திருக்குறள் இன்சொல் & வாக்குச் சுத்தி' },
+  narchinthanai: { id: 'narchinthanai', name: 'நற்சிந்தனை', neriTa: 'ஞான நெறி', en: 'மெய்யறிவும் தத்துவமும்', icon: 'M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z', color: '#fb923c', desc: 'விஞ்ஞான-மெய்ஞ்ஞான சங்கமம், குவாண்டம் இயற்பியல், வேதாந்தம் & தத்துவ ஆய்வு' }
 };
+// Backward-compatible alias so ?book=narpanbu and ?book=nalvazhi both resolve cleanly
+ALL_BOOKS_CATALOG.narpanbu = ALL_BOOKS_CATALOG.nalvazhi;
+
+function normalizeBookKey(key) {
+  if (!key) return '';
+  if (key === 'narpanbu') return 'nalvazhi';
+  return key;
+}
 
 const GRADE_ICONS = {
   1: '🌱',
@@ -33,48 +41,32 @@ const GRADE_ICONS = {
   12: '🪷'
 };
 
-function getBooksMetadataForGrade(grade) {
+function getCoreBookIdsForGrade(grade) {
   if (grade === 1 || grade === 2) {
-    return [ALL_BOOKS_CATALOG.narcheyal];
+    return ['narcheyal', 'nalvazhi', 'narthunai'];
   } else if (grade === 3 || grade === 4) {
-    return [ALL_BOOKS_CATALOG.narcheyal, ALL_BOOKS_CATALOG.narpanbu];
+    return ['narcheyal', 'nalvazhi', 'narthunai'];
   } else if (grade >= 5 && grade <= 8) {
-    // Middle school: 5 books (no narchinthanai, no narchol)
-    return [
-      ALL_BOOKS_CATALOG.nanneri,
-      ALL_BOOKS_CATALOG.nallaram,
-      ALL_BOOKS_CATALOG.narpanbu,
-      ALL_BOOKS_CATALOG.narthunai,
-      ALL_BOOKS_CATALOG.narcheyal
-    ];
-  } else if (grade >= 9 && grade <= 12) {
-    // High school: 6 books (no narchinthanai, with narchol)
-    return [
-      ALL_BOOKS_CATALOG.nanneri,
-      ALL_BOOKS_CATALOG.nallaram,
-      ALL_BOOKS_CATALOG.narpanbu,
-      ALL_BOOKS_CATALOG.narthunai,
-      ALL_BOOKS_CATALOG.narchol,
-      ALL_BOOKS_CATALOG.narcheyal
-    ];
+    return ['nanneri', 'nallaram', 'nalvazhi', 'narthunai', 'narcheyal'];
   } else {
-    // Higher Studies: all 7 books
-    return [
-      ALL_BOOKS_CATALOG.nanneri,
-      ALL_BOOKS_CATALOG.nallaram,
-      ALL_BOOKS_CATALOG.narpanbu,
-      ALL_BOOKS_CATALOG.narthunai,
-      ALL_BOOKS_CATALOG.narchinthanai,
-      ALL_BOOKS_CATALOG.narchol,
-      ALL_BOOKS_CATALOG.narcheyal
-    ];
+    return ['nanneri', 'nallaram', 'nalvazhi', 'narthunai', 'narchinthanai', 'narchol', 'narcheyal'];
   }
+}
+
+function getBooksMetadataForGrade(grade) {
+  const coreIds = getCoreBookIdsForGrade(grade);
+  const orderedIds = (grade <= 4)
+    ? ['narcheyal', 'nalvazhi', 'narthunai', 'nanneri', 'nallaram', 'narchol', 'narchinthanai']
+    : ['nanneri', 'nallaram', 'nalvazhi', 'narthunai', 'narchinthanai', 'narchol', 'narcheyal'];
+  return orderedIds.map(id => Object.assign({}, ALL_BOOKS_CATALOG[id], {
+    isCore: coreIds.includes(id)
+  }));
 }
 
 const BOOKS_METADATA = [
   ALL_BOOKS_CATALOG.nanneri,
   ALL_BOOKS_CATALOG.nallaram,
-  ALL_BOOKS_CATALOG.narpanbu,
+  ALL_BOOKS_CATALOG.nalvazhi,
   ALL_BOOKS_CATALOG.narthunai,
   ALL_BOOKS_CATALOG.narchinthanai,
   ALL_BOOKS_CATALOG.narchol,
@@ -85,7 +77,7 @@ async function initBookReader() {
   // Parse URL query params
   const urlParams = new URLSearchParams(window.location.search);
   const gradeParam = parseInt(urlParams.get('grade'));
-  const bookParam = urlParams.get('book');
+  const rawBookParam = normalizeBookKey(urlParams.get('book'));
   const chapterParam = parseInt(urlParams.get('chapter'));
 
   if (typeof window.DEFAULT_GRADE === 'number' && window.DEFAULT_GRADE >= 1 && window.DEFAULT_GRADE <= 12) {
@@ -97,12 +89,13 @@ async function initBookReader() {
 
   const activeMeta = getBooksMetadataForGrade(currentGrade);
   currentBook = activeMeta[0].id;
-  if (bookParam && activeMeta.some(b => b.id === bookParam)) currentBook = bookParam;
+  if (rawBookParam && activeMeta.some(b => b.id === rawBookParam)) currentBook = rawBookParam;
   if (chapterParam >= 1 && chapterParam <= 7) currentChapter = chapterParam;
 
   renderGradePills();
   renderBookShelfTabs();
   await loadGradeBookData(currentGrade);
+  renderBookShelfTabs();
   initClassroomApp(currentGrade);
 }
 
@@ -114,12 +107,27 @@ function syncGradeTheme(grade) {
   gradePills.forEach(p => {
     p.innerHTML = `${GRADE_ICONS[grade] || '📖'} தரம் ${grade}`;
   });
+  // Inject quick Grade Jump dropdown in .zen-grade-actions if on a tharam-N page
+  const actionsWrap = document.querySelector('.zen-grade-actions');
+  if (actionsWrap && !document.getElementById('zenQuickGradeSelect')) {
+    const sel = document.createElement('select');
+    sel.id = 'zenQuickGradeSelect';
+    sel.setAttribute('aria-label', 'வகுப்பு மாற்றுக');
+    sel.style.cssText = 'background:rgba(15,23,42,0.85); color:#f8fafc; border:1px solid rgba(212,175,55,0.45); border-radius:10px; padding:5px 10px; font-size:0.82rem; font-weight:700; font-family:inherit; cursor:pointer;';
+    let opts = '';
+    for (let g = 1; g <= 12; g++) {
+      opts += `<option value="tharam-${g}.html" ${g === grade ? 'selected' : ''}>${GRADE_ICONS[g] || '📖'} தரம் ${g} வகுப்பு</option>`;
+    }
+    opts += `<option value="higher-studies.html">🎓 உயர்கல்வி (18+)</option>`;
+    sel.innerHTML = opts;
+    sel.onchange = function() { if (this.value) window.location.href = this.value; };
+    actionsWrap.insertBefore(sel, actionsWrap.firstChild);
+  }
 }
 
 function renderGradePills() {
   const container = document.getElementById('gradeSelectorPills');
   if (!container) return;
-  // If on a specific grade page, isolate completely and do NOT render other grade pills
   if (typeof window.DEFAULT_GRADE === 'number') {
     container.style.display = 'none';
     const parentHeading = container.previousElementSibling;
@@ -131,7 +139,7 @@ function renderGradePills() {
   let html = '';
   for (let g = 1; g <= 12; g++) {
     const activeClass = (g === currentGrade) ? 'active' : '';
-    html += `<button type="button" class="book-grade-btn ${activeClass}" onclick="switchGrade(${g})">தரம் ${g}</button>`;
+    html += `<button type="button" class="book-grade-btn ${activeClass}" onclick="switchGrade(${g})">${GRADE_ICONS[g] || ''} தரம் ${g}</button>`;
   }
   container.innerHTML = html;
 }
@@ -139,34 +147,53 @@ function renderGradePills() {
 async function switchGrade(grade) {
   currentGrade = grade;
   currentChapter = 1;
+  const activeMeta = getBooksMetadataForGrade(currentGrade);
+  if (!activeMeta.some(b => b.id === currentBook)) {
+    currentBook = activeMeta[0].id;
+  }
   syncGradeTheme(grade);
   renderGradePills();
+  renderBookShelfTabs();
   updateUrlParams();
   await loadGradeBookData(grade);
+  renderBookShelfTabs();
   initClassroomApp(grade);
-  updateClassroomStats();
+  if (typeof updateClassroomStats === 'function') updateClassroomStats();
 }
 
 function renderBookShelfTabs() {
   const container = document.getElementById('booksShelfTabs');
   if (!container) return;
   const activeMeta = getBooksMetadataForGrade(currentGrade);
-  if (activeMeta.length <= 1) {
-    container.innerHTML = '';
-    container.style.display = 'none';
-    return;
-  }
   container.style.display = 'flex';
-  let html = '<div class="zen-book-shelf-row">';
-  activeMeta.forEach((book, idx) => {
+  container.style.flexDirection = 'column';
+  container.style.gap = '8px';
+
+  let html = '<div class="zen-book-shelf-row" style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">';
+  activeMeta.forEach((book) => {
     const activeClass = (book.id === currentBook) ? 'active' : '';
+    const loadedB = loadedBookData?.books?.[book.id];
+    const neriLabel = loadedB?.neri_ta || book.neriTa || '';
+    const starBadge = book.isCore ? `<span style="font-size:0.68rem; color:#ffd700; margin-left:2px;" title="இப்பருவ முதன்மைப் பாடநூல்">★</span>` : '';
     html += `
-      <button type="button" class="zen-book-tab ${activeClass}" onclick="switchBook('${book.id}')">
+      <button type="button" class="zen-book-tab ${activeClass}" onclick="switchBook('${book.id}')" title="${book.name} — ${book.desc}">
         <span>📖</span>
-        <span>${book.name}</span>
+        <span>${book.name}${starBadge}</span>
+        ${neriLabel ? `<span style="font-size:0.68rem; opacity:0.82; padding:1px 6px; border-radius:8px; background:rgba(255,255,255,0.08);">${neriLabel}</span>` : ''}
       </button>
     `;
   });
+
+  if (currentGrade === 1 || currentGrade === 2) {
+    const sheetTotal = currentGrade === 1 ? 60 : 64;
+    html += `
+      <button type="button" class="zen-book-tab" onclick="openAuthorSheetModal(${currentGrade}, 1)" style="border-color:rgba(45,212,191,0.45) !important; color:#5eead4 !important;" title="ஆசிரியர் உருவாக்கிய அசல் வண்ணச் சித்திரப் பாடநூல் ஏடுகள்">
+        <span>🖼️</span>
+        <span>மூலச் சித்திர ஏடுகள் (${sheetTotal} பக்கங்கள்)</span>
+      </button>
+    `;
+  }
+
   html += '</div>';
   container.innerHTML = html;
 }
@@ -189,12 +216,12 @@ async function loadGradeBookData(grade) {
 }
 
 function switchBook(bookId) {
-  currentBook = bookId;
+  currentBook = normalizeBookKey(bookId);
   currentChapter = 1;
   renderBookShelfTabs();
   updateUrlParams();
   renderCurrentBook();
-  updateClassroomStats();
+  if (typeof updateClassroomStats === 'function') updateClassroomStats();
 }
 
 function switchChapter(chapNum) {
@@ -208,8 +235,13 @@ function updateUrlParams() {
   window.history.replaceState({}, '', newUrl);
 }
 
+function getBookObjectFromLoaded(bookId) {
+  const norm = normalizeBookKey(bookId);
+  return loadedBookData?.books?.[norm] || loadedBookData?.books?.[bookId] || null;
+}
+
 function renderCurrentBook() {
-  const book = loadedBookData?.books?.[currentBook];
+  const book = getBookObjectFromLoaded(currentBook);
   if (!book) {
     renderFallbackBook();
     return;
@@ -401,8 +433,26 @@ function formatExerciseList(text) {
   return formatParagraphs(text);
 }
 
+function lookupCatalogVideoById(vidId) {
+  if (!vidId) return null;
+  if (window.GURUKULA_ITEMS_BY_ID && window.GURUKULA_ITEMS_BY_ID[vidId]) {
+    return window.GURUKULA_ITEMS_BY_ID[vidId];
+  }
+  const cat = window.GURUKULA_CATALOG;
+  if (!cat) return null;
+  if (!window._gkdVidMapCache) {
+    window._gkdVidMapCache = {};
+    Object.keys(cat).forEach(k => {
+      (cat[k] || []).forEach(it => {
+        if (it && it.id) window._gkdVidMapCache[it.id] = it;
+      });
+    });
+  }
+  return window._gkdVidMapCache[vidId] || null;
+}
+
 function renderCurrentChapterContent() {
-  const book = loadedBookData?.books?.[currentBook];
+  const book = getBookObjectFromLoaded(currentBook);
   if (!book || !book.chapters) return;
 
   const chap = book.chapters.find(c => c.chapterNumber === currentChapter) || book.chapters[0];
@@ -440,28 +490,91 @@ function renderCurrentChapterContent() {
   const idxLife = imgLife ? images.indexOf(imgLife) : 5;
   const idxExercise = imgExercise ? images.indexOf(imgExercise) : 6;
 
+  const mRef = chap.moola_ref || null;
+  const pRef = chap.purana_ref || null;
+  const neriLabel = chap.neri_ta || book.neri_ta || '';
+  const subNeriLabel = chap.sub_neri_ta || book.sub_neri_ta || '';
+  const ageLabel = loadedBookData?.age_label || (chap.age_band ? `${chap.age_band} வயது` : '');
+
+  const moolaCardHtml = mRef ? `
+    <div class="gkd-course-enrich-card gkd-moola-ref-card" id="gkdChapterMoolaCard">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
+        <span style="font-size:0.76rem; font-weight:800; color:#fde047; letter-spacing:0.04em; text-transform:uppercase;">🏛️ மூல சாத்திர ஆதாரம் • Canonical Scripture</span>
+        ${subNeriLabel ? `<span style="font-size:0.74rem; color:#93c5fd; font-weight:700;">✦ ${subNeriLabel}</span>` : ''}
+      </div>
+      <div style="font-size:1.06rem; font-weight:800; color:#ffffff; margin-bottom:4px;">${mRef.title}</div>
+      <div style="font-size:0.9rem; color:#cbd5e1; margin-bottom:12px;">பகுதி: <strong style="color:#fde68a;">${mRef.sectionTitle || ''}</strong></div>
+      <div class="moola-reader-actions-row" style="display:flex; align-items:center; flex-wrap:wrap; gap:10px;">
+        <button type="button" class="sheet-btn" onclick="openMoolaNoolModal('${mRef.id}', '${mRef.sec || ''}')" style="font-size:0.84rem; padding:7px 14px; cursor:pointer;">
+          📖 மூல சுலோகம் &amp; பதவுரை காண்க
+        </button>
+        <a href="moola-nool.html?text=${encodeURIComponent(mRef.id)}&sec=${encodeURIComponent(mRef.sec || '')}" class="sheet-btn sheet-btn-view" style="font-size:0.82rem; padding:7px 14px; text-decoration:none;">
+          மூல நூல் நூலகத்தில் முழுமையாக வாசிக்க &rarr;
+        </a>
+      </div>
+    </div>
+  ` : `
+    <div class="moola-reader-actions-row" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-top:14px; padding-top:10px;">
+      <button type="button" class="sheet-btn" onclick="openChapterMoolaModal('${currentBook}', ${chap.chapterNumber}, ${currentGrade})" style="font-size:0.82rem; padding:6px 12px; cursor:pointer;">
+        📖 மூல நூல் &amp; பதவுரை
+      </button>
+      <a href="moola-nool.html" class="moola-canon-link" style="color:#38bdf8; text-decoration:none; font-size:0.82rem;">மூல நூல் நூலகம் &rarr;</a>
+    </div>
+  `;
+
+  const oralGuideHtml = chap.oral_narration_guide ? `
+    <div class="gkd-course-enrich-card gkd-oral-guide-card">
+      <div style="font-size:0.78rem; font-weight:800; color:#fdba74; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">
+        🎙️ ஸ்ரவண–மனன வாய்மொழிக் கதைசொல்லல் நெறி (Oral Narration &amp; Teaching Guide)
+      </div>
+      <div style="font-size:0.98rem; line-height:1.75; color:#f1f5f9;">${chap.oral_narration_guide}</div>
+    </div>
+  ` : '';
+
+  const puranaCardHtml = pRef ? `
+    <div class="gkd-course-enrich-card gkd-purana-ref-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
+        <span style="font-size:0.76rem; font-weight:800; color:#5eead4; text-transform:uppercase; letter-spacing:0.04em;">📚 இணைக்கப்பட்ட புராண / இதிகாசக் கதை நூல்</span>
+        <span style="font-size:0.75rem; color:#cbd5e1;">அத்தியாயம் ${pRef.chapterNumber}</span>
+      </div>
+      <div style="font-size:1.06rem; font-weight:800; color:#ffffff; margin-bottom:4px;">${pRef.chapterTitle}</div>
+      <div style="font-size:0.88rem; color:#94a3b8; margin-bottom:12px;">நூல்: <strong style="color:#99f6e4;">${pRef.puranaTitle}</strong></div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <a href="puranas.html?id=${encodeURIComponent(pRef.puranaId)}&chapter=${pRef.chapterNumber}" class="sheet-btn sheet-btn-view" style="font-size:0.84rem; padding:7px 16px; text-decoration:none;">
+          📖 முழுச் சித்திரப் புராணக் கதை வாசிக்க &amp; கேட்க &rarr;
+        </a>
+        <a href="puranas.html" class="sheet-btn" style="font-size:0.82rem; padding:7px 14px; text-decoration:none;">
+          24 புராண நூலகம் ↗
+        </a>
+      </div>
+    </div>
+  ` : '';
+
   container.innerHTML = `
     <article class="reading-chapter-card" style="padding: 4px 0 24px; background: transparent; border: none; box-shadow: none;">
       <!-- Zen Minimalist Chapter Header -->
       <div class="zen-chapter-header">
         <div class="zen-chapter-title-group">
-          <span class="zen-chap-number">அத்தியாயம் ${chap.chapterNumber} / ${totalChapters}</span>
+          <span class="zen-chap-number">அத்தியாயம் ${chap.chapterNumber} / ${totalChapters} ${neriLabel ? `• ✦ ${neriLabel}` : ''} ${ageLabel ? `• 🌱 ${ageLabel}` : ''}</span>
           <h2 class="zen-chap-heading">${chap.title}</h2>
+          ${subNeriLabel ? `<div style="font-size:0.86rem; color:#7dd3fc; font-weight:600; margin-top:4px;">வேதப் பாடப் பிரிவு: ${subNeriLabel}</div>` : ''}
         </div>
-        <button type="button" class="lesson-speech-btn" id="lessonSpeechBtn" onclick="readAloudChapter()" title="குரல்வழிக் கேட்க">
-          <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-          <span>அத்தியாயம் கேட்க</span>
-        </button>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+          <button type="button" class="lesson-speech-btn" id="lessonSpeechBtn" onclick="readAloudChapter()" title="முழு அத்தியாயத்தையும் குரல்வழிக் கேட்க">
+            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            <span>அத்தியாயம் கேட்க</span>
+          </button>
+        </div>
       </div>
 
       <!-- Compact Zen Section Jump Strip -->
       <nav class="zen-jump-strip" aria-label="அத்தியாய உட்பிரிவுகள்">
-        <a href="#subchap-verse" class="zen-jump-pill">📜 1. பாடல்</a>
+        <a href="#subchap-verse" class="zen-jump-pill">📜 1. மூலப் பாடல் &amp; சாத்திரம்</a>
         <a href="#subchap-exposition" class="zen-jump-pill">📖 2. விரிவுரை</a>
-        <a href="#subchap-story" class="zen-jump-pill">🪔 3. கதை</a>
+        <a href="#subchap-story" class="zen-jump-pill">🪔 3. புராணக் கதை &amp; வர்ணனை</a>
         <a href="#subchap-life" class="zen-jump-pill">🌿 4. 3 Ds நடைமுறை</a>
         <a href="#subchap-exercise" class="zen-jump-pill">☀️ 5. சாதனா பயிற்சி</a>
-        <a href="#subchap-media" class="zen-jump-pill">🎵 6. பாட இசை</a>
+        <a href="#subchap-media" class="zen-jump-pill">🎬 6. பாட இசை &amp; ஆவணப்படம்</a>
         <a href="#subchap-mastery" class="zen-jump-pill">🏆 7. தர்மத் தேர்வு</a>
       </nav>
 
@@ -470,7 +583,7 @@ function renderCurrentChapterContent() {
         ${renderSplitVisualCol(imgVerse, 'badge-gold', '📜 செய்யுள் காட்சி', idxVerse)}
         <div class="split-text-col">
           <span class="split-section-pill" style="background: rgba(250, 204, 21, 0.15); color: #facc15; border: 1px solid rgba(250, 204, 21, 0.35);">
-            📜 பிரிவு 1 • மூலப் பாடல் &amp; எளிய பொருள்
+            📜 பிரிவு 1 • மூலப் பாடல், பொருள் &amp; மூல நூல் சான்று
           </span>
           <h3 class="split-section-title" style="color: #fde047;">
             ${chap.title} — திருவாக்கு
@@ -478,17 +591,10 @@ function renderCurrentChapterContent() {
           <div class="verse-text-sacred" style="font-size:1.24rem; font-weight:700; color:#ffffff; line-height:1.65; font-family:'Mukta Malar', serif; text-shadow:0 2px 8px rgba(0,0,0,0.98); background:rgba(0,0,0,0.35); padding:14px 18px; border-radius:12px; border-left:4px solid #facc15; margin-bottom:12px;">
             ${chap.verse}
           </div>
-          <div class="split-text-content">
+          <div class="split-text-content chapter-verse-meaning">
             <strong style="color:var(--gold-soft);">பொருள் விளக்கம்:</strong> ${chap.verseMeaning}
           </div>
-          <div class="moola-reader-actions-row" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-top:14px; padding-top:10px;">
-            <button type="button" class="sheet-btn" onclick="openChapterMoolaModal('${currentBook}', ${chap.chapterNumber}, ${currentGrade})" style="font-size:0.82rem; padding:6px 12px; cursor:pointer;">
-              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px; height:13px;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> 📖 மூல நூல் &amp; பதவுரை
-            </button>
-            <a href="moola-nool.html" class="moola-canon-link" target="_blank" title="முழு மூல நூலகத்தில் திறக்க" style="color:#38bdf8; text-decoration:none; font-size:0.82rem;">
-              மூல நூல் நூலகம் &rarr;
-            </a>
-          </div>
+          ${moolaCardHtml}
         </div>
       </div>
 
@@ -502,7 +608,7 @@ function renderCurrentChapterContent() {
           <h3 class="split-section-title" style="color: #7dd3fc;">
             ${chap.title} — கருத்துப் பேழை
           </h3>
-          <div class="split-text-content">
+          <div class="split-text-content chapter-exposition-prose">
             ${formatParagraphs(chap.exposition)}
           </div>
         </div>
@@ -512,15 +618,22 @@ function renderCurrentChapterContent() {
       <div id="subchap-story" class="primary-section-split split-story" style="scroll-margin-top: 90px;">
         ${renderSplitVisualCol(imgStory, 'badge-amber', '🪔 கதை அரங்கம்', idxStory)}
         <div class="split-text-col">
-          <span class="split-section-pill" style="background: rgba(251, 146, 60, 0.15); color: #fb923c; border: 1px solid rgba(251, 146, 60, 0.35);">
-            🪔 பிரிவு 3 • மெய்ஞ்ஞானக் கதை &amp; அற விளக்கம்
-          </span>
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+            <span class="split-section-pill" style="background: rgba(251, 146, 60, 0.15); color: #fb923c; border: 1px solid rgba(251, 146, 60, 0.35); margin-bottom:0;">
+              🪔 பிரிவு 3 • மெய்ஞ்ஞானக் கதை, வாய்மொழி உரை &amp; புராண இணைப்பு
+            </span>
+            <button type="button" class="sheet-btn" id="storySpeechBtn" onclick="readAloudStoryOnly()" style="font-size:0.8rem; padding:5px 12px; cursor:pointer;" title="இப்பாடக் கதையை மட்டும் குரல்வழிக் கேட்க">
+              🔊 கதை வர்ணனை கேட்க
+            </button>
+          </div>
           <h3 class="split-section-title" style="color: #fdba74;">
             கதை வழி தர்மம் உணர்தல்
           </h3>
-          <div class="split-text-content">
+          <div class="split-text-content chapter-story-prose">
             ${formatParagraphs(chap.story)}
           </div>
+          ${oralGuideHtml}
+          ${puranaCardHtml}
         </div>
       </div>
 
@@ -534,7 +647,7 @@ function renderCurrentChapterContent() {
           <h3 class="split-section-title" style="color: #6ee7b7;">
             வாழ்வில் கடைப்பிடிக்கும் தர்மம்
           </h3>
-          <div class="split-text-content">
+          <div class="split-text-content chapter-life-prose">
             ${formatLifeApplication3Ds(chap.lifeApplication)}
           </div>
         </div>
@@ -556,9 +669,9 @@ function renderCurrentChapterContent() {
         </div>
       </div>
 
-      <!-- 6. Curricular Integrated Media Player (பாட இசை & காணொளிக் களம்) -->
+      <!-- 6. Curricular Integrated Media Player (பாட இசை & வர்ணனை ஆவணப்பட அரங்கம்) -->
       <div id="subchap-media" style="scroll-margin-top: 90px;">
-        ${renderCurriculumMediaSection(currentGrade, currentBook, chap.chapterNumber)}
+        ${renderCurriculumMediaSection(currentGrade, currentBook, chap)}
       </div>
 
       <!-- 7. Student Chapter Mastery, LMS Completion & Self-Check Deck -->
@@ -570,110 +683,117 @@ function renderCurrentChapterContent() {
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-top:20px; padding-top:16px;">
         ${prevNum ? `<button type="button" class="sheet-btn" onclick="switchChapter(${prevNum})" style="cursor:pointer;"><svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg> முந்தைய அத்தியாயம் (${prevNum})</button>` : '<div></div>'}
         <span style="color:#94a3b8; font-size:0.85rem; text-shadow:0 1px 3px rgba(0,0,0,0.95);">அத்தியாயம் ${chap.chapterNumber} / ${totalChapters}</span>
-        ${nextNum ? `<button type="button" class="sheet-btn sheet-btn-view" onclick="switchChapter(${nextNum})" style="cursor:pointer;">அடுத்த அத்தியாயம் (${nextNum}) <svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>` : `<a href="tharam-${currentGrade}.html" class="sheet-btn sheet-btn-view">வகுப்புப் பாடங்களுக்குத் திரும்புக <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>`}
+        ${nextNum ? `<button type="button" class="sheet-btn sheet-btn-view" onclick="switchChapter(${nextNum})" style="cursor:pointer;">அடுத்த அத்தியாயம் (${nextNum}) <svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>` : `<a href="school.html#gradeCourseExplorer" class="sheet-btn sheet-btn-view">12 வகுப்புப் பாடத்திட்ட அரங்கம் <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>`}
       </div>
     </article>
   `;
 }
 
-// Curricular Media Integrator (பாட இசை & காணொளிக் களம்)
+// Curricular Fallback Media Integrator (when JSON lacks primary_video)
 function getCurriculumMediaForChapter(grade, bookKey, chapterNum) {
   const cat = window.GURUKULA_CATALOG;
   if (!cat) return null;
-
   if (bookKey === 'nallaram' || bookKey === 'nalvazhi') {
     if (cat.thirukkural && cat.thirukkural.length > 0) {
-      const idx = (grade * 7 + chapterNum * 3) % cat.thirukkural.length;
-      return cat.thirukkural[idx];
+      return cat.thirukkural[(grade * 7 + chapterNum * 3) % cat.thirukkural.length];
     }
   }
-
-  if (bookKey === 'narthunai') {
-    if (grade <= 3) {
-      if (chapterNum === 1 && cat.vinayagar && cat.vinayagar.length > 0) return cat.vinayagar[0];
-      if (chapterNum === 2 && cat.murugan && cat.murugan.length > 0) return cat.murugan[0];
-      if (chapterNum === 3 && cat.shiva && cat.shiva.length > 0) return cat.shiva[0];
-      if (chapterNum === 4 && cat.amman && cat.amman.length > 0) return cat.amman[0];
-      if (chapterNum === 5 && cat.vishnu_krishna && cat.vishnu_krishna.length > 0) return cat.vishnu_krishna[0];
-      if (chapterNum === 6 && cat.murugan && cat.murugan.length > 1) return cat.murugan[1];
-      if (chapterNum === 7 && cat.shiva && cat.shiva.length > 1) return cat.shiva[1];
-    } else if (grade <= 8) {
-      if (chapterNum % 4 === 1 && cat.shiva) return cat.shiva[(grade * 5 + chapterNum) % cat.shiva.length];
-      if (chapterNum % 4 === 2 && cat.murugan) return cat.murugan[(grade * 3 + chapterNum) % cat.murugan.length];
-      if (chapterNum % 4 === 3 && cat.amman) return cat.amman[(grade * 2 + chapterNum) % cat.amman.length];
-      if (chapterNum % 4 === 0 && cat.vishnu_krishna) return cat.vishnu_krishna[(grade * 2 + chapterNum) % cat.vishnu_krishna.length];
-    } else {
-      if (cat.shiva) return cat.shiva[(grade * 7 + chapterNum) % cat.shiva.length];
-    }
+  if (cat.shiva && cat.shiva.length > 0) {
+    return cat.shiva[(grade * 5 + chapterNum) % cat.shiva.length];
   }
-
-  if (bookKey === 'narchinthanai') {
-    if (cat.vallalar_cultural && cat.vallalar_cultural.length > 0) {
-      const idx = (grade * 4 + chapterNum) % cat.vallalar_cultural.length;
-      return cat.vallalar_cultural[idx];
-    }
-  }
-
-  if (bookKey === 'narchol') {
-    if (cat.shiva && cat.shiva.length > 0) {
-      const idx = (chapterNum * 5) % cat.shiva.length;
-      return cat.shiva[idx];
-    }
-  }
-
-  if (cat.vallalar_cultural && cat.vallalar_cultural.length > 0) {
-    const idx = (grade * 6 + chapterNum) % cat.vallalar_cultural.length;
-    return cat.vallalar_cultural[idx];
-  } else if (cat.thirukkural && cat.thirukkural.length > 0) {
-    const idx = (grade * 3 + chapterNum) % cat.thirukkural.length;
-    return cat.thirukkural[idx];
-  }
-
   return null;
 }
 
-function renderCurriculumMediaSection(grade, bookKey, chapterNum) {
-  const mediaItem = getCurriculumMediaForChapter(grade, bookKey, chapterNum);
-  if (!mediaItem) return '';
+function renderCurriculumMediaSection(grade, bookKey, chapOrNum) {
+  const chapObj = (typeof chapOrNum === 'object' && chapOrNum) ? chapOrNum : null;
+  const chapterNum = chapObj ? chapObj.chapterNumber : chapOrNum;
 
-  const cleanTitle = (mediaItem.title || '').replace(/'/g, "\\'");
-  const hasLyrics = Boolean(mediaItem.lyrics);
-  const hasMeaning = Boolean(mediaItem.meaning);
+  const rawPrimary = chapObj?.primary_video || getCurriculumMediaForChapter(grade, bookKey, chapterNum);
+  if (!rawPrimary || !rawPrimary.id) return '';
+
+  const fullPrimary = Object.assign({}, lookupCatalogVideoById(rawPrimary.id) || {}, rawPrimary);
+  const rawNarr = chapObj?.narration_video || null;
+  const fullNarr = (rawNarr && rawNarr.id && rawNarr.id !== fullPrimary.id)
+    ? Object.assign({}, lookupCatalogVideoById(rawNarr.id) || {}, rawNarr)
+    : null;
+
+  const hasLyrics = Boolean(fullPrimary.lyrics);
+  const hasMeaning = Boolean(fullPrimary.meaning);
 
   return `
-    <div class="reading-section-block chapter-media-card">
-      <div class="chapter-media-header">
+    <div class="reading-section-block chapter-media-card gkd-dual-media-section" id="gkdChapterDualMedia">
+      <div class="chapter-media-header" style="margin-bottom:14px;">
         <div class="chapter-media-title">
           <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
-          <span>பாட இசை &amp; காணொளிக் களம் (Lesson Sacred Song &amp; Film)</span>
+          <span>🎬 பிரிவு 6 • பாட இசைத் திரைப்படம் &amp; வர்ணனை ஆவணப்பட அரங்கம்</span>
         </div>
-        <span class="chap-badge" style="font-size:0.75rem;">பாட ஆதாரக் களஞ்சியம்</span>
+        <a href="youtube.html" class="chap-badge" style="font-size:0.76rem; text-decoration:none;">924 காணொளிக் களஞ்சியம் ↗</a>
       </div>
-      <div style="color:#ffffff; font-weight:700; font-size:1.05rem; margin-bottom:6px; text-shadow:0 1px 4px rgba(0,0,0,0.98);">
-        ${mediaItem.title}
-      </div>
-      <div style="color:#94a3b8; font-size:0.85rem; margin-bottom:12px; text-shadow:0 1px 3px rgba(0,0,0,0.95);">
-        ஆசிரியர்: ${mediaItem.author || 'குருகுல மரபு'} • மூலம்: ${mediaItem.source || 'ஆசிரம வெளியீடு'}
-      </div>
-      <div class="chapter-media-player-wrap">
-        <iframe src="https://www.youtube-nocookie.com/embed/${mediaItem.id}?rel=0" title="${mediaItem.title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-      <div class="chapter-media-info">
-        ${(hasLyrics || hasMeaning) ? `
-          <button type="button" class="sheet-btn" onclick="toggleChapterLyrics('${mediaItem.id}')" style="font-size:0.82rem; padding:6px 14px; cursor:pointer;">
-            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H4a2 2 0 0 0-2 2v13a3 3 0 0 0 3 3h13a3 3 0 0 0 3-3V5a2 2 0 0 0-2-2h-7"/><path d="M19 18a3 3 0 0 0 0-6H6a2 2 0 0 0 0 4h12"/><line x1="8" y1="7" x2="14" y2="7"/></svg>
-            <span>வரிகள் &amp; பொருள் காண்க</span>
-          </button>
+
+      <div class="gkd-dual-media-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:20px;">
+        <!-- Card 1: Lesson Sacred Song / Thirukkural Film -->
+        <div class="gkd-course-enrich-card gkd-media-unit-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+            <span style="font-size:0.76rem; font-weight:800; color:#ffd700; text-transform:uppercase;">🎵 1. பாட இசை / திருக்குறள் படம்</span>
+            ${fullPrimary.sub_neri_ta ? `<span style="font-size:0.72rem; color:#93c5fd;">${fullPrimary.sub_neri_ta}</span>` : ''}
+          </div>
+          <div style="color:#ffffff; font-weight:800; font-size:1.02rem; line-height:1.45; margin-bottom:6px;">
+            ${fullPrimary.title}
+          </div>
+          <div style="color:#94a3b8; font-size:0.82rem; margin-bottom:10px;">
+            ஆசிரியர்: ${fullPrimary.author || 'குருகுல மரபு'} • மூலம்: ${fullPrimary.source || '@guru-kula-desam'}
+          </div>
+          <div class="chapter-media-player-wrap" style="margin-bottom:10px;">
+            <iframe src="https://www.youtube-nocookie.com/embed/${fullPrimary.id}?rel=0" title="${(fullPrimary.title || '').replace(/"/g, '&quot;')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="chapter-media-info" style="display:flex; flex-wrap:wrap; gap:8px;">
+            ${(hasLyrics || hasMeaning) ? `
+              <button type="button" class="sheet-btn" onclick="toggleChapterLyrics('${fullPrimary.id}')" style="font-size:0.8rem; padding:6px 12px; cursor:pointer;">
+                📜 பாடல் வரிகள் &amp; உரை காண்க
+              </button>
+            ` : ''}
+            <a href="youtube.html?v=${encodeURIComponent(fullPrimary.id)}" class="sheet-btn sheet-btn-view" style="font-size:0.8rem; padding:6px 12px; text-decoration:none;">
+              காணொளி நூலகத்தில் திறக்க &rarr;
+            </a>
+          </div>
+          <div class="chapter-media-lyrics-drawer" id="chapLyrics_${fullPrimary.id}" style="display:none; margin-top:10px;">
+            ${hasLyrics ? `<div style="margin-bottom:10px;"><strong style="color:var(--gold-soft); display:block; margin-bottom:4px;">பாடல் வரிகள்:</strong><div style="line-height:1.75; white-space:pre-line;">${fullPrimary.lyrics}</div></div>` : ''}
+            ${hasMeaning ? `<div><strong style="color:#38bdf8; display:block; margin-bottom:4px;">உரை விளக்கம்:</strong><div style="line-height:1.75;">${fullPrimary.meaning}</div></div>` : ''}
+          </div>
+        </div>
+
+        ${fullNarr ? `
+        <!-- Card 2: Spoken Narration / Temple History / Vedic Science Documentary -->
+        <div class="gkd-course-enrich-card gkd-media-unit-card gkd-narration-unit-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+            <span style="font-size:0.76rem; font-weight:800; color:#5eead4; text-transform:uppercase;">🎙️ 2. வர்ணனைக் கதை &amp; ஆவணப்படம் (Narrated Film)</span>
+            ${fullNarr.sub_neri_ta ? `<span style="font-size:0.72rem; color:#99f6e4;">${fullNarr.sub_neri_ta}</span>` : ''}
+          </div>
+          <div style="color:#ffffff; font-weight:800; font-size:1.02rem; line-height:1.45; margin-bottom:6px;">
+            ${fullNarr.title}
+          </div>
+          <div style="color:#94a3b8; font-size:0.82rem; margin-bottom:10px;">
+            தமிழ் வர்ணனை ஆவணப்படம் • தல வரலாறு / வேத விஞ்ஞானம் / உபநிடதக் கதை
+          </div>
+          <div class="chapter-media-player-wrap" style="margin-bottom:10px;">
+            <iframe src="https://www.youtube-nocookie.com/embed/${fullNarr.id}?rel=0" title="${(fullNarr.title || '').replace(/"/g, '&quot;')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="chapter-media-info" style="display:flex; flex-wrap:wrap; gap:8px;">
+            ${(fullNarr.lyrics || fullNarr.meaning) ? `
+              <button type="button" class="sheet-btn" onclick="toggleChapterLyrics('narr_${fullNarr.id}')" style="font-size:0.8rem; padding:6px 12px; cursor:pointer;">
+                📖 வர்ணனைச் சுருக்கம் காண்க
+              </button>
+            ` : ''}
+            <a href="youtube.html?v=${encodeURIComponent(fullNarr.id)}" class="sheet-btn sheet-btn-view" style="font-size:0.8rem; padding:6px 12px; text-decoration:none;">
+              முழு வர்ணனைப் படம் &rarr;
+            </a>
+          </div>
+          <div class="chapter-media-lyrics-drawer" id="chapLyrics_narr_${fullNarr.id}" style="display:none; margin-top:10px;">
+            ${fullNarr.meaning ? `<div style="margin-bottom:8px;"><strong style="color:#5eead4; display:block; margin-bottom:4px;">ஆவணப்பட விளக்கம்:</strong><div style="line-height:1.75;">${fullNarr.meaning}</div></div>` : ''}
+            ${fullNarr.lyrics ? `<div><strong style="color:var(--gold-soft); display:block; margin-bottom:4px;">வர்ணனை உரை:</strong><div style="line-height:1.75; white-space:pre-line;">${fullNarr.lyrics}</div></div>` : ''}
+          </div>
+        </div>
         ` : ''}
-        ${(typeof window.openPlayer === 'function') ? `
-          <button type="button" class="sheet-btn sheet-btn-view" onclick="openPlayer('${mediaItem.id}', '${cleanTitle}')" style="font-size:0.82rem; padding:6px 14px; cursor:pointer;">
-            <span>சினிமா தியேட்டர் முழுத்திரை &rarr;</span>
-          </button>
-        ` : ''}
-      </div>
-      <div class="chapter-media-lyrics-drawer" id="chapLyrics_${mediaItem.id}" style="display:none;">
-        ${hasLyrics ? `<div style="margin-bottom:12px;"><strong style="color:var(--gold-soft); display:block; margin-bottom:4px;">பாடல் வரிகள்:</strong><div style="line-height:1.7;">${mediaItem.lyrics}</div></div>` : ''}
-        ${hasMeaning ? `<div><strong style="color:#38bdf8; display:block; margin-bottom:4px;">உரை விளக்கம்:</strong><div style="line-height:1.7;">${mediaItem.meaning}</div></div>` : ''}
       </div>
     </div>
   `;
@@ -1004,6 +1124,22 @@ function renderFallbackBook() {
   `;
 }
 
+function resetSpeechButtons() {
+  const btn = document.getElementById('lessonSpeechBtn');
+  if (btn) {
+    btn.classList.remove('speaking');
+    btn.innerHTML = `
+      <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+      <span>அத்தியாயம் கேட்க</span>
+    `;
+  }
+  const sBtn = document.getElementById('storySpeechBtn');
+  if (sBtn) {
+    sBtn.classList.remove('speaking');
+    sBtn.innerHTML = '🔊 கதை வர்ணனை கேட்க';
+  }
+}
+
 function readAloudChapter() {
   const btn = document.getElementById('lessonSpeechBtn');
   if (!('speechSynthesis' in window)) {
@@ -1013,13 +1149,7 @@ function readAloudChapter() {
 
   if (window.speechSynthesis.speaking) {
     window.speechSynthesis.cancel();
-    if (btn) {
-      btn.classList.remove('speaking');
-      btn.innerHTML = `
-        <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-        <span>அத்தியாயம் கேட்க</span>
-      `;
-    }
+    resetSpeechButtons();
     return;
   }
 
@@ -1027,35 +1157,19 @@ function readAloudChapter() {
   const container = document.getElementById('activeChapterReadingArea');
   if (!container) return;
 
-  // Clean text extraction without button labels or navigation text
-  const textBlocks = Array.from(container.querySelectorAll('.chap-read-title, .verse-text-sacred, .verse-meaning-clean, .reading-section-block'))
+  const textBlocks = Array.from(container.querySelectorAll(
+    '.zen-chap-heading, .chap-read-title, .verse-text-sacred, .chapter-verse-meaning, .chapter-exposition-prose, .chapter-story-prose, .chapter-life-prose'
+  ))
     .map(el => el.innerText.trim())
     .filter(t => t.length > 0);
 
   const textToRead = textBlocks.join('\n\n');
+  if (!textToRead) return;
   const utterance = new SpeechSynthesisUtterance(textToRead);
   utterance.lang = 'ta-IN';
-  utterance.rate = 0.95;
-
-  utterance.onend = () => {
-    if (btn) {
-      btn.classList.remove('speaking');
-      btn.innerHTML = `
-        <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-        <span>அத்தியாயம் கேட்க</span>
-      `;
-    }
-  };
-
-  utterance.onerror = () => {
-    if (btn) {
-      btn.classList.remove('speaking');
-      btn.innerHTML = `
-        <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-        <span>அத்தியாயம் கேட்க</span>
-      `;
-    }
-  };
+  utterance.rate = 0.92;
+  utterance.onend = resetSpeechButtons;
+  utterance.onerror = resetSpeechButtons;
 
   if (btn) {
     btn.classList.add('speaking');
@@ -1067,6 +1181,36 @@ function readAloudChapter() {
 
   window.speechSynthesis.speak(utterance);
 }
+
+window.readAloudStoryOnly = function() {
+  const sBtn = document.getElementById('storySpeechBtn');
+  if (!('speechSynthesis' in window)) {
+    alert('உங்கள் உலாவியில் குரல்வழி வாசிப்பு வசதி இல்லை.');
+    return;
+  }
+  if (window.speechSynthesis.speaking) {
+    window.speechSynthesis.cancel();
+    resetSpeechButtons();
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const storyEl = document.querySelector('#subchap-story .chapter-story-prose');
+  if (!storyEl) return;
+  const textToRead = storyEl.innerText.trim();
+  if (!textToRead) return;
+
+  const utterance = new SpeechSynthesisUtterance(textToRead);
+  utterance.lang = 'ta-IN';
+  utterance.rate = 0.90;
+  utterance.onend = resetSpeechButtons;
+  utterance.onerror = resetSpeechButtons;
+
+  if (sBtn) {
+    sBtn.classList.add('speaking');
+    sBtn.innerHTML = '⏹️ கதை வர்ணனை நிறுத்துக';
+  }
+  window.speechSynthesis.speak(utterance);
+};
 
 // High-Resolution Artwork Lightbox Modal Controls
 window.currentLightboxIdx = 0;

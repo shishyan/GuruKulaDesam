@@ -78,7 +78,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "gnana_neri",
+          "neri_ta": "ஞான நெறி",
+          "sub_neri": "4.1",
+          "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "vedic-mantras-canon",
+            "sec": "shanti-mantras",
+            "title": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
+            "sectionTitle": "சாந்தி மந்திரங்கள் & வாக்-தபஸ் (Peace Mantras & Mindful Speech)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "Yg2b_xJGGEQ",
+            "title": "திருவருட்பா: எழுத்தறியும் பெருமான் மாலை | Thiruvarutpa: Ezhuthariyum Peruman [Film]",
+            "type": "film",
+            "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+            "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "narration_video": {
+            "id": "3XgXUBbi-tw",
+            "title": "உருவமற்ற ஆகாய லிங்கத்தின் மர்மம் & பொன்னம்பலத்தின் அறிவியல் ரகசியம்! | சிதம்பரம் தல வரலாறு",
+            "sub_neri_ta": "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'வேத மூல மந்திரங்கள் & நாத தத்துவம் (சாந்தி மந்திரங்கள் & வாக்-தபஸ் (Peace Mantras & Mindful Speech))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 2,
@@ -146,7 +179,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sivaprakasar-nanneri",
+            "sec": "nanneri-incol",
+            "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+            "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "-GJzzDf_umo",
+            "title": "சிவபெருமான் காலை நேர பக்திப் பாடல்கள் & திருமுறை தல தரிசனம் | திங்கள்கிழமை வழிபாட்டுத் தொகுப்பு",
+            "type": "film",
+            "author": "நால்வர் பெருமக்கள் / திருமூலர் / சேந்தனார்",
+            "source": "பன்னிரு திருமுறை & பாடல் பெற்ற சிவத்தல வரலாறு",
+            "neri_ta": "பக்தி நெறி",
+            "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி (இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 3,
@@ -214,7 +280,40 @@
               "url": "assets/images/lessons/sage_universal_compassion.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sivaprakasar-nanneri",
+            "sec": "nanneri-incol",
+            "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+            "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "Mi_wbWnCBqg",
+            "title": "அதிகாரம் 102 - நாணுடைமை | Naanudaimai - Moral Conscience & Noble Modesty | Guru Kula Desam",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 102: நாணுடைமை",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி (இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 4,
@@ -282,7 +381,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sivaprakasar-nanneri",
+            "sec": "nanneri-incol",
+            "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+            "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "cEF4K6M-8LU",
+            "title": "திருக்குறள்: அதிகாரம் 4 - அறன் வலியுறுத்தல் | Thirukkural: Aran Valiyuruthal [1080p Master Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 4: அறன் வலியுறுத்தல்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி (இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 5,
@@ -350,7 +482,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sivaprakasar-nanneri",
+            "sec": "nanneri-incol",
+            "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+            "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "LoyBQZKr6QI",
+            "title": "திருக்குறள்: அதிகாரம் 3 - நீத்தார் பெருமை | Thirukkural: Neethar Perumai [1080p Master Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 3: நீத்தார் பெருமை",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி (இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 6,
@@ -418,7 +583,40 @@
               "url": "assets/images/lessons/grade8_vallalar_jyothi.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sivaprakasar-nanneri",
+            "sec": "nanneri-incol",
+            "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+            "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "NOsGFGa-fA0",
+            "title": "திருக்குறள்: அதிகாரம் 3 - நீத்தார் பெருமை | Cinematic Devotional Film",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 3: நீத்தார் பெருமை",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி (இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 7,
@@ -486,7 +684,40 @@
               "url": "assets/images/lessons/grade8_vallalar_jyothi.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sivaprakasar-nanneri",
+            "sec": "nanneri-incol",
+            "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+            "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "qUbTlVfZMuI",
+            "title": "திருக்குறள்: அதிகாரம் 4 - அறன் வலியுறுத்தல் | Cinematic Devotional Film",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 4: அறன் வலியுறுத்தல்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி (இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         }
       ],
       "neri": "dharma_neri",
@@ -569,7 +800,40 @@
               "url": "assets/images/lessons/sage_universal_compassion.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "gnana_neri",
+          "neri_ta": "ஞான நெறி",
+          "sub_neri": "4.2",
+          "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "bhagavad-gita",
+            "sec": "gita-ch18",
+            "title": "ஸ்ரீமத் பகவத் கீதை",
+            "sectionTitle": "அத்தியாயம் 18: மோக்ஷ சந்நியாச யோகம் (சரம சுலோகம்)",
+            "verseCount": 1
+          },
+          "purana_ref": {
+            "puranaId": "linga-puranam",
+            "puranaTitle": "ஸ்ரீ லிங்க மகாபுராணம்",
+            "chapterNumber": 3,
+            "chapterTitle": "உத்தர பாகம் — பாசுபத யோகம் & முக்தி"
+          },
+          "primary_video": {
+            "id": "GJJW8gIHJ0E",
+            "title": "சிவ நாமாவளி: ஆதி யோகீஸ்வரர் சரணம் | Shiva Namavali: Aadhi Yogeeswarar [Film]",
+            "type": "film",
+            "author": "ஆழ்வார்கள் / நாலாயிர திவ்வியப் பிரபந்தம்",
+            "source": "திருப்பாவை & நாலாயிர திவ்வியப் பிரபந்தம்",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+          },
+          "narration_video": {
+            "id": "1tgJYW_3VJk",
+            "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
+            "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'ஸ்ரீமத் பகவத் கீதை (அத்தியாயம் 18: மோக்ஷ சந்நியாச யோகம் (சரம சுலோகம்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ லிங்க மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 2,
@@ -637,7 +901,40 @@
               "url": "assets/images/lessons/sage_universal_compassion.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "bhagavad-gita",
+            "sec": "gita-ch18",
+            "title": "ஸ்ரீமத் பகவத் கீதை",
+            "sectionTitle": "அத்தியாயம் 18: மோக்ஷ சந்நியாச யோகம் (சரம சுலோகம்)",
+            "verseCount": 1
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "wPT_1jgn2Ys",
+            "title": "திருக்குறள்: அதிகாரம் 28 - கூடா ஒழுக்கம் (Symphony) | Kooda Ozhukkam Symphony [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "TfAo-vI7wGs",
+            "title": "108 திவ்ய தேச சரணாகதித் தலம்! | திருப்புல்லாணி தல வரலாறு",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'ஸ்ரீமத் பகவத் கீதை (அத்தியாயம் 18: மோக்ஷ சந்நியாச யோகம் (சரம சுலோகம்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 3,
@@ -705,7 +1002,40 @@
               "url": "assets/images/lessons/grade11_nachiketas_yama.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "gnana_neri",
+          "neri_ta": "ஞான நெறி",
+          "sub_neri": "4.4",
+          "sub_neri_ta": "4.4 சைவ சித்தாந்த மெய்ப்பொருள் & பதினான்கு சாத்திரங்கள்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sivajnana-bodham",
+            "sec": "pramana-iyal",
+            "title": "சிவஞானபோதம்",
+            "sectionTitle": "பொதுவதிகாரம்: பிரமாண இயல் (சூத்திரங்கள் 1-3: பதி & பசு உண்மை)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "6MaQYObW8OQ",
+            "title": "திருக்குறள்: அதிகாரம் 35 - துறவு (Female) | Thirukkural: Thuravu Female [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.6 ஆத்ம விசாரணை, மெய்யுணர்தல் & ஜீவன்முக்தி"
+          },
+          "narration_video": {
+            "id": "niL7Lcg4y0k",
+            "title": "மகான் காவியம் | எட்டே வயதில் பாரதத்தை இணைக்கப் புறப்பட்ட ஆதி சங்கரர் வரலாறு!",
+            "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சிவஞானபோதம் (பொதுவதிகாரம்: பிரமாண இயல் (சூத்திரங்கள் 1-3: பதி & பசு உண்மை))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 4,
@@ -773,7 +1103,40 @@
               "url": "assets/images/lessons/grade12_grihastha_nirvana.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thiruvarutpa",
+            "sec": "jivakarunya-ozhukkam",
+            "title": "திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி",
+            "sectionTitle": "ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "mvOSVEFhvDc",
+            "title": "திருக்குறள்: அதிகாரம் 28 - கூடா ஒழுக்கம் (Original) | Thirukkural: Kooda Ozhukkam [Audio]",
+            "type": "audio",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி (ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்)' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 5,
@@ -841,7 +1204,40 @@
               "url": "assets/images/lessons/grade12_grihastha_nirvana.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 3,
+            "chapterTitle": "அன்பே சிவம் & உடம்பினை முன்னம் இழுக்கென்று இருந்தேன்"
+          },
+          "primary_video": {
+            "id": "TlaBaW3-ckI",
+            "title": "திருவருட்பா: கொடைமடப் புகழ்ச்சி | Thiruvarutpa: Kodaimada Pugazhchi [Film]",
+            "type": "film",
+            "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+            "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 6,
@@ -909,7 +1305,40 @@
               "url": "assets/images/lessons/grade8_vallalar_jyothi.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "tzAYLpH3TkI",
+            "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை (Symphony) | Thirukkural: Kallaamai Symphony [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 7,
@@ -977,7 +1406,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "9EAskIS2xuc",
+            "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை | Thirukkural: Kallaamai [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         }
       ],
       "neri": "dharma_neri",
@@ -1060,7 +1522,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "gnana_neri",
+          "neri_ta": "ஞான நெறி",
+          "sub_neri": "4.1",
+          "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "vedic-mantras-canon",
+            "sec": "shanti-mantras",
+            "title": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
+            "sectionTitle": "சாந்தி மந்திரங்கள் & வாக்-தபஸ் (Peace Mantras & Mindful Speech)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 4,
+            "chapterTitle": "ஒன்றே குலமும் ஒருவனே தேவனும்"
+          },
+          "primary_video": {
+            "id": "pzW2LiiPSVo",
+            "title": "தேவாரம்: பண்டாய நான்மறை | Thevaram: Pandaaya Naanmarai [Film]",
+            "type": "film",
+            "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+            "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "narration_video": {
+            "id": "OeE8vQixMrU",
+            "title": "Two Birds Story | Mundaka Upanishad",
+            "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'வேத மூல மந்திரங்கள் & நாத தத்துவம் (சாந்தி மந்திரங்கள் & வாக்-தபஸ் (Peace Mantras & Mindful Speech))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 2,
@@ -1128,7 +1623,40 @@
               "url": "assets/images/lessons/universal_anjali_prayer.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "AD6LgqNksFQ",
+            "title": "திருக்குறள்: அதிகாரம் 30 - வாய்மை (Remix) | Thirukkural: Vaaymai [Remix]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம்: வாய்மை",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "OeE8vQixMrU",
+            "title": "Two Birds Story | Mundaka Upanishad",
+            "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 3,
@@ -1196,7 +1724,40 @@
               "url": "assets/images/lessons/grade8_vallalar_jyothi.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "5K9FBjQn6s4",
+            "title": "உலக நீதி 2026 | Ulaga Needhi",
+            "type": "film",
+            "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
+            "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 4,
@@ -1264,7 +1825,40 @@
               "url": "assets/images/lessons/grade8_vallalar_jyothi.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thiruvarutpa",
+            "sec": "jivakarunya-ozhukkam",
+            "title": "திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி",
+            "sectionTitle": "ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "AW4cljBWy2w",
+            "title": "விநாயகர் நான்மணிமாலை: பாலும் தெளிதேனும் | Vinayagar Nanmanimalai: Paalum Thelithenum [Film]",
+            "type": "film",
+            "author": "ஔவையார்",
+            "source": "நல்வழி (விநாயகர் வணக்கம்)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி (ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்)' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 5,
@@ -1332,7 +1926,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thiruvarutpa",
+            "sec": "jivakarunya-ozhukkam",
+            "title": "திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி",
+            "sectionTitle": "ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "RVMUEr1MOFo",
+            "title": "விநாயகர் நான்மணிமாலை: பாலும் தெளிதேனும் | Vinayagar Nanmanimalai: Paalum Thelithenum [Film]",
+            "type": "film",
+            "author": "ஔவையார்",
+            "source": "நல்வழி (விநாயகர் வணக்கம்)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி (ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்)' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 6,
@@ -1400,7 +2027,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "HXLltX2BPig",
+            "title": "பாரதியார்: தாயின் மணிக்கொடி பாரீர் | Bharathiyar: Thayin Manikkodi Paareer [Film]",
+            "type": "film",
+            "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
+            "source": "திருவருட்பா / தேசிய ஆன்மீகப் பனுவல்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 7,
@@ -1468,7 +2128,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 105,
+            "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+          },
+          "primary_video": {
+            "id": "pkbzO9Clp2w",
+            "title": "திருவருட்பா: சிவபுண்ணியத் தேற்றம் | Thiruvarutpa: Sivapunniya Thetram [Film]",
+            "type": "film",
+            "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+            "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "narration_video": {
+            "id": "HRJhb6uVrzc",
+            "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         }
       ],
       "neri": "dharma_neri",
@@ -1551,7 +2244,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.6",
+          "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "garuda-puranam-jaffna",
+            "sec": "dharma-mahimai",
+            "title": "கருட புராணம்",
+            "sectionTitle": "தர்ம மகிமையும் தானத்தின் சிறப்பும்",
+            "verseCount": 1
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 63,
+            "chapterTitle": "ததீசி முனிவரின் எலும்புகளை வஜ்ராயுதமாக ஈந்த உலக நலம் காக்கும் தியாகம்"
+          },
+          "primary_video": {
+            "id": "oEH4ztdn2Nc",
+            "title": "திருக்குறள்: அதிகாரம் 54 - பொச்சாவாமை | Pochchaavaamai [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 54: பொச்சாவாமை",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்"
+          },
+          "narration_video": {
+            "id": "OeE8vQixMrU",
+            "title": "Two Birds Story | Mundaka Upanishad",
+            "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'கருட புராணம் (தர்ம மகிமையும் தானத்தின் சிறப்பும்)' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 2,
@@ -1619,7 +2345,40 @@
               "url": "assets/images/lessons/grade11_nachiketas_yama.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "bhakti_neri",
+          "neri_ta": "பக்தி நெறி",
+          "sub_neri": "3.7",
+          "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "tirumandiram-yoga",
+            "sec": "tm-sec-1-50",
+            "title": "திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி",
+            "sectionTitle": "முதலாம் & இரண்டாம் தந்திரம் — பகுதி 1 (பாடல்கள் 1 - 50)",
+            "verseCount": 50
+          },
+          "purana_ref": {
+            "puranaId": "brahma-puranam",
+            "puranaTitle": "ஸ்ரீ பிரம்ம மகாபுராணம்",
+            "chapterNumber": 3,
+            "chapterTitle": "பூரி ஜெகன்நாதர் திருத்தல வரலாறு"
+          },
+          "primary_video": {
+            "id": "K4zy1dZgaAs",
+            "title": "12 ஜோதிர்லிங்கங்களில் ஒன்று & 1212 தூண்கள் கொண்ட பிரம்மாண்டப் பிரகாரம்! | இராமேஸ்வரம் தல வரலாறு",
+            "type": "film",
+            "author": "ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+            "source": "நாலாயிர திவ்வியப் பிரபந்தம் & திவ்ய தேச வரலாறு",
+            "neri_ta": "பக்தி நெறி",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி (முதலாம் & இரண்டாம் தந்திரம் — பகுதி 1 (பாடல்கள் 1 - 50))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ பிரம்ம மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 3,
@@ -1687,7 +2446,40 @@
               "url": "assets/images/lessons/sage_universal_compassion.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "gnana_neri",
+          "neri_ta": "ஞான நெறி",
+          "sub_neri": "4.6",
+          "sub_neri_ta": "4.6 ஆத்ம விசாரணை, மெய்யுணர்தல் & ஜீவன்முக்தி",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "sannyasa-upanishads",
+            "sec": "paramahamsa-upanishad",
+            "title": "சந்நியாச உபநிடதங்கள்",
+            "sectionTitle": "பரமஹம்ச உபநிடதம் (Paramahamsa Upanishad - ஞானத் தண்டம்)",
+            "verseCount": 1
+          },
+          "purana_ref": {
+            "puranaId": "linga-puranam",
+            "puranaTitle": "ஸ்ரீ லிங்க மகாபுராணம்",
+            "chapterNumber": 3,
+            "chapterTitle": "உத்தர பாகம் — பாசுபத யோகம் & முக்தி"
+          },
+          "primary_video": {
+            "id": "8AEEcskF-Jo",
+            "title": "திருக்குறள்: அதிகாரம் 35 - துறவு | Thirukkural: Thuravu [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.6 ஆத்ம விசாரணை, மெய்யுணர்தல் & ஜீவன்முக்தி"
+          },
+          "narration_video": {
+            "id": "NBi0tP4TfLw",
+            "title": "ஆலய ரகசியம் | எங்கும் நிறைந்த இறைவனுக்குக் கற்கோயிலும் கருவறையும் ஏன்?",
+            "sub_neri_ta": "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'சந்நியாச உபநிடதங்கள் (பரமஹம்ச உபநிடதம் (Paramahamsa Upanishad - ஞானத் தண்டம்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ லிங்க மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 4,
@@ -1755,7 +2547,40 @@
               "url": "assets/images/lessons/grade12_thayumanavar_universal.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 26,
+            "chapterTitle": "ஸ்ரீ ராமனின் வில் முறிப்பும் மிதிலை நகர் சீதா கல்யாணமும்"
+          },
+          "primary_video": {
+            "id": "dVYI3ZgpDC8",
+            "title": "திருக்குறள்: அதிகாரம் 49 - காலமறிதல் (Remix) | Thirukkural: Kaalamarithal [Remix]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+          },
+          "narration_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 5,
@@ -1823,7 +2648,40 @@
               "url": "assets/images/lessons/grade11_nachiketas_yama.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "illara_neri",
+          "neri_ta": "இல்லற நெறி",
+          "sub_neri": "1.2",
+          "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thiruvarutpa",
+            "sec": "jivakarunya-ozhukkam",
+            "title": "திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி",
+            "sectionTitle": "ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 6,
+            "chapterTitle": "சிறுவன் மார்க்கண்டேயரின் பக்தியும் காலனை உதைத்த சிவபெருமானும்"
+          },
+          "primary_video": {
+            "id": "GlJrQMMTRhI",
+            "title": "திருவருட்பா: அருட்பெருஞ்சோதி அகவல் II | Thiruvarutpa: Arutperunjothi Agaval II [Film]",
+            "type": "film",
+            "author": "வள்ளலார் இராமலிங்க அடிகளார்",
+            "source": "திருவருட்பா (அருட்பெருஞ்சோதி அகவல்)",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.5 அருட்பெருஞ்ஜோதி சுத்த சன்மார்க்கம் & ஆன்மநேய ஒருமைப்பாடு"
+          },
+          "narration_video": {
+            "id": "niL7Lcg4y0k",
+            "title": "மகான் காவியம் | எட்டே வயதில் பாரதத்தை இணைக்கப் புறப்பட்ட ஆதி சங்கரர் வரலாறு!",
+            "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி (ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்)' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 6,
@@ -1891,7 +2749,40 @@
               "url": "assets/images/lessons/grade12_grihastha_nirvana.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 100,
+            "chapterTitle": "துளசிதாசரின் ராமாயணப் பெருங்காவியமும் குரங்கு வடிவில் வந்த அனுமன் துணையும்"
+          },
+          "primary_video": {
+            "id": "0NMXbOoKvs0",
+            "title": "திருக்குறள்: அதிகாரம் 6 - வாழ்க்கைத் துணை நலம் | Vaazhkkai Thunainalam [1080p Master]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 6: வாழ்க்கைத் துணைநலம்",
+            "neri_ta": "இல்லற நெறி",
+            "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்"
+          },
+          "narration_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 7,
@@ -1959,7 +2850,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "garuda-puranam",
+            "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
+            "chapterNumber": 3,
+            "chapterTitle": "பிரம்ம காண்டம்"
+          },
+          "primary_video": {
+            "id": "DIDV-3cHhag",
+            "title": "திருக்குறள்: அதிகாரம் 49 - காலமறிதல் | Thirukkural: Kaalamarithal [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+          },
+          "narration_video": {
+            "id": "K4zy1dZgaAs",
+            "title": "12 ஜோதிர்லிங்கங்களில் ஒன்று & 1212 தூண்கள் கொண்ட பிரம்மாண்டப் பிரகாரம்! | இராமேஸ்வரம் தல வரலாறு",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ கருட மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         }
       ],
       "neri": "bhakti_neri",
@@ -2042,7 +2966,40 @@
               "url": "assets/images/lessons/sage_universal_compassion.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "gnana_neri",
+          "neri_ta": "ஞான நெறி",
+          "sub_neri": "4.2",
+          "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "dhammapada-buddha",
+            "sec": "yamaka-vagga",
+            "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+            "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 57,
+            "chapterTitle": "திருத்தணிகையில் கோபம் தணிந்து தவம் இயற்றி அமைதி தந்த கந்தவேள்"
+          },
+          "primary_video": {
+            "id": "1tgJYW_3VJk",
+            "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
+            "type": "film",
+            "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
+            "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+          },
+          "narration_video": {
+            "id": "xjrN1chkS8A",
+            "title": "கல்லில் இசை மீட்டும் இராஜகம்பீர மண்டபம் & கல்லில் செதுக்கிய இசைக் காவியம்! | தாராசுரம் தல வரலாறு",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'தம்மபதம் — புத்தர் அருள்மொழிகள் (யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 2,
@@ -2110,7 +3067,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "dhammapada-buddha",
+            "sec": "yamaka-vagga",
+            "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+            "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "garuda-puranam",
+            "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
+            "chapterNumber": 1,
+            "chapterTitle": "ஆசார காண்டம்"
+          },
+          "primary_video": {
+            "id": "h4Pc0KxvnRo",
+            "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை (Original) | Thirukkural: Kallaamai [Audio]",
+            "type": "audio",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'தம்மபதம் — புத்தர் அருள்மொழிகள் (யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ கருட மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 3,
@@ -2178,7 +3168,40 @@
               "url": "assets/images/lessons/grade8_vallalar_jyothi.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "illara_neri",
+          "neri_ta": "இல்லற நெறி",
+          "sub_neri": "1.2",
+          "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "dhammapada-buddha",
+            "sec": "yamaka-vagga",
+            "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+            "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 16,
+            "chapterTitle": "கண்ணப்ப நாயனாரின் தூய அன்பும் இறைவனுக்குக் கண் ஈந்த தியாகமும்"
+          },
+          "primary_video": {
+            "id": "618cwjyo1R0",
+            "title": "அதிகாரம் 8 - அன்புடைமை | Anbudaimai - Loving-Kindness & Universal Affection | Guru Kula Desam",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 8: அன்புடைமை",
+            "neri_ta": "இல்லற நெறி",
+            "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை"
+          },
+          "narration_video": {
+            "id": "0gIy8a9J4A4",
+            "title": "புற்றுமண் லிங்கமும் கர்ப்பரட்சாம்பிகை தாயன்பும்! | திருக்கருகாவூர் தல வரலாறு",
+            "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'தம்மபதம் — புத்தர் அருள்மொழிகள் (யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 4,
@@ -2246,7 +3269,40 @@
               "url": "assets/images/lessons/sage_universal_compassion.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "dhammapada-buddha",
+            "sec": "yamaka-vagga",
+            "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+            "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "ramayanam",
+            "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
+            "chapterNumber": 4,
+            "chapterTitle": "கிட்கிந்தா காண்டம் — சுக்ரீவ சக்கியமும் அனுமனின் தரிசனமும்"
+          },
+          "primary_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "type": "film",
+            "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
+            "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "narration_video": {
+            "id": "OeE8vQixMrU",
+            "title": "Two Birds Story | Mundaka Upanishad",
+            "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'தம்மபதம் — புத்தர் அருள்மொழிகள் (யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'கம்பராமாயணம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 5,
@@ -2314,7 +3370,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "dhammapada-buddha",
+            "sec": "appamada-vagga",
+            "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+            "sectionTitle": "அப்பமாத வர்க்கம் (Appamada Vagga - விழிப்புணர்வின் அமிர்தம்)",
+            "verseCount": 1
+          },
+          "purana_ref": {
+            "puranaId": "vamana-puranam",
+            "puranaTitle": "ஸ்ரீ வாமன மகாபுராணம்",
+            "chapterNumber": 3,
+            "chapterTitle": "சிவ-பார்வதி தவமும் தீர்த்தங்களும்"
+          },
+          "primary_video": {
+            "id": "jXOalu0JJoA",
+            "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை (Symphony) | Thirukkural: Kallaamai [Audio]",
+            "type": "audio",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "1tgJYW_3VJk",
+            "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
+            "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'தம்மபதம் — புத்தர் அருள்மொழிகள் (அப்பமாத வர்க்கம் (Appamada Vagga - விழிப்புணர்வின் அமிர்தம்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ வாமன மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 6,
@@ -2382,7 +3471,40 @@
               "url": "assets/images/lessons/sage_universal_compassion.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "dhammapada-buddha",
+            "sec": "yamaka-vagga",
+            "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+            "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 30,
+            "chapterTitle": "விபீஷணனின் தர்ம வழி சரணாகதியும் ராமனின் அடைக்கல மாண்பும்"
+          },
+          "primary_video": {
+            "id": "hCHBPd8BH8A",
+            "title": "திருக்குறள்: அதிகாரம் 6 - வாழ்க்கைத் துணைநலம் | Thirukkural: Vaazkkai Thunai [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "இல்லற நெறி",
+            "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்"
+          },
+          "narration_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'தம்மபதம் — புத்தர் அருள்மொழிகள் (யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 7,
@@ -2450,7 +3572,40 @@
               "url": "assets/images/lessons/universal_anjali_prayer.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "dhammapada-buddha",
+            "sec": "yamaka-vagga",
+            "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+            "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "garuda-puranam",
+            "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
+            "chapterNumber": 2,
+            "chapterTitle": "தர்ம காண்டம்"
+          },
+          "primary_video": {
+            "id": "NxZf0eRutEY",
+            "title": "திருக்குறள்: அதிகாரம் 28 - கூடா ஒழுக்கம் (Symphony) | Thirukkural: Kooda Ozhukkam [Audio]",
+            "type": "audio",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "1tgJYW_3VJk",
+            "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
+            "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'தம்மபதம் — புத்தர் அருள்மொழிகள் (யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ கருட மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         }
       ],
       "neri": "gnana_neri",
@@ -2533,7 +3688,40 @@
               "url": "assets/images/lessons/grade12_thayumanavar_universal.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "gnana_neri",
+          "neri_ta": "ஞான நெறி",
+          "sub_neri": "4.1",
+          "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "tirumandiram-yoga",
+            "sec": "tm-sec-1-50",
+            "title": "திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி",
+            "sectionTitle": "முதலாம் & இரண்டாம் தந்திரம் — பகுதி 1 (பாடல்கள் 1 - 50)",
+            "verseCount": 50
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 2,
+            "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+          },
+          "primary_video": {
+            "id": "KhopzUh8oTg",
+            "title": "திருமந்திரம்: முதலாம் தந்திரம் II | Thirumanthiram: Mudhal Thanthiram II [Film]",
+            "type": "film",
+            "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+            "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.4 சைவ சித்தாந்த மெய்ப்பொருள் & பதினான்கு சாத்திரங்கள்"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி (முதலாம் & இரண்டாம் தந்திரம் — பகுதி 1 (பாடல்கள் 1 - 50))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 2,
@@ -2601,7 +3789,40 @@
               "url": "assets/images/lessons/grade11_nachiketas_yama.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 2,
+            "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+          },
+          "primary_video": {
+            "id": "djYooU1LmGk",
+            "title": "திருக்குறள்: அதிகாரம் 30 - வாய்மை (Remix) | Thirukkural: Vaaymai [Remix]",
+            "type": "audio",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 3,
@@ -2669,7 +3890,40 @@
               "url": "assets/images/lessons/grade8_vallalar_jyothi.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 2,
+            "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+          },
+          "primary_video": {
+            "id": "BoOWFaOGczE",
+            "title": "திருக்குறள்: அதிகாரம் 30 - வாய்மை (Original) | Thirukkural: Vaaymai [Audio]",
+            "type": "audio",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 4,
@@ -2737,7 +3991,40 @@
               "url": "assets/images/lessons/grade12_thayumanavar_universal.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 2,
+            "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+          },
+          "primary_video": {
+            "id": "R-5gWfRNMts",
+            "title": "திருக்குறள்: அதிகாரம் 30 - வாய்மை (Remix) | Thirukkural: Vaaymai [Remix]",
+            "type": "audio",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 5,
@@ -2805,7 +4092,40 @@
               "url": "assets/images/lessons/grade12_grihastha_nirvana.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 2,
+            "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+          },
+          "primary_video": {
+            "id": "Dbr_XRfD-0U",
+            "title": "பாரதியார் பாடல்கள் | தமிழ் மொழி வாழ்த்து | Tamil Mozhi Vaazththu",
+            "type": "film",
+            "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
+            "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்"
+          },
+          "narration_video": {
+            "id": "xfLNV2LM8aw",
+            "title": "திருக்கோஷ்டியூர் |  நரக பயம் தாண்டி உலகிற்கு மந்திரம் தந்த ராமானுஜர்!",
+            "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 6,
@@ -2873,7 +4193,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 2,
+            "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+          },
+          "primary_video": {
+            "id": "JzGTK1V3dkM",
+            "title": "தேவாரம்: திருநீற்றுப் பதிகம் (மந்திரமாவது நீறு) | Thevaram: Thiruneetru Pathigam [Film]",
+            "type": "film",
+            "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+            "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
+            "neri_ta": "ஞான நெறி",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 7,
@@ -2941,7 +4294,40 @@
               "url": "assets/images/lessons/wise_counsel_nobility.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "thirumandhiram",
+            "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
+            "chapterNumber": 2,
+            "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+          },
+          "primary_video": {
+            "id": "qsj9Kud48L8",
+            "title": "அதிகாரம் 101 - நன்றியில் செல்வம் | Nandriyil Selvam - Wealth Without Beneficence | Guru Kula Desam",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 101: நன்றியில் செல்வம்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'திருமந்திரம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         }
       ],
       "neri": "gnana_neri",
@@ -3024,7 +4410,40 @@
               "url": "assets/images/lessons/grade12_grihastha_nirvana.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.7",
+          "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "bhagavad-gita",
+            "sec": "gita-ch3",
+            "title": "ஸ்ரீமத் பகவத் கீதை",
+            "sectionTitle": "அத்தியாயம் 3: கர்ம யோகம் & லோகசங்கிரஹம்",
+            "verseCount": 1
+          },
+          "purana_ref": {
+            "puranaId": "ramayanam",
+            "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
+            "chapterNumber": 1,
+            "chapterTitle": "பால காண்டம் — ஸ்ரீ ராமர் அவதாரமும் வில் முறிப்பும்"
+          },
+          "primary_video": {
+            "id": "POxQgwxdBLo",
+            "title": "பாரதியின் தமிழ்த் தாய் வாழ்த்து!",
+            "type": "film",
+            "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
+            "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்"
+          },
+          "narration_video": {
+            "id": "niL7Lcg4y0k",
+            "title": "மகான் காவியம் | எட்டே வயதில் பாரதத்தை இணைக்கப் புறப்பட்ட ஆதி சங்கரர் வரலாறு!",
+            "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'ஸ்ரீமத் பகவத் கீதை (அத்தியாயம் 3: கர்ம யோகம் & லோகசங்கிரஹம்)' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'கம்பராமாயணம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 2,
@@ -3092,7 +4511,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "illara_neri",
+          "neri_ta": "இல்லற நெறி",
+          "sub_neri": "1.2",
+          "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 25,
+            "chapterTitle": "பரசுராமரின் அதர்ம ஒழிப்பும் தாய்ப்பாசமும் சினம் தணிதலும்"
+          },
+          "primary_video": {
+            "id": "q3vZfgt8JfE",
+            "title": "திருமுருகாற்றுப்படை | குன்றம் எறிந்தாய் | Kundram Erindhaai",
+            "type": "film",
+            "author": "அருணகிரிநாதர் / நக்கீரர் / பாம்பன் சுவாமிகள்",
+            "source": "திருப்புகழ் & கௌமாரத் திருமுறை",
+            "neri_ta": "பக்தி நெறி",
+            "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்"
+          },
+          "narration_video": {
+            "id": "0gIy8a9J4A4",
+            "title": "புற்றுமண் லிங்கமும் கர்ப்பரட்சாம்பிகை தாயன்பும்! | திருக்கருகாவூர் தல வரலாறு",
+            "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 3,
@@ -3160,7 +4612,40 @@
               "url": "assets/images/lessons/grade12_thayumanavar_universal.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "illara_neri",
+          "neri_ta": "இல்லற நெறி",
+          "sub_neri": "1.3",
+          "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "patanjali-yoga-sutras",
+            "sec": "sadhana-pada",
+            "title": "பதஞ்சலி யோக சூத்திரம்",
+            "sectionTitle": "2. சாதன பாதம் (Sadhana Pada - அஷ்டாங்க யோகப் படிகள்)",
+            "verseCount": 4
+          },
+          "purana_ref": {
+            "puranaId": "ramayanam",
+            "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
+            "chapterNumber": 6,
+            "chapterTitle": "யுத்த காண்டம் — சேது பந்தனம், ராவண வதம் & ராம ராஜ்யம்"
+          },
+          "primary_video": {
+            "id": "M6_ZiNtpfZc",
+            "title": "திருக்குறள்: அதிகாரம் 5 - இல்வாழ்க்கை | Thirukkural: Ilvazhkkai [1080p Master Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 5: இல்வாழ்க்கை",
+            "neri_ta": "இல்லற நெறி",
+            "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்"
+          },
+          "narration_video": {
+            "id": "ciIX9c6YO28",
+            "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
+            "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'பதஞ்சலி யோக சூத்திரம் (2. சாதன பாதம் (Sadhana Pada - அஷ்டாங்க யோகப் படிகள்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'கம்பராமாயணம் முழு மூல நூல்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 4,
@@ -3228,7 +4713,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "brahmanda-puranam",
+            "puranaTitle": "ஸ்ரீ பிரம்மாண்ட மகாபுராணம்",
+            "chapterNumber": 3,
+            "chapterTitle": "பரசுராம சரிதம் & வம்சாவளிகள்"
+          },
+          "primary_video": {
+            "id": "Y3xujLwXuBs",
+            "title": "திருக்குறள்: அதிகாரம் 32 - இன்னா செய்யாமை | Thirukkural: Inna Seidharai [Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்"
+          },
+          "narration_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'ஸ்ரீ பிரம்மாண்ட மகாபுராணம்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 5,
@@ -3296,7 +4814,40 @@
               "url": "assets/images/lessons/grade12_thayumanavar_universal.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "bhagavad-gita",
+            "sec": "gita-ch2",
+            "title": "ஸ்ரீமத் பகவத் கீதை",
+            "sectionTitle": "அத்தியாயம் 2: சாங்கிய யோகம் & ஸ்திதபிரக்ஞ லக்ஷணம்",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 10,
+            "chapterTitle": "அரிச்சந்திர மகாராஜாவின் அழியாத சத்தியப் பெருநெறி"
+          },
+          "primary_video": {
+            "id": "Ww7cfR6tO8Q",
+            "title": "திருக்குறள்: அதிகாரம் 2 - வான் சிறப்பு | Thirukkural: Vaan Sirappu [1080p Master Film]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 2: வான் சிறப்பு",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்"
+          },
+          "narration_video": {
+            "id": "1tgJYW_3VJk",
+            "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
+            "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'ஸ்ரீமத் பகவத் கீதை (அத்தியாயம் 2: சாங்கிய யோகம் & ஸ்திதபிரக்ஞ லக்ஷணம்)' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 6,
@@ -3364,7 +4915,40 @@
               "url": "assets/images/lessons/grade12_thayumanavar_universal.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "illara_neri",
+          "neri_ta": "இல்லற நெறி",
+          "sub_neri": "1.3",
+          "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "illara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 14,
+            "chapterTitle": "அனுமனின் தன்னலமற்ற ராம பக்தியும் சஞ்சீவி மலையைத் தாங்கிய வீரமும்"
+          },
+          "primary_video": {
+            "id": "b8fMs6FUKLA",
+            "title": "திருக்குறள்: அதிகாரம் 131 - புலவி | Cinematic Devotional Film",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் — அதிகாரம் 131: புலவி",
+            "neri_ta": "இல்லற நெறி",
+            "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்"
+          },
+          "narration_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         },
         {
           "chapterNumber": 7,
@@ -3432,7 +5016,40 @@
               "url": "assets/images/lessons/thavam_tapas_meditation.jpg",
               "prompt": "Serene Indian yogic meditation scene in ancient stone mandapam or quiet temple sanctum. Sacred oil lamp (kuthuvilakku) burning steadily, calm seated dhyana posture, sacred rudraksha and vibhuti, pure inner stillness."
             }
-          ]
+          ],
+          "neri": "dharma_neri",
+          "neri_ta": "தர்ம நெறி",
+          "sub_neri": "2.1",
+          "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+          "age_band": "16-18",
+          "moola_ref": {
+            "id": "thirukkural-arathuppal",
+            "sec": "thuravara-iyal",
+            "title": "திருக்குறள்: அறத்துப்பால்",
+            "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
+            "verseCount": 2
+          },
+          "purana_ref": {
+            "puranaId": "children-purana-stories",
+            "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+            "chapterNumber": 10,
+            "chapterTitle": "அரிச்சந்திர மகாராஜாவின் அழியாத சத்தியப் பெருநெறி"
+          },
+          "primary_video": {
+            "id": "xVyPWHTMXHw",
+            "title": "திருக்குறள்: அதிகாரம் 43 - அறிவுடைமை (Remix) | Thirukkural: Arivudaimai [Remix]",
+            "type": "film",
+            "author": "திருவள்ளுவர் (Thiruvalluvar)",
+            "source": "திருக்குறள் (Thirukkural)",
+            "neri_ta": "தர்ம நெறி",
+            "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்"
+          },
+          "narration_video": {
+            "id": "0bxp_mds8N8",
+            "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+            "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+          },
+          "oral_narration_guide": "🎙️ சாத்திர விசாரம் & நிதித்யாசன உரை (உயர்/மேல்நிலை • தரம் 12): 'திருக்குறள்: அறத்துப்பால் (துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்))' மூல சுலோகம்/பாடலை ஓதி, அதன் தத்துவ-அறிவியல் உட்பொருளை ஆராய்க. 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்' சான்றுக் கதையையும் தல வரலாற்று ஆவணப் படத்தையும் இணைத்து, 3 நிமிட சுய-சிந்தனை உரை (Sadhana Talk) நிகழ்த்தப் பழகுக."
         }
       ],
       "neri": "illara_neri",

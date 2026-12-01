@@ -3,7 +3,7 @@
  * Caches core curriculum, scriptures, and styles for remote offline ashram study.
  */
 
-const CACHE_NAME = 'gurukuladesam-v6';
+const CACHE_NAME = 'gurukuladesam-v7';
 
 const STATIC_ASSETS = [
   './',

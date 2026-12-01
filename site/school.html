@@ -346,6 +346,7 @@
           <!-- In-Page School Portal Section Navigation -->
     <div class="inpage-content-nav" aria-label="பள்ளிப் பிரிவு வழிகாட்டல்">
       <button type="button" class="context-tab-pill active" onclick="scrollToId('portalDashboard')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>மாணவர் போர்டல்</span></button>
+      <button type="button" class="context-tab-pill" onclick="scrollToId('gradeCourseExplorer')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span>12-வகுப்புப் பாடத்திட்டம்</span></button>
       <button type="button" class="context-tab-pill" onclick="scrollToId('stemFusionSection')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2" fill="currentColor"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(90 12 12)"/></svg></span><span>அறிவியல்-வேத சங்கமம்</span></button>
             <button type="button" class="context-tab-pill" onclick="scrollToId('palmManuscriptsHeritage')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span>ஓலைச்சுவடி மரபு</span></button>
       <button type="button" class="context-tab-pill" onclick="scrollToId('tamilEncyclopediaSection')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h10"/><path d="M7 12h10"/><path d="M7 17h6"/></svg></span><span>குழந்தைகள் கலைக்களஞ்சியம்</span></button>
@@ -356,8 +357,8 @@
         <div class="school-stat-card">
           <div class="school-stat-icon" style="color:#38bdf8;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
           <div>
-            <div class="school-stat-val" id="totalLessonsCount">60</div>
-            <div class="school-stat-lbl">மொத்தப் பாடப் பிரிவுகள்</div>
+            <div class="school-stat-val" id="totalLessonsCount">588</div>
+            <div class="school-stat-lbl">பாட அத்தியாயங்கள் (84 நூல்கள்)</div>
           </div>
         </div>
 
@@ -434,6 +435,30 @@
           <div style="color:#94a3b8; font-size:0.8rem; line-height:1.5;">தைத்திரீய பஞ்ச கோசங்கள், மாண்டூக்ய துரிய உணர்வு, மற்றும் ஜீவன்முக்தி அனுபவ மெய்யியல்.</div>
         </div>
       </div>
+    </section>
+
+    <!-- INTERACTIVE 12-GRADE ENRICHED COURSE EXPLORER (SCRIPTURES, STORIES & NARRATIONS) -->
+    <section id="gradeCourseExplorer" aria-label="தரம் 1 முதல் 12 வரை வகுப்புவாரி பாடத்திட்ட உலாவி">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
+        <div>
+          <span style="display:inline-block; background:rgba(212,175,55,0.16); color:#ffd700; border:1px solid rgba(212,175,55,0.4); padding:4px 12px; border-radius:14px; font-size:0.76rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">
+            📚 12 வகுப்புகள் • 84 பாடநூல்கள் • 588 பாட அத்தியாயங்கள்
+          </span>
+          <h2 style="color:#ffffff; font-size:1.6rem; font-weight:800; margin:0 0 6px 0;">
+            வகுப்புவாரி மூல நூல்கள், புராணக் கதைகள் &amp; வர்ணனைப் பாடத்திட்டம் (Grades 1–12 Course Explorer)
+          </h2>
+          <p style="color:#cbd5e1; font-size:0.92rem; line-height:1.65; margin:0; max-width:920px;">
+            ஒவ்வொரு வகுப்பையும் (தரம் 1–12) கிளிக் செய்து, அவ்வகுப்பின் <strong>7 ஆசிரமப் பாடநூல்கள்</strong>, 4 வேத நெறிகள் (28 உட்பிரிவுகள்), இணைக்கப்பட்ட <strong>மூல சாத்திர நூல்கள்</strong>, <strong>புராண இதிகாசக் கதைகள்</strong> மற்றும் <strong>வர்ணனை ஆவணப்படங்களை</strong> நேரடியாகத் திறந்து பயிலுங்கள்.
+          </p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a href="books.html" class="sheet-btn" style="padding:7px 14px; font-size:0.82rem; text-decoration:none;">📖 7 நூல்கள் மின்னூல் அரங்கம்</a>
+          <a href="higher-studies.html" class="sheet-btn sheet-btn-view" style="padding:7px 14px; font-size:0.82rem; text-decoration:none;">🎓 உயர்கல்வி வித்யாபீடம் (18+) &rarr;</a>
+        </div>
+      </div>
+
+      <div id="gradeExplorerPillsRow" style="display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px;"></div>
+      <div id="gradeExplorerActiveStage"></div>
     </section>
 
 
@@ -1357,7 +1382,68 @@
       calculateOverallSchoolProgress();
       renderFlashcard();
       updateCertificatePreview();
+      initSchoolGradeExplorer(1);
     });
+  </script>
+  <script src="assets/data/grade_course_directory.js?v=3.1"></script>
+  <script>
+    var GKD_ACTIVE_EXPLORER_GRADE = 1;
+    var GKD_NERI_ACCENTS = {
+      'illara_neri': '#f59e0b',
+      'dharma_neri': '#10b981',
+      'bhakti_neri': '#c084fc',
+      'gnana_neri': '#38bdf8'
+    };
+    var GKD_GRADE_EMOJI = {1:'🌱',2:'🌿',3:'⭐',4:'🌊',5:'🪔',6:'🏹',7:'⚡',8:'🏛️',9:'⚖️',10:'📜',11:'☸️',12:'🪷'};
+
+    function initSchoolGradeExplorer(gradeNum) {
+      var dir = window.GKD_GRADE_COURSE_DIRECTORY;
+      var pillsWrap = document.getElementById('gradeExplorerPillsRow');
+      var stageWrap = document.getElementById('gradeExplorerActiveStage');
+      if (!dir || !pillsWrap || !stageWrap) return;
+
+      GKD_ACTIVE_EXPLORER_GRADE = gradeNum || 1;
+      var pillsHtml = '';
+      dir.forEach(function(gObj) {
+        var g = gObj.grade;
+        var activeCls = (g === GKD_ACTIVE_EXPLORER_GRADE) ? 'active' : '';
+        pillsHtml += '<button type="button" class="gkd-grade-exp-pill ' + activeCls + '" onclick="initSchoolGradeExplorer(' + g + ')">' + (GKD_GRADE_EMOJI[g] || '📖') + ' தரம் ' + g + '</button>';
+      });
+      pillsWrap.innerHTML = pillsHtml;
+
+      var cur = dir.find(function(x) { return x.grade === GKD_ACTIVE_EXPLORER_GRADE; }) || dir[0];
+      var cardsHtml = '';
+      (cur.books || []).forEach(function(bk) {
+        var accent = GKD_NERI_ACCENTS[bk.neri] || '#ffd700';
+        cardsHtml += '' +
+          '<div class="gkd-grade-book-course-card" style="--course-accent:' + accent + ';">' +
+            '<div>' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:6px;">' +
+                '<span style="font-size:0.74rem; font-weight:800; color:' + accent + ';">✦ ' + (bk.neri_ta || '') + ' (' + (bk.sub_neri || '') + ')</span>' +
+                '<span style="font-size:0.72rem; color:#94a3b8;">' + (bk.chaptersCount || 7) + ' அத்தியாயங்கள்</span>' +
+              '</div>' +
+              '<h4 style="color:#ffffff; font-size:1.14rem; font-weight:800; margin:0 0 6px 0;">📖 ' + bk.title + '</h4>' +
+              '<div style="font-size:0.78rem; color:#7dd3fc; margin-bottom:8px;">' + (bk.sub_neri_ta || '') + '</div>' +
+              '<div style="font-size:0.83rem; color:#fde68a; line-height:1.5; margin-bottom:5px;">📜 <strong>மூல நூல்:</strong> ' + (bk.sampleScripture || '') + '</div>' +
+              '<div style="font-size:0.83rem; color:#cbd5e1; line-height:1.5;">🪔 <strong>புராணக் கதை:</strong> ' + (bk.sampleStory || '') + '</div>' +
+            '</div>' +
+            '<div style="margin-top:8px; padding-top:8px; display:flex; justify-content:space-between; align-items:center; gap:8px;">' +
+              '<a href="tharam-' + cur.grade + '.html?book=' + encodeURIComponent(bk.id) + '" class="sheet-btn sheet-btn-view" style="font-size:0.8rem; padding:6px 14px; text-decoration:none; width:100%; justify-content:center;">பாடங்கள் &amp; வர்ணனை பயில்க &rarr;</a>' +
+            '</div>' +
+          '</div>';
+      });
+
+      stageWrap.innerHTML = '' +
+        '<div style="margin-bottom:16px; padding-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.1); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">' +
+          '<div>' +
+            '<div style="font-size:0.8rem; font-weight:800; color:#5eead4; margin-bottom:3px;">' + (cur.phase || '') + ' • 🌱 ' + (cur.age_label || '') + '</div>' +
+            '<h3 style="color:#ffffff; font-size:1.3rem; font-weight:800; margin:0 0 4px 0;">' + (GKD_GRADE_EMOJI[cur.grade] || '') + ' தரம் ' + cur.grade + ' — 7 ஆசிரமப் பாடநூல்கள் (49 பாடங்கள்)</h3>' +
+            '<div style="font-size:0.85rem; color:#cbd5e1;"><strong>இலக்கிய அடித்தளம்:</strong> ' + (cur.literatureBase || '') + ' | <strong>வளர்ச்சி இலக்கு:</strong> ' + (cur.psychologicalGoal || '') + '</div>' +
+          '</div>' +
+          '<a href="tharam-' + cur.grade + '.html" class="sheet-btn sheet-btn-view" style="padding:8px 18px; font-size:0.86rem; text-decoration:none;">🏫 தரம் ' + cur.grade + ' வகுப்பறை திறக்க &rarr;</a>' +
+        '</div>' +
+        '<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px;">' + cardsHtml + '</div>';
+    }
   </script>
   <script src="assets/js/main.js"></script>
 </body>

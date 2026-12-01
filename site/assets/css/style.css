@@ -11756,3 +11756,186 @@ html body div#gkdVedic28Explorer a.gkd-age-launch-btn:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ==========================================================================
+   ENRICHED GRADE COURSE CARDS, MOOLA SCRIPTURE MODAL & 12-GRADE EXPLORER
+   ========================================================================== */
+html body div#activeChapterReadingArea div.gkd-course-enrich-card {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.88) 0%, rgba(17, 30, 52, 0.82) 100%) !important;
+  border: 1px solid rgba(212, 175, 55, 0.35) !important;
+  border-radius: 16px !important;
+  padding: 16px 20px !important;
+  margin-top: 16px !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45) !important;
+}
+
+html body div#activeChapterReadingArea div.gkd-moola-ref-card {
+  border-left: 4px solid #facc15 !important;
+}
+
+html body div#activeChapterReadingArea div.gkd-oral-guide-card {
+  background: linear-gradient(135deg, rgba(67, 20, 7, 0.48) 0%, rgba(15, 23, 42, 0.86) 100%) !important;
+  border: 1px solid rgba(251, 146, 60, 0.42) !important;
+  border-left: 4px solid #fb923c !important;
+}
+
+html body div#activeChapterReadingArea div.gkd-purana-ref-card {
+  background: linear-gradient(135deg, rgba(13, 48, 56, 0.55) 0%, rgba(15, 23, 42, 0.88) 100%) !important;
+  border: 1px solid rgba(45, 212, 191, 0.42) !important;
+  border-left: 4px solid #2dd4bf !important;
+}
+
+html body div#activeChapterReadingArea div.gkd-media-unit-card {
+  margin-top: 0 !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+html body div#activeChapterReadingArea div.gkd-narration-unit-card {
+  border-color: rgba(45, 212, 191, 0.42) !important;
+  border-top: 3px solid #2dd4bf !important;
+}
+
+html body div#activeChapterReadingArea .sheet-btn,
+html body section#gradeCourseExplorer .sheet-btn {
+  background: rgba(30, 41, 59, 0.9) !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  border-radius: 10px !important;
+  color: #fde68a !important;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+html body div#activeChapterReadingArea .sheet-btn.sheet-btn-view,
+html body section#gradeCourseExplorer .sheet-btn.sheet-btn-view {
+  background: linear-gradient(135deg, rgba(13, 148, 136, 0.35), rgba(15, 23, 42, 0.92)) !important;
+  border: 1px solid rgba(45, 212, 191, 0.5) !important;
+  color: #5eead4 !important;
+}
+
+html body div#booksShelfTabs button.zen-book-tab {
+  background: rgba(15, 23, 42, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 12px !important;
+  padding: 7px 14px !important;
+  color: #e2e8f0 !important;
+  font-size: 0.88rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+html body div#booksShelfTabs button.zen-book-tab.active,
+html body div#booksShelfTabs button.zen-book-tab:hover {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.24), rgba(15, 23, 42, 0.94)) !important;
+  border-color: rgba(250, 204, 21, 0.65) !important;
+  color: #ffd700 !important;
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Global Universal Moola Nool Modal (works across tharam-1..12, books, kalvi, higher-studies) */
+html body div#moolaNoolModalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 18, 0.86) !important;
+  backdrop-filter: blur(8px);
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+html body div#moolaNoolModalBackdrop.open {
+  display: flex !important;
+}
+
+html body div#moolaNoolModalBackdrop div.moola-modal-card {
+  background: linear-gradient(135deg, #0d1527 0%, #09101f 100%) !important;
+  border: 1px solid rgba(212, 175, 55, 0.48) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.9) !important;
+  max-width: 840px;
+  width: 100%;
+  max-height: 88vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+html body div#moolaNoolModalBackdrop div.moola-modal-header {
+  padding: 16px 22px !important;
+  background: rgba(15, 23, 42, 0.96) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.28) !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+html body div#moolaNoolModalBackdrop div.moola-modal-body {
+  padding: 22px !important;
+  color: #e2e8f0;
+}
+
+html body div#moolaNoolModalBackdrop div.moola-modal-footer {
+  padding: 14px 22px !important;
+  background: rgba(10, 16, 32, 0.95) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Interactive 12-Grade Enriched Course Explorer on school.html */
+html body section#gradeCourseExplorer {
+  background: linear-gradient(145deg, rgba(12, 20, 38, 0.92), rgba(15, 28, 48, 0.88)) !important;
+  border: 1px solid rgba(212, 175, 55, 0.35) !important;
+  border-radius: 22px !important;
+  padding: 28px 26px !important;
+  margin: 30px 0 !important;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55) !important;
+}
+
+html body section#gradeCourseExplorer button.gkd-grade-exp-pill {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 12px !important;
+  padding: 8px 14px !important;
+  color: #cbd5e1 !important;
+  font-weight: 800;
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+html body section#gradeCourseExplorer button.gkd-grade-exp-pill.active,
+html body section#gradeCourseExplorer button.gkd-grade-exp-pill:hover {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.28), rgba(45, 212, 191, 0.18)) !important;
+  border-color: #ffd700 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3) !important;
+}
+
+html body section#gradeCourseExplorer div.gkd-grade-book-course-card {
+  background: rgba(9, 16, 30, 0.84) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-left: 4px solid var(--course-accent, #ffd700) !important;
+  border-radius: 16px !important;
+  padding: 18px !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4) !important;
+}

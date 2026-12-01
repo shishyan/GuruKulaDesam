@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>தரம் 6 — 7 ஆசிரமப் பாடநூல்கள் (Grade 6 - 7 Books Curriculum) | குரு குல தேசம்</title>
+  <title>தரம் 6 — 7 ஆசிரமப் பாடநூல்கள் &amp; 49 பாடங்கள் (Grade 6 Complete Curriculum) | குரு குல தேசம்</title>
   <meta name="application-name" content="குரு குல தேசம்">
   <meta property="og:site_name" content="குரு குல தேசம்">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
   <meta name="description" content="குரு குல தேசம் தரம் 6 நடுநிலைப் பள்ளி. 5 ஆசிரமப் பாடநூல்கள்: நன்னெறி, நல்லறம், நற்பண்பு, நற்துணை, நற்செய்கை (35 அத்தியாயங்கள்).">
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/books-reader.css?v=2.2">
+  <link rel="stylesheet" href="assets/css/books-reader.css?v=3.1">
     <style>
     /* Focused Grade Curriculum Container - Zero-Wrapper & Zero-Border Architecture */
     .grade-curriculum-container,
@@ -274,7 +274,7 @@
           <span class="crumb-sep">/</span>
           <a href="school.html" class="crumb-link">இளம் பருவம் (5-8)</a>
           <span class="crumb-sep">/</span>
-          <span class="crumb-current" id="topBarCurrentCrumb">தரம் 6 — 7 ஆசிரமப் பாடநூல்கள்</span>
+          <span class="crumb-current" id="topBarCurrentCrumb">தரம் 6 — 7 ஆசிரமப் பாடநூல்கள் (49 பாடங்கள்)</span>
         </nav>
       </div>
       <div class="header-right-tools">
@@ -316,7 +316,13 @@
       <!-- BOOK SELECTOR PILLS (Rendered dynamically if grade has > 1 book) -->
       <div id="booksShelfTabs"></div>
 
-      <!-- CHAPTER SELECTOR TRACK (Rendered by books-reader.js: [1] [2] [3]...) -->
+      <!-- ACTIVE COURSE NERI, AGE BAND & LITERATURE BASE -->
+      <div id="gradeCourseMetaStrip" style="margin: 6px 0 12px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+        <span id="readerBookBadge" style="font-size:0.84rem; font-weight:800; color:#fde047;"></span>
+        <span id="readerLiteratureBase" style="font-size:0.82rem; color:#94a3b8;"></span>
+      </div>
+
+      <!-- CHAPTER SELECTOR TRACK (Rendered by books-reader.js?v=3.1: [1] [2] [3]...) -->
       <div class="reader-chapter-tabs" id="readerChapterTabs"></div>
 
       <!-- ACTIVE CHAPTER READING WORKSPACE (Starts immediately with Section 1) -->
@@ -420,8 +426,9 @@
     window.DEFAULT_GRADE = 6;
   </script>
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/moola-nool-data.js?v=2.2"></script>
+  <script src="assets/js/moola-nool-data.js?v=3.1"></script>
+  <script src="assets/data/vedic_taxonomy.js"></script>
   <script src="assets/data/catalog.js"></script>
-  <script src="assets/js/books-reader.js?v=2.2"></script>
+  <script src="assets/js/books-reader.js?v=3.1"></script>
 </body>
 </html>

@@ -14776,10 +14776,11 @@ window.openChapterMoolaModal = function(bookId, chapterNum, grade) {
         'nanneri': { id: 'sivaprakasar-nanneri', sec: 'nanneri-incol' },
         'nallaram': { id: 'thirukkural-arathuppal', sec: 'illara-iyal' },
         'nalvazhi': { id: 'avvaiyar-nalvazhi', sec: 'nalvazhi-core' },
+        'narpanbu': { id: 'avvaiyar-nalvazhi', sec: 'nalvazhi-core' },
         'narthunai': { id: 'thevaram-thiruvasagam', sec: 'appar-thevaram' },
         'narchinthanai': { id: 'dhammapada-buddha', sec: 'yamaka-vagga' },
-        'narchol': (grade && grade <= 3) ? { id: 'vedic-mantras-canon', sec: 'maha-mantras' } : { id: 'tirumandiram-yoga', sec: 'ashtanga-yoga-tamil' },
-        'narcheyal': { id: 'bhagavad-gita', sec: 'gita-ch2' }
+        'narchol': (grade && grade <= 3) ? { id: 'vedic-mantras-canon', sec: 'maha-mantras' } : { id: 'tirumandiram-yoga', sec: 'tm-sec-1-50' },
+        'narcheyal': (grade && grade <= 6) ? { id: 'avvaiyar-nalvazhi', sec: 'moodhurai-konrai' } : { id: 'bhagavad-gita', sec: 'gita-ch2' }
     };
     var target = mapping[bookId] || { id: 'thirukkural-arathuppal', sec: 'illara-iyal' };
     window.openMoolaNoolModal(target.id, target.sec);
