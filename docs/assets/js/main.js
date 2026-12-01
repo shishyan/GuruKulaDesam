@@ -2729,9 +2729,17 @@ function restorePalmLeafMode() {
 /* ========================================================================== */
 
 if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
+  let _gkdRefreshingSw = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (_gkdRefreshingSw) return;
+    if (sessionStorage.getItem('gkd_sw_v10_refreshed') === '1') return;
+    _gkdRefreshingSw = true;
+    sessionStorage.setItem('gkd_sw_v10_refreshed', '1');
+    window.location.reload();
+  });
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').then((reg) => {
-      console.log('ஆசிரம ஆஃப்லைன் சேவை இயங்குகிறது (PWA Service Worker registered):', reg.scope);
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+      reg.update().catch(() => {});
     }).catch((err) => {
       console.warn('PWA Service Worker registration skipped or failed:', err);
     });
@@ -3694,6 +3702,7 @@ let gkdDrizzleAnimId = null;
 
 function initSpiritualAtmosphere() {
   if (typeof document === 'undefined' || !document.body) return;
+  if (document.body.classList.contains('divine-home')) return; // Keep homepage pure & zero-clutter
   if (document.getElementById('gkdAtmosphereContainer')) return;
 
   const container = document.createElement('div');
