@@ -36,10 +36,10 @@ jobs:
         run: |
           git config --global user.name "Guru Kula Desam Bot"
           git config --global user.email "bot@gurukuladesam.org"
-          if [ -n "$(git status --porcelain docs/ site/ assets/ master_all_598_songs_catalog.json)" ]; then
-            git add docs/ site/ assets/ master_all_598_songs_catalog.json
-            git commit -m "chore(youtube): automated sync of newly published YouTube videos [skip ci]"
-            git push origin main
+          if [ -n "$(git status --porcelain docs/ site/ assets/ *.html master_all_598_songs_catalog.json)" ]; then
+            git add docs/ site/ assets/ *.html master_all_598_songs_catalog.json
+            git commit -m "chore(youtube): automated sync of newly published YouTube videos"
+            git push origin master
           else
             echo "No new YouTube videos detected. Repository is already in sync."
           fi

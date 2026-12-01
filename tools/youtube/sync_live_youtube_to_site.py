@@ -31,11 +31,21 @@ if hasattr(sys.stdout, 'reconfigure'):
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 CHANNEL_URL = "https://www.youtube.com/@guru-kula-desam/videos"
-CHANNEL_RSS_URL = "https://www.youtube.com/feeds/videos.xml?channel_id=UC-aZ5tL3uB1h_Z0rW2tC2hQ" # Fallback if channel ID known
+CHANNEL_SHORTS_URL = "https://www.youtube.com/@guru-kula-desam/shorts"
+CHANNEL_RSS_URL = "https://www.youtube.com/feeds/videos.xml?channel_id=UCPqB1A_WzpLJec6q69BOO3Q"
 
 CATALOG_JSON_PATH = os.path.join(ROOT_DIR, 'docs', 'assets', 'data', 'catalog.json')
 CATALOG_JS_PATH = os.path.join(ROOT_DIR, 'docs', 'assets', 'data', 'catalog.js')
 THIRUKKURAL_HTML_PATH = os.path.join(ROOT_DIR, 'docs', 'thirukkural.html')
+SUBPAGE_HTML_MAP = {
+    'thirukkural': os.path.join(ROOT_DIR, 'docs', 'thirukkural.html'),
+    'shiva': os.path.join(ROOT_DIR, 'docs', 'saiva-neri.html'),
+    'murugan': os.path.join(ROOT_DIR, 'docs', 'murugan.html'),
+    'amman': os.path.join(ROOT_DIR, 'docs', 'sakthi.html'),
+    'vinayagar': os.path.join(ROOT_DIR, 'docs', 'vinayagar.html'),
+    'vishnu_krishna': os.path.join(ROOT_DIR, 'docs', 'vaishnava.html'),
+    'vallalar_cultural': os.path.join(ROOT_DIR, 'docs', 'sanmargam.html'),
+}
 KURALS_ALL_PATH = os.path.join(ROOT_DIR, 'production', 'thirukkural_all.json')
 
 MASTER_CATALOG_PATHS = [
@@ -131,32 +141,35 @@ def fetch_live_channel_videos():
     Falls back to channel RSS feed if yt-dlp is unavailable.
     """
     videos = []
-    print("[Sync] Checking YouTube channel uploads via yt-dlp...")
-    try:
-        cmd = [
-            sys.executable, "-m", "yt_dlp",
-            "--flat-playlist",
-            "--dump-single-json",
-            "--no-warnings",
-            CHANNEL_URL
-        ]
-        res = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', timeout=60)
-        if res.returncode == 0 and res.stdout.strip():
-            data = json.loads(res.stdout)
-            entries = data.get('entries', [])
-            print(f"[Sync] yt-dlp returned {len(entries)} live channel items.")
-            for e in entries:
-                if e and e.get('id'):
-                    videos.append({
-                        'id': e.get('id'),
-                        'title': e.get('title', ''),
-                        'duration': e.get('duration'),
-                        'upload_date': e.get('upload_date'),
-                        'url': f"https://www.youtube.com/watch?v={e.get('id')}"
-                    })
-            return videos
-    except Exception as e:
-        print(f"[Sync] yt-dlp fetch failed or timed out: {e}")
+    print("[Sync] Checking YouTube channel uploads & shorts via yt-dlp...")
+    for tab_url, is_short_tab in [(CHANNEL_URL, False), (CHANNEL_SHORTS_URL, True)]:
+        try:
+            cmd = [
+                sys.executable, "-m", "yt_dlp",
+                "--flat-playlist",
+                "--dump-single-json",
+                "--no-warnings",
+                tab_url
+            ]
+            res = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', timeout=90)
+            if res.returncode == 0 and res.stdout.strip():
+                data = json.loads(res.stdout)
+                entries = data.get('entries', [])
+                print(f"[Sync] yt-dlp returned {len(entries)} items from {tab_url}.")
+                for e in entries:
+                    if e and e.get('id'):
+                        videos.append({
+                            'id': e.get('id'),
+                            'title': e.get('title', ''),
+                            'duration': e.get('duration'),
+                            'upload_date': e.get('upload_date'),
+                            'is_short': is_short_tab,
+                            'url': f"https://www.youtube.com/watch?v={e.get('id')}"
+                        })
+        except Exception as e:
+            print(f"[Sync] yt-dlp fetch failed or timed out for {tab_url}: {e}")
+    if videos:
+        return videos
 
     # Fallback to public RSS feed
     print("[Sync] Trying YouTube RSS feed fallback...")
@@ -239,47 +252,49 @@ def identify_category_and_metadata(video, k_map):
             "meaning": meaning
         }
     
-    # 2. Check Deity Categories
-    if any(k in title for k in ['சிவன்', 'சிவ', 'நடராஜர்', 'தேவாரம்', 'திருவாசகம்', 'போற்றி திருவகவல்']):
-        cat_key = 'shiva'
-        author = 'மாணிக்கவாசகர் / சமயக் குரவர் நால்வர்'
-        source = 'திருமுறை பன்னிரு திருமுறை'
-        playlists = ['சிவ பக்தி | Shiva Songs', 'Discography']
-    elif any(k in title for k in ['முருகன்', 'கந்தர்', 'சஷ்டி', 'சரவண', 'திருமுருகாற்றுப்படை']):
-        cat_key = 'murugan'
-        author = 'அருணகிரிநாதர் / ஸ்ரீ பாலதேவராய சுவாமிகள்'
-        source = 'திருப்புகழ் / கந்த சஷ்டி கவசம்'
-        playlists = ['முருகன் பக்தி | Murugan Songs', 'Discography']
-    elif any(k in title for k in ['விஷ்ணு', 'கிருஷ்ணர்', 'பெருமாள்', 'கோவிந்தா', 'நாராயண', 'வெங்கடேச']):
-        cat_key = 'vishnu_krishna'
-        author = 'ஆழ்வார்கள்'
-        source = 'நாலாயிர திவ்வியப் பிரபந்தம்'
-        playlists = ['விஷ்ணு & கிருஷ்ணர் | Vishnu & Krishna Songs', 'Discography']
-    elif any(k in title for k in ['விநாயகர்', 'கணபதி', 'பிள்ளையார்']):
+    # 2. Check Deity & Wisdom Categories (accurate subpage routing)
+    t_low = title.lower()
+    is_short = bool(video.get('is_short'))
+    if any(k in title or k in t_low for k in ['விநாயகர்', 'கணபதி', 'கண நாதா', 'கணேச', 'பிள்ளையார்', 'கைத்தல நிறைகனி', 'பாலும் தெளிதேனும்', 'பிடியதன் உருவுமை', 'திகட சக்கர', 'ganesha', 'vinayagar']):
         cat_key = 'vinayagar'
-        author = 'ஔவையார் / பாரம்பரிய சான்றோர்'
-        source = 'விநாயகர் அகவல் / திருமுறை'
-        playlists = ['விநாயகர் பக்தி | Vinayagar Songs', 'Discography']
-    elif any(k in title for k in ['அம்மன்', 'துர்க்கை', 'காளி', 'லலிதா', 'அபிராமி']):
+        author = 'ஔவையார் / அருணகிரிநாதர் / ஆதிசங்கரர்'
+        source = 'விநாயகர் திருமுறை & தோத்திரம்'
+        playlists = ['Discography', 'Lord Vinayagar Songs']
+    elif any(k in title or k in t_low for k in ['முருக', 'திருப்புகழ்', 'கந்தர்', 'கந்த சஷ்டி', 'சண்முக', 'கௌமாரம்', 'ஸ்கந்த', 'திருமுருகாற்றுப்படை', 'ஆறுமுகம்', 'முத்தைத் தரு', 'நாத விந்துகள்', 'வீரவேல்', 'வேல் மாறல்', 'திருப்பரங்குன்றம்', 'பழனி', 'இரத்னகிரி', 'திருப்போரூர்', 'திருஏரகம்', 'murugan', 'thiruppugazh']):
+        cat_key = 'murugan'
+        author = 'அருணகிரிநாதர் / நக்கீரர் / பாம்பன் சுவாமிகள்'
+        source = 'திருப்புகழ் & கௌமாரத் திருமுறை'
+        playlists = ['Discography', 'Lord Murugar Songs']
+    elif any(k in title or k in t_low for k in ['அம்மன்', 'சரஸ்வதி', 'கூத்தனூர்', 'லலிதா', 'திருமீயச்சூர்', 'அபிராமி', 'தனந்தரும்', 'லக்ஷ்மி', 'சமயபுர', 'ரேணுகாம்பாள்', 'கருமாரி', 'saraswathi', 'lakshmi', 'abhirami', 'amman']):
         cat_key = 'amman'
-        author = 'அபிராமி பட்டர் / தேவி உபாசகர்கள்'
-        source = 'அபிராமி அந்தாதி / லலிதா சகஸ்ரநாமம்'
-        playlists = ['அம்மன் & தேவி பக்தி | Amman Songs', 'Discography']
-    elif any(k in title for k in ['வள்ளலார்', 'திருவருட்பா', 'பாரதியார்']):
+        author = 'அபிராமி பட்டர் / சக்தி வழிபாட்டு மரபு'
+        source = 'சக்தி தோத்திரம் & தல வரலாறு'
+        playlists = ['Discography', 'Goddess Amman Songs']
+    elif any(k in title or k in t_low for k in ['பெருமாள்', 'கிருஷ்ண', 'கோவிந்த', 'விஷ்ணு', 'நாராயண', 'இராம', 'ரகுபதி', 'ஆஞ்சநேயர்', 'திருப்பாவை', 'பெரியாழ்வார்', 'திருவரங்கம்', 'திருப்புல்லாணி', 'திருவெள்ளறை', 'திருக்கோஷ்டியூர்', 'ராமானுஜர்', 'krishna', 'govinda', 'vishnu']):
+        cat_key = 'vishnu_krishna'
+        author = 'ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்'
+        source = 'நாலாயிர திவ்வியப் பிரபந்தம் & திவ்ய தேச வரலாறு'
+        playlists = ['Discography', 'Lord Vishnu & Krishna Songs']
+    elif any(k in title or k in t_low for k in ['திருவருட்பா', 'வள்ளலார்', 'பாரதியார்', 'பாரதியின்', 'தமிழ்த் தாய் வாழ்த்து', 'தமிழ் மொழி வாழ்த்து', 'உலக நீதி', 'உபநிடத', 'upanishad', 'ஆதி சங்கரர்', 'வாழும் தர்மம்', 'வேத விஞ்ஞானம்', 'அகக் கண்ணாடி', 'ஆலய ரகசியம்']):
         cat_key = 'vallalar_cultural'
-        author = 'வள்ளலார் இராமலிங்க அடிகளார்'
-        source = 'திருவருட்பா'
-        playlists = ['வள்ளலார் & கலாச்சாரம் | Cultural', 'Discography']
+        author = 'வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்'
+        source = 'திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்'
+        playlists = ['Discography', 'வள்ளலார் & தர்ம ஞானம் | Wisdom & Cultural']
     else:
-        cat_key = 'thirukkural'
-        author = 'குரு குல தேசம்'
-        source = 'இறை இசை விருந்து'
-        playlists = ['Discography']
+        cat_key = 'shiva'
+        author = 'நால்வர் பெருமக்கள் / திருமூலர் / சேந்தனார்'
+        source = 'பன்னிரு திருமுறை & பாடல் பெற்ற சிவத்தல வரலாறு'
+        playlists = ['Discography', 'Lord Shiva Songs']
+
+    if 'தல வரலாறு' in title or 'தல அதிசயம்' in title or 'கோயில் வரலாறு' in title:
+        playlists.append('தல வரலாறு | Temple History')
+    if is_short:
+        playlists.append('YouTube Shorts')
 
     entry = {
         "id": vid,
         "title": title,
-        "type": "film" if "Film" in title or "Guru Kula Desam" in title else "audio",
+        "type": "short" if is_short else "film",
         "playlists": playlists,
         "category": cat_key,
         "description": f"{title}\n\nOfficial YouTube: https://www.youtube.com/watch?v={vid}\n#GuruKulaDesam",
@@ -319,16 +334,18 @@ def run_sync():
     k_map = load_kurals_data()
 
     # Ingest new videos
-    new_thirukkural_items = []
+    new_items_by_cat = {}
     for vid_obj in missing_live:
         cat_key, entry = identify_category_and_metadata(vid_obj, k_map)
         if cat_key not in catalog:
             catalog[cat_key] = []
-        catalog[cat_key].append(entry)
+        if entry.get('type') == 'short':
+            catalog[cat_key].append(entry)
+        else:
+            catalog[cat_key].insert(0, entry)
         existing_ids.add(entry['id'])
         print(f"  [+] Ingested [{cat_key}]: {entry['title']} ({entry['id']})")
-        if cat_key == 'thirukkural':
-            new_thirukkural_items.append(entry)
+        new_items_by_cat.setdefault(cat_key, []).append(entry)
 
     # Save docs/assets/data/catalog.json
     with open(CATALOG_JSON_PATH, 'w', encoding='utf-8') as f:
@@ -343,28 +360,37 @@ def run_sync():
         f.write(";\n\n// Dual-binding for main.js search integration\nwindow.GURUKULA_CATALOG = window.GKD_SITE_CATALOG;\n")
     print(f"[Sync] Updated {CATALOG_JS_PATH}")
 
-    # Update docs/thirukkural.html if needed
-    if new_thirukkural_items and os.path.exists(THIRUKKURAL_HTML_PATH):
-        with open(THIRUKKURAL_HTML_PATH, 'r', encoding='utf-8') as f:
-            html = f.read()
-        m = re.search(r'const PAGE_ITEMS = (\[.*?\]);', html)
-        if m:
-            page_items = json.loads(m.group(1))
-            p_ids = {it['id'] for it in page_items}
-            for tk in new_thirukkural_items:
-                if tk['id'] not in p_ids:
-                    page_items.append({
-                        "id": tk["id"],
-                        "title": tk["title"],
-                        "type": tk["type"],
-                        "playlists": tk["playlists"]
-                    })
-                    p_ids.add(tk['id'])
-            new_page_str = f"const PAGE_ITEMS = {json.dumps(page_items, ensure_ascii=False)};"
-            html = html[:m.start()] + new_page_str + html[m.end():]
-            with open(THIRUKKURAL_HTML_PATH, 'w', encoding='utf-8') as f:
-                f.write(html)
-            print(f"[Sync] Updated PAGE_ITEMS in {THIRUKKURAL_HTML_PATH}")
+    # Update all 7 subpage PAGE_ITEMS arrays
+    for cat_key, items_added in new_items_by_cat.items():
+        subpage_path = SUBPAGE_HTML_MAP.get(cat_key)
+        if items_added and subpage_path and os.path.exists(subpage_path):
+            with open(subpage_path, 'r', encoding='utf-8') as f:
+                html = f.read()
+            m = re.search(r'const PAGE_ITEMS = (\[.*?\]);', html)
+            if m:
+                page_items = json.loads(m.group(1))
+                p_ids = {it['id'] for it in page_items}
+                prepends = []
+                appends = []
+                for it in items_added:
+                    if it['id'] not in p_ids:
+                        obj = {
+                            "id": it["id"],
+                            "title": it["title"],
+                            "type": it["type"],
+                            "playlists": it["playlists"]
+                        }
+                        if it.get('type') == 'short':
+                            appends.append(obj)
+                        else:
+                            prepends.append(obj)
+                        p_ids.add(it['id'])
+                page_items = prepends + page_items + appends
+                new_page_str = f"const PAGE_ITEMS = {json.dumps(page_items, ensure_ascii=False)};"
+                html = html[:m.start()] + new_page_str + html[m.end():]
+                with open(subpage_path, 'w', encoding='utf-8') as f:
+                    f.write(html)
+                print(f"[Sync] Updated PAGE_ITEMS in {subpage_path}")
 
     # Update master catalogs
     for mpath in MASTER_CATALOG_PATHS:

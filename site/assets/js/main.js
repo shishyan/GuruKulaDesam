@@ -240,8 +240,8 @@ function escapeHtml(str) {
     .replace(/'/g, '&#039;');
 }
 
-function renderCards() {
-  const items = getFilteredItems();
+function renderCards(overrideItems) {
+  const items = Array.isArray(overrideItems) ? overrideItems.map(enrichItem) : getFilteredItems();
   const grid = document.getElementById('cardsGrid');
   const countBadge = document.getElementById('itemCountBadge');
 
@@ -268,7 +268,7 @@ function renderCards() {
     <div class="video-card" id="card-${it.id}" onclick="if(!event.target.closest('.card-lyrics-toggle-btn, .card-lyrics-drawer, .card-yt-link, a, button')) openPlayer('${it.id}', '${safeTitle.replace(/'/g, "\\'")}')" style="cursor: pointer;">
       <div class="card-thumbnail" onclick="openPlayer('${it.id}', '${safeTitle.replace(/'/g, "\\'")}')">
         <img src="https://i.ytimg.com/vi/${it.id}/mqdefault.jpg" loading="lazy" alt="${safeTitle}">
-        <span class="card-badge ${it.type === 'film' ? 'badge-film' : 'badge-audio'}">${it.type === 'film' ? 'Film' : 'Audio'}</span>
+        <span class="card-badge ${it.type === 'film' ? 'badge-film' : (it.type === 'short' ? 'badge-short' : 'badge-audio')}">${it.type === 'film' ? 'Film' : (it.type === 'short' ? 'Short' : 'Audio')}</span>
         <div class="card-play-btn" title="காணொளியை இயக்குக">${GKD_ICONS.play}</div>
       </div>
       <div class="card-body">
@@ -284,7 +284,7 @@ function renderCards() {
         ` : ''}
 
         <div class="card-footer">
-          <span class="tag">${it.type === 'film' ? `${GKD_ICONS.cinema} படம்` : `${GKD_ICONS.music} இசை`}</span>
+          <span class="tag">${it.type === 'film' ? `${GKD_ICONS.cinema} படம்` : (it.type === 'short' ? `⚡ குறும்படம்` : `${GKD_ICONS.music} இசை`)}</span>
           <div style="display:flex; align-items:center; gap:6px;">
             <a href="?v=${it.id}" class="card-detail-btn" onclick="event.stopPropagation(); openPlayer('${it.id}', '${safeTitle.replace(/'/g, "\\'")}'); return false;" title="பாடல் விவரம் & உரை (View Details)">விவரம் &rarr;</a>
             <a href="https://www.youtube.com/watch?v=${it.id}" target="_blank" rel="noopener noreferrer" class="card-yt-link" onclick="event.stopPropagation()">YouTube ${GKD_ICONS.external}</a>
@@ -1439,7 +1439,7 @@ function resolvePageContext() {
 
     // பாட ஆதாரக் களஞ்சியம் (Curriculum Media & Source Archives)
     'irai-isai-virundhu.html': { root: 'பாட ஆதாரங்கள்', stage: 'இசை அரங்கம்', rootLink: 'irai-isai-virundhu.html', title: 'இறை இசை விருந்து (600+)', desc: 'தரம் 1–6 நற்சொல் பண்ணிசைப் பாடம்' },
-    'youtube.html': { root: 'பாட ஆதாரங்கள்', stage: 'காணொளிகள்', rootLink: 'youtube.html', title: 'YouTube காணொளி ஆய்வகம்', desc: '12 வகுப்புகளுக்கான 600+ கல்வி வீடியோக்கள்' },
+    'youtube.html': { root: 'பாட ஆதாரங்கள்', stage: 'காணொளிகள்', rootLink: 'youtube.html', title: 'YouTube காணொளி ஆய்வகம்', desc: '12 வகுப்புகளுக்கான 924 கல்வி & ஆன்மிகக் காணொளிகள்' },
     'sannidhis.html': { root: 'பாட ஆதாரங்கள்', stage: 'சந்நிதிகள்', rootLink: 'sannidhis.html', title: '8 ஆசிரம சந்நிதிகள் காட்சியகம்', desc: 'திருக்கோயில் வழிபாட்டின் தத்துவம்' },
     'moola-nool.html': { root: 'பாட ஆதாரங்கள்', stage: 'சுவடிகள்', rootLink: 'moola-nool.html', title: 'மூல நூல் களஞ்சியம் (சாத்திரங்கள்)', desc: 'ஓலைச்சுவடி மூல நூல்கள்' },
     'google-site.html': { root: 'இணைப்பு', stage: 'கூகிள் தளம்', rootLink: 'google-site.html', title: 'அதிகாரப்பூர்வ கூகிள் தளம்', desc: 'Google Sites நேரடி பார்வை' },
@@ -1542,7 +1542,7 @@ function getContextTabsForPage() {
       { id: 'tab-3ds', icon: GKD_ICONS.deepam, label: '3 Ds வாழ்வியல் சாதனா', action: "scrollToSection('sadhanaSection')" },
       { id: 'tab-school', icon: GKD_ICONS.school, label: 'வித்யா குடீரம் வகுப்பறை', href: 'school.html' },
       { id: 'tab-stories', icon: GKD_ICONS.scroll, label: '24 புராணக் கதை நூலகம்', href: 'puranas.html' },
-      { id: 'tab-isai', icon: GKD_ICONS.music, label: 'இறை இசை & திருக்குறள் (600+)', href: 'youtube.html' }
+      { id: 'tab-isai', icon: GKD_ICONS.music, label: 'இறை இசை & காணொளிகள் (924)', href: 'youtube.html' }
     ];
   }
 
