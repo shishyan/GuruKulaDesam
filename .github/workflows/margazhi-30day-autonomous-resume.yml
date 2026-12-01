@@ -47,10 +47,10 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python 3.11
+      - name: Set up Python 3.12 (required by google-colab-cli >= 0.8.0)
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Install rclone, FFmpeg (with librubberband), Audio DSP & Colab CLI Dependencies
         run: |
@@ -92,6 +92,7 @@ jobs:
           if [ -n "$COLAB_ADC_JSON" ]; then
             printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
             chmod 600 ~/.config/colab-cli/adc.json
+            GOOGLE_APPLICATION_CREDENTIALS="$HOME/.config/colab-cli/adc.json" colab --auth adc sessions
           fi
 
       - name: Autonomous Margazhi Resume (ElevenLabs eleven_v4 Check -> Colab GPU Render -> 04:30 AM IST Schedule)
