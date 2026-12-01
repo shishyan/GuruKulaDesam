@@ -238,11 +238,21 @@ def identify_category_and_metadata(video, k_map):
         is_film = 'Film' in title or 'Guru Kula Desam' in title or 'திரைப்படம்' in title
         track_type = "film" if is_film else "audio"
         canonical_title = f"திருக்குறள்: அதிகாரம் {ch_num} - {ta_name} | Thirukkural: {en_name} [{'Film' if is_film else 'Audio'}]" if ch_num else title
+        if ch_num == 1:
+            neri, neri_ta = "bhakti_neri", "பக்தி நெறி"
+        elif ch_num and ((5 <= ch_num <= 24) or ch_num in (53, 79, 80, 81) or ch_num >= 109):
+            neri, neri_ta = "illara_neri", "இல்லற நெறி"
+        elif ch_num and ch_num in (27, 34, 35, 36, 37, 42, 43):
+            neri, neri_ta = "gnana_neri", "ஞான நெறி"
+        else:
+            neri, neri_ta = "dharma_neri", "தர்ம நெறி"
 
         return 'thirukkural', {
             "id": vid,
             "title": canonical_title,
             "type": track_type,
+            "neri": neri,
+            "neri_ta": neri_ta,
             "playlists": ["Discography", "திருக்குறள் | Thirukkural — Master Collection"],
             "category": "thirukkural",
             "description": f"திருக்குறள் - அதிகாரம் {ch_num}: {ta_name} | {en_name}\n\nOfficial YouTube: https://www.youtube.com/watch?v={vid}\n\n#Thirukkural #{en_name} #GuruKulaDesam",
@@ -291,10 +301,21 @@ def identify_category_and_metadata(video, k_map):
     if is_short:
         playlists.append('YouTube Shorts')
 
+    if any(k in title or k in t_low for k in ['தாலாட்டு', 'lullaby', 'சம்சாரம்', 'இல்லற', 'வாழும் தர்மம்', 'கர்ப்பரட்சாம்பிகை', 'திருக்கருகாவூர்', 'கொன்றை வேந்தன்']):
+        neri, neri_ta = 'illara_neri', 'இல்லற நெறி'
+    elif any(k in title or k in t_low for k in ['உலக நீதி', 'நல்லறம்', 'மனதில் உறுதி', 'பாரதியார்', 'பாரதியின்', 'தாயின் மணிக்கொடி', 'தமிழ்த் தாய் வாழ்த்து', 'தமிழ் மொழி வாழ்த்து', 'பழமொழி நானூறு']):
+        neri, neri_ta = 'dharma_neri', 'தர்ம நெறி'
+    elif any(k in title or k in t_low for k in ['திருமந்திரம்', 'உபநிடத', 'upanishad', 'வேத விஞ்ஞானம்', 'அகக் கண்ணாடி', 'ஆலய ரகசியம்', 'ஆதி சங்கரர்', 'திருவருட்பா', 'வள்ளலார்', 'உள்ளம் ஒரு கோவில்', 'மெய்ஞ்ஞான', 'ஸ்மரணா', 'சிதம்பரம் தல வரலாறு', 'meditative', '432hz', 'விநாயகர் அகவல்', 'கந்தர் அநுபூதி', 'கந்தர் அனுபூதி']):
+        neri, neri_ta = 'gnana_neri', 'ஞான நெறி'
+    else:
+        neri, neri_ta = 'bhakti_neri', 'பக்தி நெறி'
+
     entry = {
         "id": vid,
         "title": title,
         "type": "short" if is_short else "film",
+        "neri": neri,
+        "neri_ta": neri_ta,
         "playlists": playlists,
         "category": cat_key,
         "description": f"{title}\n\nOfficial YouTube: https://www.youtube.com/watch?v={vid}\n#GuruKulaDesam",

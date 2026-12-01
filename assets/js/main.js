@@ -166,14 +166,25 @@ function hydrateModernIcons(root) {
 
 // Guru Kula Desam - Modern Video Portal Logic with Full Lyrics & Meaning Support
 let currentFilter = 'all';
+let currentNeriFilter = 'all';
 let currentSearch = '';
+
+const GKD_NERI_LABELS = {
+  illara_neri: { ta: 'இல்லற நெறி', color: '#38bdf8' },
+  dharma_neri: { ta: 'தர்ம நெறி', color: '#34d399' },
+  bhakti_neri: { ta: 'பக்தி நெறி', color: '#fbbf24' },
+  gnana_neri: { ta: 'ஞான நெறி', color: '#c084fc' }
+};
 
 function enrichItem(it) {
   if (!it) return it;
   const lookup = (window.GURUKULA_ITEMS_BY_ID && window.GURUKULA_ITEMS_BY_ID[it.id]) || {};
+  const neri = it.neri || lookup.neri || '';
   return {
     ...lookup,
     ...it,
+    neri: neri,
+    neri_ta: it.neri_ta || lookup.neri_ta || (GKD_NERI_LABELS[neri] ? GKD_NERI_LABELS[neri].ta : ''),
     author: it.author || lookup.author || '',
     source: it.source || lookup.source || '',
     lyrics: it.lyrics || lookup.lyrics || '',
@@ -216,19 +227,29 @@ function getFilteredItems() {
   if (!window.pageItems) return [];
   return window.pageItems.filter(it => {
     if (currentFilter !== 'all' && it.type !== currentFilter) return false;
+    if (currentNeriFilter !== 'all' && it.neri !== currentNeriFilter) return false;
     if (currentSearch) {
       const q = currentSearch.toLowerCase();
       const titleMatch = (it.title || '').toLowerCase().includes(q);
       const idMatch = (it.id || '').toLowerCase().includes(q);
+      const neriMatch = (it.neri_ta || '').toLowerCase().includes(q);
       const authorMatch = (it.author || '').toLowerCase().includes(q);
       const sourceMatch = (it.source || '').toLowerCase().includes(q);
       const lyricsMatch = (it.lyrics || '').toLowerCase().includes(q);
       const meaningMatch = (it.meaning || '').toLowerCase().includes(q);
-      return titleMatch || idMatch || authorMatch || sourceMatch || lyricsMatch || meaningMatch;
+      return titleMatch || idMatch || neriMatch || authorMatch || sourceMatch || lyricsMatch || meaningMatch;
     }
     return true;
   });
 }
+
+function setNeriFilter(neriKey, btnEl) {
+  currentNeriFilter = neriKey || 'all';
+  document.querySelectorAll('.neri-filter-strip .filter-btn').forEach(b => b.classList.remove('active'));
+  if (btnEl) btnEl.classList.add('active');
+  renderCards();
+}
+window.setNeriFilter = setNeriFilter;
 
 function escapeHtml(str) {
   if (!str) return '';
@@ -276,8 +297,9 @@ function renderCards(overrideItems) {
           ${safeTitle}
         </div>
 
-        ${(safeAuthor || safeSource) ? `
+        ${(it.neri_ta || safeAuthor || safeSource) ? `
           <div class="card-meta-line">
+            ${it.neri_ta ? `<span class="card-meta-tag" style="color:${(GKD_NERI_LABELS[it.neri] && GKD_NERI_LABELS[it.neri].color) || '#fde68a'}; font-weight:700;">✦ ${escapeHtml(it.neri_ta)}</span>` : ''}
             ${safeAuthor ? `<span class="card-meta-tag">${GKD_ICONS.pencil} ${safeAuthor}</span>` : ''}
             ${safeSource ? `<span class="card-meta-tag">${GKD_ICONS.book} ${safeSource}</span>` : ''}
           </div>

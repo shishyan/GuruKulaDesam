@@ -363,56 +363,90 @@
       </a>
     </div>
 
-        <!-- YouTube Categories Quick Hub -->
-    <div class="canonical-grid" style="margin-bottom: 34px;">
-      <div class="canonical-card" onclick="location.href='thirukkural.html'" style="cursor: pointer;">
-        <h4>📖 திருக்குறள் சினிமா &amp; இசை (337)</h4>
-        <p>133 அதிகாரங்களின் முழுமையான இசை மற்றும் சினிமா பட வெளியீடுகள்.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">திருக்குறள் தளம் &rarr;</span>
+            <!-- CANONICAL 4-NERI (சதுர்நெறி) PRIMARY GROUPING ARCHITECTURE -->
+    <section id="fourNeriArchitecture" style="margin: 24px 0 36px 0;" aria-label="நான்கு பெருநெறிகள் — சதுர்நெறி வகைப்பாடு">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid rgba(251,191,36,0.28);">
+        <div>
+          <span style="display:inline-block; background:rgba(251,191,36,0.14); color:#fde68a; border:1px solid rgba(251,191,36,0.35); padding:4px 12px; border-radius:999px; font-size:0.75rem; font-weight:800; letter-spacing:0.05em; margin-bottom:6px;">சதுர்நெறி வகைப்பாடு • CANONICAL 4-FOLD SPIRITUAL PATHWAY</span>
+          <h2 style="color:#ffffff; font-size:1.65rem; font-weight:800; margin:0;">நான்கு பெருநெறிகள் — இல்லறம் • தர்மம் • பக்தி • ஞானம்</h2>
+          <p style="color:#94a3b8; font-size:0.92rem; margin:6px 0 0 0;">திருக்குறள், சைவ சித்தாந்த நாற்பாதங்கள் (சரியை-கிரியை-யோகம்-ஞானம்) மற்றும் பகவத் கீதை யோக நெறிகளின் அடிப்படையில் 924 படைப்புகளும் 4 பெருநெறிகளாகத் தொகுக்கப்பட்டுள்ளன.</p>
+        </div>
       </div>
 
-      <div class="canonical-card" onclick="location.href='saiva-neri.html'" style="cursor: pointer;">
-        <h4>🔱 சிவ நெறி &amp; திருமுறைகள் (244)</h4>
-        <p>தேவாரம், திருவாசகம், திருமந்திரம், சிவத்தல வரலாறுகள் &amp; குறும்படங்கள்.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">சைவ நெறி தளம் &rarr;</span>
-      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(265px, 1fr)); gap:18px;">
+        <!-- 1. இல்லற நெறி -->
+        <article class="neri-pillar-card" onclick="selectFourNeri('illara_neri')" style="cursor:pointer; padding:22px !important; border-radius:20px !important; background:rgba(6, 22, 38, 0.84) !important; border:1px solid rgba(56,189,248,0.28) !important; border-top:3px solid #38bdf8 !important; box-shadow:0 14px 34px rgba(0,0,0,0.45) !important; display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-size:0.75rem; font-weight:800; color:#38bdf8; text-transform:uppercase; letter-spacing:0.04em;">1. அன்பு &amp; குடும்ப அறம்</span>
+              <span style="background:rgba(56,189,248,0.16); color:#7dd3fc; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:800;">53 படைப்புகள்</span>
+            </div>
+            <h3 style="color:#ffffff; font-size:1.3rem; font-weight:800; margin:0 0 6px 0;">🏡 இல்லற நெறி (Illara Neri)</h3>
+            <p style="color:#cbd5e1; font-size:0.88rem; line-height:1.6; margin:0;">
+              இல்வாழ்க்கை, வாழ்க்கைத் துணைநலம், புதல்வரைப் பெறுதல், அன்புடைமை, விருந்தோம்பல், பொறையுடைமை, பெரியாழ்வார் தாலாட்டு &amp; குடும்ப தர்மம்.
+            </p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; font-weight:700; color:#38bdf8;">
+            <span>இல்லற நெறி காணொளிகள் வடிகட்டுக &rarr;</span>
+            <a href="grihastha.html" onclick="event.stopPropagation();" style="color:#94a3b8; text-decoration:underline; font-size:0.78rem;">சாசனம்</a>
+          </div>
+        </article>
 
-      <div class="canonical-card" onclick="location.href='murugan.html'" style="cursor: pointer;">
-        <h4>🪶 முருகன் &amp; திருப்புகழ் (97)</h4>
-        <p>திருப்புகழ், கந்த சஷ்டி கவசம், சண்முக கவசம் &amp; திருமுருகாற்றுப்படை.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">முருக நெறி தளம் &rarr;</span>
-      </div>
+        <!-- 2. தர்ம நெறி -->
+        <article class="neri-pillar-card" onclick="selectFourNeri('dharma_neri')" style="cursor:pointer; padding:22px !important; border-radius:20px !important; background:rgba(6, 22, 38, 0.84) !important; border:1px solid rgba(52,211,153,0.28) !important; border-top:3px solid #34d399 !important; box-shadow:0 14px 34px rgba(0,0,0,0.45) !important; display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-size:0.75rem; font-weight:800; color:#34d399; text-transform:uppercase; letter-spacing:0.04em;">2. நேர்மை &amp; கர்ம யோகம்</span>
+              <span style="background:rgba(52,211,153,0.16); color:#6ee7b7; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:800;">282 படைப்புகள்</span>
+            </div>
+            <h3 style="color:#ffffff; font-size:1.3rem; font-weight:800; margin:0 0 6px 0;">⚖️ தர்ம நெறி (Dharma Neri)</h3>
+            <p style="color:#cbd5e1; font-size:0.88rem; line-height:1.6; margin:0;">
+              வாய்மை, அருளுடைமை, கொல்லாமை, கல்வி, ஊக்கமுடைமை, வினைத்தூய்மை, செங்கோன்மை, உலக நீதி &amp; பாரதியார் அறப்பாடல்கள்.
+            </p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; font-weight:700; color:#34d399;">
+            <span>தர்ம நெறி காணொளிகள் வடிகட்டுக &rarr;</span>
+            <a href="thirukkural.html" onclick="event.stopPropagation();" style="color:#94a3b8; text-decoration:underline; font-size:0.78rem;">திருக்குறள்</a>
+          </div>
+        </article>
 
-      <div class="canonical-card" onclick="location.href='vaishnava.html'" style="cursor: pointer;">
-        <h4>🪷 வைணவ நெறி &amp; திவ்ய தேசம் (73)</h4>
-        <p>திருப்பாவை, பெரியாழ்வார் பாசுரங்கள், கோவிந்த நாமாவளி &amp; திவ்ய தேசங்கள்.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">வைணவ தளம் &rarr;</span>
-      </div>
+        <!-- 3. பக்தி நெறி -->
+        <article class="neri-pillar-card" onclick="selectFourNeri('bhakti_neri')" style="cursor:pointer; padding:22px !important; border-radius:20px !important; background:rgba(6, 22, 38, 0.84) !important; border:1px solid rgba(251,191,36,0.28) !important; border-top:3px solid #fbbf24 !important; box-shadow:0 14px 34px rgba(0,0,0,0.45) !important; display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-size:0.75rem; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.04em;">3. சரியை • கிரியை • திருமுறை</span>
+              <span style="background:rgba(251,191,36,0.16); color:#fde68a; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:800;">416 படைப்புகள்</span>
+            </div>
+            <h3 style="color:#ffffff; font-size:1.3rem; font-weight:800; margin:0 0 6px 0;">🪔 பக்தி நெறி (Bhakti Neri)</h3>
+            <p style="color:#cbd5e1; font-size:0.88rem; line-height:1.6; margin:0;">
+              தேவாரம், திருவாசகம், திருப்புகழ், கந்த சஷ்டி கவசம், திருப்பாவை, அபிராமி அந்தாதி, விநாயகர் துதிகள் &amp; திருக்கோயில் தல வரலாறுகள்.
+            </p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; font-weight:700; color:#fbbf24;">
+            <span>பக்தி நெறி காணொளிகள் வடிகட்டுக &rarr;</span>
+            <a href="sannidhis.html" onclick="event.stopPropagation();" style="color:#94a3b8; text-decoration:underline; font-size:0.78rem;">சந்நிதிகள்</a>
+          </div>
+        </article>
 
-      <div class="canonical-card" onclick="location.href='sakthi.html'" style="cursor: pointer;">
-        <h4>🌸 சக்தி &amp; அம்பிகை நெறி (35)</h4>
-        <p>அபிராமி அந்தாதி, சரஸ்வதி-மகாலக்ஷ்மி போற்றிகள் &amp; அம்பிகை தலங்கள்.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">சக்தி நெறி தளம் &rarr;</span>
+        <!-- 4. ஞான நெறி -->
+        <article class="neri-pillar-card" onclick="selectFourNeri('gnana_neri')" style="cursor:pointer; padding:22px !important; border-radius:20px !important; background:rgba(6, 22, 38, 0.84) !important; border:1px solid rgba(192,132,252,0.28) !important; border-top:3px solid #c084fc !important; box-shadow:0 14px 34px rgba(0,0,0,0.45) !important; display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-size:0.75rem; font-weight:800; color:#c084fc; text-transform:uppercase; letter-spacing:0.04em;">4. யோகம் • மெய்யுணர்வு • சன்மார்க்கம்</span>
+              <span style="background:rgba(192,132,252,0.16); color:#e9d5ff; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:800;">173 படைப்புகள்</span>
+            </div>
+            <h3 style="color:#ffffff; font-size:1.3rem; font-weight:800; margin:0 0 6px 0;">⚛️ ஞான நெறி (Gnana Neri)</h3>
+            <p style="color:#cbd5e1; font-size:0.88rem; line-height:1.6; margin:0;">
+              திருமந்திரம், வள்ளலார் அருட்பெருஞ்ஜோதி சன்மார்க்கம், உபநிடத மெய்ப்பொருள், ஆதிசங்கரர், மெய்யுணர்தல், வேத விஞ்ஞானம் &amp; தியானம்.
+            </p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.83rem; font-weight:700; color:#c084fc;">
+            <span>ஞான நெறி காணொளிகள் வடிகட்டுக &rarr;</span>
+            <a href="sanmargam.html" onclick="event.stopPropagation();" style="color:#94a3b8; text-decoration:underline; font-size:0.78rem;">சன்மார்க்கம்</a>
+          </div>
+        </article>
       </div>
-
-      <div class="canonical-card" onclick="location.href='vinayagar.html'" style="cursor: pointer;">
-        <h4>🐘 முழுமுதற் கடவுள் விநாயகர் (23)</h4>
-        <p>விநாயகர் அகவல், மகா கணேச பஞ்சரத்னம், கண நாதா ஓம் &amp; கைத்தல நிறைகனி.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">விநாயகர் தளம் &rarr;</span>
-      </div>
-
-      <div class="canonical-card" onclick="location.href='sanmargam.html'" style="cursor: pointer;">
-        <h4>🪔 வள்ளலார் &amp; தர்ம ஞானம் (115)</h4>
-        <p>திருவருட்பா, பாரதியார் பாடல்கள், உபநிடதக் கதைகள் &amp; வேத விஞ்ஞானம்.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">சன்மார்க்க தளம் &rarr;</span>
-      </div>
-
-      <div class="canonical-card" onclick="location.href='sannidhis.html#thalaVaralaruSection'" style="cursor: pointer;">
-        <h4>🏛️ திருக்கோயில் தல வரலாறுகள் (21)</h4>
-        <p>பாடல் பெற்ற தென்னிந்தியத் திருத்தலங்களின் வரலாறு மற்றும் அறிவியல் அதிசயங்கள்.</p>
-        <span style="color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-top: 6px; display: inline-block;">சந்நிதிகள் தளம் &rarr;</span>
-      </div>
-    </div>
+    </section>
 
     <!-- MASTER INTERACTIVE @GURU-KULA-DESAM VIDEO & SHORTS EXPLORER -->
     <section id="allChannelVideosSection" style="margin-top: 24px;">
@@ -424,21 +458,33 @@
         <div class="item-count-badge" id="itemCountBadge">காட்டப்படும் பாடல்கள்: 924</div>
       </div>
 
-      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px;" id="ytCategoryPills">
-        <button type="button" class="filter-btn active" onclick="filterYtHubCat('all', this)">அனைத்தும் (924)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('thala', this)">🏛️ தல வரலாறு (21)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('thirukkural', this)">📖 திருக்குறள் (337)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('shiva', this)">🔱 சிவன் (244)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('murugan', this)">🪶 முருகன் (97)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('vishnu_krishna', this)">🪷 பெருமாள் (73)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('amman', this)">🌸 அம்மன் (35)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('vinayagar', this)">🐘 விநாயகர் (23)</button>
-        <button type="button" class="filter-btn" onclick="filterYtHubCat('vallalar_cultural', this)">🪔 சன்மார்க்கம் &amp; ஞானம் (115)</button>
+      <!-- Primary Row: 4-Neri Pills -->
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px;" id="ytNeriPills">
+        <span style="font-size:0.78rem; font-weight:800; color:#fde68a; margin-right:4px;">நால்வகை நெறி:</span>
+        <button type="button" class="filter-btn active" data-neri="all" onclick="selectFourNeri('all', this)">அனைத்து நெறிகள் (924)</button>
+        <button type="button" class="filter-btn" data-neri="illara_neri" onclick="selectFourNeri('illara_neri', this)">🏡 இல்லற நெறி (53)</button>
+        <button type="button" class="filter-btn" data-neri="dharma_neri" onclick="selectFourNeri('dharma_neri', this)">⚖️ தர்ம நெறி (282)</button>
+        <button type="button" class="filter-btn" data-neri="bhakti_neri" onclick="selectFourNeri('bhakti_neri', this)">🪔 பக்தி நெறி (416)</button>
+        <button type="button" class="filter-btn" data-neri="gnana_neri" onclick="selectFourNeri('gnana_neri', this)">⚛️ ஞான நெறி (173)</button>
+      </div>
+
+      <!-- Secondary Row: Tradition / Deity Sub-Pills -->
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:16px;" id="ytCategoryPills">
+        <span style="font-size:0.78rem; font-weight:700; color:#94a3b8; margin-right:4px;">துறை / சந்நிதி:</span>
+        <button type="button" class="filter-btn active" data-cat="all" onclick="filterYtHubCat('all', this)">அனைத்தும்</button>
+        <button type="button" class="filter-btn" data-cat="thala" onclick="filterYtHubCat('thala', this)">🏛️ தல வரலாறு (25)</button>
+        <button type="button" class="filter-btn" data-cat="thirukkural" onclick="filterYtHubCat('thirukkural', this)">📖 திருக்குறள் (337)</button>
+        <button type="button" class="filter-btn" data-cat="shiva" onclick="filterYtHubCat('shiva', this)">🔱 சிவன் (244)</button>
+        <button type="button" class="filter-btn" data-cat="murugan" onclick="filterYtHubCat('murugan', this)">🪶 முருகன் (97)</button>
+        <button type="button" class="filter-btn" data-cat="vishnu_krishna" onclick="filterYtHubCat('vishnu_krishna', this)">🪷 பெருமாள் (73)</button>
+        <button type="button" class="filter-btn" data-cat="amman" onclick="filterYtHubCat('amman', this)">🌸 அம்மன் (35)</button>
+        <button type="button" class="filter-btn" data-cat="vinayagar" onclick="filterYtHubCat('vinayagar', this)">🐘 விநாயகர் (23)</button>
+        <button type="button" class="filter-btn" data-cat="vallalar_cultural" onclick="filterYtHubCat('vallalar_cultural', this)">🪔 சன்மார்க்கம் &amp; ஞானம் (115)</button>
       </div>
 
       <div class="controls-panel" style="margin-bottom: 20px;">
         <div class="search-box">
-          <input type="text" id="ytMasterSearch" placeholder="பாடல், தலம், திருப்புகழ், திருக்குறள் தேடுக... (Search all 924 videos)" oninput="onSearchInput(this.value)">
+          <input type="text" id="ytMasterSearch" placeholder="இல்லறம், தர்மம், பக்தி, ஞானம், தலம், பாடல் தேடுக... (Search all 924 videos)" oninput="onSearchInput(this.value)">
         </div>
         <div class="filter-actions">
           <button class="filter-btn active" id="filter-all" onclick="setTypeFilter('all')">அனைத்தும் (All)</button>
@@ -502,7 +548,7 @@
 
   <script src="assets/data/catalog.js"></script>
   <script src="assets/js/main.js"></script>
-  <script>
+    <script>
     (function() {
       const cat = window.GKD_SITE_CATALOG || {};
       const order = ['shiva', 'murugan', 'thirukkural', 'vishnu_krishna', 'amman', 'vinayagar', 'vallalar_cultural'];
@@ -512,33 +558,62 @@
           cat[k].forEach(it => allItems.push(Object.assign({}, it, { category: k })));
         }
       });
-      // Sort so full films come first, then audio, then shorts
       const rank = { film: 0, audio: 1, short: 2 };
       allItems.sort((a, b) => (rank[a.type] ?? 1) - (rank[b.type] ?? 1));
       window.ALL_YT_HUB_ITEMS = allItems;
+
+      let activeNeri = 'all';
+      let activeSubCat = 'all';
+
+      function applyCombinedHubFilters() {
+        let subset = window.ALL_YT_HUB_ITEMS;
+        if (activeNeri !== 'all') {
+          subset = subset.filter(it => it.neri === activeNeri);
+        }
+        if (activeSubCat !== 'all') {
+          if (activeSubCat === 'thala') {
+            subset = subset.filter(it =>
+              (it.playlists && it.playlists.some(p => p.includes('தல வரலாறு'))) ||
+              /தல வரலாறு|தல அதிசயம்|கோயில் வரலாறு/.test(it.title || '')
+            );
+          } else {
+            subset = subset.filter(it => it.category === activeSubCat);
+          }
+        }
+        window.pageItems = subset.map(enrichItem);
+        renderCards();
+      }
+
       initPage(allItems);
 
-      window.filterYtHubCat = function(catKey, btnEl) {
-        document.querySelectorAll('#ytCategoryPills .filter-btn').forEach(b => b.classList.remove('active'));
+      window.selectFourNeri = function(neriKey, btnEl) {
+        activeNeri = neriKey || 'all';
+        document.querySelectorAll('#ytNeriPills .filter-btn').forEach(b => {
+          b.classList.toggle('active', b.getAttribute('data-neri') === activeNeri);
+        });
         if (btnEl) btnEl.classList.add('active');
-        if (catKey === 'all') {
-          window.pageItems = window.ALL_YT_HUB_ITEMS.map(enrichItem);
-        } else if (catKey === 'thala') {
-          window.pageItems = window.ALL_YT_HUB_ITEMS.filter(it =>
-            (it.playlists && it.playlists.some(p => p.includes('தல வரலாறு'))) ||
-            /தல வரலாறு|தல அதிசயம்|கோயில் வரலாறு/.test(it.title || '')
-          ).map(enrichItem);
-        } else {
-          window.pageItems = window.ALL_YT_HUB_ITEMS.filter(it => it.category === catKey).map(enrichItem);
+        applyCombinedHubFilters();
+        const sec = document.getElementById('allChannelVideosSection');
+        if (sec && !btnEl) {
+          sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-        renderCards();
+      };
+
+      window.filterYtHubCat = function(catKey, btnEl) {
+        activeSubCat = catKey || 'all';
+        document.querySelectorAll('#ytCategoryPills .filter-btn').forEach(b => {
+          b.classList.toggle('active', b.getAttribute('data-cat') === activeSubCat);
+        });
+        if (btnEl) btnEl.classList.add('active');
+        applyCombinedHubFilters();
       };
 
       const params = new URLSearchParams(window.location.search);
+      if (params.get('neri')) {
+        window.selectFourNeri(params.get('neri'), document.querySelector(`#ytNeriPills [data-neri="${params.get('neri')}"]`));
+      }
       if (params.get('cat')) {
-        const c = params.get('cat');
-        const btn = Array.from(document.querySelectorAll('#ytCategoryPills .filter-btn')).find(b => (b.getAttribute('onclick') || '').includes("'" + c + "'"));
-        window.filterYtHubCat(c, btn);
+        window.filterYtHubCat(params.get('cat'), document.querySelector(`#ytCategoryPills [data-cat="${params.get('cat')}"]`));
       }
     })();
   </script>
