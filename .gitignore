@@ -128,3 +128,14 @@ production/thirukkeerthi_agaval/*.wav
 production/thirukkeerthi_agaval/*.mp4
 production/thirukkeerthi_agaval/*.png
 production/thirukkeerthi_agaval/*.jpg
+
+# Margazhi 30-Day Series heavy media binaries (backed by gdrive:GuruKulaDesam/Margazhi_2026_30Days/)
+production/margazhi_30days_2026/sacred_dawn_visuals/
+production/margazhi_30days_2026/thumbnails_v2/
+production/margazhi_30days_2026/qa_contact_sheets/
+production/margazhi_30days_2026/qa_sheets/
+production/margazhi_30days_2026/day_*/*.mp4
+production/margazhi_30days_2026/day_*/*.wav
+production/margazhi_30days_2026/day_*/*.png
+production/margazhi_30days_2026/day_*/audio_work/
+

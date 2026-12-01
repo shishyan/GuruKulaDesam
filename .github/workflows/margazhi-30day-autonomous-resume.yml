@@ -1,0 +1,130 @@
+name: Margazhi 30-Day Autonomous Resume & 04:30 AM IST Cloud Queue
+
+on:
+  schedule:
+    # Runs every 6 hours (including 08:45 UTC right after YouTube Midnight PT quota reset)
+    # Automatically detects when ElevenLabs eleven_v4 character quota resets / tops up,
+    # pulls pre-verified posters & 360 Sacred Dawn keyframes from Google Drive,
+    # renders 1080p30 Mode-B Tamil kinetic films on Google Colab GPU, and schedules at 04:30 AM IST.
+    - cron: '45 2,8,14,20 * * *'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Day range to evaluate/resume (e.g. 1-30, 1-5, or specific day)'
+        required: false
+        default: '1-30'
+        type: string
+      max_days_per_run:
+        description: 'Maximum pending Margazhi days to render & schedule in this run'
+        required: false
+        default: '3'
+        type: string
+      gpu_tier:
+        description: 'Colab GPU tier (l4, t4, or a100; l4 auto-falls back to t4 if busy)'
+        required: false
+        default: 'l4'
+        type: string
+      dry_run:
+        description: 'Dry run check of pending queue & live ElevenLabs eleven_v4 quota (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: margazhi-30day-autonomous-resume
+  cancel-in-progress: false
+
+jobs:
+  margazhi_autonomous_resume:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone, FFmpeg (with librubberband), Audio DSP & Colab CLI Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone ffmpeg libsndfile1 rubberband-cli
+          python -m pip install --upgrade pip
+          pip install -q \
+            google-colab-cli \
+            google-api-python-client \
+            google-auth-oauthlib \
+            google-auth-httplib2 \
+            librosa \
+            soundfile \
+            scipy \
+            numpy \
+            Pillow
+
+      - name: Restore @guru-kula-desam OAuth Pool, rclone Drive Remote & Colab ADC Credentials
+        env:
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
+        run: |
+          mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli /tmp/tamil-lyric-studio/public /tmp/gkd_thumbs
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_472322435541.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_gkd_942198183044.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" > data/credentials/token_gkd_839236964216.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$COLAB_ADC_JSON" ]; then
+            printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
+            chmod 600 ~/.config/colab-cli/adc.json
+          fi
+
+      - name: Autonomous Margazhi Resume (ElevenLabs eleven_v4 Check -> Colab GPU Render -> 04:30 AM IST Schedule)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
+          ELEVENLABS_FALLBACK_VOICE_ID: ${{ secrets.ELEVENLABS_FALLBACK_VOICE_ID }}
+          GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
+          COLAB_CLI_AUTH: adc
+          TAMIL_LYRIC_STUDIO_DIR: /tmp/tamil-lyric-studio
+          GKD_STEMS_DIR: /tmp/gkd_studio_stems
+          GKD_LOCAL_THUMB_DIR: /tmp/gkd_thumbs
+        run: |
+          DRY_FLAG=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          python tools/build_margazhi_30day_pipeline.py \
+            --stage autonomous-resume \
+            --days "${{ github.event.inputs.days || '1-30' }}" \
+            --max-days-per-run "${{ github.event.inputs.max_days_per_run || '3' }}" \
+            --gpu "${{ github.event.inputs.gpu_tier || 'l4' }}" \
+            $DRY_FLAG
+
+      - name: Commit & Push Updated Margazhi Published Registry
+        run: |
+          git config --global user.name "Guru Kula Desam Autonomous Publisher"
+          git config --global user.email "bot@gurukuladesam.org"
+          if [ -f production/margazhi_2026_published_registry.json ]; then
+            git add production/margazhi_2026_published_registry.json
+            if [ -n "$(git status --porcelain production/margazhi_2026_published_registry.json)" ]; then
+              git commit -m "chore(margazhi): update 30-day scheduled episode registry [skip ci]"
+              git pull --rebase --autostash origin HEAD || true
+              git push origin HEAD:master || git push origin HEAD:main || true
+            fi
+          fi
