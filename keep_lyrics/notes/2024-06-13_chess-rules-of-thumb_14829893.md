@@ -8,7 +8,8 @@ status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: []
+labels: ["Reference & Misc"]
+tags: ["misc"]
 created: "2024-06-13T17:12:35.727Z"
 updated: "2024-06-13T17:17:50.715Z"
 attachments: []
@@ -16,7 +17,7 @@ attachments: []
 
 # Chess Rules of Thumb
 
-**Status**: `Active` | **Updated**: `2024-06-13`
+**Status**: `Active` | **Updated**: `2024-06-13` | **Labels**: `Reference & Misc` | **Tags**: `#misc`
 
 ---
 

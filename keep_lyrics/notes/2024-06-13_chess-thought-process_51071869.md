@@ -8,7 +8,8 @@ status: "Active"
 pinned: false
 archived: false
 color: "YELLOW"
-labels: []
+labels: ["Reference & Misc"]
+tags: ["misc"]
 created: "2024-06-13T17:17:53.389Z"
 updated: "2024-06-13T17:18:33.229Z"
 attachments: []
@@ -16,7 +17,7 @@ attachments: []
 
 # Chess - Thought Process
 
-**Status**: `Active` | **Updated**: `2024-06-13`
+**Status**: `Active` | **Updated**: `2024-06-13` | **Labels**: `Reference & Misc` | **Tags**: `#misc`
 
 ---
 

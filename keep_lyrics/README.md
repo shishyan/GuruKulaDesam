@@ -1,97 +1,103 @@
 # Guru Kula Desam — Sacred Song Lyrics & Mantras Keep Repository (`gurukuladesam@gmail.com`)
 
-> **Google Keep Account**: `gurukuladesam@gmail.com` | **Last Synced**: `2026-12-01 12:18 UTC`  
-> **Total Notes**: **234** (`70` Pinned · `233` Active · `1` Archived) | **Attachments**: **9** | **Total Text**: **1,085,989 chars**
+> **Google Keep Account**: `gurukuladesam@gmail.com` | **Weekly Auto-Synced via GitHub Actions** (`2026-12-01 12:46 UTC`)  
+> **Total Notes**: **269** (`81` Pinned · `269` Active · `0` Archived) | **Attachments**: **6** | **Total Text**: **1,143,132 chars**
 
-## Master Databases & Script Access
+## Master Databases & Google Drive Script Access
 
 | File / Folder | Format | Purpose |
 | :--- | :--- | :--- |
-| **[`MASTER_LYRICS.sqlite`](./MASTER_LYRICS.sqlite)** | **SQLite3 + FTS5** | Instant full-text search across Tamil & English titles, bodies, labels & OCR (`python3 tools/search_notes.py "<query>"`) |
+| **[`MASTER_LYRICS.sqlite`](./MASTER_LYRICS.sqlite)** | **SQLite3 + FTS5** | Instant full-text search across Tamil & English titles, bodies, labels, tags & OCR (`python3 tools/search_notes.py "<query>"`) |
 | **[`MASTER_LYRICS.csv`](./MASTER_LYRICS.csv)** | **GitHub CSV Table** | Interactive searchable table directly in GitHub UI |
 | **[`MASTER_LYRICS.jsonl`](./MASTER_LYRICS.jsonl)** | **JSON Lines** | Streaming dataset for Python / Google Drive / Colab scripts |
-| **[`NOTES_INDEX.json`](./NOTES_INDEX.json)** | **JSON Index** | Lightweight metadata & label catalog |
+| **[`NOTES_INDEX.json`](./NOTES_INDEX.json)** | **JSON Index** | Complete label, tag & metadata catalog |
 | **[`NOTES_CATALOG.md`](./NOTES_CATALOG.md)** | **Markdown Index** | Single-page `Ctrl+F` catalog of every note |
-| **[`notes/*.md`](./notes/)** | **Markdown Files** | 1 standalone `.md` file per note with YAML frontmatter |
-| **[`by_label/*.md`](./by_label/)** | **Label Indexes** | Notes grouped by Google Keep label |
+| **[`by_label/*.md`](./by_label/)** | **Label Indexes** | Browse notes by Google Keep label |
+| **[`by_tag/*.md`](./by_tag/)** | **Tag Indexes** | Browse notes by fine-grained `#tag` |
 | **[`notes_client.py`](./notes_client.py)** | **Python SDK** | Zero-dependency helper importable from Google Drive, Colab, or local pipelines |
 
-## Quick Usage from Google Drive / Colab / Local Python Scripts
+## Browse by Google Keep Label
 
-```python
-import sys
-# Works directly from mounted Google Drive, Colab Drive mount, or local GitHub clone:
-sys.path.insert(0, '/home/shishyan/GoogleDrive_GuruKulaDesam/Notes_Repository')  # or '/content/drive/MyDrive/Notes_Repository'
-from notes_client import NotesRepo
-
-repo = NotesRepo()  # auto-discovers local Drive mount, Colab Drive, or rclone
-hits = repo.search('kovai')
-house_notes = repo.by_label('House')
-# Also query GuruKulaDesam song lyrics directly:
-lyrics_repo = NotesRepo.guru_kula_desam_lyrics()
-thiruppugazh = lyrics_repo.search('திருப்புகழ்')
-```
-
-## Browse by Label
-
-| Label | Count | Index |
+| Label | Notes | Index |
 | :--- | ---: | :--- |
-| `Song Lyrics` | **181** | [`by_label/song-lyrics.md`](./by_label/song-lyrics.md) |
-| `Unlabeled` | **53** | [`by_label/unlabeled.md`](./by_label/unlabeled.md) |
-| `Music` | **7** | [`by_label/music.md`](./by_label/music.md) |
-| `Thirukkural` | **5** | [`by_label/thirukkural.md`](./by_label/thirukkural.md) |
+| **`Shiva & Thirumurai`** | **158** | [`by_label/shiva-thirumurai.md`](./by_label/shiva-thirumurai.md) |
+| **`Siddhar & Mantras`** | **128** | [`by_label/siddhar-mantras.md`](./by_label/siddhar-mantras.md) |
+| **`Murugan & Thiruppugazh`** | **104** | [`by_label/murugan-thiruppugazh.md`](./by_label/murugan-thiruppugazh.md) |
+| **`Perumal & Bhajans`** | **90** | [`by_label/perumal-bhajans.md`](./by_label/perumal-bhajans.md) |
+| **`Shakti & Amman`** | **48** | [`by_label/shakti-amman.md`](./by_label/shakti-amman.md) |
+| **`Vinayagar`** | **38** | [`by_label/vinayagar.md`](./by_label/vinayagar.md) |
+| **`Song Lyrics`** | **20** | [`by_label/song-lyrics.md`](./by_label/song-lyrics.md) |
+| **`Suno Studio Songs`** | **18** | [`by_label/suno-studio-songs.md`](./by_label/suno-studio-songs.md) |
+| **`Reference & Misc`** | **9** | [`by_label/reference-misc.md`](./by_label/reference-misc.md) |
+| **`Thirukkural`** | **7** | [`by_label/thirukkural.md`](./by_label/thirukkural.md) |
+| **`Temple Sthalams`** | **4** | [`by_label/temple-sthalams.md`](./by_label/temple-sthalams.md) |
+
+## Browse by Tag (`#tag`)
+
+| Tag | Notes | Index |
+| :--- | ---: | :--- |
+| `#shiva-thirumurai` | **158** | [`by_tag/shiva-thirumurai.md`](./by_tag/shiva-thirumurai.md) |
+| `#siddhar-vallalar-mantras` | **128** | [`by_tag/siddhar-vallalar-mantras.md`](./by_tag/siddhar-vallalar-mantras.md) |
+| `#murugan` | **104** | [`by_tag/murugan.md`](./by_tag/murugan.md) |
+| `#perumal-vaishnavam` | **90** | [`by_tag/perumal-vaishnavam.md`](./by_tag/perumal-vaishnavam.md) |
+| `#shakti-amman` | **48** | [`by_tag/shakti-amman.md`](./by_tag/shakti-amman.md) |
+| `#vinayagar` | **38** | [`by_tag/vinayagar.md`](./by_tag/vinayagar.md) |
+| `#suno-arrangement` | **18** | [`by_tag/suno-arrangement.md`](./by_tag/suno-arrangement.md) |
+| `#misc` | **9** | [`by_tag/misc.md`](./by_tag/misc.md) |
+| `#thirukkural` | **7** | [`by_tag/thirukkural.md`](./by_tag/thirukkural.md) |
+| `#temples` | **4** | [`by_tag/temples.md`](./by_tag/temples.md) |
 
 ## Pinned & Recent Notes (Top 50)
 
 | Updated | Status | Labels | Title | Chars | Jump |
 | :--- | :---: | :--- | :--- | ---: | :---: |
-| `2026-04-23` | `Pinned` | `Song Lyrics` | **ஶ்ரீ அருணாசல அஷ்டகம்** | 1009 | [Open](./notes/2026-04-23_ஶ்ரீ-அருணாசல-அஷ்டகம்_25523878.md) |
-| `2026-01-15` | `Pinned` | `Song Lyrics` | **பஞ்ச புராணம்** | 12512 | [Open](./notes/2026-01-15_பஞ்ச-புராணம்_37267000.md) |
-| `2025-11-23` | `Pinned` | `Song Lyrics` | **5. இல்வாழ்க்கை** | 1381 | [Open](./notes/2025-11-23_5-இல்வாழ்க்கை_82253981.md) |
-| `2025-11-22` | `Pinned` | `Song Lyrics`, `Thirukkural` | **4. அறன் வலியுறுத்தல்!** | 1602 | [Open](./notes/2025-11-22_4-அறன்-வலியுறுத்தல்_30573715.md) |
-| `2025-11-22` | `Pinned` | `Song Lyrics`, `Thirukkural` | **2. வான் சிறப்பு!** | 1679 | [Open](./notes/2025-11-22_2-வான்-சிறப்பு_22690469.md) |
-| `2025-11-22` | `Pinned` | `Song Lyrics`, `Thirukkural` | **1. கடவுள் வாழ்த்து!** | 1574 | [Open](./notes/2025-11-22_1-கடவுள்-வாழ்த்து_41124181.md) |
-| `2025-11-16` | `Pinned` | `Song Lyrics` | **திருவாரூர் தில்லைவாழ் அந்தணர்தம் சுந்தரர்** | 3671 | [Open](./notes/2025-11-16_திருவாரூர்-தில்லைவாழ்-அந்தணர்தம்-சுந்தரர்_10102277.md) |
-| `2025-11-15` | `Pinned` | `Song Lyrics` | **"Thirunavukkarasar thudhi" - Thirunavukkarasar praise** | 233 | [Open](./notes/2025-11-15_thirunavukkarasar-thudhi-thirunavukkarasar-praise_32400736.md) |
-| `2025-11-10` | `Pinned` | `Song Lyrics` | **அருபெருஞ்சோதி அகவல் - Part 2** | 17711 | [Open](./notes/2025-11-10_அருபெருஞ்சோதி-அகவல்-part-2_51859064.md) |
-| `2025-11-10` | `Pinned` | `Song Lyrics` | **அருட்பெருஞ்ஜோதி அகவல்** | 19694 | [Open](./notes/2025-11-10_அருட்பெருஞ்ஜோதி-அகவல்_19611708.md) |
-| `2025-11-10` | `Pinned` | `Song Lyrics` | **திருவாசக மந்திர பாடல்!** | 1264 | [Open](./notes/2025-11-10_திருவாசக-மந்திர-பாடல்_49404945.md) |
-| `2025-11-07` | `Pinned` | `Song Lyrics` | **கந்த சஷ்டி சாரம்! சாரமிர்தம்!** | 3051 | [Open](./notes/2025-11-07_கந்த-சஷ்டி-சாரம்-சாரமிர்தம்_07504371.md) |
-| `2025-11-02` | `Pinned` | `Song Lyrics` | **அபிராமி அந்தாதி** | 12055 | [Open](./notes/2025-11-02_அபிராமி-அந்தாதி_192b1cc7.md) |
-| `2025-09-11` | `Pinned` | `Song Lyrics` | **பழனி திருப்புகழ் 156!** | 698 | [Open](./notes/2025-09-11_பழனி-திருப்புகழ்-156_89964631.md) |
-| `2025-09-11` | `Pinned` | `Song Lyrics` | **திருத்தணிகை திருப்புகழ் 269!** | 762 | [Open](./notes/2025-09-11_திருத்தணிகை-திருப்புகழ்-269_41611207.md) |
-| `2025-08-27` | `Pinned` | `Song Lyrics` | **விநாயகர் அகவல்** | 2463 | [Open](./notes/2025-08-27_விநாயகர்-அகவல்_57576479.md) |
-| `2025-07-12` | `Pinned` | `Song Lyrics` | **சிவய நம  ஓம் அங்க ஓங்க  இங்க \| தரிசனம்** | 19847 | [Open](./notes/2025-07-12_சிவய-நம-ஓம்-அங்க-ஓங்க-இங்க-தரிசனம்_65054249.md) |
-| `2025-04-14` | `Pinned` | `Song Lyrics` | **முருகன் 1008 போற்றி - 2** | 8515 | [Open](./notes/2025-04-14_முருகன்-1008-போற்றி-2_80505077.md) |
-| `2025-03-19` | `Pinned` | `Song Lyrics` | **திருப்புகழ்  'ஏறுமயில் ஏறி'** | 379 | [Open](./notes/2025-03-19_திருப்புகழ்-ஏறுமயில்-ஏறி_15662055.md) |
-| `2025-02-27` | `Pinned` | `Song Lyrics` | **ஶிவாஷ்டகம் Shivashtakam** | 2617 | [Open](./notes/2025-02-27_ஶிவாஷ்டகம்-shivashtakam_13928420.md) |
-| `2025-02-24` | `Pinned` | `Song Lyrics` | **காஞ்சி மகா பெரியவா விழி கிடைக்குமா!** | 507 | [Open](./notes/2025-02-24_காஞ்சி-மகா-பெரியவா-விழி-கிடைக்குமா_41937541.md) |
-| `2025-01-14` | `Pinned` | `Song Lyrics` | **நடராஜர் பத்து** | 5544 | [Open](./notes/2025-01-14_நடராஜர்-பத்து_75276572.md) |
-| `2024-12-01` | `Pinned` | `Song Lyrics` | **அருட்பெருஞ்சோதி - Part 3** | 19836 | [Open](./notes/2024-12-01_அருட்பெருஞ்சோதி-part-3_08728941.md) |
-| `2024-12-01` | `Pinned` | `Song Lyrics` | **ஸ்ரீ ரேணுகாதேவி அஷ்டோத்திரம்** | 3232 | [Open](./notes/2024-12-01_ஸ்ரீ-ரேணுகாதேவி-அஷ்டோத்திரம்_24410927.md) |
-| `2024-12-01` | `Pinned` | `Song Lyrics` | **முருகன் 1008 போற்றி** | 19754 | [Open](./notes/2024-12-01_முருகன்-1008-போற்றி_98225792.md) |
-| `2024-12-01` | `Pinned` | `Song Lyrics` | **திருவாசக மந்திர பாடல்!** | 460 | [Open](./notes/2024-12-01_திருவாசக-மந்திர-பாடல்_99878901.md) |
-| `2024-12-01` | `Pinned` | `Song Lyrics` | **முருகத் திருவடி போற்றி!** | 299 | [Open](./notes/2024-12-01_முருகத்-திருவடி-போற்றி_18872644.md) |
-| `2024-12-01` | `Pinned` | `Song Lyrics` | **அருட்பெருஞ்சோதி - Part 4** | 1347 | [Open](./notes/2024-12-01_அருட்பெருஞ்சோதி-part-4_58597234.md) |
-| `2024-12-01` | `Pinned` | `Song Lyrics` | **தில்லை திருமுறை பதிகங்கள் 07** | 329 | [Open](./notes/2024-12-01_தில்லை-திருமுறை-பதிகங்கள்-07_94201059.md) |
-| `2024-10-08` | `Pinned` | `Song Lyrics` | **சிவ சுப்ரமணிய சித்தி கவசம்** | 986 | [Open](./notes/2024-10-08_சிவ-சுப்ரமணிய-சித்தி-கவசம்_a4aed78a.md) |
-| `2024-08-29` | `Pinned` | `Song Lyrics` | **வேல் மாறல் (Original)** | 10510 | [Open](./notes/2024-08-29_வேல்-மாறல்-original_73951646.md) |
-| `2024-07-01` | `Pinned` | `Song Lyrics` | **சிந்தியுங்க சிவயநம ஓம்!** | 410 | [Open](./notes/2024-07-01_சிந்தியுங்க-சிவயநம-ஓம்_96986855.md) |
-| `2024-04-09` | `Pinned` | — | **தாரக மந்திரம் \| அஷ்ட நாதங்கள்** | 3969 | [Open](./notes/2024-04-09_தாரக-மந்திரம்-அஷ்ட-நாதங்கள்_25319877.md) |
-| `2024-04-09` | `Pinned` | — | **பஞ்சதசாக்ஷரீ மந்திரம்** | 342 | [Open](./notes/2024-04-09_பஞ்சதசாக்ஷரீ-மந்திரம்_36067292.md) |
-| `2024-04-09` | `Pinned` | — | **ஸ்ரீ வித்தை பஞ்சதசாக்ஷரீ மந்த்ரம்** | 13743 | [Open](./notes/2024-04-09_ஸ்ரீ-வித்தை-பஞ்சதசாக்ஷரீ-மந்த்ரம்_49789741.md) |
-| `2024-04-09` | `Pinned` | — | **ஶ்ரீலலிதா த்ரிஸதீ நாமாவளி** | 9170 | [Open](./notes/2024-04-09_ஶ்ரீலலிதா-த்ரிஸதீ-நாமாவளி_77841623.md) |
-| `2024-04-09` | `Pinned` | — | **தாரக மந்திரம் \| ழௌங் \| ழௌஞ் \| ழௌம் \| ழௌழ்** | 1874 | [Open](./notes/2024-04-09_தாரக-மந்திரம்-ழௌங்-ழௌஞ்-ழௌம்-ழௌழ்_47054843.md) |
-| `2024-04-07` | `Pinned` | — | **மாதா தீட்சை** | 698 | [Open](./notes/2024-04-07_மாதா-தீட்சை_c453e2c9.md) |
-| `2024-04-05` | `Pinned` | — | **தத்துவ ஞானயோக மந்திராதி** | 19990 | [Open](./notes/2024-04-05_தத்துவ-ஞானயோக-மந்திராதி_71359984.md) |
-| `2024-04-05` | `Pinned` | — | **ஆறு ஆதாரங்கள்** | 475 | [Open](./notes/2024-04-05_ஆறு-ஆதாரங்கள்_63005837.md) |
-| `2024-04-04` | `Pinned` | — | **தத்துவ ஞான யோக மந்திராதி 5** | 11410 | [Open](./notes/2024-04-04_தத்துவ-ஞான-யோக-மந்திராதி-5_07603800.md) |
-| `2024-04-04` | `Pinned` | — | **தத்துவ ஞான யோக மந்திராதி 4** | 18743 | [Open](./notes/2024-04-04_தத்துவ-ஞான-யோக-மந்திராதி-4_90281701.md) |
-| `2024-04-04` | `Pinned` | — | **தத்துவ ஞானயோக மந்திராதி 3** | 19570 | [Open](./notes/2024-04-04_தத்துவ-ஞானயோக-மந்திராதி-3_17592514.md) |
-| `2024-04-04` | `Pinned` | — | **தத்துவ ஞானயோகமந்திராதி - 2** | 19999 | [Open](./notes/2024-04-04_தத்துவ-ஞானயோகமந்திராதி-2_98254507.md) |
-| `2024-04-04` | `Pinned` | — | **அகத்தியர் \| 16 தரிசனங்கள்** | 19754 | [Open](./notes/2024-04-04_அகத்தியர்-16-தரிசனங்கள்_76049998.md) |
-| `2024-04-03` | `Pinned` | — | **இல்லற தர்மம். .!** | 3136 | [Open](./notes/2024-04-03_இல்லற-தர்மம்_42325029.md) |
-| `2024-04-02` | `Pinned` | — | **ஐந்து யோக முறைகள்** | 1379 | [Open](./notes/2024-04-02_ஐந்து-யோக-முறைகள்_94786576.md) |
-| `2024-04-02` | `Pinned` | — | **பீஜ மந்திரம்** | 960 | [Open](./notes/2024-04-02_பீஜ-மந்திரம்_22236491.md) |
-| `2024-04-02` | `Pinned` | — | **தசதீட்சை** | 3830 | [Open](./notes/2024-04-02_தசதீட்சை_53370420.md) |
-| `2024-04-02` | `Pinned` | — | **அகத்தியர் மகிரிஷி - மந்திர வாள்** | 7663 | [Open](./notes/2024-04-02_அகத்தியர்-மகிரிஷி-மந்திர-வாள்_13066870.md) |
+| `2026-12-01` | `Pinned` | `Perumal & Bhajans` | **அச்யுதாஷ்டகம்** | 1327 | [Open](./notes/2026-12-01_அச்யுதாஷ்டகம்_48600882.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Vinayagar` | **ஶ்ரீ அருணாசல அஷ்டகம்** | 1009 | [Open](./notes/2026-12-01_ஶ்ரீ-அருணாசல-அஷ்டகம்_10773610.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shakti & Amman`, `Shiva & Thirumurai`, `Siddhar & Mantras`, `Vinayagar` | **பஞ்ச புராணம்** | 12512 | [Open](./notes/2026-12-01_பஞ்ச-புராணம்_35308206.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **பழனி திருப்புகழ் 156!** | 698 | [Open](./notes/2026-12-01_பழனி-திருப்புகழ்-156_07206769.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh` | **திருத்தணிகை திருப்புகழ் 269!** | 762 | [Open](./notes/2026-12-01_திருத்தணிகை-திருப்புகழ்-269_05335537.md) |
+| `2026-12-01` | `Pinned` | `Suno Studio Songs`, `Thirukkural` | **1. கடவுள் வாழ்த்து!** | 1574 | [Open](./notes/2026-12-01_1-கடவுள்-வாழ்த்து_47444506.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai` | **திருவாரூர் தில்லைவாழ் அந்தணர்தம் சுந்தரர்** | 3671 | [Open](./notes/2026-12-01_திருவாரூர்-தில்லைவாழ்-அந்தணர்தம்-சுந்தரர்_15877909.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai` | **"Thirunavukkarasar thudhi" - Thirunavukkarasar praise** | 233 | [Open](./notes/2026-12-01_thirunavukkarasar-thudhi-thirunavukkarasar-praise_38034767.md) |
+| `2026-12-01` | `Pinned` | `Suno Studio Songs`, `Thirukkural` | **5. இல்வாழ்க்கை** | 1380 | [Open](./notes/2026-12-01_5-இல்வாழ்க்கை_55466895.md) |
+| `2026-12-01` | `Pinned` | `Suno Studio Songs`, `Thirukkural` | **4. அறன் வலியுறுத்தல்!** | 1602 | [Open](./notes/2026-12-01_4-அறன்-வலியுறுத்தல்_26611508.md) |
+| `2026-12-01` | `Pinned` | `Suno Studio Songs`, `Thirukkural` | **2. வான் சிறப்பு!** | 1679 | [Open](./notes/2026-12-01_2-வான்-சிறப்பு_82181960.md) |
+| `2026-12-01` | `Pinned` | `Perumal & Bhajans`, `Shakti & Amman`, `Shiva & Thirumurai`, `Siddhar & Mantras`, `Vinayagar` | **அபிராமி அந்தாதி** | 12055 | [Open](./notes/2026-12-01_அபிராமி-அந்தாதி_54472639.md) |
+| `2026-12-01` | `Pinned` | `Shakti & Amman`, `Siddhar & Mantras` | **ஸ்ரீ சமயபுரம் மாரியம்மன் 108 போற்றி** | 3153 | [Open](./notes/2026-12-01_ஸ்ரீ-சமயபுரம்-மாரியம்மன்-108-போற்றி_25259237.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **சிவபெருமானுக்கு உகந்த 108 போற்றி** | 2891 | [Open](./notes/2026-12-01_சிவபெருமானுக்கு-உகந்த-108-போற்றி_66267897.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh` | **அழகு தெய்வம் முருகப்பெருமானின் 108 வேல் போற்றி** | 2857 | [Open](./notes/2026-12-01_அழகு-தெய்வம்-முருகப்பெருமானின்-108-வேல்-போற்றி_84658828.md) |
+| `2026-12-01` | `Pinned` | `Perumal & Bhajans`, `Shakti & Amman`, `Siddhar & Mantras` | **லட்சுமி நரசிம்மர் 108 போற்றி** | 2899 | [Open](./notes/2026-12-01_லட்சுமி-நரசிம்மர்-108-போற்றி_47743745.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **முருகன் 1008 போற்றி** | 19754 | [Open](./notes/2026-12-01_முருகன்-1008-போற்றி_91929586.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Siddhar & Mantras`, `Vinayagar` | **முருகன் 1008 போற்றி - 2** | 8515 | [Open](./notes/2026-12-01_முருகன்-1008-போற்றி-2_13538433.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **திருவெம்பாவை & திருப்பள்ளியெழுச்சி** | 10069 | [Open](./notes/2026-12-01_திருவெம்பாவை-திருப்பள்ளியெழுச்சி_28087813.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai`, `Siddhar & Mantras` | **அருபெருஞ்சோதி அகவல் - Part 2** | 17711 | [Open](./notes/2026-12-01_அருபெருஞ்சோதி-அகவல்-part-2_31594390.md) |
+| `2026-12-01` | `Pinned` | `Siddhar & Mantras`, `Vinayagar` | **ஸ்ரீ கணேஷ பஞ்சரத்னம்** | 1244 | [Open](./notes/2026-12-01_ஸ்ரீ-கணேஷ-பஞ்சரத்னம்_31242527.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai`, `Vinayagar` | **கஜானனம், கஜவதனம், கணபதிம், ப்ரணமாம்யகம்!** | 1275 | [Open](./notes/2026-12-01_கஜானனம்-கஜவதனம்-கணபதிம்-ப்ரணமாம்யகம்_07835366.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shakti & Amman`, `Siddhar & Mantras` | **கந்த சஷ்டி சாரம்! சாரமிர்தம்!** | 3051 | [Open](./notes/2026-12-01_கந்த-சஷ்டி-சாரம்-சாரமிர்தம்_50774589.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai`, `Siddhar & Mantras`, `Vinayagar` | **விநாயகர் ஸ்லோகம்:** | 1464 | [Open](./notes/2026-12-01_விநாயகர்-ஸ்லோகம்_95275407.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai` | **சிவ பஞ்சாக்ஷர ஸ்தோத்ரம்** | 696 | [Open](./notes/2026-12-01_சிவ-பஞ்சாக்ஷர-ஸ்தோத்ரம்_90074437.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Vinayagar` | **விநாயகர் 108 போற்றி!** | 3003 | [Open](./notes/2026-12-01_விநாயகர்-108-போற்றி_15906472.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Siddhar & Mantras`, `Vinayagar` | **விநாயகர் அகவல்** | 2463 | [Open](./notes/2026-12-01_விநாயகர்-அகவல்_92996703.md) |
+| `2026-12-01` | `Pinned` | `Shakti & Amman`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **மகிஷாசுரமர்த்தினி ஸ்லோகம் பாடல் வரிகள்** | 3954 | [Open](./notes/2026-12-01_மகிஷாசுரமர்த்தினி-ஸ்லோகம்-பாடல்-வரிகள்_20752005.md) |
+| `2026-12-01` | `Pinned` | `Siddhar & Mantras` | **அருட்பெருஞ்சோதி - Part 4** | 1347 | [Open](./notes/2026-12-01_அருட்பெருஞ்சோதி-part-4_41012627.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai`, `Vinayagar` | **வினாயகர் ஸ்லோகங்கள்** | 1539 | [Open](./notes/2026-12-01_வினாயகர்-ஸ்லோகங்கள்_67089561.md) |
+| `2026-12-01` | `Pinned` | `Perumal & Bhajans`, `Shakti & Amman`, `Siddhar & Mantras` | **ஸ்ரீ ரேணுகாதேவி அஷ்டோத்திரம்** | 3232 | [Open](./notes/2026-12-01_ஸ்ரீ-ரேணுகாதேவி-அஷ்டோத்திரம்_68456539.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh` | **உள்ளத்திலே நீ இருக்க ...** | 933 | [Open](./notes/2026-12-01_உள்ளத்திலே-நீ-இருக்க_50512723.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai` | **திருவாசக மந்திர பாடல்!** | 460 | [Open](./notes/2026-12-01_திருவாசக-மந்திர-பாடல்_82653548.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai` | **முருகத் திருவடி போற்றி!** | 299 | [Open](./notes/2026-12-01_முருகத்-திருவடி-போற்றி_41903245.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh` | **திருப்புகழ்  'ஏறுமயில் ஏறி'** | 379 | [Open](./notes/2026-12-01_திருப்புகழ்-ஏறுமயில்-ஏறி_94703574.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai` | **திருவாசக மந்திர பாடல்!** | 1264 | [Open](./notes/2026-12-01_திருவாசக-மந்திர-பாடல்_53488352.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **அருட்பெருஞ்ஜோதி அகவல்** | 19694 | [Open](./notes/2026-12-01_அருட்பெருஞ்ஜோதி-அகவல்_45133008.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **அருட்பெருஞ்சோதி - Part 3** | 19836 | [Open](./notes/2026-12-01_அருட்பெருஞ்சோதி-part-3_92434622.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **சிவய நம  ஓம் அங்க ஓங்க  இங்க \| தரிசனம்** | 19847 | [Open](./notes/2026-12-01_சிவய-நம-ஓம்-அங்க-ஓங்க-இங்க-தரிசனம்_84632592.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **நடராஜர் பத்து** | 5544 | [Open](./notes/2026-12-01_நடராஜர்-பத்து_67996159.md) |
+| `2026-12-01` | `Pinned` | `Siddhar & Mantras` | **காஞ்சி மகா பெரியவா விழி கிடைக்குமா!** | 507 | [Open](./notes/2026-12-01_காஞ்சி-மகா-பெரியவா-விழி-கிடைக்குமா_53223953.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Siddhar & Mantras` | **சிவ சுப்ரமணிய சித்தி கவசம்** | 986 | [Open](./notes/2026-12-01_சிவ-சுப்ரமணிய-சித்தி-கவசம்_47330246.md) |
+| `2026-12-01` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai` | **வேல் மாறல் (Original)** | 10510 | [Open](./notes/2026-12-01_வேல்-மாறல்-original_78468100.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai` | **தில்லை திருமுறை பதிகங்கள் 07** | 329 | [Open](./notes/2026-12-01_தில்லை-திருமுறை-பதிகங்கள்-07_13456165.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai` | **சிந்தியுங்க சிவயநம ஓம்!** | 410 | [Open](./notes/2026-12-01_சிந்தியுங்க-சிவயநம-ஓம்_49806784.md) |
+| `2026-12-01` | `Pinned` | `Shiva & Thirumurai` | **ஶிவாஷ்டகம் Shivashtakam** | 2617 | [Open](./notes/2026-12-01_ஶிவாஷ்டகம்-shivashtakam_36825078.md) |
+| `2024-06-25` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai` | **வேல் மாறல்** | 10513 | [Open](./notes/2024-06-25_வேல்-மாறல்_38408322.md) |
+| `2024-06-08` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shiva & Thirumurai`, `Siddhar & Mantras`, `Vinayagar` | **திருவடி ஞானஸ்திரம்!** | 4343 | [Open](./notes/2024-06-08_திருவடி-ஞானஸ்திரம்_13015563.md) |
+| `2024-06-08` | `Pinned` | `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Shiva & Thirumurai`, `Siddhar & Mantras`, `Vinayagar` | **சித்தர்கள் திருவடி போற்றி!** | 5543 | [Open](./notes/2024-06-08_சித்தர்கள்-திருவடி-போற்றி_25655068.md) |
+| `2024-05-11` | `Pinned` | `Murugan & Thiruppugazh`, `Shiva & Thirumurai` | **சிவ சுப்ரப் பரஞ்சோதி துதி!** | 1046 | [Open](./notes/2024-05-11_சிவ-சுப்ரப்-பரஞ்சோதி-துதி_27096259.md) |

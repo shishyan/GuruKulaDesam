@@ -8,7 +8,8 @@ status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: []
+labels: ["Reference & Misc"]
+tags: ["misc"]
 created: "2024-04-08T11:03:54.812Z"
 updated: "2024-04-08T11:05:24.208Z"
 attachments: ["attachments/59011766_1712574228789.387688132.png"]
@@ -16,7 +17,7 @@ attachments: ["attachments/59011766_1712574228789.387688132.png"]
 
 # Coimbatore Property Tax Kovaipudur
 
-**Status**: `Active` | **Updated**: `2024-04-08`
+**Status**: `Active` | **Updated**: `2024-04-08` | **Labels**: `Reference & Misc` | **Tags**: `#misc`
 
 ---
 

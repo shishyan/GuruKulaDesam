@@ -12,13 +12,13 @@ and Guru Kula Desam Song Lyrics Repository (`gurukuladesam@gmail.com`) from:
 Usage in any Google Drive / Colab / Automation script:
     from notes_client import NotesRepo
 
-    repo = NotesRepo()                         # nagaraj957@gmail.com general notes (444 notes)
-    matches = repo.search("property tax")      # instant SQLite FTS5 search (Tamil + English + OCR)
-    house = repo.by_label("House")             # filter by Keep label
-    note = repo.get("184cdb8866c.b7c3a2cede12dd49")
+    repo = NotesRepo()                         # nagaraj957@gmail.com general notes (420 notes)
+    matches = repo.search("property tax")      # instant SQLite FTS5 search (Tamil + English + labels + tags + OCR)
+    house = repo.by_label("House")             # filter by Google Keep label
+    banking = repo.by_tag("banking-finance")   # filter by fine-grained #tag
 
-    lyrics = NotesRepo.guru_kula_desam_lyrics() # gurukuladesam@gmail.com song lyrics & mantras (234 notes)
-    songs = lyrics.search("திருப்புகழ்")
+    lyrics = NotesRepo.guru_kula_desam_lyrics() # gurukuladesam@gmail.com song lyrics & mantras (269 notes)
+    songs = lyrics.by_label("Murugan & Thiruppugazh")
 """
 import json
 import os
@@ -92,7 +92,6 @@ class NotesRepo:
             if (cand / f"{db_prefix}.sqlite").exists():
                 return cand
 
-        # Automatic rclone fallback for cloud/CI workers where rclone is configured without FUSE mount
         cache_dir = Path(tempfile.gettempdir()) / f"keep_repo_cache_{db_prefix.lower()}"
         cache_dir.mkdir(parents=True, exist_ok=True)
         for fname in (f"{db_prefix}.sqlite", f"{db_prefix}.jsonl", "NOTES_INDEX.json"):
@@ -110,7 +109,6 @@ class NotesRepo:
         )
 
     def _connect(self) -> sqlite3.Connection:
-        # Copy SQLite to /tmp if residing on a FUSE/GVFS network mount to avoid SQLite file-locking issues!
         db_target = self.sqlite_path
         if "/GoogleDrive" in str(db_target) or "/drive/" in str(db_target):
             tmp_db = Path(tempfile.gettempdir()) / f"_cached_{self.db_prefix}_{db_target.stat().st_mtime_ns}.sqlite"
@@ -124,7 +122,12 @@ class NotesRepo:
     @staticmethod
     def _row_to_dict(row: sqlite3.Row) -> dict:
         d = dict(row)
-        for k, out_k in (("labels_json", "labels"), ("checklist_json", "checklist"), ("attachments_json", "attachments")):
+        for k, out_k in (
+            ("labels_json", "labels"),
+            ("tags_json", "tags"),
+            ("checklist_json", "checklist"),
+            ("attachments_json", "attachments"),
+        ):
             if k in d:
                 d[out_k] = json.loads(d.pop(k) or "[]")
         d["pinned"] = bool(d.get("pinned"))
@@ -157,12 +160,12 @@ class NotesRepo:
                     f"""
                     SELECT n.*
                     FROM notes n
-                    WHERE (n.title LIKE ? OR n.body LIKE ? OR n.ocr_text LIKE ? OR n.labels_json LIKE ?)
+                    WHERE (n.title LIKE ? OR n.body LIKE ? OR n.ocr_text LIKE ? OR n.labels_json LIKE ? OR n.tags_json LIKE ?)
                     {arch_clause}
                     ORDER BY n.pinned DESC, n.updated DESC
                     LIMIT ?
                     """,
-                    (pat, pat, pat, pat, limit),
+                    (pat, pat, pat, pat, pat, limit),
                 ).fetchall()
             return [self._row_to_dict(r) for r in rows]
         finally:
@@ -175,6 +178,19 @@ class NotesRepo:
             rows = conn.execute(
                 f"SELECT * FROM notes WHERE labels_json LIKE ? {arch_clause} ORDER BY pinned DESC, updated DESC",
                 (f'%"{label}"%',),
+            ).fetchall()
+            return [self._row_to_dict(r) for r in rows]
+        finally:
+            conn.close()
+
+    def by_tag(self, tag: str, include_archived: bool = True) -> list[dict]:
+        tag_clean = tag.lstrip("#")
+        conn = self._connect()
+        try:
+            arch_clause = "" if include_archived else "AND archived = 0"
+            rows = conn.execute(
+                f"SELECT * FROM notes WHERE tags_json LIKE ? {arch_clause} ORDER BY pinned DESC, updated DESC",
+                (f'%"{tag_clean}"%',),
             ).fetchall()
             return [self._row_to_dict(r) for r in rows]
         finally:
@@ -208,12 +224,15 @@ if __name__ == "__main__":
     ap.add_argument("query", nargs="?", default="", help="Search query (leave empty to list summary)")
     ap.add_argument("--lyrics", action="store_true", help="Search GuruKulaDesam Song Lyrics repository")
     ap.add_argument("--label", type=str, default="", help="Filter by Keep label")
+    ap.add_argument("--tag", type=str, default="", help="Filter by fine-grained #tag")
     ap.add_argument("--limit", type=int, default=20, help="Max results")
     args = ap.parse_args()
 
     repo = NotesRepo.guru_kula_desam_lyrics() if args.lyrics else NotesRepo()
     if args.label:
         results = repo.by_label(args.label)[: args.limit]
+    elif args.tag:
+        results = repo.by_tag(args.tag)[: args.limit]
     elif args.query:
         results = repo.search(args.query, limit=args.limit)
     else:
@@ -222,7 +241,7 @@ if __name__ == "__main__":
     print(f"📚 Repository: {repo.root} | Showing {len(results)} matches:")
     for i, r in enumerate(results, 1):
         snip = " ".join((r["body"] or r["ocr_text"]).split())[:120]
-        print(f"{i:2d}. [{r['updated'][:10]} | {r['status']}] {r['title']} (labels={r['labels']})")
+        print(f"{i:2d}. [{r['updated'][:10]} | {r['status']}] {r['title']} | labels={r['labels']} | tags={r.get('tags', [])}")
         if snip:
             print(f"    {snip}")
         print(f"    -> {r['md_file']}")

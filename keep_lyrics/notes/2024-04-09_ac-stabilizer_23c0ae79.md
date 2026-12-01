@@ -8,7 +8,8 @@ status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: []
+labels: ["Reference & Misc"]
+tags: ["misc"]
 created: "2024-04-08T10:42:41.528Z"
 updated: "2024-04-09T05:33:21.862Z"
 attachments: []
@@ -16,6 +17,6 @@ attachments: []
 
 # AC Stabilizer
 
-**Status**: `Active` | **Updated**: `2024-04-09`
+**Status**: `Active` | **Updated**: `2024-04-09` | **Labels**: `Reference & Misc` | **Tags**: `#misc`
 
 ---

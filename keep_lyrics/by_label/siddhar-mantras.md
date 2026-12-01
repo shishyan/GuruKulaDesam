@@ -1,0 +1,132 @@
+# Label: `Siddhar & Mantras` (128 notes)
+
+| Updated | Status | Tags | Title | Chars | File |
+| :--- | :---: | :--- | :--- | ---: | :---: |
+| `2026-12-01` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **பஞ்ச புராணம்** | 12512 | [Open](../notes/2026-12-01_பஞ்ச-புராணம்_35308206.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **பழனி திருப்புகழ் 156!** | 698 | [Open](../notes/2026-12-01_பழனி-திருப்புகழ்-156_07206769.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சந்திர பகவானுக்கு உகந்த 108 போற்றி** | 2889 | [Open](../notes/2026-12-01_சந்திர-பகவானுக்கு-உகந்த-108-போற்றி_03410815.md) |
+| `2026-12-01` | `Active` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **துர்க்கைத் தாயே துன்பங்களை நீக்குவாய்!** | 4134 | [Open](../notes/2026-12-01_துர்க்கைத்-தாயே-துன்பங்களை-நீக்குவாய்_82239801.md) |
+| `2026-12-01` | `Active` | `#siddhar-vallalar-mantras` | **ஔவையார், தனிப்பாடல் திரட்டு பா. 64** | 151 | [Open](../notes/2026-12-01_ஔவையார்-தனிப்பாடல்-திரட்டு-பா-64_30669964.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **அமாவாசை 108 பித்ரு நாமாவளிகள்** | 5731 | [Open](../notes/2026-12-01_அமாவாசை-108-பித்ரு-நாமாவளிகள்_73099666.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#siddhar-vallalar-mantras` | **திரு அருணகிரிநாதர் அருளிய கந்தர் அநுபூதி** | 318 | [Open](../notes/2026-12-01_திரு-அருணகிரிநாதர்-அருளிய-கந்தர்-அநுபூதி_59087820.md) |
+| `2026-12-01` | `Active` | `#siddhar-vallalar-mantras` | **விழி கிடைக்குமா** | 510 | [Open](../notes/2026-12-01_விழி-கிடைக்குமா_90051467.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **போ சம்போ** | 456 | [Open](../notes/2026-12-01_போ-சம்போ_11470188.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சஹஸ்ர நாமம் (சிவ நாம ஆயிரம்)** | 19999 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமம்-சிவ-நாம-ஆயிரம்_22031052.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **Thiruppavai Lyrics in Tamil** | 10275 | [Open](../notes/2026-12-01_thiruppavai-lyrics-in-tamil_57545765.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சஹஸ்ர நாமம் (சிவ நாம ஆயிரம்)** | 19673 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமம்-சிவ-நாம-ஆயிரம்_41879142.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shakti-amman`, `#siddhar-vallalar-mantras` | **சரசுவதி அந்தாதி** | 5714 | [Open](../notes/2026-12-01_சரசுவதி-அந்தாதி_89608754.md) |
+| `2026-12-01` | `Active` | `#shakti-amman`, `#siddhar-vallalar-mantras` | **சரசுவதி அந்தாதி** | 3616 | [Open](../notes/2026-12-01_சரசுவதி-அந்தாதி_11739176.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **கந்தன் வழிபாட்டு ஸ்லோகம்** | 768 | [Open](../notes/2026-12-01_கந்தன்-வழிபாட்டு-ஸ்லோகம்_62071979.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **பட்டினத்தாரின் முக்கிய பாடல் மேற்கோள்கள்** | 7716 | [Open](../notes/2026-12-01_பட்டினத்தாரின்-முக்கிய-பாடல்-மேற்கோள்கள்_54387838.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சஹஸ்ர நாமம் (சிவ நாம ஆயிரம்) II** | 6808 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமம்-சிவ-நாம-ஆயிரம்-ii_95628236.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவபுராணம்** | 4084 | [Open](../notes/2026-12-01_சிவபுராணம்_11861542.md) |
+| `2026-12-01` | `Active` | `#siddhar-vallalar-mantras` | **செந்தமிழ் நாடெனும் போதினிலே** | 2390 | [Open](../notes/2026-12-01_செந்தமிழ்-நாடெனும்-போதினிலே_80482352.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **கந்தர் அநுபூதி** | 6800 | [Open](../notes/2026-12-01_கந்தர்-அநுபூதி_40118128.md) |
+| `2026-12-01` | `Active` | `#siddhar-vallalar-mantras` | **பாரதியாரின் புதிய ஆத்திசூடி** | 2532 | [Open](../notes/2026-12-01_பாரதியாரின்-புதிய-ஆத்திசூடி_97936941.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **திருவேரகம் (சுவாமிமலை) கந்தர் கவசம்** | 2518 | [Open](../notes/2026-12-01_திருவேரகம்-சுவாமிமலை-கந்தர்-கவசம்_24885899.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#siddhar-vallalar-mantras` | **திருப்புகழ் முத்தைத்தரு பத்தித் திருநகை பாடல்** | 775 | [Open](../notes/2026-12-01_திருப்புகழ்-முத்தைத்தரு-பத்தித்-திருநகை-பாடல்_27603188.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#siddhar-vallalar-mantras`, `#vinayagar` | **உயர் குரு வணக்கம்!** | 6178 | [Open](../notes/2026-12-01_உயர்-குரு-வணக்கம்_70117202.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **திருவெம்பாவை பாடல் – 8** | 981 | [Open](../notes/2026-12-01_திருவெம்பாவை-பாடல்-8_47150143.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#suno-arrangement`, `#vinayagar` | **தமிழ் குரு வணக்கம்!** | 5521 | [Open](../notes/2026-12-01_தமிழ்-குரு-வணக்கம்_73085188.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **திருவெம்பாவை பாடல் -13** | 1005 | [Open](../notes/2026-12-01_திருவெம்பாவை-பாடல்-13_95123697.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **ஆத்ம ஷட்கம் (ஸ்ரீ சங்கரர்)** | 1080 | [Open](../notes/2026-12-01_ஆத்ம-ஷட்கம்-ஸ்ரீ-சங்கரர்_31094421.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **திருமூலதேவ நாயனார் அருளிச்செய்த திருமந்திரம்** | 2656 | [Open](../notes/2026-12-01_திருமூலதேவ-நாயனார்-அருளிச்செய்த-திருமந்திரம்_75835157.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#shakti-amman`, `#siddhar-vallalar-mantras` | **ஸ்ரீ ரேணுகாரேவி அஷ்டோத்திரம் - ஞானாலயம்** | 6202 | [Open](../notes/2026-12-01_ஸ்ரீ-ரேணுகாரேவி-அஷ்டோத்திரம்-ஞானாலயம்_89324232.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#siddhar-vallalar-mantras` | **முருகா அரோகரா...** | 1431 | [Open](../notes/2026-12-01_முருகா-அரோகரா_67766141.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **கந்த சஷ்டி கவசம்** | 7555 | [Open](../notes/2026-12-01_கந்த-சஷ்டி-கவசம்_86273803.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **நந்தி தேவர் சிவ வழிபாடு** | 3312 | [Open](../notes/2026-12-01_நந்தி-தேவர்-சிவ-வழிபாடு_32241644.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ கவசம்** | 6038 | [Open](../notes/2026-12-01_சிவ-கவசம்_18373616.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **மகளே நம் சாதி வேறு** | 2625 | [Open](../notes/2026-12-01_மகளே-நம்-சாதி-வேறு_85559879.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **நடராஜர் பத்து** | 5354 | [Open](../notes/2026-12-01_நடராஜர்-பத்து_97633620.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **ஸ்ரீ சுப்ரமண்ய ஸஹஸ்ரநாமம்** | 19901 | [Open](../notes/2026-12-01_ஸ்ரீ-சுப்ரமண்ய-ஸஹஸ்ரநாமம்_48525233.md) |
+| `2026-12-01` | `Active` | `#siddhar-vallalar-mantras` | **பாரதியார் என்று தணியும் இந்த சுதந்திர தாகம்** | 887 | [Open](../notes/2026-12-01_பாரதியார்-என்று-தணியும்-இந்த-சுதந்திர-தாகம்_13252159.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சஹஸ்ர நாமாவளி - Part II** | 19999 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமாவளி-part-ii_30675231.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **திரு அருணகிரிநாதரின் - மயில் விருத்தம்** | 12921 | [Open](../notes/2026-12-01_திரு-அருணகிரிநாதரின்-மயில்-விருத்தம்_04755511.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **ஶ்ரீ சிவானந்த லஹரீ** | 19394 | [Open](../notes/2026-12-01_ஶ்ரீ-சிவானந்த-லஹரீ_38994963.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சஹஸ்ர நாமாவளி - Part V** | 3487 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமாவளி-part-v_20243392.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **சிவ சஹஸ்ர நாமாவளி - Part I** | 19981 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமாவளி-part-i_66822094.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சஹஸ்ர நாமாவளி - Part III** | 14561 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமாவளி-part-iii_84558544.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சஹஸ்ர நாமாவளி - Part IV** | 19981 | [Open](../notes/2026-12-01_சிவ-சஹஸ்ர-நாமாவளி-part-iv_77202499.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சுப்ரமணிய சித்தி கவசம்** | 971 | [Open](../notes/2026-12-01_சிவ-சுப்ரமணிய-சித்தி-கவசம்_34472430.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **தீராத நோய் தீர்க்கும் ஸ்ரீ வைத்யநாதாஷ்டகம்** | 930 | [Open](../notes/2026-12-01_தீராத-நோய்-தீர்க்கும்-ஸ்ரீ-வைத்யநாதாஷ்டகம்_19136954.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **108 கணபதி போற்றிகள்** | 3555 | [Open](../notes/2026-12-01_108-கணபதி-போற்றிகள்_88685861.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#shakti-amman`, `#siddhar-vallalar-mantras` | **சரஸ்வதி அஷ்டோத்திரம்** | 2279 | [Open](../notes/2026-12-01_சரஸ்வதி-அஷ்டோத்திரம்_50823895.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **அகத்தியர் காரிய சித்தி மந்திரம்** | 965 | [Open](../notes/2026-12-01_அகத்தியர்-காரிய-சித்தி-மந்திரம்_25642849.md) |
+| `2026-12-01` | `Active` | `#siddhar-vallalar-mantras` | **வெற்றி வேற்கை** | 492 | [Open](../notes/2026-12-01_வெற்றி-வேற்கை_99513947.md) |
+| `2026-12-01` | `Active` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#suno-arrangement` | **வெட்டுவாணம் எல்லை அம்மன் பதிகம்!** | 1456 | [Open](../notes/2026-12-01_வெட்டுவாணம்-எல்லை-அம்மன்-பதிகம்_09509981.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **மாணிக்கவாசகரின்  சிவபுராணம்** | 4389 | [Open](../notes/2026-12-01_மாணிக்கவாசகரின்-சிவபுராணம்_22150741.md) |
+| `2026-12-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#suno-arrangement` | **திருத்தலம்-54  திருவோத்தூர்** | 3658 | [Open](../notes/2026-12-01_திருத்தலம்-54-திருவோத்தூர்_14006207.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **விநாயகர் அநுபூதி** | 7714 | [Open](../notes/2026-12-01_விநாயகர்-அநுபூதி_99898528.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shakti-amman`, `#siddhar-vallalar-mantras`, `#vinayagar` | **விநாயகர் சரண மாலை** | 3296 | [Open](../notes/2026-12-01_விநாயகர்-சரண-மாலை_02696653.md) |
+| `2026-12-01` | `Active` | `#siddhar-vallalar-mantras`, `#suno-arrangement` | **குருவே வணக்கம்** | 2390 | [Open](../notes/2026-12-01_குருவே-வணக்கம்_73768732.md) |
+| `2026-12-01` | `Active` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#suno-arrangement` | **வெட்டுவாணத்து எல்லையம்மன் பதிகம்** | 1479 | [Open](../notes/2026-12-01_வெட்டுவாணத்து-எல்லையம்மன்-பதிகம்_73010575.md) |
+| `2026-12-01` | `Active` | `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **சுதந்திர தாகம் \| ஸ்ரீ் கிருஷ்ண ஸ்தோத்திரம்** | 1552 | [Open](../notes/2026-12-01_சுதந்திர-தாகம்-ஸ்ரீ்-கிருஷ்ண-ஸ்தோத்திரம்_37012254.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **திருப்புகழ் அமுதம்** | 11251 | [Open](../notes/2026-12-01_திருப்புகழ்-அமுதம்_18633023.md) |
+| `2026-12-01` | `Pinned` | `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **அபிராமி அந்தாதி** | 12055 | [Open](../notes/2026-12-01_அபிராமி-அந்தாதி_54472639.md) |
+| `2026-12-01` | `Pinned` | `#shakti-amman`, `#siddhar-vallalar-mantras` | **ஸ்ரீ சமயபுரம் மாரியம்மன் 108 போற்றி** | 3153 | [Open](../notes/2026-12-01_ஸ்ரீ-சமயபுரம்-மாரியம்மன்-108-போற்றி_25259237.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவபெருமானுக்கு உகந்த 108 போற்றி** | 2891 | [Open](../notes/2026-12-01_சிவபெருமானுக்கு-உகந்த-108-போற்றி_66267897.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#siddhar-vallalar-mantras`, `#suno-arrangement` | **பழனி திருப்புகழ்** | 1206 | [Open](../notes/2026-12-01_பழனி-திருப்புகழ்_04027227.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#siddhar-vallalar-mantras` | **ஸ்ரீ சுப்பிரமணியர் திருவிருத்தம்** | 687 | [Open](../notes/2026-12-01_ஸ்ரீ-சுப்பிரமணியர்-திருவிருத்தம்_46994473.md) |
+| `2026-12-01` | `Pinned` | `#perumal-vaishnavam`, `#shakti-amman`, `#siddhar-vallalar-mantras` | **லட்சுமி நரசிம்மர் 108 போற்றி** | 2899 | [Open](../notes/2026-12-01_லட்சுமி-நரசிம்மர்-108-போற்றி_47743745.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#siddhar-vallalar-mantras` | **பழனி திருப்புகழ் 170!** | 1847 | [Open](../notes/2026-12-01_பழனி-திருப்புகழ்-170_85634001.md) |
+| `2026-12-01` | `Active` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **வேல் வகுப்பு \| திரு அருணகிரிநாதர் அருளிய திருவகுப்பு** | 1782 | [Open](../notes/2026-12-01_வேல்-வகுப்பு-திரு-அருணகிரிநாதர்-அருளிய-திருவகுப்பு_80738240.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **முருகன் 1008 போற்றி** | 19754 | [Open](../notes/2026-12-01_முருகன்-1008-போற்றி_91929586.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **முருகன் 1008 போற்றி - 2** | 8515 | [Open](../notes/2026-12-01_முருகன்-1008-போற்றி-2_13538433.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **திருவெம்பாவை & திருப்பள்ளியெழுச்சி** | 10069 | [Open](../notes/2026-12-01_திருவெம்பாவை-திருப்பள்ளியெழுச்சி_28087813.md) |
+| `2026-12-01` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **அருபெருஞ்சோதி அகவல் - Part 2** | 17711 | [Open](../notes/2026-12-01_அருபெருஞ்சோதி-அகவல்-part-2_31594390.md) |
+| `2026-12-01` | `Pinned` | `#siddhar-vallalar-mantras`, `#vinayagar` | **ஸ்ரீ கணேஷ பஞ்சரத்னம்** | 1244 | [Open](../notes/2026-12-01_ஸ்ரீ-கணேஷ-பஞ்சரத்னம்_31242527.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#siddhar-vallalar-mantras` | **கந்த சஷ்டி சாரம்! சாரமிர்தம்!** | 3051 | [Open](../notes/2026-12-01_கந்த-சஷ்டி-சாரம்-சாரமிர்தம்_50774589.md) |
+| `2026-12-01` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **விநாயகர் ஸ்லோகம்:** | 1464 | [Open](../notes/2026-12-01_விநாயகர்-ஸ்லோகம்_95275407.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **விநாயகர் அகவல்** | 2463 | [Open](../notes/2026-12-01_விநாயகர்-அகவல்_92996703.md) |
+| `2026-12-01` | `Pinned` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **மகிஷாசுரமர்த்தினி ஸ்லோகம் பாடல் வரிகள்** | 3954 | [Open](../notes/2026-12-01_மகிஷாசுரமர்த்தினி-ஸ்லோகம்-பாடல்-வரிகள்_20752005.md) |
+| `2026-12-01` | `Pinned` | `#siddhar-vallalar-mantras` | **அருட்பெருஞ்சோதி - Part 4** | 1347 | [Open](../notes/2026-12-01_அருட்பெருஞ்சோதி-part-4_41012627.md) |
+| `2026-12-01` | `Pinned` | `#perumal-vaishnavam`, `#shakti-amman`, `#siddhar-vallalar-mantras` | **ஸ்ரீ ரேணுகாதேவி அஷ்டோத்திரம்** | 3232 | [Open](../notes/2026-12-01_ஸ்ரீ-ரேணுகாதேவி-அஷ்டோத்திரம்_68456539.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **அருட்பெருஞ்ஜோதி அகவல்** | 19694 | [Open](../notes/2026-12-01_அருட்பெருஞ்ஜோதி-அகவல்_45133008.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **அருட்பெருஞ்சோதி - Part 3** | 19836 | [Open](../notes/2026-12-01_அருட்பெருஞ்சோதி-part-3_92434622.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவய நம  ஓம் அங்க ஓங்க  இங்க \| தரிசனம்** | 19847 | [Open](../notes/2026-12-01_சிவய-நம-ஓம்-அங்க-ஓங்க-இங்க-தரிசனம்_84632592.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **நடராஜர் பத்து** | 5544 | [Open](../notes/2026-12-01_நடராஜர்-பத்து_67996159.md) |
+| `2026-12-01` | `Pinned` | `#siddhar-vallalar-mantras` | **காஞ்சி மகா பெரியவா விழி கிடைக்குமா!** | 507 | [Open](../notes/2026-12-01_காஞ்சி-மகா-பெரியவா-விழி-கிடைக்குமா_53223953.md) |
+| `2026-12-01` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ சுப்ரமணிய சித்தி கவசம்** | 986 | [Open](../notes/2026-12-01_சிவ-சுப்ரமணிய-சித்தி-கவசம்_47330246.md) |
+| `2024-06-08` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **திருவடி ஞானஸ்திரம்!** | 4343 | [Open](../notes/2024-06-08_திருவடி-ஞானஸ்திரம்_13015563.md) |
+| `2024-06-08` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **சித்தர்கள் திருவடி போற்றி!** | 5543 | [Open](../notes/2024-06-08_சித்தர்கள்-திருவடி-போற்றி_25655068.md) |
+| `2024-04-28` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **ஓம் றீங் சிவயவசி!** | 3585 | [Open](../notes/2024-04-28_ஓம்-றீங்-சிவயவசி_21686457.md) |
+| `2024-04-22` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **காந்தர் அநுபூதி** | 16949 | [Open](../notes/2024-04-22_காந்தர்-அநுபூதி_81536969.md) |
+| `2024-04-16` | `Pinned` | `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **அனுமன் கவசம்** | 3973 | [Open](../notes/2024-04-16_அனுமன்-கவசம்_94115754.md) |
+| `2024-04-16` | `Active` | `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **ஸ்ரீ ஆஞ்சநேய கவசம் ( அனுமன் கவசம் )** | 1916 | [Open](../notes/2024-04-16_ஸ்ரீ-ஆஞ்சநேய-கவசம்-அனுமன்-கவசம்_53596744.md) |
+| `2024-04-16` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **பஞ்சாட்சரம்** | 977 | [Open](../notes/2024-04-16_பஞ்சாட்சரம்_09705230.md) |
+| `2024-04-15` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **கந்தர் அநுபூதி - சாரம்** | 3627 | [Open](../notes/2024-04-15_கந்தர்-அநுபூதி-சாரம்_35568316.md) |
+| `2024-04-13` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#temples`, `#vinayagar` | **திருப்புகழ் பாடல் பெற்றத் தலங்கள் - Part 4** | 6494 | [Open](../notes/2024-04-13_திருப்புகழ்-பாடல்-பெற்றத்-தலங்கள்-part-4_90326822.md) |
+| `2024-04-13` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#temples`, `#thirukkural`, `#vinayagar` | **திருப்புகழ் பாடல் பெற்றத் தலங்கள் - Part 3** | 19970 | [Open](../notes/2024-04-13_திருப்புகழ்-பாடல்-பெற்றத்-தலங்கள்-part-3_83233716.md) |
+| `2024-04-13` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#temples`, `#vinayagar` | **திருப்புகழ் பாடல் பெற்றத் தலங்கள் - Part 2** | 19876 | [Open](../notes/2024-04-13_திருப்புகழ்-பாடல்-பெற்றத்-தலங்கள்-part-2_77768595.md) |
+| `2024-04-13` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#temples` | **திருப்புகழ் பாடல் பெற்றத் தலங்கள் - Part 1** | 19922 | [Open](../notes/2024-04-13_திருப்புகழ்-பாடல்-பெற்றத்-தலங்கள்-part-1_83570297.md) |
+| `2024-04-09` | `Pinned` | `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **தாரக மந்திரம் \| அஷ்ட நாதங்கள்** | 3969 | [Open](../notes/2024-04-09_தாரக-மந்திரம்-அஷ்ட-நாதங்கள்_25319877.md) |
+| `2024-04-09` | `Pinned` | `#murugan`, `#siddhar-vallalar-mantras` | **பஞ்சதசாக்ஷரீ மந்திரம்** | 342 | [Open](../notes/2024-04-09_பஞ்சதசாக்ஷரீ-மந்திரம்_36067292.md) |
+| `2024-04-09` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **ஸ்ரீ வித்தை பஞ்சதசாக்ஷரீ மந்த்ரம்** | 13743 | [Open](../notes/2024-04-09_ஸ்ரீ-வித்தை-பஞ்சதசாக்ஷரீ-மந்த்ரம்_49789741.md) |
+| `2024-04-09` | `Pinned` | `#siddhar-vallalar-mantras` | **தாரக மந்திரம் \| ழௌங் \| ழௌஞ் \| ழௌம் \| ழௌழ்** | 1874 | [Open](../notes/2024-04-09_தாரக-மந்திரம்-ழௌங்-ழௌஞ்-ழௌம்-ழௌழ்_47054843.md) |
+| `2024-04-07` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **மாதா தீட்சை** | 698 | [Open](../notes/2024-04-07_மாதா-தீட்சை_c453e2c9.md) |
+| `2024-04-05` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **தத்துவ ஞானயோக மந்திராதி** | 19990 | [Open](../notes/2024-04-05_தத்துவ-ஞானயோக-மந்திராதி_71359984.md) |
+| `2024-04-05` | `Pinned` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **ஆறு ஆதாரங்கள்** | 475 | [Open](../notes/2024-04-05_ஆறு-ஆதாரங்கள்_63005837.md) |
+| `2024-04-04` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **தத்துவ ஞான யோக மந்திராதி 5** | 11410 | [Open](../notes/2024-04-04_தத்துவ-ஞான-யோக-மந்திராதி-5_07603800.md) |
+| `2024-04-04` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **தத்துவ ஞான யோக மந்திராதி 4** | 18743 | [Open](../notes/2024-04-04_தத்துவ-ஞான-யோக-மந்திராதி-4_90281701.md) |
+| `2024-04-04` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **தத்துவ ஞானயோக மந்திராதி 3** | 19570 | [Open](../notes/2024-04-04_தத்துவ-ஞானயோக-மந்திராதி-3_17592514.md) |
+| `2024-04-04` | `Pinned` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **தத்துவ ஞானயோகமந்திராதி - 2** | 19999 | [Open](../notes/2024-04-04_தத்துவ-ஞானயோகமந்திராதி-2_98254507.md) |
+| `2024-04-04` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **51  அக்ஷரங்கள்** | 6003 | [Open](../notes/2024-04-04_51-அக்ஷரங்கள்_90509670.md) |
+| `2024-04-04` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **அகத்தியர் \| 16 தரிசனங்கள்** | 19754 | [Open](../notes/2024-04-04_அகத்தியர்-16-தரிசனங்கள்_76049998.md) |
+| `2024-04-03` | `Pinned` | `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **இல்லற தர்மம். .!** | 3136 | [Open](../notes/2024-04-03_இல்லற-தர்மம்_42325029.md) |
+| `2024-04-02` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **வாசி வாசி** | 10938 | [Open](../notes/2024-04-02_வாசி-வாசி_68141012.md) |
+| `2024-04-02` | `Active` | `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **கர்மங்கள் கழிய (%)** | 2837 | [Open](../notes/2024-04-02_கர்மங்கள்-கழிய_80868658.md) |
+| `2024-04-02` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **ஐந்து யோக முறைகள்** | 1379 | [Open](../notes/2024-04-02_ஐந்து-யோக-முறைகள்_94786576.md) |
+| `2024-04-02` | `Pinned` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **பீஜ மந்திரம்** | 960 | [Open](../notes/2024-04-02_பீஜ-மந்திரம்_22236491.md) |
+| `2024-04-02` | `Active` | `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **பிரியும் வாசல்கள்** | 5819 | [Open](../notes/2024-04-02_பிரியும்-வாசல்கள்_03009015.md) |
+| `2024-04-02` | `Pinned` | `#murugan`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **தசதீட்சை** | 3830 | [Open](../notes/2024-04-02_தசதீட்சை_53370420.md) |
+| `2024-04-02` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **யோக முத்திரை** | 17426 | [Open](../notes/2024-04-02_யோக-முத்திரை_70454379.md) |
+| `2024-04-02` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **முத்திரை** | 16055 | [Open](../notes/2024-04-02_முத்திரை_96439739.md) |
+| `2024-04-02` | `Pinned` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **அகத்தியர் மகிரிஷி - மந்திர வாள்** | 7663 | [Open](../notes/2024-04-02_அகத்தியர்-மகிரிஷி-மந்திர-வாள்_13066870.md) |
+| `2024-04-02` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **முக்கிய மந்திரங்கள்** | 13165 | [Open](../notes/2024-04-02_முக்கிய-மந்திரங்கள்_06051043.md) |
+| `2024-04-02` | `Active` | `#murugan`, `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **யோகப் பயிற்சி** | 19999 | [Open](../notes/2024-04-02_யோகப்-பயிற்சி_37026608.md) |
+| `2024-04-02` | `Pinned` | `#perumal-vaishnavam`, `#siddhar-vallalar-mantras` | **பீஜ மந்திரம்** | 1734 | [Open](../notes/2024-04-02_பீஜ-மந்திரம்_95654906.md) |
+| `2024-04-02` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சித்தர்களின் மூல மந்திரங்கள்** | 1505 | [Open](../notes/2024-04-02_சித்தர்களின்-மூல-மந்திரங்கள்_99581935.md) |
+| `2024-04-02` | `Pinned` | `#shakti-amman`, `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவா மந்திரம் \| பிருகு முனிவர்** | 2673 | [Open](../notes/2024-04-02_சிவா-மந்திரம்-பிருகு-முனிவர்_55317377.md) |
+| `2024-04-02` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras`, `#vinayagar` | **சிவ மந்திரமும்-பலன்களும்** | 9166 | [Open](../notes/2024-04-02_சிவ-மந்திரமும்-பலன்களும்_02310604.md) |
+| `2024-04-02` | `Pinned` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சிவ மந்திர பலன் \| ஓங்ஓங் வங்வங் சிங்சிங்  கங்கங் சங்சங் மங்மங் நங்நங் யங்யங்  உங்உங்** | 2810 | [Open](../notes/2024-04-02_சிவ-மந்திர-பலன்-ஓங்ஓங்-வங்வங்-சிங்சிங்-கங்கங்-சங்ச_00059377.md) |
+| `2024-04-01` | `Active` | `#shiva-thirumurai`, `#siddhar-vallalar-mantras` | **சுழுமுனை தியானம்** | 3183 | [Open](../notes/2024-04-01_சுழுமுனை-தியானம்_09582352.md) |

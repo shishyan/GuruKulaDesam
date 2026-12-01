@@ -8,7 +8,8 @@ status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: []
+labels: ["Reference & Misc"]
+tags: ["misc"]
 created: "2024-04-08T11:10:36.439Z"
 updated: "2024-04-08T11:10:48.580Z"
 attachments: ["attachments/06009310_1712574634644.1944163530.png"]
@@ -16,7 +17,7 @@ attachments: ["attachments/06009310_1712574634644.1944163530.png"]
 
 # Coimbatore Property Tax
 
-**Status**: `Active` | **Updated**: `2024-04-08`
+**Status**: `Active` | **Updated**: `2024-04-08` | **Labels**: `Reference & Misc` | **Tags**: `#misc`
 
 ---
 
