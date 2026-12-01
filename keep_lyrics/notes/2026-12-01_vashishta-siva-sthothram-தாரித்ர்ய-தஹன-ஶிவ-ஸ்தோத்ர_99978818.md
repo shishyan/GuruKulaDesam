@@ -3,21 +3,23 @@ id: "1796127196843.599978818"
 server_id: "1M0Sn0HjddBFj2wiSsvPBedQ2leFvCVfsmrLZUihBt_9ng1zL7GFkRQPoYMqJ6A"
 account: "gurukuladesam@gmail.com"
 title: "Vashishta Siva Sthothram தா³ரித்³ர்ய த³ஹன ஶிவ ஸ்தோத்ரம்"
+parent_category: "Shiva & Thirumurai"
+child_category: "Shiva Stotrams & Ashtakams"
+grandchild_category: "Vaidyanatha & Chandrashekhara"
+hierarchy_path: "Shiva & Thirumurai > Shiva Stotrams & Ashtakams > Vaidyanatha & Chandrashekhara"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "CERULEAN"
-labels: ["Perumal & Bhajans", "Shiva & Thirumurai"]
-tags: ["perumal-vaishnavam", "shiva-thirumurai"]
 created: "2026-12-01T12:13:29.056Z"
-updated: "2026-12-01T12:13:29.172Z"
+updated: "2026-12-01T13:12:09.164Z"
 attachments: []
 ---
 
 # Vashishta Siva Sthothram தா³ரித்³ர்ய த³ஹன ஶிவ ஸ்தோத்ரம்
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Perumal & Bhajans`, `Shiva & Thirumurai` | **Tags**: `#perumal-vaishnavam`, `#shiva-thirumurai`
+**Hierarchy**: `Shiva & Thirumurai` → `Shiva Stotrams & Ashtakams` → `Vaidyanatha & Chandrashekhara` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

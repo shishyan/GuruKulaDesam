@@ -2,23 +2,20 @@
 # -*- coding: utf-8 -*-
 """
 notes_client.py
-Zero-dependency Python SDK for querying the Google Keep Notes Repository (`nagaraj957@gmail.com`)
-and Guru Kula Desam Song Lyrics Repository (`gurukuladesam@gmail.com`) from:
-  1. Local Linux / Windows Google Drive mounts (`/home/shishyan/GoogleDrive_GuruKulaDesam/...`)
-  2. Google Colab Drive mounts (`/content/drive/MyDrive/...`)
-  3. Local GitHub clones (`/home/shishyan/GitHub/Notes-Repository` & `/home/shishyan/GitHub/GuruKulaDesam/keep_lyrics`)
-  4. On-demand `rclone copy` fallback (`gdrive:Notes_Repository`) when running on headless cloud VMs without FUSE mount!
+Zero-dependency Python SDK for querying the 7x7x7 Google Keep Notes Repository (`nagaraj957@gmail.com`)
+and Guru Kula Desam Song Lyrics Repository (`gurukuladesam@gmail.com`) from Google Drive, Colab, or local scripts.
 
-Usage in any Google Drive / Colab / Automation script:
+Usage:
     from notes_client import NotesRepo
 
-    repo = NotesRepo()                         # nagaraj957@gmail.com general notes (420 notes)
-    matches = repo.search("property tax")      # instant SQLite FTS5 search (Tamil + English + labels + tags + OCR)
-    house = repo.by_label("House")             # filter by Google Keep label
-    banking = repo.by_tag("banking-finance")   # filter by fine-grained #tag
+    repo = NotesRepo()
+    tree = repo.hierarchy_tree()  # Full 7 x 7 x 7 {Parent: {Child: {Grandchild: count}}}
+    cars = repo.by_hierarchy(parent="House & Vehicles", child="Cars")
+    jazz = repo.by_hierarchy(parent="House & Vehicles", child="Cars", grandchild="Honda Jazz TN99U6016")
+    hits = repo.search("Property Tax")
 
-    lyrics = NotesRepo.guru_kula_desam_lyrics() # gurukuladesam@gmail.com song lyrics & mantras (269 notes)
-    songs = lyrics.by_label("Murugan & Thiruppugazh")
+    lyrics = NotesRepo.guru_kula_desam_lyrics()
+    palani = lyrics.by_hierarchy(parent="Murugan & Thiruppugazh", child="Thiruppugazh", grandchild="Palani Thiruppugazh")
 """
 import json
 import os
@@ -62,7 +59,6 @@ class NotesRepo:
 
     @classmethod
     def guru_kula_desam_lyrics(cls, root_dir: Optional[str | Path] = None) -> "NotesRepo":
-        """Open the Guru Kula Desam Sacred Song Lyrics & Mantras Keep repository (`gurukuladesam@gmail.com`)."""
         if root_dir is None:
             for cand in DEFAULT_LYRICS_CANDIDATES:
                 if (cand / "MASTER_LYRICS.sqlite").exists():
@@ -134,8 +130,57 @@ class NotesRepo:
         d["archived"] = bool(d.get("archived"))
         return d
 
+    def hierarchy_tree(self) -> dict:
+        """Return nested 7x7x7 `{parent: {child: {grandchild: count}}}` tree."""
+        conn = self._connect()
+        try:
+            rows = conn.execute(
+                """
+                SELECT parent_category, child_category, grandchild_category, COUNT(*) as cnt
+                FROM notes
+                GROUP BY parent_category, child_category, grandchild_category
+                ORDER BY parent_category, child_category, grandchild_category
+                """
+            ).fetchall()
+            tree = {}
+            for r in rows:
+                tree.setdefault(r["parent_category"], {}).setdefault(r["child_category"], {})[r["grandchild_category"]] = r["cnt"]
+            return tree
+        finally:
+            conn.close()
+
+    def by_hierarchy(
+        self,
+        parent: Optional[str] = None,
+        child: Optional[str] = None,
+        grandchild: Optional[str] = None,
+        include_archived: bool = True,
+    ) -> list[dict]:
+        """Filter notes by 1, 2, or all 3 levels of the 7x7x7 hierarchy (`parent`, `child`, `grandchild`)."""
+        conn = self._connect()
+        try:
+            clauses, params = [], []
+            if parent:
+                clauses.append("parent_category = ?")
+                params.append(parent)
+            if child:
+                clauses.append("child_category = ?")
+                params.append(child)
+            if grandchild:
+                clauses.append("grandchild_category = ?")
+                params.append(grandchild)
+            if not include_archived:
+                clauses.append("archived = 0")
+            where_sql = ("WHERE " + " AND ".join(clauses)) if clauses else ""
+            rows = conn.execute(f"SELECT * FROM notes {where_sql} ORDER BY pinned DESC, updated DESC", params).fetchall()
+            return [self._row_to_dict(r) for r in rows]
+        finally:
+            conn.close()
+
+    def by_label(self, label: str, include_archived: bool = True) -> list[dict]:
+        return self.by_hierarchy(parent=label, include_archived=include_archived)
+
     def search(self, query: str, limit: int = 25, include_archived: bool = True) -> list[dict]:
-        """Full-text search (FTS5 with automatic LIKE fallback for substring/Tamil partial queries)."""
         conn = self._connect()
         try:
             arch_clause = "" if include_archived else "AND n.archived = 0"
@@ -160,50 +205,19 @@ class NotesRepo:
                     f"""
                     SELECT n.*
                     FROM notes n
-                    WHERE (n.title LIKE ? OR n.body LIKE ? OR n.ocr_text LIKE ? OR n.labels_json LIKE ? OR n.tags_json LIKE ?)
+                    WHERE (n.title LIKE ? OR n.body LIKE ? OR n.ocr_text LIKE ? OR n.hierarchy_path LIKE ?)
                     {arch_clause}
                     ORDER BY n.pinned DESC, n.updated DESC
                     LIMIT ?
                     """,
-                    (pat, pat, pat, pat, pat, limit),
+                    (pat, pat, pat, pat, limit),
                 ).fetchall()
             return [self._row_to_dict(r) for r in rows]
         finally:
             conn.close()
 
-    def by_label(self, label: str, include_archived: bool = True) -> list[dict]:
-        conn = self._connect()
-        try:
-            arch_clause = "" if include_archived else "AND archived = 0"
-            rows = conn.execute(
-                f"SELECT * FROM notes WHERE labels_json LIKE ? {arch_clause} ORDER BY pinned DESC, updated DESC",
-                (f'%"{label}"%',),
-            ).fetchall()
-            return [self._row_to_dict(r) for r in rows]
-        finally:
-            conn.close()
-
-    def by_tag(self, tag: str, include_archived: bool = True) -> list[dict]:
-        tag_clean = tag.lstrip("#")
-        conn = self._connect()
-        try:
-            arch_clause = "" if include_archived else "AND archived = 0"
-            rows = conn.execute(
-                f"SELECT * FROM notes WHERE tags_json LIKE ? {arch_clause} ORDER BY pinned DESC, updated DESC",
-                (f'%"{tag_clean}"%',),
-            ).fetchall()
-            return [self._row_to_dict(r) for r in rows]
-        finally:
-            conn.close()
-
     def all_notes(self, include_archived: bool = True) -> list[dict]:
-        conn = self._connect()
-        try:
-            arch_clause = "" if include_archived else "WHERE archived = 0"
-            rows = conn.execute(f"SELECT * FROM notes {arch_clause} ORDER BY pinned DESC, updated DESC").fetchall()
-            return [self._row_to_dict(r) for r in rows]
-        finally:
-            conn.close()
+        return self.by_hierarchy(include_archived=include_archived)
 
     def get(self, note_id_or_title: str) -> Optional[dict]:
         conn = self._connect()
@@ -220,28 +234,36 @@ class NotesRepo:
 if __name__ == "__main__":
     import argparse
 
-    ap = argparse.ArgumentParser(description="Query Google Keep Notes or GuruKulaDesam Song Lyrics Repository")
-    ap.add_argument("query", nargs="?", default="", help="Search query (leave empty to list summary)")
+    ap = argparse.ArgumentParser(description="Query 7x7x7 Google Keep Notes or GuruKulaDesam Song Lyrics Repository")
+    ap.add_argument("query", nargs="?", default="", help="Search query")
     ap.add_argument("--lyrics", action="store_true", help="Search GuruKulaDesam Song Lyrics repository")
-    ap.add_argument("--label", type=str, default="", help="Filter by Keep label")
-    ap.add_argument("--tag", type=str, default="", help="Filter by fine-grained #tag")
+    ap.add_argument("--tree", action="store_true", help="Print the complete 7x7x7 hierarchy tree")
+    ap.add_argument("--parent", type=str, default="", help="Filter by Parent Category (L1)")
+    ap.add_argument("--child", type=str, default="", help="Filter by Child Sub-Category (L2)")
+    ap.add_argument("--grandchild", type=str, default="", help="Filter by Grandchild Section (L3)")
     ap.add_argument("--limit", type=int, default=20, help="Max results")
     args = ap.parse_args()
 
     repo = NotesRepo.guru_kula_desam_lyrics() if args.lyrics else NotesRepo()
-    if args.label:
-        results = repo.by_label(args.label)[: args.limit]
-    elif args.tag:
-        results = repo.by_tag(args.tag)[: args.limit]
-    elif args.query:
-        results = repo.search(args.query, limit=args.limit)
+    if args.tree:
+        tree = repo.hierarchy_tree()
+        print(f"🗂️ 7x7x7 Hierarchy Tree ({repo.root}):")
+        for p, cmap in tree.items():
+            p_tot = sum(sum(gm.values()) for gm in cmap.values())
+            print(f"  [{p}] ({p_tot} notes, {len(cmap)}/7 children)")
+            for c, gmap in cmap.items():
+                c_tot = sum(gmap.values())
+                print(f"    └── {c} ({c_tot} notes, {len(gmap)}/7 sections)")
+                for g, cnt in gmap.items():
+                    print(f"          • {g}: {cnt}")
     else:
-        results = repo.all_notes()[: args.limit]
-
-    print(f"📚 Repository: {repo.root} | Showing {len(results)} matches:")
-    for i, r in enumerate(results, 1):
-        snip = " ".join((r["body"] or r["ocr_text"]).split())[:120]
-        print(f"{i:2d}. [{r['updated'][:10]} | {r['status']}] {r['title']} | labels={r['labels']} | tags={r.get('tags', [])}")
-        if snip:
-            print(f"    {snip}")
-        print(f"    -> {r['md_file']}")
+        if args.parent or args.child or args.grandchild:
+            results = repo.by_hierarchy(args.parent or None, args.child or None, args.grandchild or None)[: args.limit]
+        elif args.query:
+            results = repo.search(args.query, limit=args.limit)
+        else:
+            results = repo.all_notes()[: args.limit]
+        print(f"📚 Repository: {repo.root} | Showing {len(results)} matches:")
+        for i, r in enumerate(results, 1):
+            print(f"{i:2d}. [{r['updated'][:10]}] {r['hierarchy_path']} :: {r['title']}")
+            print(f"    -> {r['md_file']}")

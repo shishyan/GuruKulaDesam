@@ -3,21 +3,23 @@ id: "1796127196935.254251745"
 server_id: "1zCnkraMQEe1Ls8EhywwMR7BB6ts234QvyDF36-Hr6Qhud11yXCynAaP2cRxvwA"
 account: "gurukuladesam@gmail.com"
 title: "Aigiri Nandini With Lyrics | Mahishasura Mardini ..."
+parent_category: "Shakti & Amman"
+child_category: "Durga & Mahishasuramardini"
+grandchild_category: "Aigiri Nandini Stotram"
+hierarchy_path: "Shakti & Amman > Durga & Mahishasuramardini > Aigiri Nandini Stotram"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Perumal & Bhajans", "Shakti & Amman", "Shiva & Thirumurai"]
-tags: ["perumal-vaishnavam", "shakti-amman", "shiva-thirumurai"]
 created: "2026-12-01T12:13:38.815Z"
-updated: "2026-12-01T12:13:39.180Z"
+updated: "2026-12-01T13:12:13.690Z"
 attachments: []
 ---
 
 # Aigiri Nandini With Lyrics | Mahishasura Mardini ...
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Perumal & Bhajans`, `Shakti & Amman`, `Shiva & Thirumurai` | **Tags**: `#perumal-vaishnavam`, `#shakti-amman`, `#shiva-thirumurai`
+**Hierarchy**: `Shakti & Amman` → `Durga & Mahishasuramardini` → `Aigiri Nandini Stotram` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

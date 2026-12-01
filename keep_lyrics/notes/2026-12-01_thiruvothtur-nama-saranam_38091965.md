@@ -3,21 +3,23 @@ id: "1796127196813.238091965"
 server_id: "1EVRyD1HobAbghdemi6zvvTyrLKRwvzWu8ytlG2an9_Lg-OnCp4Slh6lrAD0QhA"
 account: "gurukuladesam@gmail.com"
 title: "Thiruvothtur Nama Saranam"
+parent_category: "Studio Songs & Kural"
+child_category: "Suno Devotional Studio"
+grandchild_category: "Thirumurai Suno Tracks"
+hierarchy_path: "Studio Songs & Kural > Suno Devotional Studio > Thirumurai Suno Tracks"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Perumal & Bhajans", "Shiva & Thirumurai", "Suno Studio Songs"]
-tags: ["perumal-vaishnavam", "shiva-thirumurai", "suno-arrangement"]
 created: "2026-12-01T12:13:23.620Z"
-updated: "2026-12-01T12:13:23.781Z"
+updated: "2026-12-01T13:12:08.111Z"
 attachments: []
 ---
 
 # Thiruvothtur Nama Saranam
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Perumal & Bhajans`, `Shiva & Thirumurai`, `Suno Studio Songs` | **Tags**: `#perumal-vaishnavam`, `#shiva-thirumurai`, `#suno-arrangement`
+**Hierarchy**: `Studio Songs & Kural` → `Suno Devotional Studio` → `Thirumurai Suno Tracks` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

@@ -3,21 +3,23 @@ id: "1796127196939.889219326"
 server_id: "1cx7rxeN0GzEPF36Bjn-NZaUTY0mADZ364xFjAvNUd5O68NSBTq7jsT6gcF4c9g"
 account: "gurukuladesam@gmail.com"
 title: "Thiruppugazh Vinayagar"
+parent_category: "Murugan & Thiruppugazh"
+child_category: "Thiruppugazh"
+grandchild_category: "General Thiruppugazh Hymns"
+hierarchy_path: "Murugan & Thiruppugazh > Thiruppugazh > General Thiruppugazh Hymns"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Murugan & Thiruppugazh", "Shiva & Thirumurai", "Vinayagar"]
-tags: ["murugan", "shiva-thirumurai", "vinayagar"]
 created: "2026-12-01T12:13:38.773Z"
-updated: "2026-12-01T12:13:38.898Z"
+updated: "2026-12-01T13:12:13.609Z"
 attachments: []
 ---
 
 # Thiruppugazh Vinayagar
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Murugan & Thiruppugazh`, `Shiva & Thirumurai`, `Vinayagar` | **Tags**: `#murugan`, `#shiva-thirumurai`, `#vinayagar`
+**Hierarchy**: `Murugan & Thiruppugazh` → `Thiruppugazh` → `General Thiruppugazh Hymns` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

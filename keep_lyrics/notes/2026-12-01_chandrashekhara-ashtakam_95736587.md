@@ -3,21 +3,23 @@ id: "1796127196899.595736587"
 server_id: "1wS02J_JHE2COztirJ2hC5zsqZPo6pBZ8ictfX0AS80Po91IPyRvQ09B7NE_ItQ"
 account: "gurukuladesam@gmail.com"
 title: "Chandrashekhara Ashtakam"
+parent_category: "Perumal & Bhajans"
+child_category: "Rama & Krishna Stotrams"
+grandchild_category: "Achyuthashtakam & Madhurashtakam"
+hierarchy_path: "Perumal & Bhajans > Rama & Krishna Stotrams > Achyuthashtakam & Madhurashtakam"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Perumal & Bhajans", "Shiva & Thirumurai"]
-tags: ["perumal-vaishnavam", "shiva-thirumurai"]
 created: "2026-12-01T12:13:33.954Z"
-updated: "2026-12-01T12:13:34.364Z"
+updated: "2026-12-01T13:12:11.503Z"
 attachments: []
 ---
 
 # Chandrashekhara Ashtakam
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Perumal & Bhajans`, `Shiva & Thirumurai` | **Tags**: `#perumal-vaishnavam`, `#shiva-thirumurai`
+**Hierarchy**: `Perumal & Bhajans` → `Rama & Krishna Stotrams` → `Achyuthashtakam & Madhurashtakam` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

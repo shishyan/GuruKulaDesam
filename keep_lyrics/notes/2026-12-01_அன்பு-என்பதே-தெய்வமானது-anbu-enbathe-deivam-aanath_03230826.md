@@ -3,21 +3,23 @@ id: "1796127196912.803230826"
 server_id: "1LzFiGPKU8Ib2xAitjMHb_0E34CXmoaAhhYj73UZa_C8l8n3vmSH9YLmYk8He-A"
 account: "gurukuladesam@gmail.com"
 title: "அன்பு என்பதே தெய்வமானது - Anbu Enbathe Deivam Aanathu Lyrics"
+parent_category: "Studio Songs & Kural"
+child_category: "Classical & Film Melodies"
+grandchild_category: "Devotional Film Classics"
+hierarchy_path: "Studio Songs & Kural > Classical & Film Melodies > Devotional Film Classics"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Song Lyrics"]
-tags: []
 created: "2026-12-01T12:13:36.655Z"
-updated: "2026-12-01T12:13:36.808Z"
+updated: "2026-12-01T13:12:12.711Z"
 attachments: []
 ---
 
 # அன்பு என்பதே தெய்வமானது - Anbu Enbathe Deivam Aanathu Lyrics
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Song Lyrics`
+**Hierarchy**: `Studio Songs & Kural` → `Classical & Film Melodies` → `Devotional Film Classics` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

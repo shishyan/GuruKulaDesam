@@ -3,21 +3,23 @@ id: "1796127196873.176485637"
 server_id: "1oT7Jj4A3aXmO8D30DGDZGwBdzEwVhTjwgdhTcJ0XzfnFDd54xuvGGceg7-MD8g"
 account: "gurukuladesam@gmail.com"
 title: "மதுராஷ்டகம்  அதரம் மதுரம்  Madhurashtakam Lyrics"
+parent_category: "Perumal & Bhajans"
+child_category: "Rama & Krishna Stotrams"
+grandchild_category: "Achyuthashtakam & Madhurashtakam"
+hierarchy_path: "Perumal & Bhajans > Rama & Krishna Stotrams > Achyuthashtakam & Madhurashtakam"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Perumal & Bhajans"]
-tags: ["perumal-vaishnavam"]
 created: "2026-12-01T12:13:32.002Z"
-updated: "2026-12-01T12:13:32.211Z"
+updated: "2026-12-01T13:12:10.233Z"
 attachments: []
 ---
 
 # மதுராஷ்டகம்  அதரம் மதுரம்  Madhurashtakam Lyrics
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Perumal & Bhajans` | **Tags**: `#perumal-vaishnavam`
+**Hierarchy**: `Perumal & Bhajans` → `Rama & Krishna Stotrams` → `Achyuthashtakam & Madhurashtakam` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

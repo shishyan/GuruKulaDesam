@@ -3,21 +3,23 @@ id: "1796127196906.557545765"
 server_id: "1Met7t1js0PZjQ8OtP36u95A40uJBWzkDP_a7tQ4Mh63yylsfdKiuKOhk0q6M1Q"
 account: "gurukuladesam@gmail.com"
 title: "Thiruppavai Lyrics in Tamil"
+parent_category: "Murugan & Thiruppugazh"
+child_category: "Murugan Potri & Bhajans"
+grandchild_category: "108 Vel Potri"
+hierarchy_path: "Murugan & Thiruppugazh > Murugan Potri & Bhajans > 108 Vel Potri"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Murugan & Thiruppugazh", "Perumal & Bhajans", "Siddhar & Mantras"]
-tags: ["murugan", "perumal-vaishnavam", "siddhar-vallalar-mantras"]
 created: "2026-12-01T12:13:36.616Z"
-updated: "2026-12-01T12:13:37.006Z"
+updated: "2026-12-01T13:12:12.626Z"
 attachments: []
 ---
 
 # Thiruppavai Lyrics in Tamil
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Murugan & Thiruppugazh`, `Perumal & Bhajans`, `Siddhar & Mantras` | **Tags**: `#murugan`, `#perumal-vaishnavam`, `#siddhar-vallalar-mantras`
+**Hierarchy**: `Murugan & Thiruppugazh` → `Murugan Potri & Bhajans` → `108 Vel Potri` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 

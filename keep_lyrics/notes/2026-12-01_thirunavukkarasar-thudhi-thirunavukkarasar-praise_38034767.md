@@ -3,21 +3,23 @@ id: "1796127350013.638034767"
 server_id: "1yp40skkTQ0G0E7BHnon_Svrt34XoRGoSaxpcwzk07Rn7TfutmNypFF20s9oz9w"
 account: "gurukuladesam@gmail.com"
 title: "\"Thirunavukkarasar thudhi\" - Thirunavukkarasar praise"
+parent_category: "Shiva & Thirumurai"
+child_category: "Thevaram Pathigams"
+grandchild_category: "Appar Thirunavukkarasar"
+hierarchy_path: "Shiva & Thirumurai > Thevaram Pathigams > Appar Thirunavukkarasar"
 type: "NOTE"
 status: "Pinned"
 pinned: true
 archived: false
 color: "DEFAULT"
-labels: ["Shiva & Thirumurai"]
-tags: ["shiva-thirumurai"]
 created: "2026-12-01T12:15:51.333Z"
-updated: "2026-12-01T12:15:51.574Z"
+updated: "2026-12-01T13:12:05.637Z"
 attachments: []
 ---
 
 # "Thirunavukkarasar thudhi" - Thirunavukkarasar praise
 
-**Status**: `Pinned` | **Updated**: `2026-12-01` | **Labels**: `Shiva & Thirumurai` | **Tags**: `#shiva-thirumurai`
+**Hierarchy**: `Shiva & Thirumurai` → `Thevaram Pathigams` → `Appar Thirunavukkarasar` | **Status**: `Pinned` | **Updated**: `2026-12-01`
 
 ---
 

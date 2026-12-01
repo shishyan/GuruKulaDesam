@@ -3,21 +3,23 @@ id: "1796128694024.798894841"
 server_id: "1gK_rJ6QgOIBhoi2Djxkp6pLXnUP6d-9BWkEZFNzQs86uM312N-3cC5dDyeXu0w"
 account: "gurukuladesam@gmail.com"
 title: "Alan Walker The Spectre"
+parent_category: "Studio Songs & Kural"
+child_category: "Classical & Film Melodies"
+grandchild_category: "Contemporary Songs"
+hierarchy_path: "Studio Songs & Kural > Classical & Film Melodies > Contemporary Songs"
 type: "NOTE"
 status: "Active"
 pinned: false
 archived: false
 color: "DEFAULT"
-labels: ["Song Lyrics"]
-tags: []
 created: "2026-12-01T12:38:15.446Z"
-updated: "2026-12-01T12:38:15.762Z"
+updated: "2026-12-01T13:12:14.729Z"
 attachments: []
 ---
 
 # Alan Walker The Spectre
 
-**Status**: `Active` | **Updated**: `2026-12-01` | **Labels**: `Song Lyrics`
+**Hierarchy**: `Studio Songs & Kural` → `Classical & Film Melodies` → `Contemporary Songs` | **Status**: `Active` | **Updated**: `2026-12-01`
 
 ---
 
