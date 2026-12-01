@@ -1536,15 +1536,13 @@ function getContextTabsForPage() {
   // 4. Master Home (index.html - Guru Kula Desam Sanctuary)
   if (filename === 'index.html' || filename === '') {
     return [
-      { id: 'tab-home', icon: GKD_ICONS.temple, label: 'ஆசிரம முகப்பு', href: 'index.html', active: true },
-      { id: 'tab-kalvi', icon: GKD_ICONS.leaf, label: 'தர்ம குடீரம் (12 நிலைகள்)', href: 'kalvi.html' },
-      { id: 'tab-school', icon: GKD_ICONS.school, label: 'வித்யா குடீரம்', href: 'school.html' },
-      { id: 'tab-pedagogy', icon: GKD_ICONS.scroll, label: 'போதனை மரபு', action: "scrollToSection('ashramPedagogy')" },
-      { id: 'tab-dinacharya', icon: GKD_ICONS.deepam, label: 'தினசரி காலச்சக்கரம்', action: "scrollToSection('ashramDinacharya')" },
-      { id: 'tab-yagna', icon: GKD_ICONS.flame, label: 'பஞ்ச மகா யக்ஞம்', action: "scrollToSection('ashramPanchaYagna')" },
-      { id: 'tab-featured', icon: GKD_ICONS.cinema, label: 'கான அரங்கம்', action: "scrollToSection('featuredScreeningRoom')" },
-      { id: 'tab-catalog', icon: GKD_ICONS.cinema, label: '580 சுவடிக் களஞ்சியம்', href: 'youtube.html' },
-      { id: 'tab-contact', icon: GKD_ICONS.mapPin, label: 'ஆசிரம முகவரி', action: "scrollToSection('siteFooter')" }
+      { id: 'tab-home', icon: GKD_ICONS.temple, label: 'குருகுல முகப்பு', action: "scrollToSection('curriculumOverview')", active: true },
+      { id: 'tab-stages', icon: GKD_ICONS.grad, label: '5 கல்விப் பருவங்கள் (1–12 & உயர்கல்வி)', action: "scrollToSection('stagesSection')" },
+      { id: 'tab-books', icon: GKD_ICONS.book, label: '7 ஆசிரமப் பாடநூல்கள்', action: "scrollToSection('booksSection')" },
+      { id: 'tab-3ds', icon: GKD_ICONS.deepam, label: '3 Ds வாழ்வியல் சாதனா', action: "scrollToSection('sadhanaSection')" },
+      { id: 'tab-school', icon: GKD_ICONS.school, label: 'வித்யா குடீரம் வகுப்பறை', href: 'school.html' },
+      { id: 'tab-stories', icon: GKD_ICONS.scroll, label: '24 புராணக் கதை நூலகம்', href: 'puranas.html' },
+      { id: 'tab-isai', icon: GKD_ICONS.music, label: 'இறை இசை & திருக்குறள் (600+)', href: 'youtube.html' }
     ];
   }
 
@@ -1798,7 +1796,7 @@ function renderTopBreadcrumbBar() {
           <span class="crumb-text">முகப்பு</span>
         </a>
         <span class="crumb-sep">/</span>
-        <span class="crumb-current" id="topBarCurrentCrumb">டாஷ்போர்டு</span>
+        <span class="crumb-current" id="topBarCurrentCrumb">குரு குல தேசம் • வித்யா குடீரம்</span>
       </nav>
     `;
   } else {
