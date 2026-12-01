@@ -1,6 +1,6 @@
 ---
 id: "1796128694017.965280287"
-server_id: "1oxjpYiLKCLEt9A7pOJUdyKAEEZ7UY1o7lGAQpYFsxoDU2w6rrudN8tzUSxl--Q"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Narayana Enum Naamam நாராயணா எனும் நாமம்!"
 parent_category: "Perumal & Bhajans"

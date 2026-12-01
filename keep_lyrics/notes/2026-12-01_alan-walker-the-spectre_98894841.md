@@ -1,6 +1,6 @@
 ---
 id: "1796128694024.798894841"
-server_id: "1gK_rJ6QgOIBhoi2Djxkp6pLXnUP6d-9BWkEZFNzQs86uM312N-3cC5dDyeXu0w"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Alan Walker The Spectre"
 parent_category: "Studio Songs & Kural"

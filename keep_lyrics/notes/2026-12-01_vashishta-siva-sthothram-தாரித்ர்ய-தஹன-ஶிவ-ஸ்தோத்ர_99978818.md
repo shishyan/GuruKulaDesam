@@ -1,6 +1,6 @@
 ---
 id: "1796127196843.599978818"
-server_id: "1M0Sn0HjddBFj2wiSsvPBedQ2leFvCVfsmrLZUihBt_9ng1zL7GFkRQPoYMqJ6A"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Vashishta Siva Sthothram தா³ரித்³ர்ய த³ஹன ஶிவ ஸ்தோத்ரம்"
 parent_category: "Shiva & Thirumurai"

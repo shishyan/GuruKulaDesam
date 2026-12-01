@@ -1,6 +1,6 @@
 ---
 id: "1796128694019.440978495"
-server_id: "1ZU8yNGn7v4mDI-KfKwcF4mWE5YhffV8A5o7bJu7m8Jcc3UOPfw6jjn6vm17JRA"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Atma Rama Ananda Ramana"
 parent_category: "Perumal & Bhajans"

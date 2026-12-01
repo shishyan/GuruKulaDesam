@@ -1,6 +1,6 @@
 ---
 id: "1796128694038.265278332"
-server_id: "1fxPkHyzMXfvmptEHyVgdzc3vgAscS3BNTMART0ifPOkuSdTVTrIADhXGxVwAkg"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Shree Ganesha Dhimahi"
 parent_category: "Vinayagar"

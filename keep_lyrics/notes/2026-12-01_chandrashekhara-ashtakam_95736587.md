@@ -1,6 +1,6 @@
 ---
 id: "1796127196899.595736587"
-server_id: "1wS02J_JHE2COztirJ2hC5zsqZPo6pBZ8ictfX0AS80Po91IPyRvQ09B7NE_ItQ"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Chandrashekhara Ashtakam"
 parent_category: "Perumal & Bhajans"

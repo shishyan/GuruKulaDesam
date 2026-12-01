@@ -1,6 +1,6 @@
 ---
 id: "1796128694033.344301042"
-server_id: "1tOvart4Pg3GT60lYH9UQv_jCNe2D4oeOEOjIq10TjAOwHKwjYfAvUFWtq1-btQ"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Oru Mugamaai Nindru Palamugam"
 parent_category: "Murugan & Thiruppugazh"

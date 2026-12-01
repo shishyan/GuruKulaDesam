@@ -1,6 +1,6 @@
 ---
 id: "1796127196939.889219326"
-server_id: "1cx7rxeN0GzEPF36Bjn-NZaUTY0mADZ364xFjAvNUd5O68NSBTq7jsT6gcF4c9g"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Thiruppugazh Vinayagar"
 parent_category: "Murugan & Thiruppugazh"

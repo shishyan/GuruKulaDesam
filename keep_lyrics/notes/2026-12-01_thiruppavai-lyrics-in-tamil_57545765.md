@@ -1,6 +1,6 @@
 ---
 id: "1796127196906.557545765"
-server_id: "1Met7t1js0PZjQ8OtP36u95A40uJBWzkDP_a7tQ4Mh63yylsfdKiuKOhk0q6M1Q"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Thiruppavai Lyrics in Tamil"
 parent_category: "Murugan & Thiruppugazh"

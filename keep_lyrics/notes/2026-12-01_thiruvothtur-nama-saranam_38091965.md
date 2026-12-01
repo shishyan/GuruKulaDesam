@@ -1,6 +1,6 @@
 ---
 id: "1796127196813.238091965"
-server_id: "1EVRyD1HobAbghdemi6zvvTyrLKRwvzWu8ytlG2an9_Lg-OnCp4Slh6lrAD0QhA"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "Thiruvothtur Nama Saranam"
 parent_category: "Studio Songs & Kural"

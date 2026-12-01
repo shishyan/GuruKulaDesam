@@ -1,6 +1,6 @@
 ---
 id: "1796127196912.803230826"
-server_id: "1LzFiGPKU8Ib2xAitjMHb_0E34CXmoaAhhYj73UZa_C8l8n3vmSH9YLmYk8He-A"
+server_id: ""
 account: "gurukuladesam@gmail.com"
 title: "அன்பு என்பதே தெய்வமானது - Anbu Enbathe Deivam Aanathu Lyrics"
 parent_category: "Studio Songs & Kural"
