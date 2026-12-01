@@ -57,7 +57,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="assets/css/style.css?v=5.0">
+  <link rel="stylesheet" href="assets/css/style.css?v=6.0">
   <link rel="manifest" href="manifest.json">
   <style>
     /* =====================================================================
@@ -560,24 +560,87 @@
 </head>
 <body class="divine-home gkd-calm-home">
 
-  <!-- 1. CLEAN MINIMAL TOP BAR -->
-  <header class="calm-nav">
-    <div class="calm-nav-inner">
-      <a href="index.html" class="calm-brand">
+    <!-- UNIFIED SANCTUARY TOP NAVIGATION BAR -->
+  <header class="gkd-site-nav no-print">
+    <div class="gkd-site-nav-inner">
+      <a href="index.html" class="gkd-site-brand">
         <img src="assets/images/icon-192.png" alt="குரு குல தேசம்">
         <div>
-          <div class="calm-brand-title">குரு குல தேசம்</div>
-          <div class="calm-brand-sub">வித்யா குடீரம் • இணையப் பள்ளி</div>
+          <div class="gkd-site-brand-title">குரு குல தேசம்</div>
+          <div class="gkd-site-brand-sub">வித்யா குடீரம் • இணையப் பள்ளி</div>
         </div>
       </a>
 
-      <nav class="calm-step-pills" aria-label="முகப்புப் படிகள்">
-        <button type="button" class="calm-step-btn active" data-step="neris" onclick="showCalmHomeStep('neris')">1. நான்கு வேத நெறிகள்</button>
-        <button type="button" class="calm-step-btn" data-step="classes" onclick="showCalmHomeStep('classes')">2. வகுப்புகள் (தரம் 1–12+)</button>
-        <button type="button" class="calm-step-btn" data-step="library" onclick="showCalmHomeStep('library')">3. கதை &amp; சாத்திர நூலகம்</button>
+      <nav class="gkd-nav-menu" aria-label="முதன்மை வழிகாட்டல்">
+        <div class="gkd-nav-item">
+          <a href="index.html" class="gkd-nav-link active">முகப்பு</a>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="books.html" class="gkd-nav-link">4 வேத நெறிகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="books.html?neri=illara_neri">🏠 1. இல்லற நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=dharma_neri">⚖️ 2. தர்ம நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=bhakti_neri">🪔 3. பக்தி நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=gnana_neri">☸️ 4. ஞான நெறி (7 உட்பிரிவுகள்)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="school.html" class="gkd-nav-link">வகுப்புகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="school.html">🏛️ பள்ளி போர்டல் (தரம் 1–12)</a>
+            <a href="tharam-1.html">🌱 தொடக்கப் பள்ளி (தரம் 1–4)</a>
+            <a href="tharam-5.html">🌿 நடுநிலைப் பள்ளி (தரம் 5–8)</a>
+            <a href="tharam-9.html">🛡️ உயர்நிலைப் பள்ளி (தரம் 9–10)</a>
+            <a href="tharam-11.html">🏹 மேல்நிலைப் பள்ளி (தரம் 11–12)</a>
+            <a href="higher-studies.html">🎓 உயர்கல்வி (B.A. / M.A. / Ph.D.)</a>
+            <a href="syllabus.html">📋 பாடத்திட்ட வரைபடம் (Syllabus)</a>
+            <a href="kalvi.html">🧭 குருகுலக் கல்வி நெறி</a>
+            <a href="classes.html">⏰ தினசரி வகுப்பு முறை</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="puranas.html" class="gkd-nav-link">நூலகம் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="puranas.html">📚 24 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a>
+            <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
+            <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="youtube.html" class="gkd-nav-link">இசை &amp; காணொளி &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="youtube.html">🎬 அனைத்துக் காணொளிகள்</a>
+            <a href="saiva-neri.html">🔱 சைவ நெறி &amp; திருமுறை</a>
+            <a href="murugan.html">🦚 முருக நெறி &amp; திருப்புகழ்</a>
+            <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
+            <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
+            <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="grihastha.html" class="gkd-nav-link">வாழ்வியல் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="grihastha.html">🏠 இல்லற தர்மம் &amp; சாசனம்</a>
+            <a href="virtues.html">🌱 அகர வரிசை நற்பண்புகள்</a>
+            <a href="siddha.html">🌿 சித்த மருத்துவ நல்வாழ்வு</a>
+            <a href="panpaadu.html">🎉 தமிழர் பண்பாடு &amp; விழாக்கள்</a>
+            <a href="sannidhis.html">🛕 ஆசிரம மகா சந்நிதிகள்</a>
+            <a href="admissions.html">📋 மாணவர் சேர்க்கை</a>
+            <a href="help.html">❓ உதவி வழிகாட்டி</a>
+            <a href="about.html">🕉️ தத்துவ தரிசனம்</a>
+          </div>
+        </div>
       </nav>
 
-      <a href="school.html" class="calm-enter-btn">வகுப்பறை நுழைக &rarr;</a>
+      <a href="school.html" class="gkd-nav-cta">வகுப்பறை &rarr;</a>
     </div>
   </header>
 
@@ -602,6 +665,13 @@
       </div>
     </section>
 
+        <div id="homeInlineStepBar" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+      <div class="calm-step-pills" role="tablist" aria-label="முகப்புப் படிகள்">
+        <button type="button" class="calm-step-btn active" data-step="neris" onclick="showCalmHomeStep('neris')">1. நான்கு வேத நெறிகள்</button>
+        <button type="button" class="calm-step-btn" data-step="classes" onclick="showCalmHomeStep('classes')">2. வகுப்புகள் (தரம் 1–12+)</button>
+        <button type="button" class="calm-step-btn" data-step="library" onclick="showCalmHomeStep('library')">3. கதை &amp; சாத்திர நூலகம்</button>
+      </div>
+    </div>
     <!-- STEP 1 (DEFAULT): ONLY THE 4 VEDIC CATEGORIES -->
     <section id="calmStep_neris" class="calm-panel active" aria-label="நான்கு வேத வாழ்வியல் நெறிகள்">
       <div class="calm-sec-bar">

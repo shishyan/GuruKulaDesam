@@ -3,1447 +3,288 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>குருகுல இணையப் பள்ளி — The Professional Vedic-Modern Online Academy | குரு குல தேசம்</title>
+  <title>குருகுல இணையப் பள்ளி — வித்யா குடீரம் | குரு குல தேசம்</title>
   <meta name="application-name" content="குரு குல தேசம்">
   <meta property="og:site_name" content="குரு குல தேசம்">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
-  <meta name="description" content="21-ஆம் நூற்றாண்டுக்கான அதிநவீன குருகுல இணையப் பள்ளி. வேதக் கோட்பாடுகள், நவீன குவாண்டம் இயற்பியல், நரம்பியல், சுற்றுச்சூழல் மற்றும் தர்ம வாழ்வியல் சங்கமம்.">
-  <link rel="stylesheet" href="assets/css/style.css?v=5.0">
+  <meta name="description" content="குரு குல தேசம் இணையப் பள்ளி: தரம் 1 முதல் 12 மற்றும் உயர்கல்விக்கான 4 வேத வாழ்வியல் நெறிகள்.">
+  <link rel="stylesheet" href="assets/css/style.css?v=6.0">
   <style>
-    @media print {
-      .left-strip-bar, .context-top-bar, .school-hero, .fusion-grid, .study-room-panel, .flashcards-container, .dual-track-section, .no-print, header, footer {
-        display: none !important;
-      }
-      body {
-        background: #ffffff !important;
-        color: #000000 !important;
-      }
-      .certificate-preview-card {
-        border: 4px double #b8860b !important;
-        background: #ffffff !important;
-        color: #000000 !important;
-        box-shadow: none !important;
-        margin: 0 auto !important;
-        max-width: 100% !important;
-        page-break-inside: avoid;
-      }
-      .certificate-student-name {
-        color: #000000 !important;
-        border-bottom-color: #b8860b !important;
-      }
-      .certificate-title-tamil {
-        color: #b8860b !important;
-      }
-      .certificate-body-tamil {
-        color: #333333 !important;
-      }
+    .clean-card-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+    html body .clean-card {
+      background: rgba(12, 22, 36, 0.88) !important;
+      border: 1px solid rgba(255, 255, 255, 0.1) !important;
+      border-radius: 16px !important;
+      padding: 18px 20px !important;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
     }
+    html body .clean-card:hover { border-color: rgba(251, 191, 36, 0.45) !important; }
+    html body .clean-pill {
+      display: inline-block;
+      padding: 6px 13px !important;
+      border-radius: 999px !important;
+      border: 1px solid rgba(255,255,255,0.14) !important;
+      background: rgba(15, 23, 42, 0.8) !important;
+      color: #e2e8f0 !important;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none !important;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    html body .clean-pill.active, html body .clean-pill:hover {
+      background: rgba(212, 175, 55, 0.22) !important;
+      border-color: #fbbf24 !important;
+      color: #fde68a !important;
+    }
+    
   </style>
 </head>
-<body class="has-left-strip">
-
-              <!-- LEFT STRIP BAR (PRIMARY GLOBAL SHELL - CURRICULUM ACADEMY SANCTUARY) -->
-  <aside class="left-strip-bar" id="leftStripBar" aria-label="குருகுல முதன்மை பட்டி">
-    <div class="strip-header">
-      <a href="index.html" class="strip-brand-link" title="குரு குல தேசம்">
-        <span class="strip-emblem"><img src="assets/images/icon-192.png" alt="குரு குல தேசம்" class="strip-emblem-img" width="34" height="34"></span>
-        <div style="display: flex; flex-direction: column;">
-          <span class="strip-brand-text">குரு குல தேசம்</span>
-          <span style="font-size: 0.68rem; color: #2dd4bf; letter-spacing: 0.05em; font-weight: 600;">பள்ளிப் பாடத்திட்டம்</span>
+<body class="gkd-unified-page">
+  <!-- UNIFIED SANCTUARY TOP NAVIGATION BAR -->
+  <header class="gkd-site-nav no-print">
+    <div class="gkd-site-nav-inner">
+      <a href="index.html" class="gkd-site-brand">
+        <img src="assets/images/icon-192.png" alt="குரு குல தேசம்">
+        <div>
+          <div class="gkd-site-brand-title">குரு குல தேசம்</div>
+          <div class="gkd-site-brand-sub">வித்யா குடீரம் • இணையப் பள்ளி</div>
         </div>
       </a>
-      <button type="button" class="strip-toggle-btn" id="stripToggleBtn" onclick="togglePrimaryMenu()" data-tooltip="பட்டி விரிவாக்குக / சுருக்குக" title="முதன்மை பட்டி" aria-label="பட்டி மாற்று">
-        <span class="strip-toggle-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></span>
-      </button>
-    </div>
 
-    <nav class="strip-nav-list" id="stripNavList">
-
-      <!-- 1. பாடத்திட்ட முகப்பு (Curriculum Sanctuary Home) -->
-      <div class="strip-group" data-group="home">
-        <a href="index.html" class="strip-item" data-tooltip="பாடத்திட்ட முகப்பு">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"/><path d="M7 5h10l-1.5 4H8.5L7 5z"/><path d="M5 9h14l-1.5 5H6.5L5 9z"/><path d="M3 14h18v7H3v-7z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></svg></span>
-          <span class="strip-item-label">பாடத்திட்ட முகப்பு</span>
-        </a>
-      </div>
-
-            <!-- 2. பருவம் 1: பாலப் பருவம் (Primary: Grades 1 - 4 • அற அடித்தளம் & நற்பண்பு) -->
-      <div class="strip-group" data-group="stage1">
-        <a href="tharam-1.html" class="strip-item strip-has-sub" data-tooltip="1. பாலப் பருவம் (1–4)">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h-6l3-7z"/><line x1="12" y1="9" x2="12" y2="22"/></svg></span>
-          <span class="strip-item-label">1. பாலப் பருவம் (1–4)</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header" style="color: #38bdf8;">பாலப் பருவம் • தொடக்கக் கல்வி</div>
-          <a href="tharam-1.html" class="strip-sub-item"><span class="strip-sub-icon">1️⃣</span><span>தரம் 1 (Grade 1) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-2.html" class="strip-sub-item"><span class="strip-sub-icon">2️⃣</span><span>தரம் 2 (Grade 2) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-3.html" class="strip-sub-item"><span class="strip-sub-icon">3️⃣</span><span>தரம் 3 (Grade 3) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-4.html" class="strip-sub-item"><span class="strip-sub-icon">4️⃣</span><span>தரம் 4 (Grade 4) • 4 வேத நெறிகள்</span></a>
+      <nav class="gkd-nav-menu" aria-label="முதன்மை வழிகாட்டல்">
+        <div class="gkd-nav-item">
+          <a href="index.html" class="gkd-nav-link">முகப்பு</a>
         </div>
-      </div>
 
-      <!-- 3. பருவம் 2: இளம் பருவம் (Middle: Grades 5 - 8 • 4 வேத நெறிகள்) -->
-      <div class="strip-group" data-group="stage2">
-        <a href="tharam-5.html" class="strip-item strip-has-sub" data-tooltip="2. இளம் பருவம் (5–8)">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
-          <span class="strip-item-label">2. இளம் பருவம் (5–8)</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header" style="color: #34d399;">இளம் பருவம் • 4 வேத நெறிகள்</div>
-          <a href="tharam-5.html" class="strip-sub-item"><span class="strip-sub-icon">5️⃣</span><span>தரம் 5 (Grade 5) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-6.html" class="strip-sub-item"><span class="strip-sub-icon">6️⃣</span><span>தரம் 6 (Grade 6) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-7.html" class="strip-sub-item"><span class="strip-sub-icon">7️⃣</span><span>தரம் 7 (Grade 7) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-8.html" class="strip-sub-item"><span class="strip-sub-icon">8️⃣</span><span>தரம் 8 (Grade 8) • 4 வேத நெறிகள்</span></a>
+        <div class="gkd-nav-item">
+          <a href="books.html" class="gkd-nav-link">4 வேத நெறிகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="books.html?neri=illara_neri">🏠 1. இல்லற நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=dharma_neri">⚖️ 2. தர்ம நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=bhakti_neri">🪔 3. பக்தி நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=gnana_neri">☸️ 4. ஞான நெறி (7 உட்பிரிவுகள்)</a>
+          </div>
         </div>
-      </div>
 
-      <!-- 4. பருவம் 3: உயர்நிலைப் பருவம் (Secondary: Grades 9 - 10 • 4 வேத நெறிகள்) -->
-      <div class="strip-group" data-group="stage3">
-        <a href="tharam-9.html" class="strip-item strip-has-sub" data-tooltip="3. உயர்நிலைப் பருவம் (9–10)">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H4a2 2 0 0 0-2 2v13a3 3 0 0 0 3 3h13a3 3 0 0 0 3-3V5a2 2 0 0 0-2-2h-7"/><path d="M19 18a3 3 0 0 0 0-6H6a2 2 0 0 0 0 4h12"/><line x1="8" y1="7" x2="14" y2="7"/></svg></span>
-          <span class="strip-item-label">3. உயர்நிலைப் பருவம் (9–10)</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header" style="color: #facc15;">உயர்நிலைப் பருவம் • 4 வேத நெறிகள்</div>
-          <a href="tharam-9.html" class="strip-sub-item"><span class="strip-sub-icon">9️⃣</span><span>தரம் 9 (Grade 9) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-10.html" class="strip-sub-item"><span class="strip-sub-icon">🔟</span><span>தரம் 10 (Grade 10) • 4 வேத நெறிகள்</span></a>
+        <div class="gkd-nav-item">
+          <a href="school.html" class="gkd-nav-link active">வகுப்புகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="school.html">🏛️ பள்ளி போர்டல் (தரம் 1–12)</a>
+            <a href="tharam-1.html">🌱 தொடக்கப் பள்ளி (தரம் 1–4)</a>
+            <a href="tharam-5.html">🌿 நடுநிலைப் பள்ளி (தரம் 5–8)</a>
+            <a href="tharam-9.html">🛡️ உயர்நிலைப் பள்ளி (தரம் 9–10)</a>
+            <a href="tharam-11.html">🏹 மேல்நிலைப் பள்ளி (தரம் 11–12)</a>
+            <a href="higher-studies.html">🎓 உயர்கல்வி (B.A. / M.A. / Ph.D.)</a>
+            <a href="syllabus.html">📋 பாடத்திட்ட வரைபடம் (Syllabus)</a>
+            <a href="kalvi.html">🧭 குருகுலக் கல்வி நெறி</a>
+            <a href="classes.html">⏰ தினசரி வகுப்பு முறை</a>
+          </div>
         </div>
-      </div>
 
-      <!-- 5. பருவம் 4: மேல்நிலைப் பருவம் (Senior Secondary: Grades 11 - 12 • 4 வேத நெறிகள்) -->
-      <div class="strip-group" data-group="stage4">
-        <a href="tharam-11.html" class="strip-item strip-has-sub" data-tooltip="4. மேல்நிலைப் பருவம் (11–12)">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 4.9V17L12 22 3 17V6.9L12 2z"/><path d="M12 22V12"/></svg></span>
-          <span class="strip-item-label">4. மேல்நிலைப் பருவம் (11–12)</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header" style="color: #fb923c;">மேல்நிலை • 4 வேத நெறிகள்</div>
-          <a href="tharam-11.html" class="strip-sub-item"><span class="strip-sub-icon">1️⃣1️⃣</span><span>தரம் 11 (Grade 11) • 4 வேத நெறிகள்</span></a>
-          <a href="tharam-12.html" class="strip-sub-item"><span class="strip-sub-icon">1️⃣2️⃣</span><span>தரம் 12 (Grade 12) • 4 வேத நெறிகள்</span></a>
+        <div class="gkd-nav-item">
+          <a href="puranas.html" class="gkd-nav-link">நூலகம் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="puranas.html">📚 24 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a>
+            <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
+            <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
+          </div>
         </div>
-      </div>
 
-      <!-- 6. பருவம் 5: உயர்கல்வி வித்யாபீடம் (Collegiate & Higher Studies: BA, MA, Ph.D. • வயது 18+) -->
-      <div class="strip-group" data-group="higher_studies">
-        <a href="higher-studies.html" class="strip-item strip-has-sub" data-tooltip="5. உயர்கல்வி (BA, MA, PhD)">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2" fill="currentColor"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(90 12 12)"/></svg></span>
-          <span class="strip-item-label">5. உயர்கல்வி (BA, MA, PhD)</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header" style="color: #ffd700;">பட்டப் படிப்புகள் &amp; உயர் ஆய்வு</div>
-          <a href="higher-studies.html#tierUG" class="strip-sub-item"><span class="strip-sub-icon">🎓</span><span>1. இளங்கலை (B.A. / B.Sc. • 3 Yrs)</span></a>
-          <a href="higher-studies.html#tierPG" class="strip-sub-item"><span class="strip-sub-icon">📜</span><span>2. முதுகலை (M.A. / Acharya • 2 Yrs)</span></a>
-          <a href="higher-studies.html#tierPhD" class="strip-sub-item"><span class="strip-sub-icon">⚛️</span><span>3. முனைவர் ஆய்வு (Ph.D. / Doctoral)</span></a>
-          <a href="higher-studies.html#tierFel" class="strip-sub-item"><span class="strip-sub-icon">🏛️</span><span>4. உயர் பட்டயங்கள் (Fellowships)</span></a>
+        <div class="gkd-nav-item">
+          <a href="youtube.html" class="gkd-nav-link">இசை &amp; காணொளி &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="youtube.html">🎬 அனைத்துக் காணொளிகள்</a>
+            <a href="saiva-neri.html">🔱 சைவ நெறி &amp; திருமுறை</a>
+            <a href="murugan.html">🦚 முருக நெறி &amp; திருப்புகழ்</a>
+            <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
+            <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
+            <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
+          </div>
         </div>
-      </div>
 
-                        <!-- 7. 4 வேத வாழ்வியல் நெறிகள் (The 4 Earthly Vedic Categories) -->
-      <div class="strip-group" data-group="books">
-        <a href="books.html" class="strip-item strip-has-sub" data-tooltip="4 வேத வாழ்வியல் நெறிகள்">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-          <span class="strip-item-label">4 வேத வாழ்வியல் நெறிகள்</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header">4 வேத நெறிகள் &times; 7 உட்பிரிவுகள்</div>
-          <a href="books.html?neri=illara_neri" class="strip-sub-item"><span class="strip-sub-icon">🏠</span><span>1. இல்லற நெறி (7 உட்பிரிவுகள்)</span></a>
-          <a href="books.html?neri=dharma_neri" class="strip-sub-item"><span class="strip-sub-icon">⚖️</span><span>2. தர்ம நெறி (7 உட்பிரிவுகள்)</span></a>
-          <a href="books.html?neri=bhakti_neri" class="strip-sub-item"><span class="strip-sub-icon">🪔</span><span>3. பக்தி நெறி (7 உட்பிரிவுகள்)</span></a>
-          <a href="books.html?neri=gnana_neri" class="strip-sub-item"><span class="strip-sub-icon">☸️</span><span>4. ஞான நெறி (7 உட்பிரிவுகள்)</span></a>
+        <div class="gkd-nav-item">
+          <a href="grihastha.html" class="gkd-nav-link">வாழ்வியல் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="grihastha.html">🏠 இல்லற தர்மம் &amp; சாசனம்</a>
+            <a href="virtues.html">🌱 அகர வரிசை நற்பண்புகள்</a>
+            <a href="siddha.html">🌿 சித்த மருத்துவ நல்வாழ்வு</a>
+            <a href="panpaadu.html">🎉 தமிழர் பண்பாடு &amp; விழாக்கள்</a>
+            <a href="sannidhis.html">🛕 ஆசிரம மகா சந்நிதிகள்</a>
+            <a href="admissions.html">📋 மாணவர் சேர்க்கை</a>
+            <a href="help.html">❓ உதவி வழிகாட்டி</a>
+            <a href="about.html">🕉️ தத்துவ தரிசனம்</a>
+          </div>
         </div>
-      </div>
+      </nav>
 
-      <!-- 8. நூலக அரங்கம் (Books Library — மூல நூல்கள், புராணங்கள் & சாத்திரங்கள்) -->
-            <!-- 8. நூலக அரங்கம் (Books Library — 100% தூய சிறார் புராண இதிகாசக் கதைகள்) -->
-      <div class="strip-group" data-group="books-library">
-        <a href="puranas.html" class="strip-item strip-has-sub" data-tooltip="நூலக அரங்கம் • Books Library">
-          <span class="strip-item-icon">
-            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
-              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
-              <line x1="12" y1="6" x2="12" y2="14"/>
-              <line x1="9" y1="10" x2="15" y2="10"/>
-            </svg>
-          </span>
-          <span class="strip-item-label">நூலக அரங்கம் (Books Library)</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header" style="color:#ffd700;">தூய புராண இதிகாசப் பெருங்கதைகள்</div>
-          <a href="puranas.html?id=children-purana-stories" class="strip-sub-item"><span class="strip-sub-icon">🌸</span><span>சிறார் புராணக் கதைகள்</span></a>
-          <a href="puranas.html?id=mahabharatam" class="strip-sub-item"><span class="strip-sub-icon">🏹</span><span>மகாபாரதக் கதைகள் (18 Parvas)</span></a>
-          <a href="puranas.html?id=ramayanam" class="strip-sub-item"><span class="strip-sub-icon">👑</span><span>ஸ்ரீ ராம சரிதக் கதைகள் (6 Kandas)</span></a>
-          <a href="puranas.html?id=kandha-puranam" class="strip-sub-item"><span class="strip-sub-icon">🪷</span><span>கந்த புராணக் கதைகள் (Murugan)</span></a>
-          <a href="puranas.html?id=bhagavata-puranam" class="strip-sub-item"><span class="strip-sub-icon">🦚</span><span>பாகவதக் கதைகள் (12 Skandhas)</span></a>
-          <a href="puranas.html?id=shiva-puranam" class="strip-sub-item"><span class="strip-sub-icon">🔱</span><span>சிவ புராணக் கதைகள் (Shiva Puranam)</span></a>
-          <a href="puranas.html?id=vishnu-puranam" class="strip-sub-item"><span class="strip-sub-icon">✨</span><span>விஷ்ணு புராணக் கதைகள் (Vishnu)</span></a>
-          <a href="puranas.html?id=periyapuranam" class="strip-sub-item"><span class="strip-sub-icon">🕊️</span><span>பெரியபுராண நாயன்மார் கதைகள்</span></a>
-          <a href="puranas.html?id=thiruvilaiyadal" class="strip-sub-item"><span class="strip-sub-icon">🌊</span><span>திருவிளையாடல் 64 லீலைக் கதைகள்</span></a>
-          <a href="puranas.html?id=thirumandhiram" class="strip-sub-item"><span class="strip-sub-icon">🌿</span><span>திருமூலர் வாழ்வியல் கதைகள்</span></a>
-          <a href="puranas.html?id=matsya-puranam" class="strip-sub-item"><span class="strip-sub-icon">🐟</span><span>மத்ஸ்ய புராணக் கதைகள்</span></a>
-          <a href="puranas.html?id=garuda-puranam" class="strip-sub-item"><span class="strip-sub-icon">🦅</span><span>கருட புராணக் கதைகள்</span></a>
-          <a href="puranas.html?id=markandeya-puranam" class="strip-sub-item"><span class="strip-sub-icon">🔥</span><span>அரிச்சந்திரன் & துர்கா சரிதம்</span></a>
-          <a href="puranas.html?id=padma-puranam" class="strip-sub-item"><span class="strip-sub-icon">🪷</span><span>பத்ம புராணக் கதைகள்</span></a>
-          <a href="puranas.html" class="strip-sub-item" style="border-top:1px dashed rgba(255,255,255,0.15); margin-top:4px;"><span class="strip-sub-icon">📚</span><span style="font-weight:700; color:#ffd700;">அனைத்து 24 கதைப் புத்தகங்கள் ↗</span></a>
-        </div>
-      </div>
-
-      <!-- 9. வித்யா குடீரம் பள்ளி போர்டல் (Vidya Kudiram Online School) -->
-      <div class="strip-group" data-group="school">
-        <a href="school.html" class="strip-item" data-tooltip="வித்யா குடீரம் பள்ளி போர்டல்">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg></span>
-          <span class="strip-item-label">வித்யா குடீரம் பள்ளி போர்டல்</span>
-        </a>
-      </div>
-
-      <!-- 10. நிர்வாகப் பிரிவு (Administration: Admissions, Parents, Teachers) -->
-      <div class="strip-group" data-group="admin">
-        <a href="admissions.html" class="strip-item strip-has-sub" data-tooltip="நிர்வாகப் பிரிவு (Administration)">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-          <span class="strip-item-label">நிர்வாகப் பிரிவு (Admin)</span>
-          <span class="strip-sub-indicator"><svg class="gkd-icon gkd-sub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-        </a>
-        <div class="strip-sub-menu">
-          <div class="strip-sub-header" style="color: #94a3b8;">ஆசிரம நிர்வாகம் • Administration</div>
-          <a href="admissions.html" class="strip-sub-item"><span class="strip-sub-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg></span><span>சேர்க்கை மையம் (Admissions In Prep)</span></a>
-          <a href="school.html#parentGuide" class="strip-sub-item"><span class="strip-sub-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span>பெற்றோர் வழிகாட்டி (Parent Guide)</span></a>
-          <a href="syllabus.html#teacherPedagogySection" class="strip-sub-item"><span class="strip-sub-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span>ஆசிரியர் கற்பித்தல் நெறி (Teacher Pedagogy)</span></a>
-        </div>
-      </div>
-
-      <!-- 11. யார் நாம்? (Who We Are? — தொன்மை சனாதன வம்சாவளி & பரம்பரை) -->
-      <div class="strip-group" data-group="who_we_are">
-        <a href="who-we-are.html" class="strip-item" data-tooltip="யார் நாம்? (Who We Are)">
-          <span class="strip-item-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-          <span class="strip-item-label">யார் நாம்? (Who We Are)</span>
-        </a>
-      </div>
-
-    </nav>
-
-    <div class="strip-footer-dock">
-      <button type="button" class="strip-dock-btn" onclick="openUserSettingsModal('preferences')" title="அமைப்புகள்" data-tooltip="அமைப்புகள்">
-        <span class="strip-dock-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/></svg></span>
-        <span class="strip-dock-label">அமைப்புகள்</span>
-      </button>
-      <button type="button" class="strip-dock-btn profile-dock-btn" onclick="openUserSettingsModal('profile')" title="சுயவிவரம்" data-tooltip="சுயவிவரம்">
-        <span class="strip-dock-avatar" id="stripAvatarIcon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-        <span class="strip-dock-label" id="stripUserName">மாணவர்</span>
-      </button>
-    </div>
-  </aside>
-
-  <div class="strip-backdrop" id="stripBackdrop" onclick="closePrimaryMenu()"></div>
-
-    <!-- CONTEXT-SENSITIVE TOP BAR -->
-  <header class="context-top-bar" id="contextTopBar">
-    <div class="context-bar-container">
-      <div class="context-bar-left">
-        <button type="button" class="mobile-hamburger-btn" onclick="togglePrimaryMenu()" title="பட்டி திறக்க" aria-label="முதன்மை பட்டி">
-          <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-        </button>
-        <button type="button" class="breadcrumb-back-btn" onclick="if(window.history.length > 1){ window.history.back(); } else { window.location.href='kalvi.html'; }" title="பின்னே செல்ல (Go Back)">
-          <svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-          <span>பின்னே</span>
-        </button>
-        <nav class="context-breadcrumbs" id="contextBreadcrumbs" aria-label="தள வழிகாட்டல்">
-          <a href="index.html" class="crumb-link crumb-home" title="முகப்பு">
-            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-            <span class="crumb-text">முகப்பு</span>
-          </a>
-          <span class="crumb-sep">/</span>
-          <a href="kalvi.html" class="crumb-link">வாழ்வியல் நெறி</a>
-          <span class="crumb-sep">/</span>
-          <span class="crumb-current" id="topBarCurrentCrumb">இணையப் பள்ளி போர்டல்</span>
-        </nav>
-      </div>
-      <div class="header-right-tools">
-        <div class="context-search-wrapper">
-          <span class="context-search-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
-          <input type="text" id="contextQuickSearch" class="context-search-input" placeholder="தேடுக... [/]" oninput="handleContextSearch(this.value)" autocomplete="off">
-          <button type="button" class="context-search-clear" id="contextSearchClear" onclick="clearContextSearch()" style="display: none;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
-        </div>
-        <div class="context-tool-group">
-          <button type="button" class="context-tool-btn font-dec-btn" onclick="adjustFontSize(-0.06)" title="எழுத்தளவைக் குறைக்க (A-)"><span style="font-size:0.9em; font-weight:700">A</span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="width:0.7em; height:0.7em; vertical-align:0.35em"><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-          <span class="font-scale-indicator" id="fontScaleIndicator">100%</span>
-          <button type="button" class="context-tool-btn font-inc-btn" onclick="adjustFontSize(0.06)" title="எழுத்தளவை அதிகரிக்க (A+)"><span style="font-size:0.9em; font-weight:700">A</span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="width:0.7em; height:0.7em; vertical-align:0.35em"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-        </div>
-        <button type="button" class="context-tool-btn theme-quick-btn" onclick="cycleTheme()" title="வண்ணக் கருப்பொருள்">
-          <span class="theme-icon" id="themeQuickIcon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
-        </button>
-        <button type="button" class="context-profile-pill" onclick="openUserSettingsModal('profile')" title="சுயவிவரம் &amp; அமைப்புகள்">
-          <span class="pill-avatar" id="pillAvatarIcon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
-          <span class="pill-name" id="pillUserName">சாதகர்</span>
-        </button>
-      </div>
+      <a href="school.html" class="gkd-nav-cta">வகுப்பறை &rarr;</a>
     </div>
   </header>
-
-  <main class="page-container" style="max-width:1300px; margin: 0 auto; padding: 24px 20px 80px;">
-
-    <!-- 1. HERO & STUDENT LMS COMMAND CENTER -->
-    <section class="school-hero" id="portalDashboard">
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:20px;">
-        <div style="max-width:800px;">
-          <div class="school-badge">
-            <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"/><path d="M7 5h10l-1.5 4H8.5L7 5z"/><path d="M5 9h14l-1.5 5H6.5L5 9z"/><path d="M3 14h18v7H3v-7z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></svg> தொல் குருகுல ஆசிரம வித்யாபீடம் • Vedic-Modern Pedagogy</span>
-          </div>
-          <h1 style="color:#ffffff; font-size:2.2rem; font-weight:800; line-height:1.2; margin-bottom:12px;">
-            குருகுல இணையப் பள்ளி (ஆசிரம வித்யாபீடம்)
-          </h1>
-          <div style="display:inline-flex; align-items:center; gap:8px; margin-bottom: 12px; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35); padding: 5px 16px; border-radius: 20px; font-size: 0.84rem; color: #7dd3fc; font-weight: 700; flex-wrap: wrap;">
-            <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13a8.9 8.9 0 0 1 8.2-8.9 7 7 0 0 1 7.8 7.8A8.9 8.9 0 0 1 11 20z"/><path d="M12.5 4.5c.5 4.5-1 7.5-5 9.5"/></svg> ஆசிரம போதனை நெறிமுறை:</span>
-            <span style="color:#ffffff;">ஸ்ரவணம் (கேட்டல்)</span> <svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg> <span style="color:#38bdf8;">மனனம் (சிந்தித்தல்)</span> <svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg> <span style="color:#fcd34d;">நிதித்யாசனம் (வாழ்ந்து காட்டல்)</span>
-          </div>
-          <p style="color:#38bdf8; font-size:1.15rem; font-weight:600; margin-bottom:10px;">
-            The Professional Vedic-Modern Online School for the New World
-          </p>
-          <p style="color:#cbd5e1; font-size:0.98rem; line-height:1.75; margin-bottom:16px;">
-            தொன்மையான சனாதன வேத தர்மம், சைவ சித்தாந்த வாழ்வியல் ஒழுக்கங்கள் மற்றும் 21-ஆம் நூற்றாண்டின் குவாண்டம் இயற்பியல், நரம்பியல், சுற்றுச்சூழல், செயற்கை நுண்ணறிவு (AI) நெறிமுறைகள் ஆகியவற்றின் முழுமையான சங்கமம்.
-          </p>
-
-          <!-- Student Name Customization -->
-          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:14px; background:rgba(0,0,0,0.3); padding:10px 16px; border-radius:12px; border:1px solid rgba(255,255,255,0.1);">
-            <span style="color:#f8fafc; font-size:0.9rem; font-weight:600;">மாணவர் பெயர் (Student Name):</span>
-            <input type="text" id="studentNameInput" placeholder="உங்கள் பெயரை உள்ளிடுக..." oninput="saveStudentName(this.value)" style="background:rgba(255,255,255,0.08); border:1px solid rgba(56,189,248,0.4); color:#ffffff; padding:6px 12px; border-radius:6px; font-size:0.95rem; font-family:inherit; min-width:220px;">
-            <span style="font-size:0.8rem; color:#94a3b8;">(சான்றிதழிலும் முன்னேற்றத்திலும் தோன்றும்)</span>
-          </div>
-        </div>
-
-        <!-- Quick Jump to Current Grade -->
-        <div style="background:rgba(0,0,0,0.4); border:1px solid rgba(56,189,248,0.3); border-radius:16px; padding:18px 22px; min-width:240px; text-align:center;">
-          <div style="font-size:0.82rem; color:#94a3b8; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px;">விரைவுப் படிப்பு</div>
-          <div style="font-size:1.1rem; color:#ffffff; font-weight:700; margin-bottom:12px;">உங்கள் தரம் எது?</div>
-          <select id="quickGradeSelect" onchange="jumpToGrade(this.value)" style="width:100%; background:#0f172a; border:1px solid #38bdf8; color:#ffffff; padding:8px 12px; border-radius:8px; font-family:inherit; font-weight:600; cursor:pointer;">
-            <option value="">தரத்தைத் தேர்ந்தெடுக்கவும்...</option>
-            <option value="1">தரம் 1 — தொடக்க நிலை</option>
-            <option value="2">தரம் 2 — சிவ சின்னங்கள் &amp; ஒழுக்கம்</option>
-            <option value="3">தரம் 3 — பஞ்சபூதம் &amp; விழிப்பு</option>
-            <option value="4">தரம் 4 — பன்னிரு திருமுறை &amp; உணவு</option>
-            <option value="5">தரம் 5 — நாயன்மார்கள் &amp; குறள்</option>
-            <option value="6">தரம் 6 — நான்கு வேதம் &amp; சித்தாந்தம்</option>
-            <option value="7">தரம் 7 — மகா வாக்கியம் &amp; கர்ம விதி</option>
-            <option value="8">தரம் 8 — பகவத் கீதை &amp; வள்ளலார்</option>
-            <option value="9">தரம் 9 — ஆகமங்கள் &amp; உடலே ஆலயம்</option>
-            <option value="10">தரம் 10 — பதி பசு பாசம் &amp; O/L</option>
-            <option value="11">தரம் 11 — கடோபநிடதம் &amp; A/L</option>
-            <option value="12">தரம் 12 — ஜீவன் முக்தி &amp; நடராஜர்</option>
-          </select>
-          </div>
+  <main class="main-content">
+    <div class="gkd-clean-header">
+      <div>
+        <h1>வித்யா குடீரம் — குருகுல இணையப் பள்ளி</h1>
+        <p>தரம் 1 முதல் தரம் 12 மற்றும் உயர்கல்வி வரை — நான்கு வேத நெறிகள் &times; 7 உட்பிரிவுகளில் கட்டணமில்லா சுய-கற்றல் வகுப்பறை.</p>
       </div>
-
-      <!-- Live Student LMS Stats Row -->
-          <!-- In-Page School Portal Section Navigation -->
-    <div class="inpage-content-nav" aria-label="பள்ளிப் பிரிவு வழிகாட்டல்">
-      <button type="button" class="context-tab-pill active" onclick="scrollToId('portalDashboard')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>மாணவர் போர்டல்</span></button>
-      <button type="button" class="context-tab-pill" onclick="scrollToId('gradeCourseExplorer')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span>12-வகுப்புப் பாடத்திட்டம்</span></button>
-      <button type="button" class="context-tab-pill" onclick="scrollToId('stemFusionSection')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2" fill="currentColor"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(90 12 12)"/></svg></span><span>அறிவியல்-வேத சங்கமம்</span></button>
-            <button type="button" class="context-tab-pill" onclick="scrollToId('palmManuscriptsHeritage')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span>ஓலைச்சுவடி மரபு</span></button>
-      <button type="button" class="context-tab-pill" onclick="scrollToId('tamilEncyclopediaSection')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h10"/><path d="M7 12h10"/><path d="M7 17h6"/></svg></span><span>குழந்தைகள் கலைக்களஞ்சியம்</span></button>
-      <button type="button" class="context-tab-pill" onclick="scrollToId('focusStudyHall')"><span class="context-tab-pill-icon"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><span>தியான &amp; படிப்பு அரங்கம்</span></button>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <input type="text" id="studentNameInput" placeholder="மாணவர் பெயர்..." oninput="if(window.saveStudentName)saveStudentName(this.value)" style="background:rgba(15,23,42,0.85) !important; border:1px solid rgba(94,234,212,0.35) !important; color:#fff !important; padding:7px 12px !important; border-radius:999px !important; font-size:0.84rem; width:170px;">
+        <span class="clean-pill" style="cursor:default;"><strong id="completedLessonsCount" style="color:#5eead4;">0</strong> / 588 பாடங்கள்</span>
+      </div>
     </div>
 
-    <div class="school-stats-row">
-        <div class="school-stat-card">
-          <div class="school-stat-icon" style="color:#38bdf8;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-          <div>
-            <div class="school-stat-val" id="totalLessonsCount">588</div>
-            <div class="school-stat-lbl">பாட அத்தியாயங்கள் (4 வேத நெறிகள் • 28 உட்பிரிவுகள்)</div>
-          </div>
-        </div>
+    <div class="gkd-mode-tabs" role="tablist">
+      <button type="button" class="gkd-mode-tab active" onclick="switchGkdModeTab('school', 'schoolPaneGrades', this)">🏫 1. வகுப்புகள் (தரம் 1–12)</button>
+      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('school', 'schoolPaneCollege', this)">🎓 2. உயர்கல்வி (B.A. / M.A. / Ph.D.)</button>
+      <button type="button" class="gkd-mode-tab" id="parentGuideTabBtn" onclick="switchGkdModeTab('school', 'parentGuide', this)">👨‍👩‍👧 3. பெற்றோர் வழிகாட்டி &amp; 3 Ds சாதனா</button>
+    </div>
 
-        <div class="school-stat-card">
-          <div class="school-stat-icon" style="color:#2dd4bf;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-          <div>
-            <div class="school-stat-val" id="completedLessonsCount">0</div>
-            <div class="school-stat-lbl">படித்து முடித்தவை</div>
-          </div>
-        </div>
-
-        <div class="school-stat-card">
-          <div class="school-stat-icon" style="color:var(--gold-bright);"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
-          <div>
-            <div class="school-stat-val" id="totalVedicXP">0</div>
-            <div class="school-stat-lbl">வேத தர்ம புள்ளிகள் (XP)</div>
-          </div>
-        </div>
-
-        <div class="school-stat-card">
-          <div class="school-stat-icon" style="color:#f43f5e;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 3 4.5 4.5 7 1.5 2.5 1.5 5.5 0 8s-4 4-6.5 4c-3 0-5.5-2.5-5.5-6 0-3.5 2-6 4-8.5.5 1.5 1.5 2.5 2.5 2.5.5-2 .5-4.5 1-7z"/></svg></div>
-          <div>
-            <div class="school-stat-val" id="sadhanaStreakDays">1 நாள்</div>
-            <div class="school-stat-lbl">தினசரி சாதனைக் காலம்</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Overall School Progress Bar -->
-      <div style="margin-top:24px; background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:16px 20px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; font-size:0.9rem;">
-          <span style="color:#f8fafc; font-weight:700;">ஒட்டுமொத்த குருகுலப் பட்டய முன்னேற்றம் (Overall Academy Progress):</span>
-          <span style="color:#38bdf8; font-weight:800;" id="overallProgressPercent">0%</span>
-        </div>
-        <div style="width:100%; height:12px; background:rgba(255,255,255,0.08); border-radius:10px; overflow:hidden;">
-          <div id="overallProgressBar" style="height:100%; width:0%; background:linear-gradient(90deg, #38bdf8, #2dd4bf, var(--gold)); transition:width 0.4s ease;"></div>
-        </div>
-        <div style="font-size:0.8rem; color:#94a3b8; margin-top:6px;">ஒவ்வொரு தரம் மற்றும் அத்தியாயத்தில் [<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>] பாடம் முடிந்தது பொத்தானைக் கிளிக் செய்யும்போது தானாகப் புதுப்பிக்கப்படும்.</div>
-      </div>
-    </section>
-
-
-    <!-- 4 VEDIC CATEGORIES STANDARD IN SCHOOL PORTAL -->
-    <section class="school-card" style="margin-bottom:30px; border-left: 5px solid var(--gold);">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
-        <div style="display:inline-flex; align-items:center; gap:8px;">
-          <span class="school-badge" style="margin:0;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> பாடநெறி நியதி • 4 வேத நெறிகள் &times; 7 உட்பிரிவுகள்</span>
-          <span style="color:#38bdf8; font-size:0.85rem; font-weight:700;">3 இலக்கியப் பருவங்கள் (4–18+ வயது)</span>
-        </div>
-        <a href="syllabus.html#sevenBooksArchitecture" class="sheet-btn sheet-btn-view" style="font-size:0.82rem; padding:6px 14px; text-decoration:none;">
-          முழு பாட வரைபடம் (Syllabus Matrix) <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </a>
-      </div>
-      <h3 style="color:#ffffff; font-size:1.35rem; font-weight:800; margin:0 0 8px 0;">
-        ஆசிரம வித்யாபீடத்தின் 4 வேத வாழ்வியல் நெறிகள் (The 4 Earthly Vedic Pillars)
-      </h3>
-      <p style="color:#cbd5e1; font-size:0.92rem; line-height:1.7; margin-bottom:16px;">
-        குருகுல இணையப் பள்ளியில் பயிலும் ஒவ்வொரு மாணவரும் வெறுமனே தகவல் மனனம் செய்வதில்லை. <strong>1. இல்லற நெறி, 2. தர்ம நெறி, 3. பக்தி நெறி, 4. ஞான நெறி</strong> ஆகிய நான்கு வேத நெறிகள் மற்றும் அவற்றின் 28 உட்பிரிவுகளின் வழியே ஒழுக்கம், கடமை, பக்தி மற்றும் மெய்ஞ்ஞான ஆளுமையை வளர்த்துக் கொள்கின்றனர்.
-      </p>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px;">
-        <div style="background:rgba(0,0,0,0.3); border:1px solid rgba(56,189,248,0.25); border-radius:10px; padding:12px 14px;">
-          <div style="color:#38bdf8; font-weight:700; font-size:0.88rem; margin-bottom:4px;">Phase 1: தொடக்கப் பள்ளி (Grades 1 - 5)</div>
-          <div style="color:#ffffff; font-size:0.82rem; margin-bottom:4px; font-weight:600;">புராணங்கள் (Puranas) — வியப்பும் வடிவங்களும் &amp; நோக்கத்தின் வேர்</div>
-          <div style="color:#94a3b8; font-size:0.8rem; line-height:1.5;">விநாயகர், அனுமன், யுக சுழற்சிகள், பாற்கடல் கடைதல், வரங்கள் சாபங்கள் வழியே ஆழ்மனதை செதுக்குதல்.</div>
-        </div>
-        <div style="background:rgba(0,0,0,0.3); border:1px solid rgba(234,179,8,0.25); border-radius:10px; padding:12px 14px;">
-          <div style="color:#facc15; font-weight:700; font-size:0.88rem; margin-bottom:4px;">Phase 2: உயர்நிலைப் பள்ளி (Grades 6 - 12)</div>
-          <div style="color:#ffffff; font-size:0.82rem; margin-bottom:4px; font-weight:600;">இதிகாசங்கள் &amp; கீதை — கடமை, முரண்பாடுகள் &amp; மன ஆளுமை</div>
-          <div style="color:#94a3b8; font-size:0.8rem; line-height:1.5;">இராமாயணத்தின் கடமை, மகாபாரதத்தின் நிறுவன வீழ்ச்சி, மற்றும் பகவத் கீதையின் அர்ஜுன விஷாத யோக மன அழுத்தம் வெல்லுதல்.</div>
-        </div>
-        <div style="background:rgba(0,0,0,0.3); border:1px solid rgba(212,175,55,0.3); border-radius:10px; padding:12px 14px;">
-          <div style="color:var(--gold-bright); font-weight:700; font-size:0.88rem; margin-bottom:4px;">Phase 3: உயர்கல்வி (Higher Ed &amp; Fellowship)</div>
-          <div style="color:#ffffff; font-size:0.82rem; margin-bottom:4px; font-weight:600;">உபநிடதங்கள் (Upanishads) — தத்வமஸி &amp; அத்வைதம்</div>
-          <div style="color:#94a3b8; font-size:0.8rem; line-height:1.5;">தைத்திரீய பஞ்ச கோசங்கள், மாண்டூக்ய துரிய உணர்வு, மற்றும் ஜீவன்முக்தி அனுபவ மெய்யியல்.</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE 12-GRADE ENRICHED COURSE EXPLORER (4 VEDIC CATEGORIES x 7 SUB-CATEGORIES) -->
-    <section id="gradeCourseExplorer" aria-label="தரம் 1 முதல் 12 வரை வகுப்புவாரி பாடத்திட்ட உலாவி">
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
-        <div>
-          <span style="display:inline-block; background:rgba(212,175,55,0.16); color:#ffd700; border:1px solid rgba(212,175,55,0.4); padding:4px 12px; border-radius:14px; font-size:0.76rem; font-weight:800; text-transform:uppercase; margin-bottom:6px;">
-            📚 12 வகுப்புகள் • 4 வேத நெறிகள் • 28 உட்பிரிவுகள்
-          </span>
-          <h2 style="color:#ffffff; font-size:1.6rem; font-weight:800; margin:0 0 6px 0;">
-            வகுப்புவாரி 4 வேத நெறிகள் — மூல நூல்கள், புராணக் கதைகள் &amp; வர்ணனை (Grades 1–12)
-          </h2>
-          <p style="color:#cbd5e1; font-size:0.92rem; line-height:1.65; margin:0; max-width:920px;">
-            ஒவ்வொரு வகுப்பையும் (தரம் 1–12) கிளிக் செய்து, அவ்வகுப்பின் <strong>4 வேத நெறிகள் (இல்லற • தர்ம • பக்தி • ஞான நெறி)</strong>, தலா 7 உட்பிரிவுகள், இணைக்கப்பட்ட மூல சாத்திரங்கள் மற்றும் புராணக் கதைகளை நேரடியாகத் திறந்து பயிலுங்கள்.
-          </p>
-        </div>
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <a href="books.html" class="sheet-btn" style="padding:7px 14px; font-size:0.82rem; text-decoration:none;">📖 4 நெறிப் பாட அரங்கம்</a>
-          <a href="higher-studies.html" class="sheet-btn sheet-btn-view" style="padding:7px 14px; font-size:0.82rem; text-decoration:none;">🎓 உயர்கல்வி வித்யாபீடம் (18+) &rarr;</a>
-        </div>
-      </div>
-
-      <div id="gradeExplorerPillsRow" style="display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 20px;"></div>
+    <!-- TAB 1: GRADES 1-12 INTERACTIVE COURSE EXPLORER -->
+    <section id="schoolPaneGrades" data-mode-group="school" class="gkd-mode-pane active">
+      <div id="gradeExplorerPillsRow" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px;"></div>
       <div id="gradeExplorerActiveStage"></div>
     </section>
 
-
-    <!-- 50/50 SACRED VISUAL HERITAGE & DETAILED EXPOSITION SECTION -->
-    <section class="visual-heritage-split-section" aria-label="மரபுசார் கல்விப் பெருவெளி & மெய்ஞ்ஞான ஆய்வு விளக்கம்">
-      <div style="border-bottom: 2px solid rgba(212, 175, 55, 0.35); padding-bottom: 10px; margin-bottom: 8px;">
-        <span style="display: inline-block; background: rgba(212,175,55,0.15); color: var(--gold-bright, #ffd700); border: 1px solid rgba(212,175,55,0.4); padding: 3px 12px; border-radius: 12px; font-size: 0.76rem; font-weight: 800; text-transform: uppercase; margin-bottom: 6px;">பள்ளிப் பாடநெறி மூலங்கள் • GURUKULA ACADEMIC FOUNDATIONS</span>
-        <h2 style="color: #ffffff; font-size: 1.5rem; font-weight: 800; margin: 0; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">மரபுசார் கல்விப் பெருவெளி & மெய்ஞ்ஞான ஆய்வு விளக்கம்</h2>
-      </div>
-      <!-- 50/50 Split Feature: மரத்தடி குருகுலம் & மெய்ஞ்ஞான வித்யாபீடம் -->
-      <article class="visual-split-card">
-        <div class="visual-split-media">
-          <img src="assets/images/lessons/disciples_under_sacred_tree.jpg" alt="மரத்தடி குருகுலம் & மெய்ஞ்ஞான வித்யாபீடம்" loading="lazy">
-          <div class="visual-split-badge">ஆசிரம மரபு • HERITAGE ART</div>
-        </div>
-        <div class="visual-split-content">
-          <div class="visual-split-tag">✦ தபோவன வித்யாபீடம்</div>
-          <h3 class="visual-split-title">மரத்தடி குருகுலம் & மெய்ஞ்ஞான வித்யாபீடம்</h3>
-          <div class="visual-split-sub">"குருவே பிரம்மா குருவே விஷ்ணு குருவே தேவோ மகேஸ்வரஹ"</div>
-          <p class="visual-split-desc">தொன்மை பாரதத்தில் கல்வி என்பது நான்கு சுவர்களுக்குள் அடங்கும் ஏட்டுச் சுரைக்காய் அன்று. இயற்கையின் மடியில், தபோவன ஆலமர நிழலில் குருவும் சீடர்களும் ஒருமித்து அமர்ந்து, ஆன்ம விழிப்புணர்வையும் வாழ்வியல் ஒழுக்கத்தையும் நேரடியாகப் பயிலும் உன்னத தவச்சாலையாகும். இங்கு அறிவு என்பது வெறும் தகவல் திரட்டல் அல்ல; உள்ளொளி பெருக்கும் ஆளுமைப் பயிற்சி.</p>
-          <ul class="visual-split-points">
-            <li class="visual-split-point">7 ஆசிரமப் பாடநூல்களின் தர்ம அடித்தளம் இயற்கையோடு இயைந்த தவச் சூழலில் வேரூன்றுகிறது.</li>
-            <li class="visual-split-point">மாணவர்கள் விவேகம், தன்னடக்கம், அகிம்சை மற்றும் பெரியோரை மதிக்கும் உயர் பண்புகளை நேரடி அனுபவமாகக் கற்கின்றனர்.</li>
-            <li class="visual-split-point">வாசிப்பு, தியானம், உடல் நலம் மற்றும் இயற்கை விவசாயம் அனைத்தும் ஒருங்கிணைந்த முழுமனிதக் கல்வி.</li>
-          </ul>
-        </div>
-      </article>
-      <!-- 50/50 Split Feature: அறிவியல் மற்றும் வேத தத்துவ சங்கம அரங்கம் -->
-      <article class="visual-split-card reverse">
-        <div class="visual-split-media">
-          <img src="assets/images/lessons/grade9_shaddarshanas_dialogue.jpg" alt="அறிவியல் மற்றும் வேத தத்துவ சங்கம அரங்கம்" loading="lazy">
-          <div class="visual-split-badge">சாத்திர விஞ்ஞானம் • VEDIC-STEM DIALOGUE</div>
-        </div>
-        <div class="visual-split-content">
-          <div class="visual-split-tag">✦ மெய்யியல் கலந்துரையாடல்</div>
-          <h3 class="visual-split-title">அறிவியல் மற்றும் வேத தத்துவ சங்கம அரங்கம்</h3>
-          <div class="visual-split-sub">ஷட்தரிசன தர்க்கமும் நவீன விஞ்ஞான ஒருமைப்பாடும்</div>
-          <p class="visual-split-desc">பாரதத்தின் ஆறு பெருந்தரிசனங்களான நியாயம், வைசேடிகம், சாங்கியம், யோகம், மீமாம்சை மற்றும் வேதாந்தம் ஆகியவை பகுத்தறிவையும் ஆன்மீக விடுதலையையும் ஒருங்கே கற்பிக்கின்றன. உலகப் பிரபஞ்ச இயக்கம், குவாண்டம் ஆற்றல் மற்றும் மனோதத்துவ விழிப்புணர்வை பண்டைய ரிஷிகள் தர்க்க ரீதியாக ஆய்ந்து நிறுவிய மெய்ஞ்ஞான உரையாடல் அரங்கம் இதுவாகும்.</p>
-          <ul class="visual-split-points">
-            <li class="visual-split-point">நவீன இயற்பியல், நரம்பியல் மற்றும் அண்டவியல் கோட்பாடுகளுடன் சனாதன சாத்திரங்களின் நேரடி ஒப்பீடு.</li>
-            <li class="visual-split-point">தரம் 9 முதல் உயர்கல்வி வரை மாணவர்களுக்கு தர்க்க சிந்தனையும், சுயாதீன ஆய்வுப் பார்வையும் பயிற்றுவிக்கப்படுகிறது.</li>
-            <li class="visual-split-point">மத நல்லிணக்கம், அறநெறி மற்றும் தர்ம நெறிசார்ந்த அறிவியல் ஆளுமை உருவாக்கம்.</li>
-          </ul>
-        </div>
-      </article>
-    </section>
-
-
-    <!-- NOBLE LIVING & GRIHASTHA DHARMA FLAGSHIP CALLOUT -->
-    <section style="background: linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(13, 37, 53, 0.94)); border: 2px solid rgba(45, 212, 191, 0.4); border-radius: 18px; padding: 24px 28px; margin-top: 28px; margin-bottom: 28px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
-        <div style="max-width: 800px;">
-          <div style="display:inline-flex; align-items:center; gap:6px; background:rgba(45,212,191,0.15); color:#2dd4bf; border:1px solid rgba(45,212,191,0.35); padding:3px 12px; border-radius:12px; font-size:0.78rem; font-weight:700; text-transform:uppercase;">
-            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg> வாழ்வியல் நெறி உச்சம் • ULTIMATE CORE PURPOSE
-          </div>
-          <h3 style="color:#ffffff; font-size:1.35rem; font-weight:800; margin:10px 0 6px 0;">
-            "படிப்பதும் போதிப்பதும் அல்ல — தர்மத்தை வாழ்ந்து சான்றோனாகி குடும்பத்தை வழிநடத்துவதே அதிவேக முக்தி!"
-          </h3>
-          <p style="color:#cbd5e1; font-size:0.92rem; line-height:1.65; margin:0;">
-            மாணவர்கள் மற்றும் குடும்பங்கள் தினசரி ஆற்ற வேண்டிய 5 உன்னத வேள்விகள் (பஞ்ச மகா யக்ஞங்கள்), சினமின்மை, இல்லற நல்லிணக்கம் ஆகியவற்றை அளவிடும் <strong>தினசரி சாதனா டிராக்கர்</strong> மற்றும் உங்கள் வீட்டிற்கென பிரத்யேகமாக உருவாக்கக்கூடிய <strong>மாண்புறு குடும்ப அறநெறி சாசனம்</strong> இப்போது நேரலையில் உள்ளது!
-          </p>
-        </div>
-        <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <a href="kalvi.html#grihasthaTracker" style="background:linear-gradient(135deg, #059669, #0d9488); color:#ffffff; font-weight:800; font-size:0.86rem; padding:10px 18px; border-radius:10px; text-decoration:none; display:inline-flex; align-items:center; gap:6px; box-shadow:0 4px 12px rgba(5,150,105,0.35);">
-            <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>பஞ்ச மகா யக்ஞ டிராக்கர் <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-          </a>
-          <a href="kalvi.html#familyCharter" style="background:linear-gradient(135deg, #d4af37, #996515); color:#000000; font-weight:800; font-size:0.86rem; padding:10px 18px; border-radius:10px; text-decoration:none; display:inline-flex; align-items:center; gap:6px; box-shadow:0 4px 12px rgba(212,175,55,0.35);">
-            <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H4a2 2 0 0 0-2 2v13a3 3 0 0 0 3 3h13a3 3 0 0 0 3-3V5a2 2 0 0 0-2-2h-7"/><path d="M19 18a3 3 0 0 0 0-6H6a2 2 0 0 0 0 4h12"/><line x1="8" y1="7" x2="14" y2="7"/><line x1="8" y1="11" x2="12" y2="11"/></svg></span><span>குடும்ப சாசனம் பெறுக <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-
-        <!-- 3. VEDIC FOCUS & DINACHARYA STUDY HALL -->
-    <section class="study-room-panel" id="focusStudyHall">
-      <div style="text-align:center; max-width:800px; margin:0 auto 28px;">
-        <div style="display:inline-block; font-size:0.8rem; font-weight:700; color:var(--gold); background:rgba(212,175,55,0.1); border:1px solid rgba(212,175,55,0.3); padding:4px 14px; border-radius:20px; text-transform:uppercase; margin-bottom:10px;">
-          Virtual Gurukulam Focus Hall
-        </div>
-        <h2 style="color:#ffffff; font-size:1.85rem; font-weight:800; margin-bottom:10px;">
-          <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> குருகுல மெய்நிகர் தியான &amp; படிப்பு அரங்கம்
-        </h2>
-        <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.7;">
-          போமோடோரோ படிப்பு கடிகாரம், தியானப் பிராணாயாம வழிகாட்டி மற்றும் கோவில் மணி நாதத்துடன் கூடிய இணையப் படிப்பு அறை.
-        </p>
-      </div>
-
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:24px; align-items:center;">
-        <!-- Timer Box -->
-        <div class="timer-box">
-          <div style="margin-bottom:14px;">
-            <button type="button" class="timer-mode-btn active" id="modeBtnStudy" onclick="setTimerMode('study')"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> பாடம் (25 நிமி)</button>
-            <button type="button" class="timer-mode-btn" id="modeBtnBreath" onclick="setTimerMode('breath')"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-.8 2-1.5 3.5-1.5 5a1.5 1.5 0 0 0 3 0c0-1.5-.7-3-1.5-5z" fill="currentColor"/><path d="M5 13c0 4 3 6 7 6s7-2 7-6H5z"/><path d="M10 19v2h4v-2"/></svg> பிராணாயாமம் (5 நிமி)</button>
-            <button type="button" class="timer-mode-btn" id="modeBtnDeep" onclick="setTimerMode('deep')"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> ஆழ்நிலை (50 நிமி)</button>
-          </div>
-
-          <div class="timer-digits" id="timerDisplay">25:00</div>
-
-          <div style="display:flex; justify-content:center; align-items:center; margin-bottom:16px;">
-            <button type="button" class="timer-ctrl-btn" id="timerStartBtn" onclick="toggleTimer()">தொடங்கு (Start)</button>
-            <button type="button" class="timer-reset-btn" onclick="resetTimer()">மீட்டமை (Reset)</button>
-          </div>
-
-          <div style="display:flex; justify-content:center; align-items:center; gap:8px; font-size:0.85rem; color:#94a3b8;">
-            <input type="checkbox" id="bellSoundToggle" checked style="cursor:pointer;">
-            <label for="bellSoundToggle" style="cursor:pointer;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg> திருக்கோவில் மணி நாதம் (Web Audio)</label>
-            <button type="button" onclick="playTempleBell()" style="background:none; border:none; color:var(--gold); cursor:pointer; font-size:0.82rem; text-decoration:underline;">ஒலி சோதி</button>
-          </div>
-        </div>
-
-        <!-- Breath Pacer (4-7-8 Pranayama) -->
-        <div class="breath-pacer-box" style="background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.08); border-radius:16px;">
-          <div style="font-size:0.85rem; color:#38bdf8; font-weight:700; text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;">
-            4-7-8 வேதப் பிராணாயாம வழிகாட்டி
-          </div>
-          <div class="breath-circle" id="breathCircle">
-            <span style="font-size:2rem;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c-1.5 3-2 6-2 9 1 0 2-1 2-2 0 1 1 2 2 2 0-3-.5-6-2-9z"/><path d="M7 10c0 3 1.5 5 3 6-2 0-4-1.5-4.5-4 .5-.7 1-1.3 1.5-2z"/><path d="M17 10c0 3-1.5 5-3 6 2 0 4-1.5 4.5-4-.5-.7-1-1.3-1.5-2z"/><path d="M4 15c2 3 5 4 8 4s6-1 8-4c-2.5 0-4.5 1-8 1s-5.5-1-8-1z"/></svg></span>
-          </div>
-          <div class="breath-instruction" id="breathText">மூச்சை உள்ளிழுக்கவும் (Inhale 4s)</div>
-          <div class="breath-sub-instruction" id="breathSubText">மூக்கு வழியாக மென்மையாக உள்ளிழுக்கவும்</div>
-          <button type="button" id="breathToggleBtn" onclick="toggleBreathPacer()" style="margin-top:16px; background:rgba(56,189,248,0.15); border:1px solid rgba(56,189,248,0.4); color:#38bdf8; padding:6px 18px; border-radius:20px; font-size:0.85rem; font-weight:700; cursor:pointer;">
-            பயிற்சியைத் தொடங்கு
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. OFFICIAL DIGITAL GURUKULAM CERTIFICATE GENERATOR -->
-    <section id="certificateSection" style="margin: 48px 0;">
-      <div style="text-align:center; max-width:800px; margin:0 auto 24px;">
-        <div style="display:inline-block; font-size:0.8rem; font-weight:700; color:var(--gold); background:rgba(212,175,55,0.1); border:1px solid rgba(212,175,55,0.3); padding:4px 14px; border-radius:20px; text-transform:uppercase; margin-bottom:10px;">
-          Verifiable Academic Credential
-        </div>
-        <h2 style="color:#ffffff; font-size:1.85rem; font-weight:800; margin-bottom:10px;">
-          <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H4a2 2 0 0 0-2 2v13a3 3 0 0 0 3 3h13a3 3 0 0 0 3-3V5a2 2 0 0 0-2-2h-7"/><path d="M19 18a3 3 0 0 0 0-6H6a2 2 0 0 0 0 4h12"/><line x1="8" y1="7" x2="14" y2="7"/><line x1="8" y1="11" x2="12" y2="11"/></svg> குருகுலப் பட்டயச் சான்றிதழ் இயற்றி
-        </h2>
-        <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.7;">
-          பாடங்களை நிறைவு செய்த மாணவர்கள் தங்களின் அதிகாரப்பூர்வ குருகுல இணையப் பள்ளி சாதனைச் சான்றிதழை உடனடிப் பார்வையில் சரிபார்த்து அச்சிடலாம் அல்லது PDF ஆகச் சேமிக்கலாம்.
-        </p>
-      </div>
-
-      <!-- Certificate Controls -->
-      <div class="no-print" style="background:rgba(15,23,42,0.8); border:1px solid rgba(255,255,255,0.1); border-radius:14px; padding:18px 24px; max-width:800px; margin:0 auto 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
-        <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+    <!-- TAB 2: HIGHER STUDIES SUMMARY -->
+    <section id="schoolPaneCollege" data-mode-group="school" class="gkd-mode-pane">
+      <div class="clean-card-grid">
+        <div class="clean-card">
           <div>
-            <label style="font-size:0.8rem; color:#94a3b8; display:block; margin-bottom:4px;">சான்றிதழ் தரம்:</label>
-            <select id="certGradeSelect" onchange="updateCertificatePreview()" style="background:#0b111e; border:1px solid var(--gold); color:#ffffff; padding:6px 12px; border-radius:6px; font-family:inherit;">
-              <optgroup label="பாடசாலைப் பருவங்கள் (School Grades 1–12)">
-                <option value="தரம் 1 — பாலப் பருவம்">தரம் 1 — பாலப் பருவம் (Grade 1)</option>
-                <option value="தரம் 2 — பாலப் பருவம்">தரம் 2 — பாலப் பருவம் (Grade 2)</option>
-                <option value="தரம் 3 — பாலப் பருவம்">தரம் 3 — பாலப் பருவம் (Grade 3)</option>
-                <option value="தரம் 4 — பாலப் பருவம்">தரம் 4 — பாலப் பருவம் (Grade 4)</option>
-                <option value="தரம் 5 — இளம் பருவம்">தரம் 5 — இளம் பருவம் (Grade 5)</option>
-                <option value="தரம் 6 — இளம் பருவம்">தரம் 6 — இளம் பருவம் (Grade 6)</option>
-                <option value="தரம் 7 — இளம் பருவம்">தரம் 7 — இளம் பருவம் (Grade 7)</option>
-                <option value="தரம் 8 — இளம் பருவம்">தரம் 8 — இளம் பருவம் (Grade 8)</option>
-                <option value="தரம் 9 — உயர்நிலைப் பருவம்">தரம் 9 — உயர்நிலைப் பருவம் (Grade 9)</option>
-                <option value="தரம் 10 — உயர்நிலைப் பருவம்">தரம் 10 — உயர்நிலைப் பருவம் (Grade 10 O/L)</option>
-                <option value="தரம் 11 — மேல்நிலைப் பருவம்">தரம் 11 — மேல்நிலைப் பருவம் (Grade 11)</option>
-                <option value="தரம் 12 — மேல்நிலைப் பருவம்">தரம் 12 — மேல்நிலைப் பருவம் (Grade 12 A/L)</option>
-              </optgroup>
-              <optgroup label="உயர்கல்வி வித்யாபீடப் பட்டங்கள் (Collegiate & Research)">
-                <option value="இளங்கலை (B.A. சனாதன தர்மம் &amp; அறிவியல்)">இளங்கலை • B.A. / B.Sc. (3 ஆண்டுகள்)</option>
-                <option value="முதுகலை (M.A. ஆச்சார்ய மெய்யியல்)">முதுகலை • M.A. Acharya (2 ஆண்டுகள்)</option>
-                <option value="முனைவர் ஆய்வு (Ph.D. மெய்ஞ்ஞான ஆய்வுப் பட்டம்)">முனைவர் ஆய்வு • Ph.D. Doctoral Fellowship</option>
-                <option value="ஆசிரம தர்ம பட்டயம் (Ashram Dharma Fellowship)">ஆசிரம தர்ம பட்டயம் (Ashram Dharma Fellowship)</option>
-              </optgroup>
-            </select>
+            <div style="font-size:0.76rem; color:#38bdf8; font-weight:800;">3 ஆண்டுகள் • 6 பருவங்கள்</div>
+            <h3 style="color:#fff; font-size:1.12rem; margin:6px 0;">🎓 1. இளங்கலை (B.A. / B.Sc.)</h3>
+            <p style="color:#cbd5e1; font-size:0.86rem; line-height:1.55; margin:0;">வேத தத்துவம், தமிழ் மறைகள், சைவ சித்தாந்த அடிப்படை மற்றும் யோக உளவியல்.</p>
           </div>
+          <a href="higher-studies.html#tierUG" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">பாடத்திட்டம் திறக்க &rarr;</a>
         </div>
-
-        <button type="button" onclick="window.print()" class="sheet-btn sheet-btn-view" style="padding:10px 24px; font-weight:700; display:inline-flex; align-items:center; gap:8px;">
-          <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> சான்றிதழை அச்சிடுக / PDF</span>
-        </button>
-      </div>
-
-      <!-- Live Certificate Frame -->
-      <div class="certificate-preview-card" id="certificateFrame">
-        <div class="certificate-seal"><svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg></div>
-        <div class="certificate-title-tamil">குரு குல தேசம் — இணையப் பள்ளி</div>
-        <div class="certificate-title-en">GURU KULA DESAM VEDIC-MODERN ACADEMY</div>
-        
-        <div style="font-size:0.85rem; color:#94a3b8; margin-top:14px; text-transform:uppercase; letter-spacing:2px;">
-          சாதனைப் பட்டயச் சான்றிதழ் • CERTIFICATE OF ACADEMIC MERIT
-        </div>
-
-        <div style="margin-top:20px; color:#cbd5e1; font-size:1.05rem;">
-          இச்சான்றிதழ் பெருமதிப்புடன் வழங்கப்படுகிறது:
-        </div>
-
-        <div class="certificate-student-name" id="certStudentNameDisplay">
-          செல்வன் / செல்வி மாணவர்
-        </div>
-
-        <div class="certificate-body-tamil" id="certBodyDisplay">
-          மேற்குறிப்பிட்ட மாணவர் குரு குல தேசத்தின் அதிநவீன சனாதன வேத தர்மக் கல்வி நெறிமுறைகளின் கீழ் <strong>தரம் 1</strong> பாடத்திட்டம், நவீன அறிவியல் ஒப்பீடுகள், தினசரி தர்ம சாதனை மற்றும் வினாடி-வினாத் தேர்வுகளை முழுமையாக நிறைவு செய்து இப்பேறுபெற்ற சான்றிதழைப் பெறுகிறார் எனச் சான்றளிக்கப்படுகிறது.
-        </div>
-
-        <div class="certificate-meta-row">
-          <div style="text-align:left;">
-            <div>பதிவு எண் (Credential ID): <strong style="color:#ffffff;" id="certUidDisplay">GKD-2026-8842</strong></div>
-            <div>வழங்கப்பட்ட நாள்: <span id="certDateDisplay">07-10-2026</span></div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-size:1.4rem; color:var(--gold);"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-.8 2-1.5 3.5-1.5 5a1.5 1.5 0 0 0 3 0c0-1.5-.7-3-1.5-5z" fill="currentColor"/><path d="M5 13c0 4 3 6 7 6s7-2 7-6H5z"/><path d="M10 19v2h4v-2"/></svg></div>
-            <div style="font-size:0.75rem; color:#cbd5e1; letter-spacing:1px;">அங்கீகரிக்கப்பட்ட முத்திரை</div>
-          </div>
-          <div style="text-align:right;">
-            <div style="border-bottom:1px solid rgba(255,255,255,0.3); padding-bottom:4px; min-width:140px; font-weight:700; color:#ffffff;">ஆச்சார்ய குரு பீடம்</div>
-            <div style="font-size:0.75rem; color:#94a3b8; margin-top:2px;">Academic Dean &amp; Acharya</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. ACTIVE RECALL FLASHCARDS -->
-    <section id="flashcardsSection" style="margin: 48px 0;">
-      <div style="text-align:center; max-width:800px; margin:0 auto 24px;">
-        <div style="display:inline-block; font-size:0.8rem; font-weight:700; color:#38bdf8; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3); padding:4px 14px; border-radius:20px; text-transform:uppercase; margin-bottom:10px;">
-          Spaced Repetition &amp; Active Recall
-        </div>
-        <h2 style="color:#ffffff; font-size:1.85rem; font-weight:800; margin-bottom:10px;">
-          <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> வேத-அறிவியல் நினைவாற்றல் வினா அட்டைகள்
-        </h2>
-        <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.7;">
-          வினா அட்டையைக் கிளிக் செய்து விடையையும், அதனுடன் இணைந்த நவீன அறிவியல் உண்மையையும் பாருங்கள்.
-        </p>
-      </div>
-
-      <div class="flashcards-container">
-        <div class="flashcard-box" id="flashcardBox" onclick="flipFlashcard()">
-          <span class="flashcard-badge" id="fcBadge">அட்டை 1 / 6 • தரம் 2</span>
-          <div class="flashcard-q" id="fcQuestion">
-            திருநீற்றை நெற்றியில் மூன்று கோடுகளாக அணிவதன் தத்துவம் மற்றும் மருத்துவ நன்மை யாது?
-          </div>
-          <div class="flashcard-a" id="fcAnswer">
-            <strong>விடை:</strong> திரிபுண்டரம் என்பது மும்மலங்களை சுட்டெரிக்கும் சங்கற்பம். மருத்துவ ரீதியாக, நாட்டுப் பசுவின் விபூதி நெற்றியின் ஆக்ஞா மையத்தைக் குளிர்வித்து தலைவலி, சைனஸ் போன்றவற்றை நீக்கி நினைவாற்றலைத் தூண்டுகிறது.
-          </div>
-          <div class="flashcard-flip-prompt"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg> விடையைக் காண அட்டையைக் கிளிக் செய்க (Click to Flip)</div>
-        </div>
-
-        <div style="display:flex; justify-content:center; align-items:center; gap:16px; margin-top:16px;">
-          <button type="button" class="sheet-btn sheet-btn-prev" onclick="prevFlashcard()"><svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg> முந்தைய அட்டை</button>
-          <button type="button" class="sheet-btn sheet-btn-next" onclick="nextFlashcard()">அடுத்த அட்டை <svg class="gkd-icon gkd-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
-        </div>
-      </div>
-    </section>
-
-
-    
-      <!-- ==========================================================================
-           VEDIC & 18 MAHAPURANA CURRICULAR COURSE HUB (100% ONLINE SCHOOL CORE)
-           "Puranas & Itihasas First Before Everything"
-           ========================================================================== -->
-      <section class="puranic-school-hub" id="vedicPuranicHub" style="margin: 56px 0; background: linear-gradient(180deg, rgba(8, 20, 36, 0.98) 0%, rgba(3, 10, 20, 0.99) 100%); border: 1px solid rgba(212, 175, 55, 0.45); border-radius: 24px; padding: 36px 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.15);">
-        
-        <!-- Header Banner -->
-        <div style="text-align: center; max-width: 900px; margin: 0 auto 36px;">
-          <div style="display: inline-flex; align-items: center; gap: 8px; background: rgba(212, 175, 55, 0.14); color: var(--gold-bright); border: 1px solid rgba(212, 175, 55, 0.4); padding: 5px 18px; border-radius: 24px; font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 14px;">
-            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            <span>வேதக் கல்வி அடிப்படை நெறிமுறை • Foundations of Dharmic Pedagogy</span>
-          </div>
-          <h2 style="color: #ffffff; font-size: 2.2rem; font-weight: 900; line-height: 1.25; margin-bottom: 14px; letter-spacing: -0.01em;">
-            18 மகாபுராண &amp; இதிகாச முழுமையான வேதப் பாடத்திட்டம்
-          </h2>
-          <p style="color: #38bdf8; font-size: 1.15rem; font-weight: 700; margin-bottom: 12px;">
-            "புராணங்களையும் இதிகாசங்களையும் முழுமையாகக் கற்கும் மாணவனே உலக அறிவை எளிதில் வெற்றி கொள்கிறான்!"
-          </p>
-          <p style="color: #cbd5e1; font-size: 1.05rem; line-height: 1.85; margin: 0 auto; max-width: 820px;">
-            கற்பனை நாவலாகவோ வெறும் கதையாகவோ இல்லாமல், ஒவ்வொரு மகாபுராணமும் <strong>அத்தியாய வாரியாக, மூல சுலோகம், எளிய உரை, ஆழமான சிந்தனை வினாக்கள் (Questions Bank), இல்லற தர்ம நடைமுறை (3 Ds) மற்றும் மாணவர் செயல் திட்டங்களாகப் (Activity Projects)</strong> பிரிக்கப்பட்டு பெரிய எழுத்துருவில் விளக்கப் படங்களுடன் போதிக்கப்படுகிறது.
-          </p>
-        </div>
-
-        <!-- 4 Educational Stages Grid (100% Online Vedic School Path) -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 36px;">
-          
-          <!-- Stage 1: மழலைப் பருவம் (Grades 1-4) -->
-          <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.3s ease;">
-            <div style="position: relative; height: 190px; overflow: hidden;">
-              <img src="assets/images/lessons/disciples_under_sacred_tree.jpg" alt="மழலைப் பருவம்" style="width: 100%; height: 100%; object-fit: cover;">
-              <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(15, 23, 42, 0.95) 100%);"></div>
-              <span style="position: absolute; bottom: 12px; left: 16px; background: rgba(56, 189, 248, 0.9); color: #02131e; font-weight: 800; font-size: 0.8rem; padding: 4px 12px; border-radius: 6px;">
-                நிலை 1 • தரம் 1 - 4 (Grades 1-4)
-              </span>
-            </div>
-            <div style="padding: 22px; flex: 1; display: flex; flex-direction: column;">
-              <h3 style="color: #7dd3fc; font-size: 1.35rem; font-weight: 800; margin-bottom: 8px;">
-                ஆதி சிருஷ்டி &amp; 14 மனுக்களின் சரிதம்
-              </h3>
-              <p style="color: #e2e8f0; font-size: 0.98rem; line-height: 1.75; margin-bottom: 16px;">
-                பிரம்மா முதல் மனுக்கள், பிரகலாதன்-துருவன் பக்தி, விநாயகர்-அனுமன் பேராற்றல், பஞ்சபூதங்களின் இயற்கை ஆராதனை மற்றும் பெரியோரை வணங்கும் பால தர்ம ஒழுக்கம்.
-              </p>
-              <div style="background: rgba(0,0,0,0.3); border-radius: 10px; padding: 12px; margin-bottom: 16px; font-size: 0.88rem; color: #94a3b8;">
-                <strong style="color: #facc15;">பாடப் பிரிவுகள்:</strong> மூல சுலோகம் • வண்ண ஓவியக் காட்சி • 4 சிந்தனை வினாக்கள் • 3 Ds (கடமை, கட்டுப்பாடு, கண்ணியம்)
-              </div>
-              <div style="margin-top: auto;">
-                <a href="tharam-1.html" class="sheet-btn sheet-btn-view" style="width: 100%; text-align: center; text-decoration: none; display: block; font-weight: 700; padding: 10px;">
-                  தரம் 1-4 பாடங்களைத் தொடங்குக &rarr;
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Stage 2: இளம் பருவம் (Grades 5-8) -->
-          <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(250, 204, 21, 0.35); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.3s ease;">
-            <div style="position: relative; height: 190px; overflow: hidden;">
-              <img src="assets/images/lessons/gentle_justice_governance.jpg" alt="இளம் பருவம்" style="width: 100%; height: 100%; object-fit: cover;">
-              <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(15, 23, 42, 0.95) 100%);"></div>
-              <span style="position: absolute; bottom: 12px; left: 16px; background: rgba(250, 204, 21, 0.9); color: #02131e; font-weight: 800; font-size: 0.8rem; padding: 4px 12px; border-radius: 6px;">
-                நிலை 2 • தரம் 5 - 8 (Grades 5-8)
-              </span>
-            </div>
-            <div style="padding: 22px; flex: 1; display: flex; flex-direction: column;">
-              <h3 style="color: #fde047; font-size: 1.35rem; font-weight: 800; margin-bottom: 8px;">
-                சூரிய-சந்திர குல இதிகாச தர்மங்கள்
-              </h3>
-              <p style="color: #e2e8f0; font-size: 0.98rem; line-height: 1.75; margin-bottom: 16px;">
-                ராமாயண ராஜதர்மம், மகாபாரத நீதி விவாதங்கள், விதுர நீதி, சாகரன்-பகீரதன் கங்கை வருகை, யயாதி-புரு தியாக நெறி, சதுர் ஆசிரம வாழ்வியல் அடிப்படைகள்.
-              </p>
-              <div style="background: rgba(0,0,0,0.3); border-radius: 10px; padding: 12px; margin-bottom: 16px; font-size: 0.88rem; color: #94a3b8;">
-                <strong style="color: #facc15;">பாடப் பிரிவுகள்:</strong> விரிவுரை விளக்கம் • அறத்தின் வெற்றி காட்சி • யட்ச பிரஸ்ன வினா வங்கி • சமூக நலச் செயல் திட்டம்
-              </div>
-              <div style="margin-top: auto;">
-                <a href="tharam-5.html" class="sheet-btn sheet-btn-view" style="width: 100%; text-align: center; text-decoration: none; display: block; font-weight: 700; padding: 10px;">
-                  தரம் 5-8 பாடங்களைத் தொடங்குக &rarr;
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Stage 3: உயர்நிலைப் பருவம் (Grades 9-10) -->
-          <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.3s ease;">
-            <div style="position: relative; height: 190px; overflow: hidden;">
-              <img src="assets/images/lessons/grade10_temple_chariot_festival.jpg" alt="உயர்நிலைப் பருவம்" style="width: 100%; height: 100%; object-fit: cover;">
-              <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(15, 23, 42, 0.95) 100%);"></div>
-              <span style="position: absolute; bottom: 12px; left: 16px; background: rgba(52, 211, 153, 0.9); color: #02131e; font-weight: 800; font-size: 0.8rem; padding: 4px 12px; border-radius: 6px;">
-                நிலை 3 • தரம் 9 - 10 (Grades 9-10)
-              </span>
-            </div>
-            <div style="padding: 22px; flex: 1; display: flex; flex-direction: column;">
-              <h3 style="color: #6ee7b7; font-size: 1.35rem; font-weight: 800; margin-bottom: 8px;">
-                18 புராண தத்துவங்கள் &amp; ராஜநீதி
-              </h3>
-              <p style="color: #e2e8f0; font-size: 0.98rem; line-height: 1.75; margin-bottom: 16px;">
-                விஷ்ணு, பாகவத, மத்ஸ்ய, வாயு, கூர்ம, சிவ புராண சிருஷ்டி கோட்பாடுகள், காலக் கணக்குகள் (யுகங்கள், கல்பங்கள்), அண்டவியல் விஞ்ஞானம், பதி-பசு-பாச சிந்தனைகள்.
-              </p>
-              <div style="background: rgba(0,0,0,0.3); border-radius: 10px; padding: 12px; margin-bottom: 16px; font-size: 0.88rem; color: #94a3b8;">
-                <strong style="color: #facc15;">பாடப் பிரிவுகள்:</strong> வேத-அறிவியல் ஒப்பீடு • தர்க்க வினாக்கள் • மாணவர் சுயமதிப்பீடு LMS • இல்லற ஒழுக்க நெறி
-              </div>
-              <div style="margin-top: auto;">
-                <a href="tharam-9.html" class="sheet-btn sheet-btn-view" style="width: 100%; text-align: center; text-decoration: none; display: block; font-weight: 700; padding: 10px;">
-                  தரம் 9-10 பாடங்களைத் தொடங்குக &rarr;
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Stage 4: முதுநிலை & உயர்கல்வி (Grades 11-12 & Higher) -->
-          <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(192, 132, 252, 0.35); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.3s ease;">
-            <div style="position: relative; height: 190px; overflow: hidden;">
-              <img src="assets/images/lessons/grade11_nachiketas_yama.jpg" alt="முதுநிலைப் பருவம்" style="width: 100%; height: 100%; object-fit: cover;">
-              <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(15, 23, 42, 0.95) 100%);"></div>
-              <span style="position: absolute; bottom: 12px; left: 16px; background: rgba(192, 132, 252, 0.9); color: #02131e; font-weight: 800; font-size: 0.8rem; padding: 4px 12px; border-radius: 6px;">
-                நிலை 4 • தரம் 11 - 12 (Grades 11-12)
-              </span>
-            </div>
-            <div style="padding: 22px; flex: 1; display: flex; flex-direction: column;">
-              <h3 style="color: #e9d5ff; font-size: 1.35rem; font-weight: 800; margin-bottom: 8px;">
-                உபநிடதங்கள், பகவத் கீதை &amp; சாங்கிய யோகம்
-              </h3>
-              <p style="color: #e2e8f0; font-size: 0.98rem; line-height: 1.75; margin-bottom: 16px;">
-                கடோபநிடத நசிகேதன்-எமதர்ம உரையாடல், பஞ்ச கோசங்கள், பகவத் கீதையின் நிஷ்காம கர்ம யோகம், மன அழுத்த மேலாண்மை மற்றும் ஜீவன் முக்தி மெய்யறிவு.
-              </p>
-              <div style="background: rgba(0,0,0,0.3); border-radius: 10px; padding: 12px; margin-bottom: 16px; font-size: 0.88rem; color: #94a3b8;">
-                <strong style="color: #facc15;">பாடப் பிரிவுகள்:</strong> ஆழமான வேதாந்த தியானம் • தத்துவ ஆய்வு வினாக்கள் • ஆய்வுக் கட்டுரை சாதனா • சான்றிதழ் தேர்வு
-              </div>
-              <div style="margin-top: auto;">
-                <a href="tharam-11.html" class="sheet-btn sheet-btn-view" style="width: 100%; text-align: center; text-decoration: none; display: block; font-weight: 700; padding: 10px;">
-                  தரம் 11-12 பாடங்களைத் தொடங்குக &rarr;
-                </a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Interactive Direct Access Banner -->
-        <div style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(20, 184, 166, 0.12) 100%); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 16px; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+        <div class="clean-card">
           <div>
-            <h4 style="color: #ffffff; font-size: 1.2rem; font-weight: 800; margin-bottom: 4px;">
-              யார் நாம்? — 285 முன்னோர்கள், 14 மனுக்கள் &amp; சூரிய-சந்திர குல முழு வம்சாவளி
-            </h4>
-            <p style="color: #cbd5e1; font-size: 0.94rem; margin: 0;">
-              12 புராணங்கள், இதிகாசங்கள் மற்றும் கல்வெட்டுகள் வழி தொகுக்கப்பட்ட வரலாற்றுப் பரம்பரை வரைபடம்.
-            </p>
+            <div style="font-size:0.76rem; color:#34d399; font-weight:800;">2 ஆண்டுகள் • ஆச்சார்யா</div>
+            <h3 style="color:#fff; font-size:1.12rem; margin:6px 0;">📜 2. முதுகலை (M.A.)</h3>
+            <p style="color:#cbd5e1; font-size:0.86rem; line-height:1.55; margin:0;">பிரஸ்தானத்ரயம் (உபநிடதம், பிரம்ம சூத்திரம், கீதை) மற்றும் 14 மெய்கண்ட சாத்திரங்கள்.</p>
           </div>
-          <a href="who-we-are.html" class="sheet-btn sheet-btn-view" style="padding: 10px 22px; font-weight: 700; font-size: 0.95rem; text-decoration: none; white-space: nowrap;">
-            வம்சாவளி வரைபடம் காண்க &rarr;
-          </a>
+          <a href="higher-studies.html#tierPG" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">பாடத்திட்டம் திறக்க &rarr;</a>
         </div>
-
-      </section>
-
-
-      <!-- Graduation Bridge to Higher Studies -->
-    <section style="background: linear-gradient(135deg, rgba(8, 14, 26, 0.95), rgba(15, 23, 42, 0.95)); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 18px; padding: 26px 30px; margin: 48px 0; box-shadow: 0 12px 35px rgba(0,0,0,0.5); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;">
-      <div style="max-width:780px;">
-        <div style="display:inline-flex; align-items:center; gap:6px; background:rgba(212,175,55,0.12); color:var(--gold-bright); border:1px solid rgba(212,175,55,0.3); padding:3px 12px; border-radius:14px; font-size:0.78rem; font-weight:700; text-transform:uppercase; margin-bottom:8px;">
-          <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg> Post-School Collegiate Fellowship</span>
+        <div class="clean-card">
+          <div>
+            <div style="font-size:0.76rem; color:#c084fc; font-weight:800;">ஆராய்ச்சிப் பட்டம்</div>
+            <h3 style="color:#fff; font-size:1.12rem; margin:6px 0;">⚛️ 3. முனைவர் ஆய்வு (Ph.D.)</h3>
+            <p style="color:#cbd5e1; font-size:0.86rem; line-height:1.55; margin:0;">வேதாந்தம், நரம்பியல் உணர்வு நிலைகள் மற்றும் ஆகமக் கட்டடக்கலை ஒப்பாய்வு.</p>
+          </div>
+          <a href="higher-studies.html#tierPhD" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">ஆய்வுத் துறைகள் &rarr;</a>
         </div>
-        <h3 style="color:#ffffff; font-size:1.35rem; font-weight:800; margin-bottom:6px;">
-          பள்ளிப் படிப்பை முடித்த சாதகர்களுக்கு: வேதாந்த வித்யாபீடம் — உயர்கல்விப் பட்டயம்
-        </h3>
-        <p style="color:#cbd5e1; font-size:0.92rem; line-height:1.7; margin:0;">
-          ஆர்ஷ வித்யா, சின்மயா, மற்றும் ராமகிருஷ்ண மிஷன் உயர்கல்வி அமைப்புகளின் 5 முதன்மை ஆய்வுத் துறைகள்: பிரஸ்தானத்ரயம், விவேகசூடாமணி, சிவஞானபோதம், தர்க்க அளவையியல் &amp; பிரயோக வேதாந்தம்.
-        </p>
-      </div>
-      <a href="higher-studies.html" class="sheet-btn sheet-btn-view" style="padding:12px 24px; font-size:0.95rem; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px; border-color:var(--gold);">
-        <span>உயர்கல்வி வித்யாபீடம் <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-      </a>
-    </section>
-
-    <!-- 6. DUAL-TRACK 12-GRADE ROADMAP TABLE -->
-    <section class="dual-track-section" id="roadmapSection" style="margin: 56px 0;">
-      <div style="text-align:center; max-width:850px; margin:0 auto 32px;">
-        <div style="display:inline-block; font-size:0.8rem; font-weight:700; color:var(--gold); background:rgba(212,175,55,0.1); border:1px solid rgba(212,175,55,0.3); padding:4px 14px; border-radius:20px; text-transform:uppercase; margin-bottom:10px;">
-          Comprehensive 12-Tier Curriculum
-        </div>
-        <h2 style="color:#ffffff; font-size:1.85rem; font-weight:800; margin-bottom:10px;">
-          <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> 12 தரங்களுக்கான இருவழிப் பாடத்திட்ட வரைபடம்
-        </h2>
-        <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.7;">
-          பாரம்பரிய வேத-சித்தாந்த மெய்யறிவும், 21-ஆம் நூற்றாண்டு நவீன அறிவியல்-தொழில்நுட்பத் திறன்களும் ஒரே பார்வையில்.
-        </p>
-      </div>
-
-      <div style="background:rgba(15,23,42,0.85); border:1px solid rgba(56,189,248,0.25); border-radius:16px; overflow:hidden; box-shadow:0 12px 35px rgba(0,0,0,0.5);">
-        <div style="overflow-x:auto;">
-          <table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.92rem;">
-            <thead>
-              <tr style="background:rgba(56,189,248,0.12); border-bottom:1px solid rgba(56,189,248,0.3); color:#38bdf8;">
-                <th style="padding:14px 18px; font-weight:700;">தரம் &amp; WBS</th>
-                <th style="padding:14px 18px; font-weight:700;">வேத &amp; சைவ நெறிப் பாடம் (Traditional Shastras)</th>
-                <th style="padding:14px 18px; font-weight:700;">21-ஆம் நூற்றாண்டு அறிவியல் &amp; திறன் (Modern STEM &amp; Life Skills)</th>
-                <th style="padding:14px 18px; font-weight:700; text-align:center;">பாடம் தொடங்கு</th>
-              </tr>
-            </thead>
-            <tbody style="color:#cbd5e1;">
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G01</span> தரம் 1</td>
-                <td style="padding:14px 18px;">அகர வரிசை நற்பண்புகள், அறம், இன்சொல், ஈகை, இறை வணக்கம்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">பஞ்சபூத உணர்வுசார் விளையாட்டு, திரைநேரக் கட்டுப்பாடு, இயற்கை நேசம்</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-1.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.015);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G02</span> தரம் 2</td>
-                <td style="padding:14px 18px;">சிவ சின்னங்கள், திருக்கோயில் வழிபாடு, கொன்றை வேந்தன், ஜீவகாருண்யம்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">கட்டட ஒலியியல், நரம்பியல் குளிர்ச்சி, ஆக்ஸிடோசின் சுரப்பு, நற்பழக்க உருவாக்கம்</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-2.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G03</span> தரம் 3</td>
-                <td style="padding:14px 18px;">சமயக் குரவர் நால்வர், திருவெம்பாவை, பஞ்ச பூதத் தலங்கள், மூதுரை</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">சிர்காடியன் உயிரியல் (அதிகாலை விழிப்பு), பருப்பொருள் நிலைகள், புவி ஈர்ப்பு சமநிலை</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-3.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.015);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G04</span> தரம் 4</td>
-                <td style="padding:14px 18px;">பன்னிரு திருமுறைகள், அப்பர் தேவார அமைதி, விரதங்கள், சாத்வீக உணவு</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">ஆட்டோஃபேஜி (Autophagy/நோன்பு), குடல் நுண்ணுயிர் செரோடோனின், பதற்றத் தணிப்பு</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-4.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G05</span> தரம் 5</td>
-                <td style="padding:14px 18px;">63 நாயன்மார்கள் தியாகம், சுந்தரர் அடியார்தொகை, குறள் அறத்துப்பால், ருத்ரம்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">மிரர் நியூரான் தியாக உணர்வு, முன்கபால முடிவெடுத்தல், வாய்மை நரம்பியல்</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-5.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.015);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G06</span> தரம் 6</td>
-                <td style="padding:14px 18px;">நான்கு வேதக் கட்டமைப்பு, குரு-சீடர் மந்திரம், பதி பசு பாசம், பஞ்ச மகா யக்ஞம்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">தகவல் ஒலி குறியாக்கம், நரம்பியல் ஒத்திசைவு, சுழற்சிப் பொருளாதாரம் (SDGs)</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-6.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G07</span> தரம் 7</td>
-                <td style="padding:14px 18px;">வேத மகா வாக்கியங்கள், புருஷார்த்தங்கள், பெரியபுராண வீரம், கர்ம விதி</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">குவாண்டம் ஒருமைப்பாடு, மாஸ்லோவின் முழுமைத் தேவை, நியூட்டனின் எதிர்வினை விதி</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-7.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.015);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G08</span> தரம் 8</td>
-                <td style="padding:14px 18px;">கீதையின் கர்ம யோகம், மெய்கண்ட சாத்திரங்கள், பன்னிரு திருமுறைப் பண்ணிசை</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">ஃப்ளோ நிலை (Flow State), மூளை அலை ஒத்திசைவு, பற்றற்ற செயல் திறன்</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-8.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G09</span> தரம் 9</td>
-                <td style="padding:14px 18px;">28 சைவ ஆகமங்கள், உடலே ஆலயம் மனித உடலியல், ஷட்தர்சனங்கள், யம நியமங்கள்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">பயோமார்பிக் கட்டடக் கலை, வேகல் சமநிலை (Vagal Tone), டிஜிட்டல் நச்சுநீக்கம்</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-9.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.015);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G10</span> தரம் 10</td>
-                <td style="padding:14px 18px;">பதி பசு பாசம் முழுமை, சரியை கிரியை யோக ஞானம், காஞ்சி பெரியவா போதனைகள்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">காய்ஸென் படிமுறை பரிணாமம், சந்திர-சூரிய நாளமில்லா சுரப்பி இயக்கம், O/L வழிகாட்டி</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-10.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G11</span> தரம் 11</td>
-                <td style="padding:14px 18px;">நான்கு தத்துவ தரிசன ஒப்பாய்வு, கடோபநிடத நசிகேதன், சிவஞானபோத தர்க்கம்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">அழிவின்மை ஆற்றல் மாறாக் கோட்பாடு, கணித நிரூபண தர்க்கம், பஞ்ச கோச உளவியல்</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-11.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-              <tr style="background:rgba(255,255,255,0.015);">
-                <td style="padding:14px 18px; font-weight:700; color:#ffffff;"><span class="wbs-code">WBS G12</span> தரம் 12</td>
-                <td style="padding:14px 18px;">ஜீவன் முக்தி, திருமந்திரம் &amp; தாயுமானவர், நடராஜர் தாண்டவம், சனாதன விஸ்வ தர்மம்</td>
-                <td style="padding:14px 18px; color:#2dd4bf;">காமா ஒத்திசைவு பேரமைதி, CERN அணு ஆராய்ச்சி, புத்தாக்க தகவமைப்பு, உலகளாவிய தலைமை</td>
-                <td style="padding:14px 18px; text-align:center;"><a href="tharam-12.html" class="sheet-btn sheet-btn-view" style="padding:4px 12px; font-size:0.8rem; text-decoration:none;">தொடங்கு <svg class="gkd-icon gkd-external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a></td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="clean-card">
+          <div>
+            <div style="font-size:0.76rem; color:#fbbf24; font-weight:800;">1 ஆண்டு சிறப்புப் பயிற்சி</div>
+            <h3 style="color:#fff; font-size:1.12rem; margin:6px 0;">🏛️ 4. உயர் பட்டயங்கள்</h3>
+            <p style="color:#cbd5e1; font-size:0.86rem; line-height:1.55; margin:0;">திருமுறை இசை, சித்த மருத்துவ நல்வாழ்வு மற்றும் சுத்த சன்மார்க்க சேவைப் பட்டயம்.</p>
+          </div>
+          <a href="higher-studies.html#tierFellowship" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">பட்டய விவரம் &rarr;</a>
         </div>
       </div>
     </section>
 
+    <!-- TAB 3: PARENT GUIDE & 3 Ds SADHANA -->
+    <section id="parentGuide" data-mode-group="school" class="gkd-mode-pane">
+      <div class="clean-card-grid">
+        <div class="clean-card">
+          <div>
+            <h3 style="color:#fde68a; font-size:1.08rem; margin:0 0 8px;">🪔 1. கடமை (Duty)</h3>
+            <p style="color:#cbd5e1; font-size:0.87rem; line-height:1.6; margin:0;">காலையில் பெற்றோர்-குரு வணக்கம், பள்ளிப் பாடங்களை அன்றே முடித்தல் மற்றும் இல்லத்தில் சிறு உதவிகள் செய்தல்.</p>
+          </div>
+        </div>
+        <div class="clean-card">
+          <div>
+            <h3 style="color:#5eead4; font-size:1.08rem; margin:0 0 8px;">🧘 2. கட்டுப்பாடு (Discipline)</h3>
+            <p style="color:#cbd5e1; font-size:0.87rem; line-height:1.6; margin:0;">தினமும் 15 நிமிடம் திருமுறை/திருக்குறள் வாசிப்பு, திரை நேரக் கட்டுப்பாடு மற்றும் 5 நிமிட அமைதித் தியானம்.</p>
+          </div>
+        </div>
+        <div class="clean-card">
+          <div>
+            <h3 style="color:#c084fc; font-size:1.08rem; margin:0 0 8px;">🌸 3. கண்ணியம் (Dignity)</h3>
+            <p style="color:#cbd5e1; font-size:0.87rem; line-height:1.6; margin:0;">இன்சொல் பேசுதல், வாய்மை காத்தல், விருந்தோம்பல் மற்றும் வாயில்லா உயிர்களிடம் கருணை காட்டுதல்.</p>
+          </div>
+        </div>
+        <div class="clean-card">
+          <div>
+            <h3 style="color:#fff; font-size:1.08rem; margin:0 0 8px;">👨‍👩‍👧 பெற்றோர் வழிகாட்டல்</h3>
+            <p style="color:#cbd5e1; font-size:0.87rem; line-height:1.6; margin:0;">வாரம் 3–4 நாட்கள் மாலை 25 நிமிடங்கள் குழந்தையோடு இணைந்து ஒரு புராணக் கதை மற்றும் ஒரு திருவாக்கை உரையாடி மகிழுங்கள்.</p>
+          </div>
+          <a href="grihastha.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">குடும்ப சாசனம் &amp; டிராக்கர் &rarr;</a>
+        </div>
+      </div>
+    </section>
   </main>
-
-          <footer class="site-footer" id="siteFooter">
-    <div class="footer-container">
-      <div class="footer-col">
-        <h4>குரு குல தேசம் (Guru Kula Desam)</h4>
-        <p>அனைத்து மெய்ஞ்ஞானக் கருத்துக்கள், திருமுறைகள், திருக்குறள், இறை இசை மற்றும் வாழ்வியல் தர்மங்கள் அனைத்தும் பள்ளிப் பாடத்திட்டம் (தரம் 1-12) மற்றும் உயர்கல்வி வித்யாபீடத்தின் (B.A., M.A., Ph.D.) 4 வேத வாழ்வியல் நெறிகளுக்குள் (28 உட்பிரிவுகள்) ஒருங்கிணைக்கப்பட்டுள்ளன.</p>
-        <p style="margin-top: 10px; color: var(--gold); font-weight: 600;">தரம் &rarr; 4 வேத நெறிகள் &rarr; 7 உட்பிரிவுகள் &rarr; 5-பக்க விரிவான பாடங்கள்</p>
-        <div style="margin-top: 14px; font-size: 0.84rem; color: #94a3b8; line-height: 1.6; border-left: 2px solid var(--gold); padding-left: 12px;">
-          <strong>மைய வளாகம்:</strong> 32, SSS Jaya Enclave, Kovaipudur, Coimbatore, 641042, Tamil Nadu, India.
-        </div>
+  <!-- UNIFIED WHISPER-QUIET 1-LINE FOOTER -->
+  <footer class="gkd-site-footer no-print" id="siteFooter">
+    <div class="gkd-site-footer-inner">
+      <span>&copy; குரு குல தேசம் • வித்யா குடீரம் இணையப் பள்ளி, கோவைப்புதூர்</span>
+      <div class="gkd-site-footer-links">
+        <a href="index.html">முகப்பு</a>
+        <a href="books.html">4 வேத நெறிகள்</a>
+        <a href="school.html">பள்ளி போர்டல்</a>
+        <a href="puranas.html">புராணக் கதைகள்</a>
+        <a href="moola-nool.html">மூல நூல்கள்</a>
+        <a href="syllabus.html">பாடத்திட்டம்</a>
+        <a href="who-we-are.html">யார் நாம்?</a>
+        <a href="admissions.html">சேர்க்கை</a>
       </div>
-      <div class="footer-col">
-        <h4>பள்ளிப் பருவங்கள் &amp; உயர்கல்வி</h4>
-        <ul class="footer-links">
-          <li><a href="tharam-1.html">1. பாலப் பருவம் (தரம் 1–5) • தொடக்கக் கல்வி (4 நெறிகள்)</a></li>
-          <li><a href="tharam-6.html">2. இளம் பருவம் (தரம் 6–8) • பண்பாடு &amp; நெறி</a></li>
-          <li><a href="tharam-9.html">3. உயர்நிலைப் பருவம் (தரம் 9–10) • சித்தாந்தம் &amp; தர்மம்</a></li>
-          <li><a href="tharam-11.html">4. மேல்நிலைப் பருவம் (தரம் 11–12) • கீதை &amp; பள்ளி இறுதி</a></li>
-          <li><a href="higher-studies.html">5. உயர்கல்வி வித்யாபீடம் (B.A. இளங்கலை • M.A. முதுகலை • Ph.D. ஆய்வு)</a></li>
-          <li><a href="school.html">வித்யா குடீரம் — இணையப் பள்ளி அரங்கம்</a></li>
-          <li><a href="syllabus.html">பாடத்திட்ட வரைபடம் (Curriculum Matrix)</a></li>
-        </ul>
-      </div>
-            <div class="footer-col">
-        <h4>4 வேத வாழ்வியல் நெறிகள் (4 Pillars)</h4>
-        <ul class="footer-links">
-          <li><a href="books.html?neri=illara_neri">1. இல்லற நெறி (Illara Neri • 7 உட்பிரிவுகள்)</a></li>
-          <li><a href="books.html?neri=dharma_neri">2. தர்ம நெறி (Dharma Neri • 7 உட்பிரிவுகள்)</a></li>
-          <li><a href="books.html?neri=bhakti_neri">3. பக்தி நெறி (Bhakti Neri • 7 உட்பிரிவுகள்)</a></li>
-          <li><a href="books.html?neri=gnana_neri">4. ஞான நெறி (Gnana Neri • 7 உட்பிரிவுகள்)</a></li>
-          <li><a href="puranas.html">📚 24 புராண இதிகாசக் கதை நூலகம்</a></li>
-          <li><a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>நிர்வாகப் பிரிவு (Administration)</h4>
-        <ul class="footer-links">
-          <li><a href="admissions.html">📋 மாணவர் சேர்க்கை மையம் (In Prep)</a></li>
-          <li><a href="school.html#parentGuide">👨‍👩‍👧 பெற்றோர் வழிகாட்டி (Parent Guide)</a></li>
-          <li><a href="syllabus.html#teacherPedagogySection">📖 ஆசிரியர் கற்பித்தல் நெறி (Teacher Pedagogy)</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      &copy; 2026 குரு குல தேசம் (Guru Kula Desam) | வேத-நவீன பள்ளிப் பாடத்திட்டம் &amp; 4 வேத வாழ்வியல் நெறிகள் | அனைத்து உரிமைகளும் இறைப்பணிக்கே சமர்ப்பணம்.
     </div>
   </footer>
-
-  <!-- JAVASCRIPT LOGIC -->
+  <script src="assets/data/grade_course_directory.js?v=6.0"></script>
+  <script src="assets/js/main.js?v=6.0"></script>
   <script>
-    // 1. Navigation Helper
-    function scrollToId(id) {
-      var el = document.getElementById(id);
-      if (el) {
-        var top = el.getBoundingClientRect().top + window.pageYOffset - 90;
-        window.scrollTo({ top: top, behavior: 'smooth' });
-      }
-    }
+    (function() {
+      var activeG = 1;
+      function renderExplorer(gNum) {
+        activeG = gNum;
+        var dir = window.GKD_GRADE_COURSE_DIRECTORY || [];
+        var gObj = dir.find(function(x) { return x.grade === gNum; }) || dir[0];
+        var pillsEl = document.getElementById('gradeExplorerPillsRow');
+        var stageEl = document.getElementById('gradeExplorerActiveStage');
+        if (!pillsEl || !stageEl || !gObj) return;
 
-    function toggleLeftStrip() {
-      var bar = document.getElementById('leftStripBar');
-      var backdrop = document.getElementById('stripBackdrop');
-      if (bar) bar.classList.toggle('open');
-      if (backdrop) backdrop.classList.toggle('active');
-    }
+        pillsEl.innerHTML = dir.map(function(g) {
+          return '<button type="button" class="clean-pill' + (g.grade === gNum ? ' active' : '') + '" onclick="window.selectSchoolGrade(' + g.grade + ')">தரம் ' + g.grade + '</button>';
+        }).join('');
 
-    function closeMobileStrip() {
-      var bar = document.getElementById('leftStripBar');
-      var backdrop = document.getElementById('stripBackdrop');
-      if (bar) bar.classList.remove('open');
-      if (backdrop) backdrop.classList.remove('active');
-    }
-
-    function jumpToGrade(val) {
-      if (val) {
-        window.location.href = 'tharam-' + val + '.html';
-      }
-    }
-
-    // 2. Student LMS Profile & Progress
-    function saveStudentName(name) {
-      localStorage.setItem('gkd_student_name', name);
-      updateStudentNameDisplays(name);
-    }
-
-    function updateStudentNameDisplays(name) {
-      var defaultName = name && name.trim() ? name.trim() : 'செல்வன் / செல்வி மாணவர்';
-      var stripEl = document.getElementById('stripUserName');
-      if (stripEl) stripEl.textContent = name && name.trim() ? name.trim().split(' ')[0] : 'சுயவிவரம்';
-      var certNameEl = document.getElementById('certStudentNameDisplay');
-      if (certNameEl) certNameEl.textContent = defaultName;
-    }
-
-    function calculateOverallSchoolProgress() {
-      var completedKeys = new Set();
-      
-      // Inspect all localStorage keys for completed lessons across books and legacy grades
-      for (var i = 0; i < localStorage.length; i++) {
-        var k = localStorage.key(i);
-        if (k && k.indexOf('gkd_completed_') === 0 && localStorage.getItem(k) === 'true') {
-          var trimmed = k.replace('gkd_completed_', '');
-          var parts = trimmed.split('_');
-          if (parts.length >= 2) {
-            var grade = parts[0];
-            var chap = parts[parts.length - 1];
-            completedKeys.add(grade + '_' + chap);
-          } else {
-            completedKeys.add(k);
-          }
-        }
-      }
-
-      var completedCount = completedKeys.size;
-      var totalUnits = 84; // 7 Books * 12 Grades core milestones
-
-      var pct = Math.min(100, Math.round((completedCount / totalUnits) * 100));
-      var countEl = document.getElementById('completedLessonsCount');
-      var xpEl = document.getElementById('totalVedicXP');
-      var barEl = document.getElementById('overallProgressBar');
-      var pctEl = document.getElementById('overallProgressPercent');
-
-      if (countEl) countEl.textContent = completedCount;
-      if (xpEl) xpEl.textContent = (completedCount * 50);
-      if (barEl) barEl.style.width = pct + '%';
-      if (pctEl) pctEl.textContent = pct + '%';
-    }
-
-    // 3. Web Audio Synthesized Temple Bell & Chime
-    var audioCtx = null;
-    function getAudioContext() {
-      if (!audioCtx) {
-        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      }
-      if (audioCtx.state === 'suspended') {
-        audioCtx.resume();
-      }
-      return audioCtx;
-    }
-
-    function playTempleBell() {
-      try {
-        var ctx = getAudioContext();
-        var now = ctx.currentTime;
-
-        // Fundamental Bell strike + Harmonics (432Hz root, 864Hz octave, 1296Hz fifth)
-        var freqs = [432, 864, 1296, 1728];
-        var gains = [0.4, 0.25, 0.15, 0.08];
-
-        freqs.forEach(function(freq, i) {
-          var osc = ctx.createOscillator();
-          var gainNode = ctx.createGain();
-
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(freq, now);
-
-          gainNode.gain.setValueAtTime(gains[i], now);
-          gainNode.gain.exponentialRampToValueAtTime(0.0001, now + 3.5);
-
-          osc.connect(gainNode);
-          gainNode.connect(ctx.destination);
-
-          osc.start(now);
-          osc.stop(now + 3.6);
-        });
-      } catch (e) {
-        console.log('Audio synthesis note:', e);
-      }
-    }
-
-    // 4. Pomodoro Focus Timer
-    var timerSeconds = 25 * 60;
-    var timerInterval = null;
-    var currentTimerMode = 'study';
-
-    function setTimerMode(mode) {
-      clearInterval(timerInterval);
-      timerInterval = null;
-      var startBtn = document.getElementById('timerStartBtn');
-      if (startBtn) startBtn.textContent = 'தொடங்கு (Start)';
-
-      document.querySelectorAll('.timer-mode-btn').forEach(function(b) { b.classList.remove('active'); });
-
-      if (mode === 'study') {
-        timerSeconds = 25 * 60;
-        document.getElementById('modeBtnStudy').classList.add('active');
-      } else if (mode === 'breath') {
-        timerSeconds = 5 * 60;
-        document.getElementById('modeBtnBreath').classList.add('active');
-      } else if (mode === 'deep') {
-        timerSeconds = 50 * 60;
-        document.getElementById('modeBtnDeep').classList.add('active');
-      }
-      currentTimerMode = mode;
-      updateTimerDisplay();
-    }
-
-    function updateTimerDisplay() {
-      var mins = Math.floor(timerSeconds / 60);
-      var secs = timerSeconds % 60;
-      var str = (mins < 10 ? '0' : '') + mins + ':' + (secs < 10 ? '0' : '') + secs;
-      var el = document.getElementById('timerDisplay');
-      if (el) el.textContent = str;
-    }
-
-    function toggleTimer() {
-      var startBtn = document.getElementById('timerStartBtn');
-      if (timerInterval) {
-        clearInterval(timerInterval);
-        timerInterval = null;
-        if (startBtn) startBtn.textContent = 'தொடர்க (Resume)';
-      } else {
-        if (startBtn) startBtn.textContent = 'நிறுத்து (Pause)';
-        timerInterval = setInterval(function() {
-          if (timerSeconds > 0) {
-            timerSeconds--;
-            updateTimerDisplay();
-          } else {
-            clearInterval(timerInterval);
-            timerInterval = null;
-            if (startBtn) startBtn.textContent = 'தொடங்கு (Start)';
-            var bellCheck = document.getElementById('bellSoundToggle');
-            if (bellCheck && bellCheck.checked) {
-              playTempleBell();
-            }
-            alert('வேத படிப்பு நேரம் நிறைவடைந்தது! ஆழ்ந்த அமைதியுடன் ஓய்வெடுங்கள்.');
-          }
-        }, 1000);
-      }
-    }
-
-    function resetTimer() {
-      setTimerMode(currentTimerMode);
-    }
-
-    // 5. 4-7-8 Pranayama Breath Pacer
-    var breathInterval = null;
-    var breathStep = 0; // 0=inhale(4), 1=hold(7), 2=exhale(8)
-
-    function toggleBreathPacer() {
-      var btn = document.getElementById('breathToggleBtn');
-      if (breathInterval) {
-        clearInterval(breathInterval);
-        breathInterval = null;
-        if (btn) btn.textContent = 'பயிற்சியைத் தொடங்கு';
-        var circle = document.getElementById('breathCircle');
-        if (circle) circle.className = 'breath-circle';
-        var txt = document.getElementById('breathText');
-        if (txt) txt.textContent = 'மூச்சை உள்ளிழுக்கவும் (Inhale 4s)';
-      } else {
-        if (btn) btn.textContent = 'பயிற்சியை நிறுத்து';
-        runBreathCycle();
-      }
-    }
-
-    function runBreathCycle() {
-      var circle = document.getElementById('breathCircle');
-      var txt = document.getElementById('breathText');
-      var sub = document.getElementById('breathSubText');
-
-      // 1. Inhale 4s
-      if (circle) circle.className = 'breath-circle inhale';
-      if (txt) txt.textContent = 'மூச்சை உள்ளிழுக்கவும் (Inhale 4s)';
-      if (sub) sub.textContent = 'நாசி வழியே அமைதியாக ஆழமாக உள்ளிழுக்கவும்';
-
-      setTimeout(function() {
-        if (!breathInterval && breathInterval !== null) return;
-        // 2. Hold 7s
-        if (circle) circle.className = 'breath-circle hold';
-        if (txt) txt.textContent = 'அமைதியாக நிறுத்தவும் (Hold 7s)';
-        if (sub) sub.textContent = 'பிராண ஆற்றலை மனதில் குவித்து அமைதி காக்கவும்';
-
-        setTimeout(function() {
-          if (!breathInterval && breathInterval !== null) return;
-          // 3. Exhale 8s
-          if (circle) circle.className = 'breath-circle exhale';
-          if (txt) txt.textContent = 'மெதுவாக வெளிவிடவும் (Exhale 8s)';
-          if (sub) sub.textContent = 'வாய் வழியே உஸ் என்ற மெல்லிய ஓசையுடன் வெளிவிடவும்';
-
-          setTimeout(function() {
-            if (breathInterval !== null) {
-              runBreathCycle();
-            }
-          }, 8000);
-
-        }, 7000);
-
-      }, 4000);
-
-      if (!breathInterval) {
-        breathInterval = 1; // sentinel to keep cycle alive
-      }
-    }
-
-    // 6. Flashcard System
-    var flashcards = [
-      {
-        badge: 'அட்டை 1 / 6 • தரம் 2',
-        q: 'திருநீற்றை நெற்றியில் மூன்று கோடுகளாக அணிவதன் தத்துவம் மற்றும் அறிவியல் உண்மை யாது?',
-        a: 'திரிபுண்டரம் என்பது மும்மலங்களை சுட்டெரிக்கும் சங்கற்பம். மருத்துவ ரீதியாக, நாட்டுப் பசுவின் விபூதி நெற்றியின் ஆக்ஞா நரம்பு முனையைக் குளிர்வித்து மன அழுத்தத்தைக் குறைத்து நினைவாற்றலைத் தூண்டுகிறது.'
-      },
-      {
-        badge: 'அட்டை 2 / 6 • தரம் 3',
-        q: 'அதிகாலை பிரம்ம முகூர்த்தத்தில் (காலை 4:30 - 6:00) எழுந்து படிப்பதன் நரம்பியல் உண்மை என்ன?',
-        a: 'அதிகாலையில் காற்றில் தூய ஓசோன் மற்றும் பிராண வாயு அடர்த்தி அதிகம். மனித மூளையில் அமைதி தரும் மெலடோனின் மற்றும் புத்துணர்ச்சி தரும் கார்டிசோல் சமநிலையில் இருப்பதால் கவனக்குவிப்பு 3 மடங்கு அதிகரிக்கிறது.'
-      },
-      {
-        badge: 'அட்டை 3 / 6 • தரம் 4',
-        q: 'சைவ விரதங்களில் உள்ள உண்ணா நோன்பு எவ்வாறு மனித செல்களைப் புதுப்பிக்கிறது?',
-        a: 'நோபல் பரிசு பெற்ற ‘ஆட்டோஃபேஜி’ (Autophagy) தத்துவப்படி, உண்ணா நோன்பின் போது உடலின் நோயுற்ற செல்களை உடலே மறுசுழற்சி செய்து அழித்து நச்சுக்களை வெளியேற்றுகிறது.'
-      },
-      {
-        badge: 'அட்டை 4 / 6 • தரம் 6',
-        q: 'சைவ சித்தாந்த முப்பொருள் உண்மை (பதி, பசு, பாசம்) நவீன அமைப்பியலுடன் எவ்வாறு பொருந்துகிறது?',
-        a: 'பதி என்பது பேரறிவு (Universal Master Code), பசு என்பது ஆன்மா (Autonomous Agent), பாசம் என்பது அறியாமை மற்றும் மாயை (Resistance & Resistance in System). பாசத்தை நீக்குவதே மெய்யறிவு.'
-      },
-      {
-        badge: 'அட்டை 5 / 6 • தரம் 8',
-        q: 'பகவத் கீதையின் கர்ம யோகம் (பலனில் பற்றற்ற கடமை) தேர்வுகளுக்கு எவ்வாறு உதவுகிறது?',
-        a: 'முடிவைப் பற்றிய பயத்தை நீக்கி (Performance Anxiety Relief), நிகழ்காலத்தில் முழு மன ஈடுபாட்டோடு (Flow State) செயல்பட்டு மிக உயர்ந்த வெற்றியை ஈட்ட உதவுகிறது.'
-      },
-      {
-        badge: 'அட்டை 6 / 6 • தரம் 12',
-        q: 'சுவிட்சர்லாந்து CERN அணு ஆராய்ச்சி மையத்தில் நடராஜர் சிலை வைக்கப்பட்டிருப்பதன் அறிவியல் காரணம் என்ன?',
-        a: 'அணுத்துகள்களின் தொடர்ச்சியான தோற்றமும், இருப்பும், மறைவும் (Creation & Annihilation of Subatomic Particles) நடராஜரின் ஆனந்தத் தாண்டவத்தோடு துல்லியமாக ஒத்திருப்பதே காரணம்.'
-      }
-    ];
-
-    var currentFcIndex = 0;
-    var isFlipped = false;
-
-    function renderFlashcard() {
-      var card = flashcards[currentFcIndex];
-      document.getElementById('fcBadge').textContent = card.badge;
-      document.getElementById('fcQuestion').textContent = card.q;
-      document.getElementById('fcAnswer').innerHTML = '<strong>விடை:</strong> ' + card.a;
-      document.getElementById('fcAnswer').style.display = 'none';
-      document.getElementById('fcQuestion').style.display = 'block';
-      isFlipped = false;
-    }
-
-    function flipFlashcard() {
-      var q = document.getElementById('fcQuestion');
-      var a = document.getElementById('fcAnswer');
-      isFlipped = !isFlipped;
-      if (isFlipped) {
-        q.style.display = 'none';
-        a.style.display = 'block';
-      } else {
-        q.style.display = 'block';
-        a.style.display = 'none';
-      }
-    }
-
-    function nextFlashcard() {
-      currentFcIndex = (currentFcIndex + 1) % flashcards.length;
-      renderFlashcard();
-    }
-
-    function prevFlashcard() {
-      currentFcIndex = (currentFcIndex - 1 + flashcards.length) % flashcards.length;
-      renderFlashcard();
-    }
-
-    // 7. Certificate Generator
-    function updateCertificatePreview() {
-      var grade = document.getElementById('certGradeSelect').value;
-      var bodyEl = document.getElementById('certBodyDisplay');
-      var titleTamil = document.querySelector('.certificate-title-tamil');
-      var titleEn = document.querySelector('.certificate-title-en');
-
-      if (grade.includes('இளங்கலை') || grade.includes('முதுகலை') || grade.includes('முனைவர்') || grade.includes('பட்டயம்')) {
-        if (titleTamil) titleTamil.textContent = 'குரு குல வித்யாபீடம் — உயர்கல்வி மன்றம்';
-        if (titleEn) titleEn.textContent = 'GURU KULA DESAM COLLEGIATE & HIGHER STUDIES';
-        if (bodyEl) {
-          bodyEl.innerHTML = 'மேற்குறிப்பிட்ட மாணவர் குரு குல தேசத்தின் உயர்கல்வி வித்யாபீடத்தின் கீழ் <strong>' + grade + '</strong> பாடப்பிரிவு ஆய்வுக் கல்வி நெறிமுறைகள், வேதாந்த தத்துவ ஒப்பாய்வு, சாஸ்திர விவாதங்கள் மற்றும் சமர்ப்பிக்கப்பட்ட ஆய்வுரைகளை உயர் தகுதியுடன் நிறைவு செய்து இப்பேறுபெற்ற பட்டயச் சான்றிதழைப் பெறுகிறார் எனச் சான்றளிக்கப்படுகிறது.';
-        }
-      } else {
-        if (titleTamil) titleTamil.textContent = 'குரு குல தேசம் — இணையப் பள்ளி';
-        if (titleEn) titleEn.textContent = 'GURU KULA DESAM VEDIC-MODERN ACADEMY';
-        if (bodyEl) {
-          bodyEl.innerHTML = 'மேற்குறிப்பிட்ட மாணவர் குரு குல தேசத்தின் அதிநவீன சனாதன வேத தர்மக் கல்வி நெறிமுறைகளின் கீழ் <strong>' + grade + '</strong> பாடத்திட்டம், 7 ஆசிரமப் பாடநூல்கள், நவீன அறிவியல் ஒப்பீடுகள், தினசரி தர்ம சாதனை மற்றும் வினாடி-வினாத் தேர்வுகளை முழுமையாக நிறைவு செய்து இப்பேறுபெற்ற சான்றிதழைப் பெறுகிறார் எனச் சான்றளிக்கப்படுகிறது.';
-        }
-      }
-    }
-
-    // Initial Load
-    document.addEventListener('DOMContentLoaded', function() {
-      var savedName = localStorage.getItem('gkd_student_name') || '';
-      var input = document.getElementById('studentNameInput');
-      if (input && savedName) input.value = savedName;
-      updateStudentNameDisplays(savedName);
-      calculateOverallSchoolProgress();
-      renderFlashcard();
-      updateCertificatePreview();
-      initSchoolGradeExplorer(1);
-    });
-  </script>
-  <script src="assets/data/grade_course_directory.js?v=3.1"></script>
-  <script>
-    var GKD_ACTIVE_EXPLORER_GRADE = 1;
-    var GKD_NERI_ACCENTS = {
-      'illara_neri': '#f59e0b',
-      'dharma_neri': '#10b981',
-      'bhakti_neri': '#c084fc',
-      'gnana_neri': '#38bdf8'
-    };
-    var GKD_GRADE_EMOJI = {1:'🌱',2:'🌿',3:'⭐',4:'🌊',5:'🪔',6:'🏹',7:'⚡',8:'🏛️',9:'⚖️',10:'📜',11:'☸️',12:'🪷'};
-
-    function initSchoolGradeExplorer(gradeNum) {
-      var dir = window.GKD_GRADE_COURSE_DIRECTORY;
-      var pillsWrap = document.getElementById('gradeExplorerPillsRow');
-      var stageWrap = document.getElementById('gradeExplorerActiveStage');
-      if (!dir || !pillsWrap || !stageWrap) return;
-
-      GKD_ACTIVE_EXPLORER_GRADE = gradeNum || 1;
-      var pillsHtml = '';
-      dir.forEach(function(gObj) {
-        var g = gObj.grade;
-        var activeCls = (g === GKD_ACTIVE_EXPLORER_GRADE) ? 'active' : '';
-        pillsHtml += '<button type="button" class="gkd-grade-exp-pill ' + activeCls + '" onclick="initSchoolGradeExplorer(' + g + ')">' + (GKD_GRADE_EMOJI[g] || '📖') + ' தரம் ' + g + '</button>';
-      });
-      pillsWrap.innerHTML = pillsHtml;
-
-      var cur = dir.find(function(x) { return x.grade === GKD_ACTIVE_EXPLORER_GRADE; }) || dir[0];
-      var cardsHtml = '';
-      var catList = cur.categories || cur.books || [];
-      catList.forEach(function(cat) {
-        var neriId = cat.id;
-        var accent = GKD_NERI_ACCENTS[neriId] || '#ffd700';
-        var subsPreview = (cat.subTitles || []).slice(0, 3).join(' • ');
-        cardsHtml += '' +
-          '<div class="gkd-grade-book-course-card" style="--course-accent:' + accent + ';">' +
-            '<div>' +
-              '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:6px;">' +
-                '<span style="font-size:0.76rem; font-weight:800; color:' + accent + ';">' + (cat.icon || '✦') + ' ' + (cat.englishTitle || '') + '</span>' +
-                '<span style="font-size:0.72rem; color:#94a3b8;">7 உட்பிரிவுகள் • ' + (cat.lessonsCount || 7) + ' பாடங்கள்</span>' +
+        var cards = (gObj.categories || []).map(function(c) {
+          var subs = (c.subTitles || []).slice(0, 3).join(' • ');
+          return (
+            '<div class="clean-card">' +
+              '<div>' +
+                '<div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">7 உட்பிரிவுகள் • ' + (c.lessonsCount || 12) + ' பாடங்கள்</div>' +
+                '<h3 style="color:#fff; font-size:1.15rem; margin:5px 0 6px;">' + (c.icon || '📘') + ' ' + (c.title || '') + '</h3>' +
+                '<p style="color:#cbd5e1; font-size:0.83rem; line-height:1.5; margin:0 0 8px;">' + subs + '…</p>' +
+                (c.sampleScripture ? '<div style="font-size:0.78rem; color:#fde68a;">📜 ' + c.sampleScripture + '</div>' : '') +
               '</div>' +
-              '<h4 style="color:#ffffff; font-size:1.2rem; font-weight:800; margin:0 0 6px 0;">' + (cat.icon || '📖') + ' ' + cat.title + '</h4>' +
-              (subsPreview ? '<div style="font-size:0.76rem; color:#7dd3fc; margin-bottom:8px; line-height:1.45;">' + subsPreview + ' …</div>' : '') +
-              '<div style="font-size:0.83rem; color:#fde68a; line-height:1.5; margin-bottom:5px;">📜 <strong>மூல நூல்:</strong> ' + (cat.sampleScripture || '') + '</div>' +
-              '<div style="font-size:0.83rem; color:#cbd5e1; line-height:1.5;">🪔 <strong>புராணக் கதை:</strong> ' + (cat.sampleStory || '') + '</div>' +
-            '</div>' +
-            '<div style="margin-top:8px; padding-top:8px; display:flex; justify-content:space-between; align-items:center; gap:8px;">' +
-              '<a href="tharam-' + cur.grade + '.html?neri=' + encodeURIComponent(neriId) + '" class="sheet-btn sheet-btn-view" style="font-size:0.82rem; padding:7px 14px; text-decoration:none; width:100%; justify-content:center;">7 உட்பிரிவுப் பாடங்கள் பயில்க &rarr;</a>' +
-            '</div>' +
-          '</div>';
-      });
+              '<a href="tharam-' + gNum + '.html?neri=' + c.id + '" style="color:#fbbf24; font-weight:800; font-size:0.85rem; text-decoration:none; padding-top:8px; border-top:1px solid rgba(255,255,255,0.07);">பாடங்கள் பயில்க &rarr;</a>' +
+            '</div>'
+          );
+        }).join('');
 
-      stageWrap.innerHTML = '' +
-        '<div style="margin-bottom:16px; padding-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.1); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">' +
-          '<div>' +
-            '<div style="font-size:0.8rem; font-weight:800; color:#5eead4; margin-bottom:3px;">' + (cur.phase || '') + ' • 🌱 ' + (cur.age_label || '') + '</div>' +
-            '<h3 style="color:#ffffff; font-size:1.3rem; font-weight:800; margin:0 0 4px 0;">' + (GKD_GRADE_EMOJI[cur.grade] || '') + ' தரம் ' + cur.grade + ' — 4 வேத நெறிகள் &amp; 28 உட்பிரிவுகள்</h3>' +
-            '<div style="font-size:0.85rem; color:#cbd5e1;"><strong>இலக்கிய அடித்தளம்:</strong> ' + (cur.literatureBase || '') + ' | <strong>வளர்ச்சி இலக்கு:</strong> ' + (cur.psychologicalGoal || '') + '</div>' +
+        stageEl.innerHTML =
+          '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">' +
+            '<div><strong style="color:#fff; font-size:1.08rem;">தரம் ' + gObj.grade + ' (' + (gObj.age_label || '') + ')</strong> <span style="color:#94a3b8; font-size:0.85rem;">• 4 வேத நெறிகள்</span></div>' +
+            '<a href="tharam-' + gNum + '.html" class="clean-pill active">தரம் ' + gNum + ' வகுப்பறை திறக்க &rarr;</a>' +
           '</div>' +
-          '<a href="tharam-' + cur.grade + '.html" class="sheet-btn sheet-btn-view" style="padding:8px 18px; font-size:0.86rem; text-decoration:none;">🏫 தரம் ' + cur.grade + ' வகுப்பறை திறக்க &rarr;</a>' +
-        '</div>' +
-        '<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px;">' + cardsHtml + '</div>';
-    }
+          '<div class="clean-card-grid">' + cards + '</div>';
+      }
+      window.selectSchoolGrade = renderExplorer;
+      document.addEventListener('DOMContentLoaded', function() {
+        renderExplorer(1);
+        if (location.hash === '#parentGuide') {
+          var btn = document.getElementById('parentGuideTabBtn');
+          if (btn) window.switchGkdModeTab('school', 'parentGuide', btn);
+        }
+      });
+    })();
   </script>
-  <script src="assets/js/main.js?v=5.0"></script>
 </body>
 </html>

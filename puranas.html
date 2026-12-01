@@ -8,110 +8,153 @@
   <meta property="og:site_name" content="குரு குல தேசம்">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
-  <meta name="description" content="108 குழந்தைகள் புராண இதிகாசக் கதைகள் மற்றும் 24 மூலப் பெருநூல்களின் தூய வாசிப்பு அரங்கம்.">
-  <link rel="stylesheet" href="assets/css/style.css?v=5.0">
-  <link rel="stylesheet" href="assets/css/pure-book-reader.css?v=4.0">
+  <meta name="description" content="24 புராண இதிகாசக் கதைப் புத்தகங்களின் பக்கவாரியான எளிய வாசிப்பு அரங்கம்.">
+  <link rel="stylesheet" href="assets/css/style.css?v=6.0">
+  <link rel="stylesheet" href="assets/css/pure-book-reader.css?v=5.0">
 </head>
-<body class="library-subsite">
-
-  <!-- DEDICATED DIGITAL LIBRARY SUBSITE HEADER -->
-  <header class="library-subsite-header">
-    <div style="display:flex; align-items:center; gap:16px;">
-      <a href="index.html" class="library-btn" title="முதன்மைப் பள்ளிக்குத் திரும்பு">
-        <span>&larr;</span>
-        <span>பள்ளி முகப்பு</span>
-      </a>
-      <div class="library-brand-block">
-        <div class="library-brand-badge">
-          <span>📖</span>
-          <span>ஆசிரம நூலக அரங்கம்</span>
-        </div>
+<body class="library-subsite gkd-unified-page">
+  <!-- UNIFIED SANCTUARY TOP NAVIGATION BAR -->
+  <header class="gkd-site-nav no-print">
+    <div class="gkd-site-nav-inner">
+      <a href="index.html" class="gkd-site-brand">
+        <img src="assets/images/icon-192.png" alt="குரு குல தேசம்">
         <div>
-          <div class="library-subsite-title" id="currentBookBadge">குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்</div>
-          <div class="library-subsite-subtitle" id="currentBookNeriMeta">இல்லற &amp; தர்ம நெறி • 4–18 வயது வளர்ச்சி நூலகம்</div>
+          <div class="gkd-site-brand-title">குரு குல தேசம்</div>
+          <div class="gkd-site-brand-sub">வித்யா குடீரம் • இணையப் பள்ளி</div>
         </div>
-      </div>
-    </div>
-
-    <!-- Right Header Controls -->
-    <div class="library-header-actions">
-      <button type="button" class="library-btn library-btn-gold" onclick="openBooksDrawer()">
-        <span>📚</span>
-        <span>24 பெருநூல்கள் பட்டியல்</span>
-      </button>
-      <a href="who-we-are.html" class="library-btn">
-        <span>🔱</span>
-        <span>வம்சாவளி</span>
       </a>
+
+      <nav class="gkd-nav-menu" aria-label="முதன்மை வழிகாட்டல்">
+        <div class="gkd-nav-item">
+          <a href="index.html" class="gkd-nav-link">முகப்பு</a>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="books.html" class="gkd-nav-link">4 வேத நெறிகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="books.html?neri=illara_neri">🏠 1. இல்லற நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=dharma_neri">⚖️ 2. தர்ம நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=bhakti_neri">🪔 3. பக்தி நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=gnana_neri">☸️ 4. ஞான நெறி (7 உட்பிரிவுகள்)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="school.html" class="gkd-nav-link">வகுப்புகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="school.html">🏛️ பள்ளி போர்டல் (தரம் 1–12)</a>
+            <a href="tharam-1.html">🌱 தொடக்கப் பள்ளி (தரம் 1–4)</a>
+            <a href="tharam-5.html">🌿 நடுநிலைப் பள்ளி (தரம் 5–8)</a>
+            <a href="tharam-9.html">🛡️ உயர்நிலைப் பள்ளி (தரம் 9–10)</a>
+            <a href="tharam-11.html">🏹 மேல்நிலைப் பள்ளி (தரம் 11–12)</a>
+            <a href="higher-studies.html">🎓 உயர்கல்வி (B.A. / M.A. / Ph.D.)</a>
+            <a href="syllabus.html">📋 பாடத்திட்ட வரைபடம் (Syllabus)</a>
+            <a href="kalvi.html">🧭 குருகுலக் கல்வி நெறி</a>
+            <a href="classes.html">⏰ தினசரி வகுப்பு முறை</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="puranas.html" class="gkd-nav-link active">நூலகம் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="puranas.html">📚 24 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a>
+            <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
+            <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="youtube.html" class="gkd-nav-link">இசை &amp; காணொளி &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="youtube.html">🎬 அனைத்துக் காணொளிகள்</a>
+            <a href="saiva-neri.html">🔱 சைவ நெறி &amp; திருமுறை</a>
+            <a href="murugan.html">🦚 முருக நெறி &amp; திருப்புகழ்</a>
+            <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
+            <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
+            <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="grihastha.html" class="gkd-nav-link">வாழ்வியல் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="grihastha.html">🏠 இல்லற தர்மம் &amp; சாசனம்</a>
+            <a href="virtues.html">🌱 அகர வரிசை நற்பண்புகள்</a>
+            <a href="siddha.html">🌿 சித்த மருத்துவ நல்வாழ்வு</a>
+            <a href="panpaadu.html">🎉 தமிழர் பண்பாடு &amp; விழாக்கள்</a>
+            <a href="sannidhis.html">🛕 ஆசிரம மகா சந்நிதிகள்</a>
+            <a href="admissions.html">📋 மாணவர் சேர்க்கை</a>
+            <a href="help.html">❓ உதவி வழிகாட்டி</a>
+            <a href="about.html">🕉️ தத்துவ தரிசனம்</a>
+          </div>
+        </div>
+      </nav>
+
+      <a href="school.html" class="gkd-nav-cta">வகுப்பறை &rarr;</a>
     </div>
   </header>
 
-  <!-- SUBSITE OFFCANVAS DRAWER FOR 24 BOOKS -->
+  <!-- OFFCANVAS DRAWER FOR 24 PURANA BOOKS -->
   <div class="books-drawer-overlay" id="booksDrawerOverlay" onclick="closeBooksDrawer()">
     <div class="books-sliding-drawer" onclick="event.stopPropagation()">
       <div class="books-drawer-header">
-        <div style="font-weight:800; font-size:1.15rem; color:var(--gold-bright, #ffd700); display:flex; align-items:center; gap:8px;">
-          <span>📚</span> 24 மூலப் பெருநூல்கள்
-        </div>
-        <button type="button" onclick="closeBooksDrawer()" style="background:transparent; border:none; color:#cbd5e1; font-size:1.6rem; cursor:pointer;">&times;</button>
+        <div style="font-weight:800; font-size:1.1rem; color:#ffd700;">📚 24 புராண இதிகாச நூல்கள்</div>
+        <button type="button" onclick="closeBooksDrawer()" style="background:transparent; border:none; color:#cbd5e1; font-size:1.5rem; cursor:pointer;">&times;</button>
       </div>
-      <div style="padding:14px 20px; border-bottom:1px solid rgba(255,255,255,0.08);">
-        <input type="text" id="puranaDrawerSearch" oninput="filterPuranaList(this)" placeholder="நூல், நெறி, வயது தேடுக... (Search 24 Puranas)" style="width:100%; background:rgba(0,0,0,0.5); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:10px 14px; color:#ffffff; font-size:0.92rem; outline:none; margin-bottom:10px;">
-        <div id="puranaNeriPills" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
+      <div style="padding:12px 18px; border-bottom:1px solid rgba(255,255,255,0.08);">
+        <input type="text" id="puranaDrawerSearch" oninput="filterPuranaList(this)" placeholder="நூல் தேடுக..." style="width:100%; background:rgba(0,0,0,0.5); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:8px 12px; color:#ffffff; font-size:0.88rem; outline:none; margin-bottom:8px;">
+        <div id="puranaNeriPills" style="display:flex; flex-wrap:wrap; gap:6px;">
           <button type="button" onclick="setPuranaNeriFilter('all', this)" class="purana-mini-pill active" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(251,191,36,0.22); color:#fde68a; border:1px solid rgba(251,191,36,0.45);">அனைத்தும் (24)</button>
-          <button type="button" onclick="setPuranaNeriFilter('illara_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#7dd3fc; border:1px solid rgba(56,189,248,0.3);">🏡 இல்லறம்</button>
+          <button type="button" onclick="setPuranaNeriFilter('illara_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#7dd3fc; border:1px solid rgba(56,189,248,0.3);">🏠 இல்லறம்</button>
           <button type="button" onclick="setPuranaNeriFilter('dharma_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#6ee7b7; border:1px solid rgba(52,211,153,0.3);">⚖️ தர்மம்</button>
           <button type="button" onclick="setPuranaNeriFilter('bhakti_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#fde68a; border:1px solid rgba(251,191,36,0.3);">🪔 பக்தி</button>
-          <button type="button" onclick="setPuranaNeriFilter('gnana_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#e9d5ff; border:1px solid rgba(192,132,252,0.3);">⚛️ ஞானம்</button>
-        </div>
-        <div id="puranaAgePills" style="display:flex; flex-wrap:wrap; gap:6px;">
-          <button type="button" onclick="setPuranaAgeFilter('all', this)" class="purana-age-pill active" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(45,212,191,0.2); color:#5eead4; border:1px solid rgba(45,212,191,0.45);">4–18 வயது</button>
-          <button type="button" onclick="setPuranaAgeFilter('4-6', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">4–6</button>
-          <button type="button" onclick="setPuranaAgeFilter('6-9', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">6–9</button>
-          <button type="button" onclick="setPuranaAgeFilter('10-13', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">10–13</button>
-          <button type="button" onclick="setPuranaAgeFilter('14-15', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">14–15</button>
-          <button type="button" onclick="setPuranaAgeFilter('16-18', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">16–18</button>
+          <button type="button" onclick="setPuranaNeriFilter('gnana_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#e9d5ff; border:1px solid rgba(192,132,252,0.3);">☸️ ஞானம்</button>
         </div>
       </div>
-      <div class="books-drawer-body" id="puranaBookList">
-        <!-- Loaded dynamically -->
-      </div>
+      <div class="books-drawer-body" id="puranaBookList"></div>
     </div>
   </div>
 
-  <!-- CENTERED READING WORKSPACE -->
   <main class="library-reading-container">
-    
-    <!-- Top Chapter Bar -->
-    <div class="story-chapter-bar">
-      <div style="display:flex; align-items:center; gap:10px;">
-        <span style="color:var(--gold-soft, #ffd700); font-weight:800; font-size:0.95rem;">கதைத் தேர்வு:</span>
-        <select id="chapterSelectDropdown" class="story-select-dropdown" onchange="window.switchPuranaChapter(parseInt(this.value, 10))">
-          <!-- Loaded dynamically -->
-        </select>
+    <div class="gkd-clean-header" style="padding:14px 20px !important; margin-bottom:14px !important;">
+      <div>
+        <h1 id="currentBookBadge" style="font-size:1.3rem !important;">குழந்தைகளுக்கான புராண இதிகாசக் கதைகள்</h1>
+        <p id="currentBookNeriMeta" style="font-size:0.82rem !important;">பக்கவாரியான எளிய வாசிப்பு &amp; குரல் வர்ணனை</p>
       </div>
-
-      <div style="display:flex; align-items:center; gap:8px;">
-        <button type="button" class="library-btn" onclick="window.prevChapterQuick()">&larr; முந்தைய கதை</button>
-        <button type="button" class="library-btn library-btn-gold" onclick="window.nextChapterQuick()">அடுத்த கதை &rarr;</button>
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="library-btn library-btn-gold" onclick="openBooksDrawer()">📚 24 புராண நூல்கள்</button>
+        <select id="chapterSelectDropdown" class="story-select-dropdown" onchange="window.switchPuranaChapter(parseInt(this.value, 10))" style="max-width:260px;"></select>
+        <button type="button" class="library-btn" onclick="window.prevChapterQuick()">&larr;</button>
+        <button type="button" class="library-btn" onclick="window.nextChapterQuick()">&rarr;</button>
       </div>
     </div>
 
-    <!-- Reading Canvas (Parchment Paper Book Layout with 2 Images) -->
-    <div id="puranaReadingArea">
-      <!-- Injected dynamically by purana-reader.js?v=4.0 -->
-    </div>
-
+    <div id="puranaReadingArea"></div>
   </main>
 
-  <script src="assets/js/purana-reader.js?v=5.0"></script>
+  <!-- UNIFIED WHISPER-QUIET 1-LINE FOOTER -->
+  <footer class="gkd-site-footer no-print" id="siteFooter">
+    <div class="gkd-site-footer-inner">
+      <span>&copy; குரு குல தேசம் • வித்யா குடீரம் இணையப் பள்ளி, கோவைப்புதூர்</span>
+      <div class="gkd-site-footer-links">
+        <a href="index.html">முகப்பு</a>
+        <a href="books.html">4 வேத நெறிகள்</a>
+        <a href="school.html">பள்ளி போர்டல்</a>
+        <a href="puranas.html">புராணக் கதைகள்</a>
+        <a href="moola-nool.html">மூல நூல்கள்</a>
+        <a href="syllabus.html">பாடத்திட்டம்</a>
+        <a href="who-we-are.html">யார் நாம்?</a>
+        <a href="admissions.html">சேர்க்கை</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/purana-reader.js?v=6.0"></script>
   <script>
-    function openBooksDrawer() {
-      document.getElementById('booksDrawerOverlay').classList.add('open');
-    }
-    function closeBooksDrawer() {
-      document.getElementById('booksDrawerOverlay').classList.remove('open');
-    }
+    function openBooksDrawer() { document.getElementById('booksDrawerOverlay').classList.add('open'); }
+    function closeBooksDrawer() { document.getElementById('booksDrawerOverlay').classList.remove('open'); }
   </script>
 </body>
 </html>
