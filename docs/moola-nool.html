@@ -767,6 +767,23 @@
           <input type="text" id="moolaSearchInput" class="canon-search-input" placeholder="சூத்திரம், பதவுரை தேடுக..." oninput="handleMoolaSearch(this.value)">
         </div>
 
+        <div id="moolaNeriFilterBar" style="display:flex; flex-wrap:wrap; gap:5px; margin-bottom:10px;">
+          <button type="button" class="sec-tab-btn active" style="padding:4px 9px; font-size:0.74rem;" data-mneri="all" onclick="setMoolaNeriFilter('all', this)">அனைத்தும் (26)</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="illara_neri" onclick="setMoolaNeriFilter('illara_neri', this)">🏡 இல்லறம்</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="dharma_neri" onclick="setMoolaNeriFilter('dharma_neri', this)">⚖️ தர்மம்</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="bhakti_neri" onclick="setMoolaNeriFilter('bhakti_neri', this)">🪔 பக்தி</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="gnana_neri" onclick="setMoolaNeriFilter('gnana_neri', this)">⚛️ ஞானம்</button>
+        </div>
+
+        <div id="moolaAgeFilterBar" style="display:flex; flex-wrap:wrap; gap:5px; margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.08);">
+          <button type="button" class="sec-tab-btn active" style="padding:3px 8px; font-size:0.72rem;" data-mage="all" onclick="setMoolaAgeFilter('all', this)">4–18+ வயது</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="4-6" onclick="setMoolaAgeFilter('4-6', this)">4–6</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="6-9" onclick="setMoolaAgeFilter('6-9', this)">6–9</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="10-13" onclick="setMoolaAgeFilter('10-13', this)">10–13</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="14-15" onclick="setMoolaAgeFilter('14-15', this)">14–15</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="16-18" onclick="setMoolaAgeFilter('16-18', this)">16–18+</button>
+        </div>
+
         <div id="canonMenuList">
           <!-- Populated dynamically by JS -->
         </div>
@@ -1053,28 +1070,61 @@ function setViewMode(mode) {
       renderScripture(currentScriptureId, currentSectionId);
     }
 
+    var activeMoolaNeri = 'all';
+    var activeMoolaAge = 'all';
+
+    window.setMoolaNeriFilter = function(neriKey, btnEl) {
+      activeMoolaNeri = neriKey || 'all';
+      document.querySelectorAll('#moolaNeriFilterBar .sec-tab-btn').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-mneri') === activeMoolaNeri);
+      });
+      renderSidebar();
+    };
+
+    window.setMoolaAgeFilter = function(ageKey, btnEl) {
+      activeMoolaAge = ageKey || 'all';
+      document.querySelectorAll('#moolaAgeFilterBar .sec-tab-btn').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-mage') === activeMoolaAge);
+      });
+      renderSidebar();
+    };
+
     function renderSidebar() {
       var container = document.getElementById('canonMenuList');
       if (!container || !window.MOOLA_NOOL_DATABASE) return;
 
       var db = window.MOOLA_NOOL_DATABASE;
       var html = '';
+      var allCats = db.categories.concat([{ id: 'sannyasa-bhakti', name: 'சந்நியாச உபநிடதம் & சுத்த சன்மார்க்கம்' }]);
 
-      db.categories.forEach(function(cat) {
+      allCats.forEach(function(cat) {
+        var matching = Object.values(db.scriptures).filter(function(sc) {
+          if (sc.category !== cat.id) return false;
+          if (activeMoolaNeri !== 'all' && sc.neri !== activeMoolaNeri) return false;
+          if (activeMoolaAge !== 'all' && sc.age_band !== activeMoolaAge) return false;
+          return true;
+        });
+        if (matching.length === 0) return;
+
         html += '<div class="canon-cat-title"><span>' + cat.name + '</span></div>';
-        Object.values(db.scriptures).forEach(function(sc) {
-          if (sc.category === cat.id) {
-            var activeClass = (sc.id === currentScriptureId) ? ' active' : '';
-            var verseCount = sc.sections.reduce(function(acc, s) { return acc + s.verses.length; }, 0);
-            html += '<button type="button" class="canon-item-btn' + activeClass + '" onclick="selectScripture(\'' + sc.id + '\')">';
-            html += '  <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">' + sc.title.split('(')[0].trim() + '</span>';
-            html += '  <span class="item-tag">' + verseCount + '</span>';
-            html += '</button>';
+        matching.forEach(function(sc) {
+          var activeClass = (sc.id === currentScriptureId) ? ' active' : '';
+          var verseCount = sc.sections.reduce(function(acc, s) { return acc + s.verses.length; }, 0);
+          html += '<button type="button" class="canon-item-btn' + activeClass + '" onclick="selectScripture(\'' + sc.id + '\')">';
+          html += '  <div style="overflow:hidden; text-align:left;">';
+          html += '    <div style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">' + sc.title.split('(')[0].trim() + '</div>';
+          if (sc.neri_ta) {
+            html += '    <div style="font-size:0.7rem; color:#94a3b8; margin-top:2px;">✦ ' + sc.neri_ta + ' • ' + (sc.age_band || '') + ' வயது</div>';
           }
+          html += '  </div>';
+          html += '  <span class="item-tag">' + verseCount + '</span>';
+          html += '</button>';
         });
       });
 
-      html += '</div>'; // Close readableContentBlock
+      if (!html) {
+        html = '<div style="padding:18px 8px; color:#94a3b8; font-size:0.86rem; text-align:center;">இவ்வடிகட்டலில் நூல்கள் இல்லை. "அனைத்தும்" தேர்வு செய்க.</div>';
+      }
       container.innerHTML = html;
     }
 
@@ -1114,6 +1164,12 @@ function setViewMode(mode) {
       html += '  </div>';
       html += '  <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.6; margin: 10px 0;">' + sc.summary + '</p>';
       html += '  <div class="scripture-meta-pills">';
+      if (sc.neri_ta) {
+        html += '    <span class="meta-pill gold">✦ ' + sc.neri_ta + (sc.sub_neri_ta ? ' • ' + sc.sub_neri_ta : '') + '</span>';
+      }
+      if (sc.age_label) {
+        html += '    <span class="meta-pill" style="border-color:rgba(45,212,191,0.4); color:#5eead4;">🌱 ' + sc.age_label + '</span>';
+      }
       html += '    <span class="meta-pill"><strong>ஆசிரியர்:</strong> ' + sc.author + '</span>';
       html += '    <span class="meta-pill"><strong>பாஷ்ய மரபு:</strong> ' + sc.commentaryTradition + '</span>';
       html += '  </div>';

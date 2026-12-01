@@ -167,6 +167,8 @@ function hydrateModernIcons(root) {
 // Guru Kula Desam - Modern Video Portal Logic with Full Lyrics & Meaning Support
 let currentFilter = 'all';
 let currentNeriFilter = 'all';
+let currentSubNeriFilter = 'all';
+let currentAgeFilter = 'all';
 let currentSearch = '';
 
 const GKD_NERI_LABELS = {
@@ -185,6 +187,10 @@ function enrichItem(it) {
     ...it,
     neri: neri,
     neri_ta: it.neri_ta || lookup.neri_ta || (GKD_NERI_LABELS[neri] ? GKD_NERI_LABELS[neri].ta : ''),
+    sub_neri: it.sub_neri || lookup.sub_neri || '',
+    sub_neri_ta: it.sub_neri_ta || lookup.sub_neri_ta || '',
+    age_band: it.age_band || lookup.age_band || '',
+    age_label: it.age_label || lookup.age_label || '',
     author: it.author || lookup.author || '',
     source: it.source || lookup.source || '',
     lyrics: it.lyrics || lookup.lyrics || '',
@@ -200,15 +206,23 @@ function initPage(itemsData) {
     window.pageItems = [];
   }
 
-  // Support direct URL parameters: ?q=..., ?v=..., ?id=...
+  // Support direct URL parameters: ?q=..., ?v=..., ?id=..., ?age=..., ?sub=...
   try {
     const urlParams = new URLSearchParams(window.location.search);
     const qParam = urlParams.get('q');
     const vParam = urlParams.get('v') || urlParams.get('id');
+    const ageParam = urlParams.get('age');
+    const subParam = urlParams.get('sub');
     if (qParam) {
       currentSearch = qParam;
       const searchInputs = document.querySelectorAll('.search-box input, .context-search-input');
       searchInputs.forEach(inp => inp.value = qParam);
+    }
+    if (ageParam && !document.getElementById('ytAgePills')) {
+      currentAgeFilter = ageParam;
+    }
+    if (subParam && !document.getElementById('ytSubNeriSelect')) {
+      currentSubNeriFilter = subParam;
     }
     renderCards();
     if (vParam) {
@@ -228,16 +242,20 @@ function getFilteredItems() {
   return window.pageItems.filter(it => {
     if (currentFilter !== 'all' && it.type !== currentFilter) return false;
     if (currentNeriFilter !== 'all' && it.neri !== currentNeriFilter) return false;
+    if (currentSubNeriFilter !== 'all' && it.sub_neri !== currentSubNeriFilter) return false;
+    if (currentAgeFilter !== 'all' && it.age_band !== currentAgeFilter) return false;
     if (currentSearch) {
       const q = currentSearch.toLowerCase();
       const titleMatch = (it.title || '').toLowerCase().includes(q);
       const idMatch = (it.id || '').toLowerCase().includes(q);
       const neriMatch = (it.neri_ta || '').toLowerCase().includes(q);
+      const subMatch = (it.sub_neri_ta || '').toLowerCase().includes(q);
+      const ageMatch = (it.age_label || '').toLowerCase().includes(q);
       const authorMatch = (it.author || '').toLowerCase().includes(q);
       const sourceMatch = (it.source || '').toLowerCase().includes(q);
       const lyricsMatch = (it.lyrics || '').toLowerCase().includes(q);
       const meaningMatch = (it.meaning || '').toLowerCase().includes(q);
-      return titleMatch || idMatch || neriMatch || authorMatch || sourceMatch || lyricsMatch || meaningMatch;
+      return titleMatch || idMatch || neriMatch || subMatch || ageMatch || authorMatch || sourceMatch || lyricsMatch || meaningMatch;
     }
     return true;
   });
@@ -250,6 +268,20 @@ function setNeriFilter(neriKey, btnEl) {
   renderCards();
 }
 window.setNeriFilter = setNeriFilter;
+
+function setAgeFilter(ageKey, btnEl) {
+  currentAgeFilter = ageKey || 'all';
+  document.querySelectorAll('.age-filter-strip .filter-btn').forEach(b => b.classList.remove('active'));
+  if (btnEl) btnEl.classList.add('active');
+  renderCards();
+}
+window.setAgeFilter = setAgeFilter;
+
+function setSubNeriFilter(subKey) {
+  currentSubNeriFilter = subKey || 'all';
+  renderCards();
+}
+window.setSubNeriFilter = setSubNeriFilter;
 
 function escapeHtml(str) {
   if (!str) return '';
@@ -297,9 +329,11 @@ function renderCards(overrideItems) {
           ${safeTitle}
         </div>
 
-        ${(it.neri_ta || safeAuthor || safeSource) ? `
+        ${(it.neri_ta || it.sub_neri_ta || it.age_band || safeAuthor || safeSource) ? `
           <div class="card-meta-line">
             ${it.neri_ta ? `<span class="card-meta-tag" style="color:${(GKD_NERI_LABELS[it.neri] && GKD_NERI_LABELS[it.neri].color) || '#fde68a'}; font-weight:700;">✦ ${escapeHtml(it.neri_ta)}</span>` : ''}
+            ${it.sub_neri_ta ? `<span class="card-meta-tag" style="color:#cbd5e1; font-size:0.75rem;" title="${escapeHtml(it.sub_neri_ta)}">• ${escapeHtml(it.sub_neri_ta.length > 28 ? it.sub_neri_ta.slice(0, 28) + '…' : it.sub_neri_ta)}</span>` : ''}
+            ${it.age_band ? `<span class="card-meta-tag" style="color:#5eead4; font-weight:700; font-size:0.74rem;">🌱 ${escapeHtml(it.age_band)} வயது</span>` : ''}
             ${safeAuthor ? `<span class="card-meta-tag">${GKD_ICONS.pencil} ${safeAuthor}</span>` : ''}
             ${safeSource ? `<span class="card-meta-tag">${GKD_ICONS.book} ${safeSource}</span>` : ''}
           </div>

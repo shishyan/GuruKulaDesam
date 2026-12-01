@@ -28,7 +28,7 @@
         </div>
         <div>
           <div class="library-subsite-title" id="currentBookBadge">குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்</div>
-          <div class="library-subsite-subtitle">Digital Vedic Children Storybook Subsite</div>
+          <div class="library-subsite-subtitle" id="currentBookNeriMeta">இல்லற &amp; தர்ம நெறி • 4–18 வயது வளர்ச்சி நூலகம்</div>
         </div>
       </div>
     </div>
@@ -56,7 +56,22 @@
         <button type="button" onclick="closeBooksDrawer()" style="background:transparent; border:none; color:#cbd5e1; font-size:1.6rem; cursor:pointer;">&times;</button>
       </div>
       <div style="padding:14px 20px; border-bottom:1px solid rgba(255,255,255,0.08);">
-        <input type="text" oninput="filterPuranaList(this)" placeholder="நூல்களைத் தேடுக... (Search Puranas)" style="width:100%; background:rgba(0,0,0,0.5); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:10px 14px; color:#ffffff; font-size:0.92rem; outline:none;">
+        <input type="text" id="puranaDrawerSearch" oninput="filterPuranaList(this)" placeholder="நூல், நெறி, வயது தேடுக... (Search 24 Puranas)" style="width:100%; background:rgba(0,0,0,0.5); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:10px 14px; color:#ffffff; font-size:0.92rem; outline:none; margin-bottom:10px;">
+        <div id="puranaNeriPills" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
+          <button type="button" onclick="setPuranaNeriFilter('all', this)" class="purana-mini-pill active" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(251,191,36,0.22); color:#fde68a; border:1px solid rgba(251,191,36,0.45);">அனைத்தும் (24)</button>
+          <button type="button" onclick="setPuranaNeriFilter('illara_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#7dd3fc; border:1px solid rgba(56,189,248,0.3);">🏡 இல்லறம்</button>
+          <button type="button" onclick="setPuranaNeriFilter('dharma_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#6ee7b7; border:1px solid rgba(52,211,153,0.3);">⚖️ தர்மம்</button>
+          <button type="button" onclick="setPuranaNeriFilter('bhakti_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#fde68a; border:1px solid rgba(251,191,36,0.3);">🪔 பக்தி</button>
+          <button type="button" onclick="setPuranaNeriFilter('gnana_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#e9d5ff; border:1px solid rgba(192,132,252,0.3);">⚛️ ஞானம்</button>
+        </div>
+        <div id="puranaAgePills" style="display:flex; flex-wrap:wrap; gap:6px;">
+          <button type="button" onclick="setPuranaAgeFilter('all', this)" class="purana-age-pill active" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(45,212,191,0.2); color:#5eead4; border:1px solid rgba(45,212,191,0.45);">4–18 வயது</button>
+          <button type="button" onclick="setPuranaAgeFilter('4-6', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">4–6</button>
+          <button type="button" onclick="setPuranaAgeFilter('6-9', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">6–9</button>
+          <button type="button" onclick="setPuranaAgeFilter('10-13', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">10–13</button>
+          <button type="button" onclick="setPuranaAgeFilter('14-15', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">14–15</button>
+          <button type="button" onclick="setPuranaAgeFilter('16-18', this)" class="purana-age-pill" style="padding:3px 9px; border-radius:999px; font-size:0.72rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.05); color:#cbd5e1; border:1px solid rgba(255,255,255,0.15);">16–18</button>
+        </div>
       </div>
       <div class="books-drawer-body" id="puranaBookList">
         <!-- Loaded dynamically -->

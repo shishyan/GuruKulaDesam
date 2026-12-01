@@ -11,6 +11,9 @@
   'use strict';
 
   let puranasCatalog = [];
+  let activePuranaNeri = 'all';
+  let activePuranaAge = 'all';
+  let activePuranaQuery = '';
   let currentPuranaId = 'children-purana-stories';
   let currentChapterNum = 1;
   let currentPageNum = 1;
@@ -23,6 +26,8 @@
     const pgParam = urlParams.get('page');
 
     if (pParam) currentPuranaId = pParam;
+    if (urlParams.get('neri')) activePuranaNeri = urlParams.get('neri');
+    if (urlParams.get('age')) activePuranaAge = urlParams.get('age');
     if (cParam) currentChapterNum = parseInt(cParam, 10) || 1;
     if (pgParam) currentPageNum = parseInt(pgParam, 10) || 1;
 
@@ -58,17 +63,23 @@
       ];
     }
 
+    const neriColors = { illara_neri: '#38bdf8', dharma_neri: '#34d399', bhakti_neri: '#fbbf24', gnana_neri: '#c084fc' };
     drawerList.innerHTML = catalog.map(p => {
       const isActive = p.id === currentPuranaId;
       const count = p.chaptersCount || p.total_chapters || p.chapters || 108;
+      const nc = neriColors[p.neri] || '#fde68a';
       return `
         <div class="purana-shelf-item ${isActive ? 'active' : ''}" 
              onclick="window.switchPurana('${p.id}')"
              style="cursor:pointer; padding:12px 14px; border-radius:12px; margin-bottom:8px; background:${isActive ? 'linear-gradient(135deg, rgba(212,175,55,0.25), rgba(180,83,9,0.2))' : 'rgba(255,255,255,0.04)'}; border:1px solid ${isActive ? 'var(--gold-bright, #ffd700)' : 'rgba(255,255,255,0.08)'}; transition:all 0.2s ease;">
-          <div style="font-weight:700; font-size:0.95rem; color:${isActive ? 'var(--gold-bright, #ffd700)' : '#ffffff'}; margin-bottom:4px;">
+          <div style="font-weight:700; font-size:0.94rem; color:${isActive ? 'var(--gold-bright, #ffd700)' : '#ffffff'}; margin-bottom:5px;">
             ${p.title}
           </div>
-          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.78rem; color:#94a3b8;">
+          ${p.neri_ta ? `<div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:5px; font-size:0.73rem; font-weight:700;">
+            <span style="color:${nc};">✦ ${p.neri_ta} (${p.sub_neri || ''})</span>
+            ${p.age_band ? `<span style="color:#5eead4;">• 🌱 ${p.age_band} வயது</span>` : ''}
+          </div>` : ''}
+          <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.76rem; color:#94a3b8;">
             <span>${p.category || 'கதை நூல்'}</span>
             <span style="background:rgba(255,255,255,0.08); padding:2px 8px; border-radius:6px; color:#cbd5e1;">${count} கதைகள்</span>
           </div>
@@ -102,9 +113,14 @@
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       currentPuranaData = await resp.json();
 
-      // Update badge in subsite header
+      // Update badge & 4x7 Neri/Age metadata in subsite header
       const badge = document.getElementById('currentBookBadge');
       if (badge) badge.innerText = currentPuranaData.title.split('(')[0].trim();
+      const metaEl = document.getElementById('currentBookNeriMeta');
+      const idxEntry = puranasCatalog.find(x => x.id === puranaId);
+      if (metaEl && idxEntry && idxEntry.neri_ta) {
+        metaEl.innerHTML = `✦ ${idxEntry.neri_ta} (${idxEntry.sub_neri_ta || ''}) &bull; 🌱 ${idxEntry.age_label || ''}`;
+      }
 
       renderChapterSelect(currentPuranaData);
       renderCurrentPageContent();
@@ -283,13 +299,48 @@
     window.history.replaceState({}, '', newUrl);
   }
 
-  function filterPuranas(query) {
-    const q = query.trim().toLowerCase();
+  function applyPuranaFilters() {
+    const q = activePuranaQuery.trim().toLowerCase();
     const filtered = puranasCatalog.filter(p => {
-      return p.title.toLowerCase().includes(q) || (p.category && p.category.toLowerCase().includes(q));
+      if (activePuranaNeri !== 'all' && p.neri !== activePuranaNeri) return false;
+      if (activePuranaAge !== 'all' && p.age_band !== activePuranaAge) return false;
+      if (q) {
+        return p.title.toLowerCase().includes(q) ||
+               (p.category && p.category.toLowerCase().includes(q)) ||
+               (p.neri_ta && p.neri_ta.toLowerCase().includes(q)) ||
+               (p.sub_neri_ta && p.sub_neri_ta.toLowerCase().includes(q));
+      }
+      return true;
     });
     renderPuranaDrawer(filtered);
   }
+
+  function filterPuranas(query) {
+    activePuranaQuery = query || '';
+    applyPuranaFilters();
+  }
+
+  window.setPuranaNeriFilter = function(neriKey, btnEl) {
+    activePuranaNeri = neriKey || 'all';
+    document.querySelectorAll('#puranaNeriPills button').forEach(b => {
+      b.style.background = 'rgba(255,255,255,0.06)';
+    });
+    if (btnEl) btnEl.style.background = 'rgba(251,191,36,0.25)';
+    applyPuranaFilters();
+  };
+
+  window.setPuranaAgeFilter = function(ageKey, btnEl) {
+    activePuranaAge = ageKey || 'all';
+    document.querySelectorAll('#puranaAgePills button').forEach(b => {
+      b.style.background = 'rgba(255,255,255,0.05)';
+      b.style.color = '#cbd5e1';
+    });
+    if (btnEl) {
+      btnEl.style.background = 'rgba(45,212,191,0.24)';
+      btnEl.style.color = '#5eead4';
+    }
+    applyPuranaFilters();
+  };
 
   // Global window functions
   window.switchPurana = function(puranaId) {

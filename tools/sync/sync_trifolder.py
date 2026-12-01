@@ -59,10 +59,13 @@ def sync_folders(repo_root, source_name='docs'):
         elif entry == 'assets':
             items_to_copy.append(('dir', 'assets'))
         elif entry == 'data':
-            # Only sync data/books to keep mirrors clean and lightweight
+            # Sync data/books and data/puranas/puranas_index.json across mirrors
             src_books = os.path.join(src_path, 'books')
             if os.path.exists(src_books):
                 items_to_copy.append(('dir', os.path.join('data', 'books')))
+            src_puranas_idx = os.path.join(src_path, 'puranas', 'puranas_index.json')
+            if os.path.exists(src_puranas_idx):
+                items_to_copy.append(('file', os.path.join('data', 'puranas', 'puranas_index.json')))
             
     total_synced = 0
     total_bytes = 0
@@ -80,6 +83,7 @@ def sync_folders(repo_root, source_name='docs'):
                 src_hash = file_hash(src_item)
                 dest_exists = os.path.exists(dest_item)
                 if not dest_exists or file_hash(dest_item) != src_hash:
+                    os.makedirs(os.path.dirname(dest_item), exist_ok=True)
                     shutil.copy2(src_item, dest_item)
                     total_synced += 1
                     total_bytes += os.path.getsize(src_item)

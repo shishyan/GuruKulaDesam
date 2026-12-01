@@ -225,8 +225,15 @@ function renderCurrentBook() {
   if (zenPill) zenPill.innerText = book.title;
   if (titleEl) titleEl.innerText = book.title;
   if (subEl) subEl.innerText = book.tagline || book.englishTitle;
-  if (badgeEl) badgeEl.innerText = `தரம் ${currentGrade} • ${loadedBookData.phase || ''}`;
-  if (litEl) litEl.innerText = `இலக்கிய அடித்தளம்: ${loadedBookData.literatureBase || ''} • மூலம்: ${book.source || ''}`;
+  if (badgeEl) {
+    const neriPart = book.neri_ta ? ` • ✦ ${book.neri_ta} (${book.sub_neri || ''})` : '';
+    const agePart = book.age_band ? ` • 🌱 ${book.age_band} வயது` : '';
+    badgeEl.innerText = `தரம் ${currentGrade} • ${loadedBookData.phase || ''}${neriPart}${agePart}`;
+  }
+  if (litEl) {
+    const subFull = book.sub_neri_ta ? ` | வேத உட்பிரிவு: ${book.sub_neri_ta}` : '';
+    litEl.innerText = `இலக்கிய அடித்தளம்: ${loadedBookData.literatureBase || ''} • மூலம்: ${book.source || ''}${subFull}`;
+  }
 
   // Render Chapter Tabs (1 to 7) as Zen Chapter Track
   const tabsContainer = document.getElementById('readerChapterTabs');
