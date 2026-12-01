@@ -1,26 +1,35 @@
 {
-  "name": "குரு குல ஆசிரமம் — Guru Kula Desam",
-  "short_name": "குருகுலதேசம்",
-  "description": "உன்னத இல்லற தர்மம், சப்த ஞான பூமி, பன்னிரு திருமுறை & திருக்குறள் தொல் ஆசிரமப் பெருவெளி",
+  "name": "குரு குல தேசம்",
+  "short_name": "குரு குல தேசம்",
+  "description": "குரு குல தேசம் (Guru Kula Desam) — உன்னத இல்லற தர்மம், பன்னிரு திருமுறை, திருப்புகழ், திருக்குறள் & 7 ஆசிரமப் பாடநூல்கள்",
   "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#040d1a",
   "theme_color": "#14b8a6",
   "orientation": "portrait-primary",
-  "categories": ["education", "spirituality", "lifestyle"],
+  "categories": [
+    "education",
+    "spirituality",
+    "lifestyle"
+  ],
   "lang": "ta",
   "icons": [
     {
-      "src": "assets/images/lessons/disciples_under_sacred_tree.jpg",
+      "src": "assets/images/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/icon-192.png",
       "sizes": "192x192",
-      "type": "image/jpeg",
+      "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "assets/images/lessons/western_ghats_hermitage.jpg",
-      "sizes": "512x512",
-      "type": "image/jpeg",
+      "src": "assets/images/gurukuladesam-logo.png",
+      "sizes": "288x288",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]

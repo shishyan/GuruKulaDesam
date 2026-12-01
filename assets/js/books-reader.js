@@ -2236,7 +2236,7 @@ function renderDiplomaPanelHtml(grade) {
       <!-- Traditional Vedic Certificate -->
       <article class="diploma-certificate-shell" id="gradeDiplomaShell">
         <div class="diploma-top-emblem">ॐ</div>
-        <div class="diploma-inst-name">குரு குல ஆசிரமம் • வித்யா குடீரம் பள்ளி</div>
+        <div class="diploma-inst-name">குரு குல தேசம் • வித்யா குடீரம் பள்ளி</div>
         <div class="diploma-inst-sub">Guru Kula Desam — Modern Gurukulam Online Vedic Academy</div>
 
         <h1 class="diploma-cert-title">${isPrimary ? 'தொடக்கப் பள்ளிப் பருவ நிறைவுப் பட்டயச் சான்றிதழ்' : 'பருவ நிறைவுப் பட்டயச் சான்றிதழ்'}</h1>

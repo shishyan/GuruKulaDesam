@@ -37,6 +37,9 @@ scratch_*.*
 *.scratch.*
 python
 *.txt
+!robots.txt
+!docs/robots.txt
+!site/robots.txt
 *.csv
 audit_*.py
 check_*.py
