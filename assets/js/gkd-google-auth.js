@@ -15,7 +15,7 @@
 (function () {
   'use strict';
 
-  var DEFAULT_GOOGLE_WEB_CLIENT_ID = ''; // Set once Web OAuth Client ID is created, or override via localStorage `gkd_google_client_id` / window.GKD_GOOGLE_CLIENT_ID
+  var DEFAULT_GOOGLE_WEB_CLIENT_ID = '839236964216-q5gjhg1n03och1gfg54bejmbo4mj6vfd.apps.googleusercontent.com';
   var CLIENT_ID_STORAGE_KEY = 'gkd_google_client_id';
   var ACCOUNTS_VAULT_KEY = 'gkd_gmail_accounts_vault_v1';
   var ACTIVE_EMAIL_KEY = 'gkd_active_gmail_v1';
