@@ -3,16 +3,20 @@
  * Always serves fresh HTML, JS, CSS, and JSON when online; falls back to cache offline.
  */
 
-const CACHE_NAME = 'gurukuladesam-v12';
+const CACHE_NAME = 'gurukuladesam-v13';
 
 const STATIC_ASSETS = [
   './',
   'index.html',
   'books.html',
   'school.html',
+  'classes.html',
+  'admissions.html',
   'puranas.html',
   'moola-nool.html',
   'assets/css/style.css?v=6.0',
+  'assets/css/books-reader.css?v=6.0',
+  'assets/data/online_school_courses.js?v=6.0',
   'assets/js/main.js?v=6.0',
   'manifest.json'
 ];

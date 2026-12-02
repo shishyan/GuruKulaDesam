@@ -96,8 +96,21 @@ async function initBookReader() {
 
   if (typeof window.DEFAULT_GRADE === 'number' && window.DEFAULT_GRADE >= 1 && window.DEFAULT_GRADE <= 12) {
     currentGrade = window.DEFAULT_GRADE;
+  } else {
+    const pathMatch = (window.location.pathname || '').match(/tharam-(\d+)\.html/i);
+    if (pathMatch) {
+      const pGrade = parseInt(pathMatch[1], 10);
+      if (pGrade >= 1 && pGrade <= 12) currentGrade = pGrade;
+    } else if (window.GkdSchoolProfile && typeof window.GkdSchoolProfile.getProfile === 'function') {
+      const prof = window.GkdSchoolProfile.getProfile();
+      if (typeof prof.enrolledGrade === 'number' && prof.enrolledGrade >= 1 && prof.enrolledGrade <= 12) {
+        currentGrade = prof.enrolledGrade;
+      }
+    }
   }
   if (gradeParam >= 1 && gradeParam <= 12) currentGrade = gradeParam;
+  const jumpSel = document.getElementById('cleanGradeJump');
+  if (jumpSel) jumpSel.value = String(currentGrade);
 
   syncGradeTheme(currentGrade);
 
@@ -329,9 +342,10 @@ function renderCurrentBook() {
       const pills = activeSub.lessons.map((les, lIdx) => {
         const lNum = lIdx + 1;
         const lActive = (lNum === currentSubLesson);
+        const lDone = isLessonCompleted(currentGrade, currentBook, currentChapter, lNum);
         return `
-          <button type="button" onclick="switchSubLesson(${lNum})" style="padding:5px 12px; border-radius:10px; font-size:0.8rem; font-weight:700; cursor:pointer; background:${lActive ? 'rgba(45,212,191,0.22)' : 'rgba(15,23,42,0.7)'} !important; border:1px solid ${lActive ? '#2dd4bf' : 'rgba(255,255,255,0.12)'} !important; color:${lActive ? '#5eead4' : '#cbd5e1'} !important;">
-            📄 பாடம் ${lNum}/${activeSub.lessons.length}: ${les.title}
+          <button type="button" onclick="switchSubLesson(${lNum})" style="padding:5px 12px; border-radius:10px; font-size:0.8rem; font-weight:700; cursor:pointer; background:${lActive ? 'rgba(45,212,191,0.22)' : 'rgba(15,23,42,0.7)'} !important; border:1px solid ${lActive ? '#2dd4bf' : (lDone ? 'rgba(52,211,153,0.45)' : 'rgba(255,255,255,0.12)')} !important; color:${lActive ? '#5eead4' : (lDone ? '#6ee7b7' : '#cbd5e1')} !important;">
+            ${lDone ? '✓' : '📄'} பாடம் ${lNum}/${activeSub.lessons.length}: ${les.title}
           </button>
         `;
       }).join('');
@@ -641,6 +655,17 @@ function renderCurrentChapterContent() {
             📜 பாடப் பக்கம் 1 / 5 • மூலப் பாடல், பொருள் &amp; மூல சாத்திரம்
           </span>
           <h3 class="split-section-title" style="color: #fde047;">${chap.title} — திருவாக்கு</h3>
+          ${Array.isArray(chap.learningObjectives) && chap.learningObjectives.length > 0 ? `
+            <div style="background:rgba(15,23,42,0.72); border:1px solid rgba(94,234,212,0.28); border-radius:12px; padding:10px 14px; margin-bottom:12px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
+                <span style="font-size:0.76rem; font-weight:800; color:#5eead4;">🎯 இப்பாடத்தின் கற்றல் இலக்குகள் ${chap.lessonCode ? '• ' + chap.lessonCode : ''}</span>
+                ${chap.durationMinutes ? `<span style="font-size:0.74rem; color:#fde68a; font-weight:700;">⏱️ ${chap.durationMinutes} நிமிட வகுப்பு</span>` : ''}
+              </div>
+              <ul style="margin:0; padding-left:18px; color:#e2e8f0; font-size:0.86rem; line-height:1.6;">
+                ${chap.learningObjectives.map(obj => `<li>${obj}</li>`).join('')}
+              </ul>
+            </div>
+          ` : ''}
           <div class="verse-text-sacred" style="font-size:1.24rem; font-weight:700; color:#ffffff; line-height:1.65; font-family:'Mukta Malar', serif; background:rgba(0,0,0,0.35); padding:14px 18px; border-radius:12px; border-left:4px solid #facc15; margin-bottom:12px;">
             ${chap.verse}
           </div>
@@ -713,7 +738,7 @@ function renderCurrentChapterContent() {
         </div>
       </div>
       <div id="subchap-mastery">
-        ${renderStudentChapterDeck(currentGrade, chap.legacyBookId || currentBook, chap)}
+        ${renderStudentChapterDeck(currentGrade, currentBook, chap)}
       </div>
     `;
   }
@@ -887,30 +912,50 @@ window.toggleChapterLyrics = function(id) {
 // STUDENT CHAPTER MASTERY, LMS COMPLETION & INTERACTIVE SELF-CHECK ENGINE
 // ==========================================================================
 
-function isBookChapterCompleted(grade, bookKey, chapterNum) {
+function isLessonCompleted(grade, neriId, subNum, lessonIdx) {
+  const normNeri = normalizeBookKey(neriId);
   try {
-    return localStorage.getItem(`gkd_completed_${grade}_${bookKey}_${chapterNum}`) === 'true';
-  } catch (e) {
-    return false;
-  }
+    if (localStorage.getItem(`gkd_completed_${grade}_${normNeri}_${subNum}_${lessonIdx}`) === 'true') {
+      return true;
+    }
+    if (lessonIdx === 1 && localStorage.getItem(`gkd_completed_${grade}_${normNeri}_${subNum}`) === 'true') {
+      return true;
+    }
+  } catch (e) {}
+  return false;
 }
 
-window.toggleBookChapterCompletion = function(grade, bookKey, chapterNum) {
+function isBookChapterCompleted(grade, bookKey, chapterNum, optLessonIdx) {
+  const normNeri = normalizeBookKey(bookKey);
+  if (typeof optLessonIdx === 'number') {
+    return isLessonCompleted(grade, normNeri, chapterNum, optLessonIdx);
+  }
+  return isLessonCompleted(grade, normNeri, chapterNum, 1) && isLessonCompleted(grade, normNeri, chapterNum, 2);
+}
+
+window.toggleBookChapterCompletion = function(grade, bookKey, subNum, lessonIdx) {
   try {
-    const key = `gkd_completed_${grade}_${bookKey}_${chapterNum}`;
-    const isDone = isBookChapterCompleted(grade, bookKey, chapterNum);
+    const normNeri = normalizeBookKey(bookKey);
+    const lIdx = (typeof lessonIdx === 'number' && lessonIdx >= 1) ? lessonIdx : (currentSubLesson || 1);
+    const sNum = (typeof subNum === 'number' && subNum >= 1 && subNum <= 7) ? subNum : (currentChapter || 1);
+    const key = `gkd_completed_${grade}_${normNeri}_${sNum}_${lIdx}`;
+    const isDone = isLessonCompleted(grade, normNeri, sNum, lIdx);
     const newState = !isDone;
 
     if (newState) {
       localStorage.setItem(key, 'true');
+      if (isLessonCompleted(grade, normNeri, sNum, 1) && isLessonCompleted(grade, normNeri, sNum, 2)) {
+        localStorage.setItem(`gkd_completed_${grade}_${normNeri}_${sNum}`, 'true');
+      }
       if (typeof window.playTempleBell === 'function') {
         window.playTempleBell();
       }
       if (typeof window.showToast === 'function') {
-        window.showToast(`தரம் ${grade} • அத்தியாயம் ${chapterNum} வாசித்து உணரப்பட்டது.`);
+        window.showToast(`தரம் ${grade} • உட்பிரிவு ${sNum} • பாடம் ${lIdx} நிறைவு பெற்றது!`);
       }
     } else {
       localStorage.removeItem(key);
+      localStorage.removeItem(`gkd_completed_${grade}_${normNeri}_${sNum}`);
       if (typeof window.showToast === 'function') {
         window.showToast('பாடப் பதிவு மீட்டமைக்கப்பட்டது.');
       }
@@ -920,13 +965,14 @@ window.toggleBookChapterCompletion = function(grade, bookKey, chapterNum) {
     if (btn) {
       if (newState) {
         btn.classList.add('completed');
-        btn.innerHTML = `<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>பாடம் வாசித்து உணரப்பட்டது (Contemplated)</span>`;
+        btn.innerHTML = `<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>பாடம் வாசித்து உணரப்பட்டது (Completed)</span>`;
       } else {
         btn.classList.remove('completed');
         btn.innerHTML = `<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg> <span>நான் இப்பாடத்தை முழுமையாக வாசித்து உணர்ந்தேன்</span>`;
       }
     }
 
+    renderCurrentBook();
     if (typeof updateClassroomStats === 'function') {
       updateClassroomStats();
     }
@@ -936,58 +982,34 @@ window.toggleBookChapterCompletion = function(grade, bookKey, chapterNum) {
 };
 
 function getChapterQuizData(grade, bookKey, chap) {
+  if (chap && chap.quiz && chap.quiz.q && Array.isArray(chap.quiz.options) && chap.quiz.options.length >= 2) {
+    return chap.quiz;
+  }
   const title = chap.title || 'இப்பாடம்';
   const verseMeaning = chap.verseMeaning || '';
+  const normNeri = normalizeBookKey(bookKey);
 
-  let question = `இப்பாடத்தின் (${title}) முக்கிய தத்துவக் கருத்து அல்லது வாழ்வியல் ஒழுக்கம் யாது?`;
-  let optCorrect = `${verseMeaning.slice(0, 70)}... வழிநடக்கும் மெய்யொழுக்கம்.`;
-  if (optCorrect.length < 25) optCorrect = 'பெரியோரை மதித்து, கடமையை செவ்வனே ஆற்றி நற்பெயர் பெறுதல்.';
-  let optWrong1 = 'சக மனிதர்களைப் பொருட்படுத்தாமல் சுயநலத்துடன் செயல்படுதல்.';
-  let optWrong2 = 'தவறுகளை மறைத்து வாய்மையற்ற வழிகளில் செல்வது.';
+  let question = `இப்பாடத்தின் ('${title}') முதன்மை வாழ்வியல் அறம் யாது?`;
+  let optCorrect = verseMeaning ? `${verseMeaning.slice(0, 90)}${verseMeaning.length > 90 ? '…' : ''}` : 'பெரியோரை மதித்து, 3 Ds ஒழுக்கத்தோடு கடமையை ஆற்றுதல்.';
+  let optWrong1 = 'பிறர் நலனைப் பொருட்படுத்தாமல் தன்னலத்தோடு மட்டும் செயல்படுதல்.';
+  let optWrong2 = 'முயற்சியும் வாய்மையும் இன்றிப் பொறுப்புகளைத் தட்டிக்கழித்தல்.';
 
-  if (bookKey === 'nanneri') {
-    question = `நன்னெறி அத்தியாயம் '${title}' நமக்கு உணர்த்தும் முதன்மை அறம் எது?`;
-    optCorrect = 'பணிவு, பெரியோர் மரியாதை மற்றும் தூய உள்ளத்தோடு அறம் செய்தல்.';
-    optWrong1 = 'பிறர் குறைகளைத் தேடிப் பேசுதல் மற்றும் ஆணவம் கொள்ளுதல்.';
-    optWrong2 = 'தன் நலனை மட்டுமே பெரிதாக எண்ணி வாழ்வது.';
-  } else if (bookKey === 'nallaram') {
-    question = `நல்லறம் அத்தியாயம் '${title}' வலியுறுத்தும் இல்லற நெறிமுறை என்ன?`;
-    optCorrect = 'ஜீவகாருண்யம், விருந்தோம்பல் மற்றும் ஏழைகளுக்குப் பகிர்ந்தளித்தல்.';
-    optWrong1 = 'ஈகைக் குணம் இன்றிப் பொருளை மட்டுமே சேர்த்து வைத்தல்.';
-    optWrong2 = 'குடும்பப் பொறுப்புகளைத் துறந்து சோம்பலில் இருத்தல்.';
-  } else if (bookKey === 'narpanbu' || bookKey === 'nalvazhi') {
-    question = `நற்பண்பு அத்தியாயம் '${title}' காட்டும் நேரிய பாதை யாது?`;
-    optCorrect = 'வாய்மை, நற்பண்பு, கடின உழைப்பு மற்றும் சோதனைகளிலும் தர்மத்தைக் கைவிடாமை.';
-    optWrong1 = 'பொய் கூறி குறுக்கு வழியில் தற்காலிக வெற்றி தேடுதல்.';
-    optWrong2 = 'விதியை மட்டுமே நம்பி முயற்சியைக் கைவிடுதல்.';
-  } else if (bookKey === 'narthunai') {
-    question = `நற்துணை அத்தியாயம் '${title}' வழங்கும் ஆன்மீகத் துணிவு எது?`;
-    optCorrect = 'இறைத் திருவருளைச் சரணடைந்து பயமின்றி தர்மத்தை நிலைநாட்டுதல்.';
-    optWrong1 = 'கடவுள் நம்பிக்கையின்றி மன அழுத்தத்திற்கு ஆளாதல்.';
-    optWrong2 = 'சடங்குகளை மட்டுமே செய்து உள்ளத்தில் தூய்மையற்றிருத்தல்.';
-  } else if (bookKey === 'narchinthanai') {
-    question = `நற்சிந்தனை அத்தியாயம் '${title}' எழுப்பும் மெய்யறிவுத் தூண்டல் என்ன?`;
-    optCorrect = 'மனதை ஒருமுகப்படுத்தி, பிரபஞ்ச உண்மைகளையும் அறிவியல் சங்கமத்தையும் ஆய்ந்தறிதல்.';
-    optWrong1 = 'ஆராயாமல் குருட்டுத்தனமாக எல்லாவற்றையும் நம்புதல்.';
-    optWrong2 = 'எதிர்மறை எண்ணங்களை மனதில் வளர்த்து அமைதியிழத்தல்.';
-  } else if (bookKey === 'narchol') {
-    question = `நற்சொல் அத்தியாயம் '${title}' கற்பிக்கும் வாக்கின் வலிமை யாது?`;
-    optCorrect = 'இனிய சொல் பேசுதல், புண்படுத்தாமை மற்றும் மந்திர ஒலி அதிர்வுகளின் மேன்மை.';
-    optWrong1 = 'கடுஞ்சொற்கள் பேசி மற்றவர் மனதை நோகடித்தல்.';
-    optWrong2 = 'பயனற்ற வீண் பேச்சுகளில் காலத்தை வீணடித்தல்.';
-  } else if (bookKey === 'narcheyal') {
-    question = `நற்செய்கை அத்தியாயம் '${title}' போதிக்கும் 3 Ds செயல்முறை என்ன?`;
-    optCorrect = 'கடமை (Duty), கட்டுப்பாடு (Discipline), கண்ணியம் (Dignity) உடன் சேவை செய்தல்.';
-    optWrong1 = 'விதிமுறைகளை மீறி தன்னிச்சையாகச் செயல்படுவது.';
-    optWrong2 = 'செயலில் முனைப்பின்றி ஒத்திப்போடும் மனப்பான்மை.';
+  if (normNeri === 'illara_neri') {
+    question = `இல்லற நெறிப் பாடம் '${title}' உணர்த்தும் குடும்பத் தர்மம் எது?`;
+  } else if (normNeri === 'dharma_neri') {
+    question = `தர்ம நெறிப் பாடம் '${title}' காட்டும் செயல் ஒழுக்கம் யாது?`;
+  } else if (normNeri === 'bhakti_neri') {
+    question = `பக்தி நெறிப் பாடம் '${title}' அருளும் இறையன்பு நெறி எது?`;
+  } else if (normNeri === 'gnana_neri') {
+    question = `ஞான நெறிப் பாடம் '${title}' விளக்கும் மெய்யறிவுச் சாரம் என்ன?`;
   }
 
   return {
     q: question,
     options: [
       { text: optCorrect, correct: true, exp: 'சரியான விடை! இப்பாடத்தின் மெய்யறிவுச் சாரம் இதுவே.' },
-      { text: optWrong1, correct: false, exp: 'தவறான விடை! மீண்டும் ஒருமுறை மூலப்பாடலை வாசித்து சிந்தியுங்கள்.' },
-      { text: optWrong2, correct: false, exp: 'தவறான விடை! இப்பாடம் போதிக்கும் தர்ம நெறியை மீண்டும் அறியவும்.' }
+      { text: optWrong1, correct: false, exp: 'தவறான விடை! மீண்டும் ஒருமுறை திருவாக்கையும் விரிவுரையையும் சிந்தியுங்கள்.' },
+      { text: optWrong2, correct: false, exp: 'தவறான விடை! இப்பாடம் போதிக்கும் 3 Ds தர்ம நெறியை மீண்டும் அறியவும்.' }
     ]
   };
 }
@@ -1005,8 +1027,10 @@ window.checkChapterQuizAnswer = function(btn, isCorrect, exp) {
 
   if (isCorrect) {
     btn.classList.add('opt-correct');
+    const normNeri = normalizeBookKey(currentBook);
     try {
-      localStorage.setItem(`gkd_quiz_${currentGrade}_${currentBook}_${currentChapter}`, 'true');
+      localStorage.setItem(`gkd_quiz_${currentGrade}_${normNeri}_${currentChapter}_${currentSubLesson}`, 'true');
+      localStorage.setItem(`gkd_quiz_${currentGrade}_${normNeri}_${currentChapter}`, 'true');
     } catch (e) {}
     if (fb) {
       fb.style.display = 'block';
@@ -1040,9 +1064,10 @@ window.checkChapterQuizAnswer = function(btn, isCorrect, exp) {
   }
 };
 
-window.saveStudentChapterNote = function(grade, bookKey, chapterNum, text) {
+window.saveStudentChapterNote = function(grade, bookKey, subNum, lessonIdx, text) {
   try {
-    const key = `gkd_note_${grade}_${bookKey}_${chapterNum}`;
+    const normNeri = normalizeBookKey(bookKey);
+    const key = `gkd_note_${grade}_${normNeri}_${subNum}_${lessonIdx}`;
     if (text && text.trim().length > 0) {
       localStorage.setItem(key, text);
     } else {
@@ -1066,13 +1091,17 @@ window.printLessonHandout = function() {
 };
 
 function renderStudentChapterDeck(grade, bookKey, chap) {
-  const isDone = isBookChapterCompleted(grade, bookKey, chap.chapterNumber);
-  const quiz = getChapterQuizData(grade, bookKey, chap);
-  const noteKey = `gkd_note_${grade}_${bookKey}_${chap.chapterNumber}`;
-  const savedNote = localStorage.getItem(noteKey) || '';
+  const normNeri = normalizeBookKey(bookKey);
+  const sNum = currentChapter || 1;
+  const lIdx = currentSubLesson || 1;
+  const isDone = isLessonCompleted(grade, normNeri, sNum, lIdx);
+  const quiz = getChapterQuizData(grade, normNeri, chap);
+  const noteKey = `gkd_note_${grade}_${normNeri}_${sNum}_${lIdx}`;
+  const legacyNoteKey = `gkd_note_${grade}_${normNeri}_${chap.chapterNumber}`;
+  const savedNote = localStorage.getItem(noteKey) || localStorage.getItem(legacyNoteKey) || '';
 
   const optsHtml = quiz.options.map((opt, idx) => `
-    <button type="button" class="chapter-quiz-opt" onclick="checkChapterQuizAnswer(this, ${opt.correct}, '${opt.exp.replace(/'/g, "\\'")}')">
+    <button type="button" class="chapter-quiz-opt" onclick="checkChapterQuizAnswer(this, ${Boolean(opt.correct)}, '${String(opt.exp || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'")}')">
       <span style="font-weight:700; color:var(--gold);">${String.fromCharCode(65 + idx)}.</span>
       <span>${opt.text}</span>
     </button>
@@ -1083,7 +1112,7 @@ function renderStudentChapterDeck(grade, bookKey, chap) {
       <div class="student-deck-header">
         <div class="student-deck-title">
           <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <span>அத்தியாய நிறைவு &amp; தர்ம சிந்தனை (Chapter Contemplation &amp; Reflection)</span>
+          <span>பாட நிறைவு &amp; தர்ம சுய-மதிப்பீடு (${chap.lessonCode || `G${grade}-${sNum}.${lIdx}`})</span>
         </div>
         <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
           <button type="button" class="sheet-btn" onclick="printLessonHandout()" title="இப்பாடத்தை அச்சிடுக" style="font-size:0.82rem; padding:6px 14px;">
@@ -1095,24 +1124,24 @@ function renderStudentChapterDeck(grade, bookKey, chap) {
 
       <!-- Mark as Read / Completed Button -->
       <div style="margin: 14px 0 18px; display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
-        <button type="button" id="chapterLmsBtn" class="chapter-lms-btn ${isDone ? 'completed' : ''}" onclick="toggleBookChapterCompletion(${grade}, '${bookKey}', ${chap.chapterNumber})">
+        <button type="button" id="chapterLmsBtn" class="chapter-lms-btn ${isDone ? 'completed' : ''}" onclick="toggleBookChapterCompletion(${grade}, '${normNeri}', ${sNum}, ${lIdx})">
           ${isDone ? `
             <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            <span>பாடம் வாசித்து உணரப்பட்டது (Contemplated)</span>
+            <span>பாடம் வாசித்து உணரப்பட்டது (Completed)</span>
           ` : `
             <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
             <span>நான் இப்பாடத்தை முழுமையாக வாசித்து உணர்ந்தேன்</span>
           `}
         </button>
         <span style="font-size:0.84rem; color:#94a3b8; text-shadow:0 1px 3px #000;">
-          அத்தியாயத்தை முழுமையாக வாசித்து உள்ளத்தில் நிறுத்திய பின் இக்குறிப்பை உறுதிசெய்க.
+          பாடத்தின் 5 படிகளையும் பயின்ற பின் நிறைவுக் குறியை இடுங்கள் (+50 தர்ம XP).
         </span>
       </div>
 
       <!-- Contemplative Self-Check -->
       <div class="chapter-quiz-wrap">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-          <span style="font-size:0.82rem; font-weight:700; color:#38bdf8; text-transform:uppercase; letter-spacing:0.5px;">அறச்சிந்தனைத் தெளிவு (Contemplative Self-Inquiry):</span>
+          <span style="font-size:0.82rem; font-weight:700; color:#38bdf8; text-transform:uppercase; letter-spacing:0.5px;">அறச்சிந்தனைத் தேர்வு (Self-Check Quiz):</span>
         </div>
         <div class="chapter-quiz-q">${quiz.q}</div>
         <div class="chapter-quiz-opts">
@@ -1129,7 +1158,7 @@ function renderStudentChapterDeck(grade, bookKey, chap) {
           </label>
           <span id="chapterNoteSavedBadge" style="display:none; font-size:0.78rem; color:#34d399; font-weight:700;">✓ சேமிக்கப்பட்டது</span>
         </div>
-        <textarea class="chapter-note-textarea" placeholder="இப்பாடத்தின் மூலம் நான் மேற்கொண்ட உறுதிமொழி அல்லது குறிப்பு..." oninput="saveStudentChapterNote(${grade}, '${bookKey}', ${chap.chapterNumber}, this.value)">${savedNote}</textarea>
+        <textarea class="chapter-note-textarea" placeholder="இப்பாடத்தின் மூலம் நான் மேற்கொண்ட உறுதிமொழி அல்லது குறிப்பு..." oninput="saveStudentChapterNote(${grade}, '${normNeri}', ${sNum}, ${lIdx}, this.value)">${savedNote}</textarea>
       </div>
     </div>
   `;
@@ -1708,9 +1737,19 @@ function getOriginalSheetsForGrade(grade) {
   return [];
 }
 
-function isBookChapterQuizPassed(grade, bookKey, chapterNum) {
+function isBookChapterQuizPassed(grade, bookKey, subNum, optLessonIdx) {
+  const normNeri = normalizeBookKey(bookKey);
   try {
-    return localStorage.getItem(`gkd_quiz_${grade}_${bookKey}_${chapterNum}`) === 'true';
+    if (typeof optLessonIdx === 'number') {
+      if (localStorage.getItem(`gkd_quiz_${grade}_${normNeri}_${subNum}_${optLessonIdx}`) === 'true') return true;
+      if (optLessonIdx === 1 && localStorage.getItem(`gkd_quiz_${grade}_${normNeri}_${subNum}`) === 'true') return true;
+      return false;
+    }
+    return (
+      localStorage.getItem(`gkd_quiz_${grade}_${normNeri}_${subNum}_1`) === 'true' ||
+      localStorage.getItem(`gkd_quiz_${grade}_${normNeri}_${subNum}_2`) === 'true' ||
+      localStorage.getItem(`gkd_quiz_${grade}_${normNeri}_${subNum}`) === 'true'
+    );
   } catch (e) {
     return false;
   }
@@ -1718,52 +1757,61 @@ function isBookChapterQuizPassed(grade, bookKey, chapterNum) {
 
 function getGradeProgressMetrics(grade) {
   const activeBooks = getBooksMetadataForGrade(grade);
-  let completedCount = 0;
+  let completedLessonsCount = 0;
   let quizCount = 0;
   let notesCount = 0;
-  let bookMetrics = {};
+  let bookMetrics = {}; // lessons done per Neri (out of 14)
 
   activeBooks.forEach(book => {
-    let bookDone = 0;
+    let neriDone = 0;
     for (let c = 1; c <= 7; c++) {
-      if (isBookChapterCompleted(grade, book.id, c)) {
-        completedCount++;
-        bookDone++;
+      for (let l = 1; l <= 2; l++) {
+        if (isLessonCompleted(grade, book.id, c, l)) {
+          completedLessonsCount++;
+          neriDone++;
+        }
+        if (isBookChapterQuizPassed(grade, book.id, c, l)) {
+          quizCount++;
+        }
+        try {
+          if (localStorage.getItem(`gkd_note_${grade}_${book.id}_${c}_${l}`)) {
+            notesCount++;
+          }
+        } catch (e) {}
       }
-      if (isBookChapterQuizPassed(grade, book.id, c)) {
-        quizCount++;
-      }
-      if (localStorage.getItem(`gkd_note_${grade}_${book.id}_${c}`)) {
-        notesCount++;
-      }
+      try {
+        if (!localStorage.getItem(`gkd_note_${grade}_${book.id}_${c}_1`) && localStorage.getItem(`gkd_note_${grade}_${book.id}_${c}`)) {
+          notesCount++;
+        }
+      } catch (e) {}
     }
-    bookMetrics[book.id] = bookDone;
+    bookMetrics[book.id] = neriDone;
   });
 
-  const totalChapters = activeBooks.length * 7;
-  const percentage = totalChapters > 0 ? Math.round((completedCount / totalChapters) * 100) : 0;
-  const totalXp = (completedCount * 50) + (quizCount * 100) + (notesCount * 25);
+  const totalChapters = activeBooks.length * 14; // 56 lessons per grade
+  const percentage = totalChapters > 0 ? Math.round((completedLessonsCount / totalChapters) * 100) : 0;
+  const totalXp = (completedLessonsCount * 50) + (quizCount * 100) + (notesCount * 25);
 
-  let levelTitle = 'பால சாதகன் (Young Seeker)';
-  if (grade <= 5) {
-    if (totalXp >= 2500) levelTitle = 'பால வித்வான் (Primary Master)';
-    else if (totalXp >= 1500) levelTitle = 'பால நற்பண்பாளர் (Junior Scholar)';
-    else if (totalXp >= 700) levelTitle = 'தர்ம பாலன் (Dharmic Child)';
-    else if (totalXp >= 200) levelTitle = 'விளையாட்டு சாதகன் (Play & Learn Seeker)';
+  let levelTitle = 'வித்யா ஆரம்ப சாதகர் (Beginning Seeker)';
+  if (grade <= 4) {
+    if (totalXp >= 4000) levelTitle = 'பால வித்யா பூஷணம் (Primary Scholar)';
+    else if (totalXp >= 2000) levelTitle = 'பால நற்பண்புச் சுடர் (Junior Dharma Bearer)';
+    else if (totalXp >= 800) levelTitle = 'தர்ம பாலன் (Dharmic Child)';
+    else if (totalXp >= 150) levelTitle = 'மழலை சாதகன் (Young Seeker)';
   } else {
-    if (totalXp >= 6000) levelTitle = 'ஆசிரம வித்வான் (Ashram Master)';
-    else if (totalXp >= 3500) levelTitle = 'குருகுல நற்பண்பாளர் (Gurukula Scholar)';
-    else if (totalXp >= 1500) levelTitle = 'தர்ம வித்யார்த்தி (Dharmic Student)';
-    else if (totalXp >= 500) levelTitle = 'வித்யா சாதகன் (Vedic Seeker)';
+    if (totalXp >= 5000) levelTitle = 'குருகுல வித்யா ரத்னம் (Gurukula Master)';
+    else if (totalXp >= 2800) levelTitle = 'சதுர்நெறி வித்தகர் (Four-Neri Scholar)';
+    else if (totalXp >= 1200) levelTitle = 'தர்ம வித்யார்த்தி (Dharmic Student)';
+    else if (totalXp >= 250) levelTitle = 'வித்யா சாதகன் (Vedic Seeker)';
   }
 
   let unlockedBadges = 0;
   activeBooks.forEach(b => {
-    if (bookMetrics[b.id] === 7) unlockedBadges++;
+    if (bookMetrics[b.id] >= 14) unlockedBadges++;
   });
 
   return {
-    completedCount,
+    completedCount: completedLessonsCount,
     totalChapters,
     percentage,
     quizCount,
@@ -1777,127 +1825,94 @@ function getGradeProgressMetrics(grade) {
 }
 
 let activeClassroomTab = 'classwork';
+let activeScheduleTerm = 1; // 1..4 (Term 1..4, each 9 weeks -> <= 1.8x scroll!)
+
+window.switchClassroomScheduleTerm = function(termNum) {
+  activeScheduleTerm = Math.max(1, Math.min(4, termNum));
+  const p = document.getElementById('classroomTabSchedule');
+  if (p) p.innerHTML = renderSchedulePanelHtml(currentGrade);
+};
 
 function initClassroomApp(grade) {
-  const mount = document.getElementById('gurukulaClassroomApp');
-  if (!mount) return; // Zen Architecture: Do not inject heavy LMS clutter into focused reading pages
+  const urlParams = new URLSearchParams(window.location.search);
+  const modeParam = urlParams.get('mode');
+  if (modeParam && ['classwork', 'schedule', 'mastery', 'diploma', 'authorSheets'].includes(modeParam)) {
+    activeClassroomTab = modeParam;
+  }
 
-  const studentName = localStorage.getItem('gkd_student_name') || 'மாணவர்';
+  const mount = document.getElementById('gurukulaClassroomApp');
+  if (!mount) return;
+
+  const prof = (window.GkdSchoolProfile && typeof window.GkdSchoolProfile.getProfile === 'function')
+    ? window.GkdSchoolProfile.getProfile()
+    : { studentName: localStorage.getItem('gkd_student_name') || '', studentId: 'GKD-OPEN' };
+  const studentName = prof.studentName || localStorage.getItem('gkd_student_name') || 'மாணவர்';
   const metrics = getGradeProgressMetrics(grade);
-  const classCode = `GKD-G${grade < 10 ? '0' + grade : grade}`;
-  const isPrimary = (grade <= 5);
+  const courseCode = `GKD-${100 + grade}`;
   const hasOriginalSheets = (grade === 1 || grade === 2);
 
-  const mainTitle = isPrimary
-    ? `தரம் ${grade} — தொடக்கப் பள்ளி 3 மாதப் பருவம் (Primary 12-Week Academy)`
-    : `தரம் ${grade} — 3 மாத காலப் பருவம் (12-Week Trimester Academy)`;
-
-  const termDesc = isPrimary
-    ? `பாலப் பருவம் • 3 முதன்மை ஆசிரமப் பாடநூல்கள் (நற்செய்கை, நல்வழி, நற்துணை) • 21 அத்தியாயங்கள் • விளையாடிப் பயிலல் &amp; 3 Ds நெறிமுறை`
-    : `பருவம் 1 • 7 ஆசிரமப் பாடநூல்கள் • 49 அத்தியாயங்கள் • தினசரி சாதனா &amp; 3 Ds நெறிமுறை`;
-
-  const classworkTabTitle = isPrimary
-    ? `பாடப் பணிகள் (Classwork &amp; 3 Books)`
-    : `பாடப் பணிகள் (Classwork &amp; 7 Books)`;
-
   mount.innerHTML = `
-    <!-- 1. Classroom Header Card -->
-    <div class="classroom-header-card">
-      <div class="classroom-header-top">
-        <div class="classroom-title-box">
-          <div class="classroom-sub-pill">
-            <span>🌿</span>
-            <span>வித்யா குடீரம் இணைய வகுப்பறை • Gurukula Digital Classroom</span>
-          </div>
-          <h2 class="classroom-main-title">${mainTitle}</h2>
-          <p class="classroom-term-desc">${termDesc}</p>
-        </div>
-        <div class="classroom-badges-strip">
-          <div class="classroom-chip classroom-chip-gold" title="வகுப்புக் குறியீடு">
-            <span>🏷️ ${classCode}</span>
-          </div>
-          <button type="button" class="classroom-chip classroom-chip-btn" onclick="editStudentName()" title="மாணவர் பெயரை மாற்றுக">
-            <span>👤</span>
-            <span id="classroomStudentNameText">${studentName}</span>
-            <span style="font-size:0.75rem; color:var(--gold); margin-left:4px;">✏️</span>
-          </button>
-        </div>
+    <!-- Compact Online Classroom Mode Strip & Live Progress Pill -->
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px; padding:10px 16px; background:rgba(12, 22, 36, 0.88); border:1px solid rgba(255,255,255,0.1); border-radius:16px;">
+      <div class="gkd-mode-tabs" style="margin-bottom:0 !important;">
+        <button type="button" class="gkd-mode-tab ${activeClassroomTab === 'classwork' ? 'active' : ''}" id="btnTabClasswork" onclick="switchClassroomTab('classwork')">
+          📖 1. பாட வகுப்பறை (56 பாடங்கள்)
+        </button>
+        <button type="button" class="gkd-mode-tab ${activeClassroomTab === 'schedule' ? 'active' : ''}" id="btnTabSchedule" onclick="switchClassroomTab('schedule')">
+          🗓️ 2. 36-வாரப் பருவத் திட்டம்
+        </button>
+        <button type="button" class="gkd-mode-tab ${activeClassroomTab === 'mastery' ? 'active' : ''}" id="btnTabMastery" onclick="switchClassroomTab('mastery')">
+          📊 3. தேர்ச்சிப் பலகை (${metrics.unlockedBadges}/4)
+        </button>
+        <button type="button" class="gkd-mode-tab ${activeClassroomTab === 'diploma' ? 'active' : ''}" id="btnTabDiploma" onclick="switchClassroomTab('diploma')">
+          🎓 4. பட்டயச் சான்றிதழ்
+        </button>
+        ${hasOriginalSheets ? `
+        <button type="button" class="gkd-mode-tab ${activeClassroomTab === 'authorSheets' ? 'active' : ''}" id="btnTabAuthorSheets" onclick="switchClassroomTab('authorSheets')">
+          🖼️ மூல ஏடுகள் (${grade === 1 ? '60' : '64'})
+        </button>
+        ` : ''}
       </div>
 
-      <div class="classroom-progress-row">
-        <div>
-          <div class="classroom-progress-label">
-            <span id="classroomProgressLabel">${metrics.completedCount} / ${metrics.totalChapters} அத்தியாயங்கள் நிறைவு (${metrics.percentage}%)</span>
-            <span style="color:var(--gold-soft); font-size:0.8rem;">${metrics.levelTitle}</span>
-          </div>
-          <div class="classroom-progress-track">
-            <div class="classroom-progress-fill" id="classroomProgressFill" style="width: ${metrics.percentage}%;"></div>
-          </div>
-        </div>
-        <div class="classroom-xp-badge-lg" id="classroomHeaderXpBadge" title="உங்கள் தர்ம சாதனா புள்ளிகள்">
-          <span>✨</span>
-          <span>${metrics.totalXp.toLocaleString()} தர்ம XP</span>
-        </div>
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <span style="font-size:0.78rem; font-weight:800; color:#fde68a; background:rgba(212,175,55,0.14); border:1px solid rgba(251,191,36,0.35); padding:4px 10px; border-radius:999px;">
+          ${courseCode} • <span id="classroomProgressLabel">${metrics.completedCount}/56 (${metrics.percentage}%)</span>
+        </span>
+        <span id="classroomHeaderXpBadge" style="font-size:0.78rem; font-weight:800; color:#5eead4; background:rgba(45,212,191,0.12); border:1px solid rgba(45,212,191,0.32); padding:4px 10px; border-radius:999px;">
+          ✨ ${metrics.totalXp.toLocaleString()} XP
+        </span>
+        <button type="button" onclick="editStudentName()" style="background:rgba(15,23,42,0.85); border:1px solid rgba(255,255,255,0.16); color:#e2e8f0; padding:4px 10px; border-radius:999px; font-size:0.78rem; font-weight:700; cursor:pointer; font-family:inherit;" title="மாணவர் பெயர் மாற்றுக">
+          👤 <span id="classroomStudentNameText">${studentName}</span> ✏️
+        </button>
       </div>
     </div>
 
-    <!-- 2. Classroom Mode Navigation Tabs -->
-    <nav class="classroom-nav-tabs" aria-label="வகுப்பறை பிரிவுகள்">
-      <button type="button" class="classroom-tab-btn ${activeClassroomTab === 'classwork' ? 'active' : ''}" id="btnTabClasswork" onclick="switchClassroomTab('classwork')">
-        <span>📑</span>
-        <span>${classworkTabTitle}</span>
-      </button>
-      ${hasOriginalSheets ? `
-      <button type="button" class="classroom-tab-btn ${activeClassroomTab === 'authorSheets' ? 'active' : ''}" id="btnTabAuthorSheets" onclick="switchClassroomTab('authorSheets')">
-        <span>📖</span>
-        <span>ஆசிரியர் மூலப் பாடநூல் (Author's Original Sheets)</span>
-        <span class="classroom-tab-badge">${grade === 1 ? '60 ஏடுகள்' : '64 ஏடுகள்'}</span>
-      </button>
-      ` : ''}
-      <button type="button" class="classroom-tab-btn ${activeClassroomTab === 'schedule' ? 'active' : ''}" id="btnTabSchedule" onclick="switchClassroomTab('schedule')">
-        <span>📅</span>
-        <span>3 மாத கால அட்டவணை (12-Week Roadmap)</span>
-        <span class="classroom-tab-badge">12 வாரங்கள்</span>
-      </button>
-      <button type="button" class="classroom-tab-btn ${activeClassroomTab === 'mastery' ? 'active' : ''}" id="btnTabMastery" onclick="switchClassroomTab('mastery')">
-        <span>📊</span>
-        <span>மாணவர் முன்னேற்றப் பலகை (Mastery Tracker)</span>
-        <span class="classroom-tab-badge">${metrics.unlockedBadges}/${metrics.totalBadges} பதக்கங்கள்</span>
-      </button>
-      <button type="button" class="classroom-tab-btn ${activeClassroomTab === 'diploma' ? 'active' : ''}" id="btnTabDiploma" onclick="switchClassroomTab('diploma')">
-        <span>🎓</span>
-        <span>பருவப் பட்டயச் சான்றிதழ் (Grade Term Diploma)</span>
-      </button>
-    </nav>
-
-    <!-- 3. Panels for Modes -->
     ${hasOriginalSheets ? `
-    <div id="classroomTabAuthorSheets" class="classroom-panel ${activeClassroomTab === 'authorSheets' ? 'active' : ''}">
+    <div id="classroomTabAuthorSheets" class="classroom-panel" style="display:none;">
       ${renderAuthorSheetsPanelHtml(grade)}
     </div>
     ` : ''}
 
-    <div id="classroomTabSchedule" class="classroom-panel ${activeClassroomTab === 'schedule' ? 'active' : ''}">
-      ${renderSchedulePanelHtml(grade)}
-    </div>
-
-    <div id="classroomTabMastery" class="classroom-panel ${activeClassroomTab === 'mastery' ? 'active' : ''}">
-      ${renderMasteryPanelHtml(grade)}
-    </div>
-
-    <div id="classroomTabDiploma" class="classroom-panel ${activeClassroomTab === 'diploma' ? 'active' : ''}">
-      ${renderDiplomaPanelHtml(grade)}
-    </div>
+    <div id="classroomTabSchedule" class="classroom-panel" style="display:none;"></div>
+    <div id="classroomTabMastery" class="classroom-panel" style="display:none;"></div>
+    <div id="classroomTabDiploma" class="classroom-panel" style="display:none;"></div>
   `;
 
-  // Apply tab state
-  applyClassroomTabVisibility(activeClassroomTab);
+  if (activeClassroomTab !== 'classwork') {
+    switchClassroomTab(activeClassroomTab);
+  } else {
+    applyClassroomTabVisibility('classwork');
+  }
 }
 
 function switchClassroomTab(tabKey) {
   activeClassroomTab = tabKey;
 
-  document.querySelectorAll('.classroom-tab-btn').forEach(btn => btn.classList.remove('active'));
+  ['Classwork', 'AuthorSheets', 'Schedule', 'Mastery', 'Diploma'].forEach(k => {
+    const b = document.getElementById('btnTab' + k);
+    if (b) b.classList.remove('active');
+  });
+
   if (tabKey === 'classwork') {
     const btn = document.getElementById('btnTabClasswork');
     if (btn) btn.classList.add('active');
@@ -1925,15 +1940,28 @@ function switchClassroomTab(tabKey) {
 
   applyClassroomTabVisibility(tabKey);
 }
+window.switchClassroomTab = switchClassroomTab;
 
 function applyClassroomTabVisibility(tabKey) {
+  const isClasswork = (tabKey === 'classwork');
   const pClasswork = document.getElementById('classroomTabClasswork');
+  const shelfEl = document.getElementById('booksShelfTabs');
+  const chapTabsEl = document.getElementById('readerChapterTabs');
+  const readAreaEl = document.getElementById('activeChapterReadingArea');
+
+  if (pClasswork) {
+    pClasswork.style.display = isClasswork ? 'block' : 'none';
+  } else {
+    if (shelfEl) shelfEl.style.display = isClasswork ? 'block' : 'none';
+    if (chapTabsEl) chapTabsEl.style.display = isClasswork ? 'block' : 'none';
+    if (readAreaEl) readAreaEl.style.display = isClasswork ? 'block' : 'none';
+  }
+
   const pAuthorSheets = document.getElementById('classroomTabAuthorSheets');
   const pSchedule = document.getElementById('classroomTabSchedule');
   const pMastery = document.getElementById('classroomTabMastery');
   const pDiploma = document.getElementById('classroomTabDiploma');
 
-  if (pClasswork) pClasswork.style.display = (tabKey === 'classwork') ? 'block' : 'none';
   if (pAuthorSheets) pAuthorSheets.style.display = (tabKey === 'authorSheets') ? 'block' : 'none';
   if (pSchedule) pSchedule.style.display = (tabKey === 'schedule') ? 'block' : 'none';
   if (pMastery) pMastery.style.display = (tabKey === 'mastery') ? 'block' : 'none';
@@ -1943,20 +1971,17 @@ function applyClassroomTabVisibility(tabKey) {
 function updateClassroomStats() {
   const metrics = getGradeProgressMetrics(currentGrade);
 
-  // Update header progress bar & stats
-  const fill = document.getElementById('classroomProgressFill');
-  if (fill) fill.style.width = `${metrics.percentage}%`;
-
   const label = document.getElementById('classroomProgressLabel');
-  if (label) label.innerText = `${metrics.completedCount} / ${metrics.totalChapters} அத்தியாயங்கள் நிறைவு (${metrics.percentage}%)`;
+  if (label) label.innerText = `${metrics.completedCount}/56 (${metrics.percentage}%)`;
 
   const xpBadge = document.getElementById('classroomHeaderXpBadge');
-  if (xpBadge) xpBadge.innerHTML = `<span>✨</span> <span>${metrics.totalXp.toLocaleString()} தர்ம XP</span>`;
+  if (xpBadge) xpBadge.innerHTML = `✨ ${metrics.totalXp.toLocaleString()} XP`;
 
-  // Update shelf tabs badges
+  const mBtn = document.getElementById('btnTabMastery');
+  if (mBtn) mBtn.innerHTML = `📊 3. தேர்ச்சிப் பலகை (${metrics.unlockedBadges}/4)`;
+
   renderBookShelfTabs();
 
-  // If schedule, mastery, diploma, or author sheets panel is active, refresh
   if (activeClassroomTab === 'schedule') {
     const p = document.getElementById('classroomTabSchedule');
     if (p) p.innerHTML = renderSchedulePanelHtml(currentGrade);
@@ -1972,51 +1997,50 @@ function updateClassroomStats() {
   }
 }
 
-// Author's Original Textbook Sheets Gallery & Modal
+let activeSheetsPage = 1;
+window.switchAuthorSheetsPage = function(pg) {
+  activeSheetsPage = pg;
+  const p = document.getElementById('classroomTabAuthorSheets');
+  if (p) p.innerHTML = renderAuthorSheetsPanelHtml(currentGrade);
+};
+
+// Author's Original Textbook Sheets Gallery & Modal (Paginated 8 sheets/page for zero-clutter scroll budget)
 function renderAuthorSheetsPanelHtml(grade) {
   const sheets = getOriginalSheetsForGrade(grade);
   if (sheets.length === 0) {
     return `<div style="text-align:center; padding:30px; color:#94a3b8;">இவ்வகுப்பிற்கு மூலப் பாடநூல் ஏடுகள் கிடைக்கவில்லை.</div>`;
   }
 
+  const perPage = 8;
+  const totalPages = Math.ceil(sheets.length / perPage);
+  if (activeSheetsPage < 1 || activeSheetsPage > totalPages) activeSheetsPage = 1;
+  const pageSheets = sheets.slice((activeSheetsPage - 1) * perPage, activeSheetsPage * perPage);
+
   let html = `
     <div class="author-sheets-container">
-      <div style="background:linear-gradient(135deg, rgba(212, 175, 55, 0.12), rgba(15, 23, 42, 0.9)); border:1px solid rgba(212, 175, 55, 0.35); border-radius:12px; padding:18px 22px; margin-bottom:20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
-        <div style="max-width:750px;">
-          <div style="color:var(--gold-bright); font-size:1.15rem; font-weight:800; margin-bottom:6px; display:flex; align-items:center; gap:8px;">
-            <span>📖</span>
-            <span>ஆசிரியர் மூலப் பாடநூல் ஏடுகள் (Author's Original Google Sites Textbook Sheets)</span>
-            <span class="classroom-tab-badge" style="background:var(--gold); color:#000; font-weight:800;">மொத்தம் ${sheets.length} பக்கங்கள்</span>
+      <div style="background:linear-gradient(135deg, rgba(212, 175, 55, 0.12), rgba(15, 23, 42, 0.9)); border:1px solid rgba(212, 175, 55, 0.35); border-radius:12px; padding:14px 18px; margin-bottom:14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        <div>
+          <div style="color:var(--gold-bright); font-size:1.05rem; font-weight:800; margin-bottom:4px;">
+            📖 ஆசிரியர் மூலப் பாடநூல் ஏடுகள் (மொத்தம் ${sheets.length} பக்கங்கள்)
           </div>
-          <p style="color:#cbd5e1; font-size:0.9rem; line-height:1.6; margin:0;">
-            குரு குல ஆசிரமத்தின் ஆசிரியர் கைப்பட அமைத்த தொடக்கப் பள்ளி மூலப் பாடநூலின் அசல் சித்திரப் பக்கங்கள். மழலையர் விளையாடிப் பயிலவும், தமிழ் எழுத்துக்கள் மற்றும் எளிய சைவ நெறி வழிபாட்டுப் பாடல்களை வண்ணப் படங்களுடன் வாசிக்கவும் உருவான மூல ஏடுகள்.
+          <p style="color:#cbd5e1; font-size:0.84rem; line-height:1.5; margin:0;">
+            குரு குல ஆசிரமத்தின் ஆசிரியர் கைப்பட அமைத்த தொடக்கப் பள்ளி மூலப் பாடநூலின் அசல் சித்திரப் பக்கங்கள்.
           </p>
         </div>
-        <div style="display:flex; align-items:center; gap:10px;">
-          <button type="button" class="sheet-btn sheet-btn-view" onclick="openAuthorSheetModal(${grade}, 1)" style="font-size:0.88rem; padding:8px 18px;">
-            <span>🔍 பக்கம் 1 முதல் வாசிக்கத் தொடங்குக</span>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <select id="authorSheetJump" class="context-search-input" style="width:auto; padding:5px 10px; font-size:0.82rem;" onchange="openAuthorSheetModal(${grade}, parseInt(this.value))">
+            ${sheets.map(s => `<option value="${s.num}">பக்கம் ${s.num}</option>`).join('')}
+          </select>
+          <button type="button" class="sheet-btn sheet-btn-view" onclick="openAuthorSheetModal(${grade}, 1)" style="font-size:0.82rem; padding:6px 14px;">
+            🔍 முழுத்திரையில் வாசிக்க
           </button>
         </div>
       </div>
 
-      <!-- Quick Page Search / Filter -->
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
-        <div style="color:#94a3b8; font-size:0.86rem;">
-          ஏதேனும் ஒரு பக்கத்தைச் சொடுக்கி முழுத் திரையில் பெரிதாக்கிக் காணலாம்:
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <label for="authorSheetJump" style="color:#cbd5e1; font-size:0.82rem; font-weight:600;">பக்கத்திற்குச் செல்க:</label>
-          <select id="authorSheetJump" class="context-search-input" style="width:auto; padding:4px 10px; font-size:0.84rem;" onchange="openAuthorSheetModal(${grade}, parseInt(this.value))">
-            ${sheets.map(s => `<option value="${s.num}">பக்கம் ${s.num}</option>`).join('')}
-          </select>
-        </div>
-      </div>
-
-      <!-- 60 / 64 Sheets Grid -->
-      <div class="sheets-grid" style="margin-top:10px;">
+      <div class="sheets-grid" style="display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:12px;">
   `;
 
-  sheets.forEach(s => {
+  pageSheets.forEach(s => {
     html += `
       <div class="sheet-card">
         <div class="sheet-header">
@@ -2025,23 +2049,17 @@ function renderAuthorSheetsPanelHtml(grade) {
         </div>
         <div class="sheet-thumb" onclick="openAuthorSheetModal(${grade}, ${s.num})" title="${s.title} பெரிதாக்குக">
           <img src="${s.file}" alt="${s.title}" loading="lazy">
-          <div class="sheet-zoom-overlay">
-            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
-          </div>
-        </div>
-        <div class="sheet-actions">
-          <button type="button" class="sheet-btn sheet-btn-view" onclick="openAuthorSheetModal(${grade}, ${s.num})">
-            <span>பெரிதாக்குக</span>
-          </button>
-          <a href="${s.file}" target="_blank" rel="noopener noreferrer" class="sheet-btn sheet-btn-direct" title="நேரடி இணைப்பு">
-            <span>மூலம் ↗</span>
-          </a>
         </div>
       </div>
     `;
   });
 
   html += `
+      </div>
+      <div class="gkd-subpage-turn-bar" style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:14px; padding:10px 16px;">
+        <button type="button" class="gkd-pager-btn" ${activeSheetsPage <= 1 ? 'disabled style="opacity:0.4;"' : `onclick="switchAuthorSheetsPage(${activeSheetsPage - 1})"`}>&larr; முந்தைய ஏடுகள்</button>
+        <span style="color:#ffd700; font-weight:800; font-size:0.84rem;">ஏட்டுத் தொகுப்பு ${activeSheetsPage} / ${totalPages}</span>
+        <button type="button" class="gkd-pager-btn next" ${activeSheetsPage >= totalPages ? 'disabled style="opacity:0.4;"' : `onclick="switchAuthorSheetsPage(${activeSheetsPage + 1})"`}>அடுத்த ஏடுகள் &rarr;</button>
       </div>
     </div>
   `;
@@ -2175,197 +2193,168 @@ document.addEventListener('keydown', (e) => {
 });
 
 function renderSchedulePanelHtml(grade) {
-  const schedule = getScheduleForGrade(grade);
   const activeMeta = getBooksMetadataForGrade(grade);
+  const terms = [
+    { term: 1, neriId: 'illara_neri', icon: '🏠', color: '#38bdf8', title: 'பருவம் 1 (வாரம் 1–9): இல்லற நெறி', projectTitle: 'வாரம் 8: குடும்ப 3 Ds & பஞ்ச மகா யக்ஞச் செயல் திட்டம்', reviewTitle: 'வாரம் 9: பருவம் 1 நிறைவு மீள்பார்வை (1 Credit)' },
+    { term: 2, neriId: 'dharma_neri', icon: '⚖️', color: '#34d399', title: 'பருவம் 2 (வாரம் 10–18): தர்ம நெறி', projectTitle: 'வாரம் 17: ஜீவகாருண்யம் & உழவாரத் தொண்டு திட்டம்', reviewTitle: 'வாரம் 18: பருவம் 2 நிறைவு மீள்பார்வை (1 Credit)' },
+    { term: 3, neriId: 'bhakti_neri', icon: '🪔', color: '#fbbf24', title: 'பருவம் 3 (வாரம் 19–27): பக்தி நெறி', projectTitle: 'வாரம் 26: பன்னிரு திருமுறைப் பண்ணிசை & புராண வர்ணனை', reviewTitle: 'வாரம் 27: பருவம் 3 நிறைவு மீள்பார்வை (1 Credit)' },
+    { term: 4, neriId: 'gnana_neri', icon: '☸️', color: '#c084fc', title: 'பருவம் 4 (வாரம் 28–36): ஞான நெறி', projectTitle: 'வாரம் 35: பிராணாயாமத் தியானம் & வேத-விஞ்ஞான ஒப்பாய்வு', reviewTitle: 'வாரம் 36: ஆண்டு நிறைவு & பட்டயச் சான்றிதழ் (4 Credits)' }
+  ];
 
-  let html = `
-    <div class="trimester-roadmap-container">
-      <div style="background:rgba(56, 189, 248, 0.1); border:1px solid rgba(56, 189, 248, 0.25); border-radius:10px; padding:12px 16px; color:#cbd5e1; font-size:0.88rem; line-height:1.6;">
-        💡 <strong>3 மாத காலப் பருவ நெறிமுறை (Trimester Methodology):</strong> ஒரு பருவத்திற்கு 12 வாரங்கள். ஒவ்வொரு வாரமும் நியமிக்கப்பட்ட அத்தியாயங்களை வாசித்து, மூலப் பாடலை மனனம் செய்து, மெய்ஞ்ஞானக் கதையையும் இல்லற தர்மப் பயிற்சியையும் பூர்த்தி செய்க. வாரந்தோறும் சரிபார்க்கும் பெட்டியை [✓] சொடுக்கவும்.
+  const curTermObj = terms.find(t => t.term === activeScheduleTerm) || terms[0];
+  const catObj = getCategoryObjectFromLoaded(curTermObj.neriId);
+  const subs = (catObj && catObj.sub_categories) ? catObj.sub_categories : [];
+  const startWk = (curTermObj.term - 1) * 9 + 1;
+
+  const termButtons = terms.map(t => {
+    let tDone = 0;
+    for (let c = 1; c <= 7; c++) {
+      if (isLessonCompleted(grade, t.neriId, c, 1)) tDone++;
+      if (isLessonCompleted(grade, t.neriId, c, 2)) tDone++;
+    }
+    const isAct = (t.term === curTermObj.term);
+    return `
+      <button type="button" class="gkd-mode-tab ${isAct ? 'active' : ''}" onclick="switchClassroomScheduleTerm(${t.term})">
+        ${t.icon} பருவம் ${t.term} (${tDone}/14)
+      </button>
+    `;
+  }).join('');
+
+  let rowsHtml = '';
+  for (let sIdx = 0; sIdx < 7; sIdx++) {
+    const wk = startWk + sIdx;
+    const subNum = sIdx + 1;
+    const sc = subs[sIdx] || { code: `${curTermObj.term}.${subNum}`, title: `உட்பிரிவு ${subNum}`, lessons: [] };
+    const l1 = (sc.lessons && sc.lessons[0]) ? sc.lessons[0] : { title: `பாடம் 1` };
+    const l2 = (sc.lessons && sc.lessons[1]) ? sc.lessons[1] : { title: `பாடம் 2` };
+    const d1 = isLessonCompleted(grade, curTermObj.neriId, subNum, 1);
+    const d2 = isLessonCompleted(grade, curTermObj.neriId, subNum, 2);
+
+    rowsHtml += `
+      <div style="background:rgba(12,22,36,0.88); border:1px solid ${d1 && d2 ? 'rgba(52,211,153,0.45)' : 'rgba(255,255,255,0.1)'}; border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <span style="font-size:0.78rem; font-weight:800; color:${curTermObj.color};">வாரம் ${wk} • ${sc.code}</span>
+          <span style="font-size:0.74rem; font-weight:800; color:${d1 && d2 ? '#34d399' : '#fde68a'};">${(d1 ? 1 : 0) + (d2 ? 1 : 0)} / 2 பாடங்கள்</span>
+        </div>
+        <div style="font-size:0.92rem; font-weight:800; color:#ffffff;">${sc.title}</div>
+        <div style="display:flex; flex-direction:column; gap:6px; margin-top:2px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; background:rgba(15,23,42,0.75); padding:6px 10px; border-radius:9px; border:1px solid rgba(255,255,255,0.07);">
+            <label style="display:flex; align-items:center; gap:7px; font-size:0.8rem; color:${d1 ? '#6ee7b7' : '#cbd5e1'}; cursor:pointer; flex:1;">
+              <input type="checkbox" ${d1 ? 'checked' : ''} onchange="toggleWeekChapterCompletion(${grade}, '${curTermObj.neriId}', ${subNum}, 1)" style="accent-color:#10b981; cursor:pointer;">
+              <span>1. ${l1.title}</span>
+            </label>
+            <button type="button" class="week-lesson-open-btn" onclick="openClassroomChapter('${curTermObj.neriId}', ${subNum}, 1)">பயில் &rarr;</button>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; background:rgba(15,23,42,0.75); padding:6px 10px; border-radius:9px; border:1px solid rgba(255,255,255,0.07);">
+            <label style="display:flex; align-items:center; gap:7px; font-size:0.8rem; color:${d2 ? '#6ee7b7' : '#cbd5e1'}; cursor:pointer; flex:1;">
+              <input type="checkbox" ${d2 ? 'checked' : ''} onchange="toggleWeekChapterCompletion(${grade}, '${curTermObj.neriId}', ${subNum}, 2)" style="accent-color:#10b981; cursor:pointer;">
+              <span>2. ${l2.title}</span>
+            </label>
+            <button type="button" class="week-lesson-open-btn" onclick="openClassroomChapter('${curTermObj.neriId}', ${subNum}, 2)">பயில் &rarr;</button>
+          </div>
+        </div>
       </div>
+    `;
+  }
+
+  const cpProj = `g${grade}_w${startWk + 7}`;
+  const cpRev = `g${grade}_w${startWk + 8}`;
+  const prof = (window.GkdSchoolProfile && window.GkdSchoolProfile.getProfile) ? window.GkdSchoolProfile.getProfile() : { completedCheckpoints: [] };
+  const projDone = (prof.completedCheckpoints || []).includes(cpProj);
+  const revDone = (prof.completedCheckpoints || []).includes(cpRev);
+
+  rowsHtml += `
+    <div style="background:rgba(12,22,36,0.88); border:1px solid rgba(251,191,36,0.35); border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; justify-content:space-between; gap:8px;">
+      <div>
+        <div style="font-size:0.76rem; font-weight:800; color:#fbbf24;">செயல் திட்ட வாரம் ${startWk + 7}</div>
+        <div style="font-size:0.92rem; font-weight:800; color:#fff; margin:4px 0;">${curTermObj.projectTitle}</div>
+        <p style="font-size:0.8rem; color:#cbd5e1; margin:0; line-height:1.5;">இப்பருவத்தில் கற்ற 7 உட்பிரிவுகளின் 3 Ds நற்செயல்களை இல்லத்தில் ஒரு வாரம் முழுமையாகக் கடைப்பிடித்துப் பதிவு செய்தல்.</p>
+      </div>
+      <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; font-weight:700; color:${projDone ? '#34d399' : '#fde68a'}; cursor:pointer;">
+        <input type="checkbox" ${projDone ? 'checked' : ''} onchange="toggleSchoolWeekCheckpoint('${cpProj}')" style="accent-color:#10b981; cursor:pointer;">
+        <span>${projDone ? '✓ செயல் திட்டம் நிறைவு பெற்றது' : 'செயல் திட்டம் நிறைவு எனக் குறிக்க'}</span>
+      </label>
+    </div>
+    <div style="background:rgba(12,22,36,0.88); border:1px solid rgba(94,234,212,0.35); border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; justify-content:space-between; gap:8px;">
+      <div>
+        <div style="font-size:0.76rem; font-weight:800; color:#5eead4;">மீள்பார்வை வாரம் ${startWk + 8}</div>
+        <div style="font-size:0.92rem; font-weight:800; color:#fff; margin:4px 0;">${curTermObj.reviewTitle}</div>
+        <p style="font-size:0.8rem; color:#cbd5e1; margin:0; line-height:1.5;">14 பாடங்களின் திருவாக்குகளையும் மனனம் செய்து சுய-மதிப்பீட்டு வினாக்களில் தேர்ச்சி பெறுதல்.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+        <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; font-weight:700; color:${revDone ? '#34d399' : '#5eead4'}; cursor:pointer;">
+          <input type="checkbox" ${revDone ? 'checked' : ''} onchange="toggleSchoolWeekCheckpoint('${cpRev}')" style="accent-color:#10b981; cursor:pointer;">
+          <span>${revDone ? '✓ பருவ மீள்பார்வை நிறைவு' : 'பருவ நிறைவு எனக் குறிக்க'}</span>
+        </label>
+        <a href="classes.html" style="font-size:0.78rem; color:#fbbf24; font-weight:800; text-decoration:none;">முழு அட்டவணை &rarr;</a>
+      </div>
+    </div>
   `;
 
-  schedule.forEach(m => {
-    let monthDone = 0;
-    let monthTotal = 0;
-
-    m.weeks.forEach(w => {
-      w.lessons.forEach(l => {
-        monthTotal++;
-        if (isBookChapterCompleted(grade, l.book, l.chap)) monthDone++;
-      });
-    });
-
-    const isMonthComplete = (monthDone === monthTotal);
-
-    html += `
-      <div class="trimester-month-card">
-        <div class="trimester-month-header">
-          <div>
-            <h3 class="trimester-month-title">
-              <span>📅</span>
-              <span>${m.title}</span>
-            </h3>
-            <p style="color:#94a3b8; font-size:0.85rem; margin:4px 0 0 0;">${m.desc}</p>
-          </div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <span class="trimester-checkpoint-badge">${m.checkpoint}</span>
-            <span style="font-size:0.85rem; font-weight:700; color:${isMonthComplete ? '#34d399' : 'var(--gold)'};">${monthDone} / ${monthTotal} நிறைவு</span>
-          </div>
+  return `
+    <div style="display:flex; flex-direction:column; gap:14px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; background:rgba(15,23,42,0.82); border:1px solid rgba(56,189,248,0.25); border-radius:14px; padding:12px 16px;">
+        <div>
+          <strong style="color:#ffffff; font-size:0.96rem;">🗓️ தரம் ${grade} (GKD-${100 + grade}) — 36-வாரத் தரப்படுத்தப்பட்ட கல்வித் திட்டம்</strong>
+          <div style="color:#94a3b8; font-size:0.8rem;">குறிப்பிட்ட தேதி எதுவுமின்றி எந்த நாளிலும் வாரம் 1-லிருந்து தொடங்கலாம் (வாரம் 2 பாடங்கள் • 4 பருவங்கள் = 56 பாடங்கள்).</div>
         </div>
-
-        <div class="trimester-weeks-grid">
-    `;
-
-    m.weeks.forEach(w => {
-      let weekDone = 0;
-      const weekTotal = w.lessons.length;
-      w.lessons.forEach(l => {
-        if (isBookChapterCompleted(grade, l.book, l.chap)) weekDone++;
-      });
-      const isWeekComplete = (weekDone === weekTotal);
-
-      html += `
-        <div class="trimester-week-card">
-          <div class="trimester-week-header">
-            <span class="trimester-week-title">${w.title}</span>
-            <span class="trimester-week-status ${isWeekComplete ? 'completed' : ''}">${isWeekComplete ? '✓ நிறைவு' : `${weekDone}/${weekTotal}`}</span>
-          </div>
-          <div style="font-size:0.78rem; color:#94a3b8; line-height:1.4;">${w.theme}</div>
-
-          <div class="week-lessons-list">
-      `;
-
-      w.lessons.forEach(l => {
-        const isDone = isBookChapterCompleted(grade, l.book, l.chap);
-        const bMeta = activeMeta.find(b => b.id === l.book) || { name: l.book, color: '#38bdf8' };
-        
-        let chapTitle = `அத்தியாயம் ${l.chap}`;
-        if (loadedBookData?.books?.[l.book]?.chapters) {
-          const chapObj = loadedBookData.books[l.book].chapters.find(c => c.chapterNumber === l.chap);
-          if (chapObj && chapObj.title) chapTitle = chapObj.title;
-        }
-
-        html += `
-          <div class="week-lesson-row ${isDone ? 'is-done' : ''}">
-            <div class="week-lesson-left">
-              <button type="button" class="week-lesson-check ${isDone ? 'checked' : ''}" onclick="toggleWeekChapterCompletion(${grade}, '${l.book}', ${l.chap})" title="${isDone ? 'நிறைவு செய்ததை மீட்டமைக்க' : 'நிறைவு செய்ததாகக் குறிக்க'}">
-                ${isDone ? '✓' : ''}
-              </button>
-              <div class="week-lesson-text" title="${bMeta.name} அத் ${l.chap}: ${chapTitle}">
-                <strong style="color:${bMeta.color};">${bMeta.name} ${l.chap}:</strong> ${chapTitle}
-              </div>
-            </div>
-            <button type="button" class="week-lesson-open-btn" onclick="openClassroomChapter('${l.book}', ${l.chap})">
-              <span>படிக்க</span>
-              <span>&rarr;</span>
-            </button>
-          </div>
-        `;
-      });
-
-      html += `
-          </div>
-        </div>
-      `;
-    });
-
-    html += `
-        </div>
+        <div class="gkd-mode-tabs" style="margin-bottom:0 !important;">${termButtons}</div>
       </div>
-    `;
-  });
 
-  html += `</div>`;
-  return html;
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:12px;">
+        ${rowsHtml}
+      </div>
+    </div>
+  `;
 }
+
+window.toggleSchoolWeekCheckpoint = function(cpId) {
+  if (window.GkdSchoolProfile && typeof window.GkdSchoolProfile.toggleCheckpoint === 'function') {
+    window.GkdSchoolProfile.toggleCheckpoint(cpId);
+  }
+  updateClassroomStats();
+};
 
 function renderMasteryPanelHtml(grade) {
   const metrics = getGradeProgressMetrics(grade);
   const activeBooks = getBooksMetadataForGrade(grade);
-  const isPrimary = (grade <= 5);
+  const neriBadges = {
+    illara_neri: '🏠 இல்லறச் சுடர் (Grihastha Pillar • 1 Credit)',
+    dharma_neri: '⚖️ தர்மச் செம்மல் (Dharma Champion • 1 Credit)',
+    bhakti_neri: '🪔 பக்தி இசைமணி (Bhakti Devotee • 1 Credit)',
+    gnana_neri: '☸️ மெய்ஞ்ஞான வித்தகர் (Gnana Scholar • 1 Credit)'
+  };
 
-  let html = `
-    <div>
-      <!-- Mastery Metrics Strip -->
-      <div class="mastery-overview-strip">
-        <div class="mastery-metric-card">
-          <div class="mastery-metric-num">${metrics.totalChapters}</div>
-          <div class="mastery-metric-label">பருவப் பாடங்கள் (Total Chapters)</div>
-        </div>
-        <div class="mastery-metric-card">
-          <div class="mastery-metric-num" style="color:#10b981;">${metrics.completedCount}</div>
-          <div class="mastery-metric-label">வாசித்து உணர்ந்தவை (${metrics.percentage}%)</div>
-        </div>
-        <div class="mastery-metric-card">
-          <div class="mastery-metric-num" style="color:#38bdf8;">${metrics.totalXp.toLocaleString()}</div>
-          <div class="mastery-metric-label">தர்ம சாதனா புள்ளிகள் (Vedic XP)</div>
-        </div>
-        <div class="mastery-metric-card">
-          <div class="mastery-metric-num" style="color:var(--gold-bright);">${metrics.unlockedBadges} / ${metrics.totalBadges}</div>
-          <div class="mastery-metric-label">நிறைவுப் பதக்கங்கள் (Ashram Badges)</div>
-        </div>
-      </div>
-
-      <!-- Books Mastery Cards Grid -->
-      <div style="margin: 20px 0 12px; display:flex; justify-content:space-between; align-items:center;">
-        <h3 style="color:#ffffff; font-size:1.15rem; font-weight:800; margin:0;">
-          ${isPrimary ? '3 முதன்மை ஆசிரம நூல்களின் தேர்ச்சி நிலை (Primary 3 Books Mastery)' : '7 ஆசிரம நூல்களின் தேர்ச்சி நிலை (7 Sacred Books Mastery)'}
-        </h3>
-        <span style="font-size:0.8rem; color:#94a3b8;">ஒவ்வொரு நூலிலும் 7 அத்தியாயங்கள்</span>
-      </div>
-
-      <div class="mastery-books-grid">
-  `;
-
+  let cardsHtml = '';
   activeBooks.forEach((book, idx) => {
     const done = metrics.bookMetrics[book.id] || 0;
-    const isMastered = (done === 7);
-    const pct = Math.round((done / 7) * 100);
+    const isMastered = (done >= 14);
+    const pct = Math.round((done / 14) * 100);
 
     let dotsHtml = '';
     for (let c = 1; c <= 7; c++) {
-      const cDone = isBookChapterCompleted(grade, book.id, c);
-      dotsHtml += `<span class="mastery-dot ${cDone ? 'done' : ''}" title="அத்தியாயம் ${c}: ${cDone ? 'நிறைவு பெற்றது' : 'படிக்க வேண்டியுள்ளது'}"></span>`;
+      const l1 = isLessonCompleted(grade, book.id, c, 1);
+      const l2 = isLessonCompleted(grade, book.id, c, 2);
+      dotsHtml += `<span class="mastery-dot ${l1 && l2 ? 'done' : ''}" style="${(l1 || l2) && !(l1 && l2) ? 'background:#fbbf24; opacity:0.85;' : ''}" title="${idx + 1}.${c}: ${(l1 ? 1 : 0) + (l2 ? 1 : 0)}/2 பாடங்கள்"></span>`;
     }
 
-    let badgeName = '';
-    if (isPrimary) {
-      const primaryBadges = {
-        'narcheyal': '☀️ நற்செய்கை கர்மவீரர் (Action Champion & 3 Ds)',
-        'nalvazhi': '⭐ நல்வழி நேர்மையாளர் (Truth Bearer)',
-        'narthunai': '🪔 நற்துணை மெய்ஞ்ஞானி (Divine Refuge)'
-      };
-      badgeName = primaryBadges[book.id] || `${book.name} தேர்ச்சிப் பதக்கம்`;
-    } else {
-      const secondaryBadges = [
-        '🏅 நன்னெறி சுடர் (Conduct Pillar)',
-        '🛡️ நல்லறச் செம்மல் (Dharma Champion)',
-        '⚖️ நல்வழி வித்தகர் (Truth Bearer)',
-        '🪔 நற்துணை யோகி (Divine Refuge)',
-        '⚛️ நற்சிந்தனை ஞானி (Wisdom Seeker)',
-        '🌸 நற்சொல் வள்ளல் (Sweet Word Master)',
-        '☀️ நற்செய்கை கர்மயோகி (Action Yogin)'
-      ];
-      badgeName = secondaryBadges[idx] || `${book.name} தேர்ச்சிப் பதக்கம்`;
-    }
-
-    html += `
+    const badgeName = neriBadges[book.id] || `${book.name} தேர்ச்சிப் பதக்கம்`;
+    cardsHtml += `
       <div class="mastery-book-card ${isMastered ? 'fully-completed' : ''}" style="--book-accent:${book.color};">
         <div class="mastery-book-header">
           <div>
-            <div style="font-size:0.75rem; color:var(--gold); font-weight:700;">நூல் ${idx + 1}</div>
-            <div class="mastery-book-title">${book.name}</div>
-            <div style="font-size:0.78rem; color:#94a3b8;">${book.en}</div>
+            <div style="font-size:0.75rem; color:var(--gold); font-weight:700;">வேத நெறி ${idx + 1} • பருவம் ${idx + 1}</div>
+            <div class="mastery-book-title">${book.emoji} ${book.name}</div>
+            <div style="font-size:0.78rem; color:#94a3b8;">7 உட்பிரிவுகள் • 14 பாடங்கள்</div>
           </div>
-          <button type="button" class="sheet-btn" onclick="switchClassroomTab('classwork'); switchBook('${book.id}');" style="font-size:0.75rem; padding:4px 10px;">
-            படிக்க &rarr;
+          <button type="button" class="gkd-mode-tab active" onclick="switchClassroomTab('classwork'); switchBook('${book.id}');" style="font-size:0.75rem; padding:5px 12px !important;">
+            பயில்க &rarr;
           </button>
         </div>
 
         <div>
           <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:#cbd5e1; margin-bottom:4px; font-weight:600;">
-            <span>முன்னேற்றம்: ${done} / 7</span>
+            <span>முன்னேற்றம்: ${done} / 14 பாடங்கள்</span>
             <span>${pct}%</span>
           </div>
           <div class="classroom-progress-track">
@@ -2374,105 +2363,117 @@ function renderMasteryPanelHtml(grade) {
         </div>
 
         <div style="display:flex; justify-content:space-between; align-items:center;">
-          <span style="font-size:0.75rem; color:#94a3b8;">அத்தியாயங்கள்:</span>
+          <span style="font-size:0.75rem; color:#94a3b8;">7 உட்பிரிவுகள்:</span>
           <div class="mastery-dots-row">${dotsHtml}</div>
         </div>
 
         <div class="mastery-badge-box ${isMastered ? 'unlocked' : ''}">
           <span>${isMastered ? '🏆' : '🔒'}</span>
-          <span>${isMastered ? badgeName : `${badgeName} (இன்னும் ${7 - done} பாடம்)`}</span>
+          <span>${isMastered ? badgeName : `${badgeName} (${14 - done} மீதம்)`}</span>
         </div>
       </div>
     `;
   });
 
-  html += `
-      </div>
-
-      <!-- Student Saved Sacred Reflections (சங்கற்பக் குறிப்புகள்) -->
-      <div style="margin-top:28px; background:rgba(15, 23, 42, 0.7); border:1px solid rgba(255, 255, 255, 0.1); border-radius:12px; padding:20px;">
-        <h3 style="color:var(--gold-bright); font-size:1.1rem; font-weight:800; margin:0 0 12px 0;">
-          📝 மாணவரின் தர்ம சங்கற்பக் குறிப்புகள் (Sacred Reflections Log)
-        </h3>
-        <p style="color:#94a3b8; font-size:0.85rem; margin-bottom:14px;">
-          நீங்கள் அத்தியாயங்களின் முடிவில் எழுதிச் சேமித்த தினசரி தர்ம உறுதிமொழிகள் இங்கு தொகுக்கப்பட்டுள்ளன.
-        </p>
-        <div style="display:flex; flex-direction:column; gap:10px;">
-  `;
-
+  let notesHtml = '';
   let notesCountFound = 0;
   activeBooks.forEach(b => {
     for (let c = 1; c <= 7; c++) {
-      const note = localStorage.getItem(`gkd_note_${grade}_${b.id}_${c}`);
-      if (note && note.trim().length > 0) {
-        notesCountFound++;
-        html += `
-          <div style="background:rgba(0,0,0,0.35); border-left:3px solid ${b.color}; border-radius:6px; padding:10px 14px;">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-              <strong style="color:${b.color}; font-size:0.85rem;">${b.name} • அத்தியாயம் ${c}</strong>
-              <button type="button" class="week-lesson-open-btn" onclick="openClassroomChapter('${b.id}', ${c})">பாடத்திற்குச் செல்க</button>
+      for (let l = 1; l <= 2; l++) {
+        const note = localStorage.getItem(`gkd_note_${grade}_${b.id}_${c}_${l}`) || (l === 1 ? localStorage.getItem(`gkd_note_${grade}_${b.id}_${c}`) : '');
+        if (note && note.trim().length > 0 && notesCountFound < 6) {
+          notesCountFound++;
+          notesHtml += `
+            <div style="background:rgba(0,0,0,0.35); border-left:3px solid ${b.color}; border-radius:8px; padding:10px 14px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+                <strong style="color:${b.color}; font-size:0.84rem;">${b.name} • உட்பிரிவு ${c} • பாடம் ${l}</strong>
+                <button type="button" class="week-lesson-open-btn" onclick="openClassroomChapter('${b.id}', ${c}, ${l})">திறக்க</button>
+              </div>
+              <div style="color:#e2e8f0; font-size:0.88rem; line-height:1.55;">"${escapeNoteHtml(note)}"</div>
             </div>
-            <div style="color:#e2e8f0; font-size:0.9rem; line-height:1.6; font-style:italic;">"${note}"</div>
-          </div>
-        `;
+          `;
+        }
       }
     }
   });
 
-  if (notesCountFound === 0) {
-    html += `
-      <div style="text-align:center; padding:24px; color:#94a3b8; font-size:0.9rem;">
-        இன்னும் குறிப்புகள் ஏதும் சேமிக்கப்படவில்லை. பாடங்களை வாசிக்கும் போது உங்கள் மன உணர்வுகளையும் தர்ம உறுதிமொழிகளையும் கீழே உள்ள குறிப்புப் பெட்டியில் எழுதிச் சேமிக்கவும்.
-      </div>
-    `;
-  }
-
-  html += `
+  return `
+    <div>
+      <div class="mastery-overview-strip">
+        <div class="mastery-metric-card">
+          <div class="mastery-metric-num">${metrics.completedCount} / 56</div>
+          <div class="mastery-metric-label">நிறைவுற்ற பாடங்கள் (${metrics.percentage}%)</div>
         </div>
+        <div class="mastery-metric-card">
+          <div class="mastery-metric-num" style="color:#10b981;">${metrics.quizCount}</div>
+          <div class="mastery-metric-label">சுய-தேர்வுத் தேர்ச்சிகள்</div>
+        </div>
+        <div class="mastery-metric-card">
+          <div class="mastery-metric-num" style="color:#38bdf8;">${metrics.totalXp.toLocaleString()}</div>
+          <div class="mastery-metric-label">தர்ம சாதனா புள்ளிகள் (XP)</div>
+        </div>
+        <div class="mastery-metric-card">
+          <div class="mastery-metric-num" style="color:var(--gold-bright);">${metrics.unlockedBadges} / 4</div>
+          <div class="mastery-metric-label">வேத நெறி Credits (4 Credits)</div>
+        </div>
+      </div>
+
+      <div style="margin: 16px 0 10px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <h3 style="color:#ffffff; font-size:1.08rem; font-weight:800; margin:0;">4 வேத வாழ்வியல் நெறிகளின் தேர்ச்சி நிலை (GKD-${100 + grade})</h3>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a href="admissions.html?grade=${grade}" class="gkd-mode-tab active" style="font-size:0.78rem; padding:5px 12px !important; text-decoration:none;">🪪 மாணவர் அடையாள அட்டை &amp; JSON காப்பு &rarr;</a>
+        </div>
+      </div>
+
+      <div class="mastery-books-grid">${cardsHtml}</div>
+
+      <div style="margin-top:18px; background:rgba(15, 23, 42, 0.78); border:1px solid rgba(255, 255, 255, 0.1); border-radius:14px; padding:16px 18px;">
+        <h3 style="color:var(--gold-bright); font-size:1.02rem; font-weight:800; margin:0 0 8px 0;">📝 மாணவரின் தர்ம சங்கற்பக் குறிப்புகள்</h3>
+        ${notesCountFound > 0 ? `<div style="display:flex; flex-direction:column; gap:8px;">${notesHtml}</div>` : `<div style="color:#94a3b8; font-size:0.86rem;">பாடங்களின் 5-ஆம் படியில் நீங்கள் எழுதும் உறுதிமொழிக் குறிப்புகள் இங்கு சேமிக்கப்படும்.</div>`}
       </div>
     </div>
   `;
+}
 
-  return html;
+function escapeNoteHtml(s) {
+  return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
 function renderDiplomaPanelHtml(grade) {
   const metrics = getGradeProgressMetrics(grade);
-  const studentName = localStorage.getItem('gkd_student_name') || 'மாணவர்';
-  const todayStr = new Date().toLocaleDateString('ta-IN', { year: 'numeric', month: 'long', day: 'numeric' });
-  const isPrimary = (grade <= 5);
+  const prof = (window.GkdSchoolProfile && window.GkdSchoolProfile.getProfile) ? window.GkdSchoolProfile.getProfile() : {};
+  const studentName = prof.studentName || localStorage.getItem('gkd_student_name') || 'வித்யா குடீரம் மாணவர்';
+  const studentId = prof.studentId || `GKD-STU-G${grade}`;
+  const courseCode = `GKD-${100 + grade}`;
 
-  const diplomaBody = isPrimary ? `
-    இம்மாணவர் குரு குல தேசத்தின் <strong>தரம் ${grade}</strong> வித்யா குடீரம் தொடக்கப் பள்ளிப் பாடத்திட்டத்தில் உள்ள <strong>3 முதன்மை ஆசிரமப் பாடநூல்கள்</strong> (நற்செய்கை, நல்வழி, நற்துணை ஆகிய 21 அத்தியாயங்கள் — விளையாடிப் பயிலல், பகிர்தல், பெரியோர் பணிவு, இறைத் துதி, தத்துவ விரிவுரைகள் மற்றும் தினசரி சாதனா பயிற்சிகள்) அடங்கிய 3 மாத காலப் பருவப் பாடத்திட்டத்தை முறைப்படி பயின்று, தர்ம நெறிகளையும் <strong>3 Ds (Duty, Discipline, Dignity)</strong> வாழ்வியல் நெறிமுறைகளையும் செவ்வனே உணர்ந்து <strong>${metrics.totalXp.toLocaleString()} தர்ம XP</strong> புள்ளிகளுடன் நிறைவு செய்துள்ளார் என ஆசிரம பீடத்தால் சான்றளிக்கப்படுகிறது.
-  ` : `
-    இம்மாணவர் குரு குல தேசத்தின் <strong>தரம் ${grade}</strong> வித்யா குடீரம் பள்ளிப் பாடத்திட்டத்தில் உள்ள <strong>7 ஆசிரமப் பாடநூல்கள்</strong> (நன்னெறி, நல்லறம், நல்வழி, நற்துணை, நற்சிந்தனை, நற்சொல், நற்செய்கை ஆகிய 49 அத்தியாயங்கள், மூலப் பாடல்கள், தத்துவ விரிவுரைகள் மற்றும் தினசரி சாதனா பயிற்சிகள்) அடங்கிய 3 மாத காலப் பருவப் பாடத்திட்டத்தை முறைப்படி பயின்று, தர்ம நெறிகளையும் <strong>3 Ds (Duty, Discipline, Dignity)</strong> வாழ்வியல் நெறிமுறைகளையும் செவ்வனே உணர்ந்து <strong>${metrics.totalXp.toLocaleString()} தர்ம XP</strong> புள்ளிகளுடன் நிறைவு செய்துள்ளார் என ஆசிரம பீடத்தால் சான்றளிக்கப்படுகிறது.
+  const diplomaBody = `
+    இம்மாணவர் குரு குல தேசத்தின் <strong>தரம் ${grade} (${courseCode})</strong> வித்யா குடீரம் இணைய வேதப் பள்ளிப் பாடத்திட்டத்தில் உள்ள <strong>நான்கு வேத வாழ்வியல் நெறிகள்</strong> (இல்லற நெறி, தர்ம நெறி, பக்தி நெறி, ஞான நெறி — 28 வேத உட்பிரிவுகள் • <strong>56 பாடங்கள்</strong> • <strong>4 Credits</strong>) மற்றும் <strong>3 Ds (கடமை • கட்டுப்பாடு • கண்ணியம்)</strong> வாழ்வியல் சாதனா பயிற்சிகளை முறைப்படி பயின்று, <strong>${metrics.completedCount} / 56 பாடங்கள் (${metrics.percentage}%)</strong> மற்றும் <strong>${metrics.totalXp.toLocaleString()} தர்ம XP</strong> புள்ளிகளுடன் தேர்ச்சி நிலை எய்தியுள்ளார் என வித்யா பீடத்தால் சான்றளிக்கப்படுகிறது.
   `;
 
   return `
     <div class="diploma-outer-wrap">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:8px;">
-        <span style="color:#94a3b8; font-size:0.85rem;">தரம் ${grade} — 3 மாத காலப் பருவ நிறைவுச் சான்றிதழ்</span>
-        <div style="display:flex; gap:8px;">
-          <button type="button" class="sheet-btn" onclick="editStudentName()" style="font-size:0.82rem; padding:6px 14px;">
+        <span style="color:#94a3b8; font-size:0.85rem;">தரம் ${grade} (${courseCode}) — இணைய வேதப் பள்ளிப் பட்டயச் சான்றிதழ்</span>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="gkd-mode-tab" onclick="editStudentName()" style="font-size:0.82rem; padding:6px 14px !important;">
             ✍️ மாணவர் பெயர் மாற்றுக
           </button>
-          <button type="button" class="sheet-btn sheet-btn-view" onclick="printGradeDiploma()" style="font-size:0.82rem; padding:6px 16px;">
+          <button type="button" class="gkd-mode-tab active" onclick="printGradeDiploma()" style="font-size:0.82rem; padding:6px 16px !important;">
             🖨️ சான்றிதழ் அச்சிடுக / PDF சேமிக்க
           </button>
         </div>
       </div>
 
-      <!-- Traditional Vedic Certificate -->
       <article class="diploma-certificate-shell" id="gradeDiplomaShell">
         <div class="diploma-top-emblem">ॐ</div>
-        <div class="diploma-inst-name">குரு குல தேசம் • வித்யா குடீரம் பள்ளி</div>
-        <div class="diploma-inst-sub">Guru Kula Desam — Modern Gurukulam Online Vedic Academy</div>
+        <div class="diploma-inst-name">குரு குல தேசம் • வித்யா குடீரம் இணைய வேதப் பள்ளி</div>
+        <div class="diploma-inst-sub">Guru Kula Desam — Vidya Kuteeram Online Vedic School</div>
 
-        <h1 class="diploma-cert-title">${isPrimary ? 'தொடக்கப் பள்ளிப் பருவ நிறைவுப் பட்டயச் சான்றிதழ்' : 'பருவ நிறைவுப் பட்டயச் சான்றிதழ்'}</h1>
-        <div class="diploma-citation-intro">${isPrimary ? 'Primary Diploma of Dharmic & Curricular Completion' : 'Diploma of Dharmic & Curricular Completion'}</div>
+        <h1 class="diploma-cert-title">சதுர்நெறித் தர நிறைவுப் பட்டயச் சான்றிதழ்</h1>
+        <div class="diploma-citation-intro">Certificate of Curricular Completion • Course ${courseCode} (4 Vedic Neris • 56 Lessons • 4 Credits)</div>
 
         <div>இப்பட்டயம் பெருமதிப்பிற்குரிய மாணவர்</div>
-        <div class="diploma-student-name-box" id="diplomaStudentNameText">${studentName}</div>
+        <div class="diploma-student-name-box" id="diplomaStudentNameText">${escapeNoteHtml(studentName)}</div>
         <div>அவர்களுக்கு நல்லாசியுடன் வழங்கப்படுகிறது.</div>
 
         <div class="diploma-citation-body">
@@ -2483,7 +2484,7 @@ function renderDiplomaPanelHtml(grade) {
           <div class="diploma-sign-col">
             <div style="font-family:'Mukta Malar', serif; font-size:1.1rem; color:var(--gold); font-weight:700;">ஆசிரம ஆச்சார்யர்</div>
             <div class="diploma-sign-line"></div>
-            <div class="diploma-sign-label">குருகுல தலைமை ஆச்சார்யர் கையொப்பம்</div>
+            <div class="diploma-sign-label">குருகுல தலைமை ஆச்சார்யர்</div>
           </div>
 
           <div class="diploma-seal-stamp">
@@ -2493,31 +2494,31 @@ function renderDiplomaPanelHtml(grade) {
           </div>
 
           <div class="diploma-sign-col">
-            <div style="font-size:0.95rem; color:#cbd5e1; font-weight:700;">${todayStr}</div>
+            <div style="font-size:0.92rem; color:#cbd5e1; font-weight:700;">${escapeNoteHtml(studentId)}</div>
             <div class="diploma-sign-line"></div>
-            <div class="diploma-sign-label">வழங்கப்பட்ட நாள் &amp; பதிவு எண்: GKD-${grade}-${Date.now().toString().slice(-6)}</div>
+            <div class="diploma-sign-label">மாணவர் எண் &amp; பாடக் குறியீடு: ${courseCode}</div>
           </div>
         </div>
       </article>
-
-      <div style="text-align:center; margin-top:12px;">
-        <button type="button" class="sheet-btn sheet-btn-view" onclick="printGradeDiploma()" style="font-size:0.95rem; padding:10px 24px;">
-          🖨️ உங்கள் பட்டயச் சான்றிதழை அச்சிடுக அல்லது PDF ஆகப் பதிவிறக்குக
-        </button>
-      </div>
     </div>
   `;
 }
 
-window.toggleWeekChapterCompletion = function(grade, bookKey, chapterNum) {
-  toggleBookChapterCompletion(grade, bookKey, chapterNum);
+window.toggleWeekChapterCompletion = function(grade, bookKey, subNum, lessonIdx) {
+  toggleBookChapterCompletion(grade, bookKey, subNum, lessonIdx || 1);
 };
 
-window.openClassroomChapter = function(bookKey, chapterNum) {
+window.openClassroomChapter = function(bookKey, subNum, lessonIdx) {
   switchClassroomTab('classwork');
-  switchBook(bookKey);
-  switchChapter(chapterNum);
-  const area = document.getElementById('bookReaderWorkspace');
+  currentBook = normalizeBookKey(bookKey);
+  currentChapter = subNum || 1;
+  currentSubLesson = lessonIdx || 1;
+  currentLessonPart = 1;
+  currentStoryPage = 1;
+  renderBookShelfTabs();
+  updateUrlParams();
+  renderCurrentBook();
+  const area = document.getElementById('booksShelfTabs') || document.getElementById('activeChapterReadingArea');
   if (area) {
     area.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -2529,6 +2530,9 @@ window.editStudentName = function() {
   if (newName && newName.trim().length > 0) {
     const clean = newName.trim();
     localStorage.setItem('gkd_student_name', clean);
+    if (window.GkdSchoolProfile && typeof window.GkdSchoolProfile.saveProfile === 'function') {
+      window.GkdSchoolProfile.saveProfile({ studentName: clean });
+    }
     const stripNameEl = document.getElementById('stripUserName');
     if (stripNameEl) stripNameEl.innerText = clean;
     const classStudentEl = document.getElementById('classroomStudentNameText');

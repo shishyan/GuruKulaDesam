@@ -133,25 +133,32 @@
   <main class="main-content">
     <div class="gkd-clean-header">
       <div>
-        <h1>வித்யா குடீரம் — குருகுல இணையப் பள்ளி</h1>
-        <p>தரம் 1 முதல் தரம் 12 மற்றும் உயர்கல்வி வரை — நான்கு வேத நெறிகள் &times; 7 உட்பிரிவுகளில் கட்டணமில்லா சுய-கற்றல் வகுப்பறை.</p>
+        <h1>வித்யா குடீரம் — குருகுல இணைய வேதப் பள்ளி</h1>
+        <p>தரம் 1 முதல் தரம் 12 (672 பாடங்கள்) &amp; உயர்கல்வி வரை — நான்கு வேத நெறிகள் &times; 7 உட்பிரிவுகளில் 100% கட்டணமில்லா இணைய வகுப்பறை.</p>
       </div>
-      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-        <input type="text" id="studentNameInput" placeholder="மாணவர் பெயர்..." oninput="if(window.saveStudentName)saveStudentName(this.value)" style="background:rgba(15,23,42,0.85) !important; border:1px solid rgba(94,234,212,0.35) !important; color:#fff !important; padding:7px 12px !important; border-radius:999px !important; font-size:0.84rem; width:170px;">
-        <span class="clean-pill" style="cursor:default;"><strong id="completedLessonsCount" style="color:#5eead4;">0</strong> / 588 பாடங்கள்</span>
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <input type="text" id="studentNameInput" placeholder="மாணவர் பெயர்..." oninput="window.saveSchoolPortalStudentName(this.value)" style="background:rgba(15,23,42,0.85) !important; border:1px solid rgba(94,234,212,0.35) !important; color:#fff !important; padding:7px 14px !important; border-radius:999px !important; font-size:0.84rem; width:195px;">
+        <span class="clean-pill" style="cursor:default;"><strong id="completedLessonsCount" style="color:#5eead4;">0</strong> / 672 பாடங்கள்</span>
+        <a href="admissions.html" class="clean-pill active" id="schoolIdCardPill">🪪 மாணவர் அட்டை</a>
       </div>
     </div>
 
     <div class="gkd-mode-tabs" role="tablist">
       <button type="button" class="gkd-mode-tab active" onclick="switchGkdModeTab('school', 'schoolPaneGrades', this)">🏫 1. வகுப்புகள் (தரம் 1–12)</button>
-      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('school', 'schoolPaneCollege', this)">🎓 2. உயர்கல்வி (B.A. / M.A. / Ph.D.)</button>
-      <button type="button" class="gkd-mode-tab" id="parentGuideTabBtn" onclick="switchGkdModeTab('school', 'parentGuide', this)">👨‍👩‍👧 3. பெற்றோர் வழிகாட்டி &amp; 3 Ds சாதனா</button>
+      <button type="button" class="gkd-mode-tab" id="studentDeskTabBtn" onclick="switchGkdModeTab('school', 'schoolPaneDesk', this); if(window.renderSchoolStudentDesk)window.renderSchoolStudentDesk();">📊 2. என் வகுப்பறை &amp; அட்டவணை</button>
+      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('school', 'schoolPaneCollege', this)">🎓 3. உயர்கல்வி (B.A. / M.A. / Ph.D.)</button>
+      <button type="button" class="gkd-mode-tab" id="parentGuideTabBtn" onclick="switchGkdModeTab('school', 'parentGuide', this)">👨‍👩‍👧 4. பெற்றோர் வழிகாட்டி &amp; 3 Ds</button>
     </div>
 
     <!-- TAB 1: GRADES 1-12 INTERACTIVE COURSE EXPLORER -->
     <section id="schoolPaneGrades" data-mode-group="school" class="gkd-mode-pane active">
-      <div id="gradeExplorerPillsRow" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px;"></div>
+      <div id="gradeExplorerPillsRow" style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;"></div>
       <div id="gradeExplorerActiveStage"></div>
+    </section>
+
+    <!-- TAB 2: MY CLASSROOM & ACTIVE SCHEDULE -->
+    <section id="schoolPaneDesk" data-mode-group="school" class="gkd-mode-pane">
+      <div id="schoolStudentDeskMount"></div>
     </section>
 
     <!-- TAB 2: HIGHER STUDIES SUMMARY -->
@@ -240,10 +247,46 @@
     </div>
   </footer>
   <script src="assets/data/grade_course_directory.js?v=6.0"></script>
+  <script src="assets/data/online_school_courses.js?v=6.0"></script>
   <script src="assets/js/main.js?v=6.0"></script>
   <script>
     (function() {
       var activeG = 1;
+
+      function syncHeaderStats() {
+        if (!window.GkdSchoolProfile) return;
+        var prof = window.GkdSchoolProfile.getProfile();
+        var prog = window.GkdSchoolProfile.getProgressSummary();
+        var inp = document.getElementById('studentNameInput');
+        if (inp && document.activeElement !== inp) inp.value = prof.studentName || '';
+        var cnt = document.getElementById('completedLessonsCount');
+        if (cnt) cnt.textContent = String(prog.schoolLessonsDone || 0);
+        var pill = document.getElementById('schoolIdCardPill');
+        if (pill) {
+          pill.textContent = prof.enrolledStatus === 'ACTIVE'
+            ? ('🪪 ' + prof.enrolledCourseCode)
+            : '🪪 இலவச சேர்க்கை';
+        }
+      }
+
+      window.saveSchoolPortalStudentName = function(val) {
+        var clean = String(val || '').trim();
+        try { localStorage.setItem('gkd_student_name', clean); } catch (e) {}
+        if (window.GkdSchoolProfile) {
+          window.GkdSchoolProfile.saveProfile({ studentName: clean });
+        }
+        syncHeaderStats();
+      };
+
+      window.enrollGradeFromPortal = function(gNum) {
+        if (window.GkdSchoolProfile) {
+          window.GkdSchoolProfile.setEnrolledGrade(gNum);
+        }
+        syncHeaderStats();
+        renderExplorer(gNum);
+        renderSchoolStudentDesk();
+      };
+
       function renderExplorer(gNum) {
         activeG = gNum;
         var dir = window.GKD_GRADE_COURSE_DIRECTORY || [];
@@ -252,18 +295,28 @@
         var stageEl = document.getElementById('gradeExplorerActiveStage');
         if (!pillsEl || !stageEl || !gObj) return;
 
+        var prof = window.GkdSchoolProfile ? window.GkdSchoolProfile.getProfile() : { enrolledGrade: 1 };
+        var prog = window.GkdSchoolProfile ? window.GkdSchoolProfile.getProgressSummary(gNum) : { gradeLessonsDone: 0, byNeri: {} };
+        var courseCode = 'GKD-' + (100 + gNum);
+        var isMyGrade = (prof.enrolledGrade === gNum);
+
         pillsEl.innerHTML = dir.map(function(g) {
-          return '<button type="button" class="clean-pill' + (g.grade === gNum ? ' active' : '') + '" onclick="window.selectSchoolGrade(' + g.grade + ')">தரம் ' + g.grade + '</button>';
+          var badge = (prof.enrolledGrade === g.grade) ? ' ★' : '';
+          return '<button type="button" class="clean-pill' + (g.grade === gNum ? ' active' : '') + '" onclick="window.selectSchoolGrade(' + g.grade + ')">தரம் ' + g.grade + badge + '</button>';
         }).join('');
 
         var cards = (gObj.categories || []).map(function(c) {
           var subs = (c.subTitles || []).slice(0, 3).join(' • ');
+          var nStat = (prog.byNeri && prog.byNeri[c.id]) || { completedLessons: 0, totalLessons: 14 };
           return (
             '<div class="clean-card">' +
               '<div>' +
-                '<div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">7 உட்பிரிவுகள் • ' + (c.lessonsCount || 12) + ' பாடங்கள்</div>' +
-                '<h3 style="color:#fff; font-size:1.15rem; margin:5px 0 6px;">' + (c.icon || '📘') + ' ' + (c.title || '') + '</h3>' +
-                '<p style="color:#cbd5e1; font-size:0.83rem; line-height:1.5; margin:0 0 8px;">' + subs + '…</p>' +
+                '<div style="display:flex; justify-content:space-between; align-items:center; font-size:0.75rem; color:#94a3b8; font-weight:700;">' +
+                  '<span>7 உட்பிரிவுகள் • ' + (c.lessonsCount || 14) + ' பாடங்கள்</span>' +
+                  '<span style="color:#5eead4;">' + nStat.completedLessons + '/14 நிறைவு</span>' +
+                '</div>' +
+                '<h3 style="color:#fff; font-size:1.12rem; margin:5px 0 6px;">' + (c.icon || '📘') + ' ' + (c.title || '') + '</h3>' +
+                '<p style="color:#cbd5e1; font-size:0.82rem; line-height:1.5; margin:0 0 8px;">' + subs + '…</p>' +
                 (c.sampleScripture ? '<div style="font-size:0.78rem; color:#fde68a;">📜 ' + c.sampleScripture + '</div>' : '') +
               '</div>' +
               '<a href="tharam-' + gNum + '.html?neri=' + c.id + '" style="color:#fbbf24; font-weight:800; font-size:0.85rem; text-decoration:none; padding-top:8px; border-top:1px solid rgba(255,255,255,0.07);">பாடங்கள் பயில்க &rarr;</a>' +
@@ -273,17 +326,95 @@
 
         stageEl.innerHTML =
           '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">' +
-            '<div><strong style="color:#fff; font-size:1.08rem;">தரம் ' + gObj.grade + ' (' + (gObj.age_label || '') + ')</strong> <span style="color:#94a3b8; font-size:0.85rem;">• 4 வேத நெறிகள்</span></div>' +
-            '<a href="tharam-' + gNum + '.html" class="clean-pill active">தரம் ' + gNum + ' வகுப்பறை திறக்க &rarr;</a>' +
+            '<div><strong style="color:#fff; font-size:1.06rem;">' + courseCode + ' • தரம் ' + gObj.grade + ' (' + (gObj.age_label || '') + ')</strong> <span style="color:#94a3b8; font-size:0.84rem;">• 56 பாடங்கள் (4 Credits) • ' + prog.gradeLessonsDone + '/56 நிறைவு</span></div>' +
+            '<div style="display:flex; gap:8px; flex-wrap:wrap;">' +
+              (isMyGrade
+                ? '<span class="clean-pill" style="border-color:#34d399 !important; color:#6ee7b7 !important; cursor:default;">✓ என் நடப்பு வகுப்பு</span>'
+                : '<button type="button" class="clean-pill" onclick="window.enrollGradeFromPortal(' + gNum + ')">+ என் வகுப்பாகத் தேர்ந்தெடு</button>') +
+              '<a href="tharam-' + gNum + '.html?mode=schedule" class="clean-pill">🗓️ 36-வாரத் திட்டம்</a>' +
+              '<a href="tharam-' + gNum + '.html" class="clean-pill active">வகுப்பறை திறக்க &rarr;</a>' +
+            '</div>' +
           '</div>' +
           '<div class="clean-card-grid">' + cards + '</div>';
       }
+
+      function renderSchoolStudentDesk() {
+        var mount = document.getElementById('schoolStudentDeskMount');
+        if (!mount || !window.GkdSchoolProfile || !window.GKD_ONLINE_SCHOOL) return;
+        var prof = window.GkdSchoolProfile.getProfile();
+        var gNum = prof.enrolledGrade === 'higher' ? 12 : (parseInt(prof.enrolledGrade, 10) || 1);
+        var course = window.GkdSchoolProfile.getCourseForGrade(prof.enrolledGrade);
+        var track = window.GkdSchoolProfile.getTrackById(prof.studyTrack);
+        var slot = window.GkdSchoolProfile.getSlotById(prof.preferredSlot);
+        var prog = window.GkdSchoolProfile.getProgressSummary(prof.enrolledGrade);
+
+        var neriPills = Object.keys(prog.byNeri).map(function(k) {
+          var st = prog.byNeri[k];
+          return (
+            '<a href="tharam-' + gNum + '.html?neri=' + st.neriId + '" style="text-decoration:none; background:rgba(15,23,42,0.8); border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:10px 12px; display:flex; justify-content:space-between; align-items:center;">' +
+              '<span style="color:#fff; font-weight:700; font-size:0.85rem;">' + st.icon + ' ' + st.title_ta + '</span>' +
+              '<span style="color:' + st.color + '; font-weight:800; font-size:0.82rem;">' + st.completedLessons + '/14 (' + st.percent + '%)</span>' +
+            '</a>'
+          );
+        }).join('');
+
+        mount.innerHTML =
+          '<div class="clean-card-grid">' +
+            '<div class="clean-card">' +
+              '<div>' +
+                '<div style="font-size:0.75rem; color:#5eead4; font-weight:800;">🪪 ' + prof.studentId + ' • ' + course.courseCode + '</div>' +
+                '<h3 style="color:#fff; font-size:1.12rem; margin:6px 0;">' + (prof.studentName || 'வித்யா குடீரம் மாணவர்') + '</h3>' +
+                '<p style="color:#cbd5e1; font-size:0.84rem; line-height:1.55; margin:0 0 8px;">' + course.title_ta + ' • ' + track.short_ta + ' • ' + slot.short_ta + '</p>' +
+                '<div style="font-size:0.82rem; color:#fde68a; font-weight:700;">முன்னேற்றம்: ' + prog.gradeLessonsDone + ' / 56 பாடங்கள் (' + prog.gradePercent + '%)</div>' +
+              '</div>' +
+              '<div style="display:flex; gap:8px; flex-wrap:wrap; padding-top:8px; border-top:1px solid rgba(255,255,255,0.07);">' +
+                '<a href="' + (prof.enrolledGrade === 'higher' ? 'higher-studies.html' : ('tharam-' + gNum + '.html')) + '" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">வகுப்புத் தொடர்க &rarr;</a>' +
+                '<a href="admissions.html" style="color:#5eead4; font-weight:700; font-size:0.82rem; text-decoration:none; margin-left:auto;">அடையாள அட்டை &rarr;</a>' +
+              '</div>' +
+            '</div>' +
+
+            '<div class="clean-card">' +
+              '<div>' +
+                '<div style="font-size:0.75rem; color:#fbbf24; font-weight:800;">4 வேத நெறிகள் • 4 Credits</div>' +
+                '<h3 style="color:#fff; font-size:1.08rem; margin:6px 0 10px;">நடப்பு வகுப்புத் தேர்ச்சி நிலை</h3>' +
+                '<div style="display:grid; grid-template-columns:1fr; gap:6px;">' + neriPills + '</div>' +
+              '</div>' +
+            '</div>' +
+
+            '<div class="clean-card">' +
+              '<div>' +
+                '<div style="font-size:0.75rem; color:#38bdf8; font-weight:800;">தரப்படுத்தப்பட்ட வகுப்பு வார்ப்புரு</div>' +
+                '<h3 style="color:#fff; font-size:1.08rem; margin:6px 0;">⏰ வாராந்திர &amp; 36-வார அட்டவணை</h3>' +
+                '<p style="color:#cbd5e1; font-size:0.84rem; line-height:1.55; margin:0;">திங்கள்–ஞாயிறு 25-நிமிடப் பயிற்சி மாதிரி, 36-வாரப் பாடத்திட்டம் மற்றும் 30-நிமிட வகுப்பு ஒழுங்கு.</p>' +
+              '</div>' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; padding-top:8px; border-top:1px solid rgba(255,255,255,0.07);">' +
+                '<a href="classes.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">வகுப்பு அட்டவணை &rarr;</a>' +
+                '<a href="tharam-' + gNum + '.html?mode=diploma" style="color:#c084fc; font-weight:800; font-size:0.82rem; text-decoration:none;">🎓 சான்றிதழ் &rarr;</a>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+      }
+
       window.selectSchoolGrade = renderExplorer;
+      window.renderSchoolStudentDesk = renderSchoolStudentDesk;
+
       document.addEventListener('DOMContentLoaded', function() {
-        renderExplorer(1);
+        syncHeaderStats();
+        var initialG = 1;
+        if (window.GkdSchoolProfile) {
+          var p = window.GkdSchoolProfile.getProfile();
+          if (typeof p.enrolledGrade === 'number' && p.enrolledGrade >= 1 && p.enrolledGrade <= 12) {
+            initialG = p.enrolledGrade;
+          }
+        }
+        renderExplorer(initialG);
+        renderSchoolStudentDesk();
         if (location.hash === '#parentGuide') {
           var btn = document.getElementById('parentGuideTabBtn');
           if (btn) window.switchGkdModeTab('school', 'parentGuide', btn);
+        } else if (location.hash === '#myClassroom') {
+          var dBtn = document.getElementById('studentDeskTabBtn');
+          if (dBtn) window.switchGkdModeTab('school', 'schoolPaneDesk', dBtn);
         }
       });
     })();

@@ -3,45 +3,137 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>வகுப்புகள் &amp; தினசரிப் பயிற்சி முறை | குரு குல தேசம்</title>
+  <title>வகுப்புகள் &amp; தரப்படுத்தப்பட்ட கால அட்டவணை | குரு குல தேசம்</title>
   <meta name="application-name" content="குரு குல தேசம்">
   <meta property="og:site_name" content="குரு குல தேசம்">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
-  <meta name="description" content="குரு குல தேசம் இணையவழி சுய-கற்றல் வகுப்புகள் மற்றும் தினசரி சாதனா கால அட்டவணை.">
+  <meta name="description" content="குரு குல தேசம் இணைய வேதப் பள்ளி: தரம் 1–12 பாடநெறி அட்டவணை (GKD-101..112), வாராந்திர வகுப்பு மாதிரி, 36-வாரப் பருவத் திட்டம் மற்றும் 30-நிமிட வகுப்பு ஒழுங்கு.">
   <link rel="stylesheet" href="assets/css/style.css?v=6.0">
   <style>
-    .clean-card-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+    .clean-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
     html body .clean-card {
-      background: rgba(12, 22, 36, 0.88) !important;
-      border: 1px solid rgba(255, 255, 255, 0.1) !important;
-      border-radius: 16px !important;
-      padding: 18px 20px !important;
+      background: rgba(12, 22, 36, 0.9) !important;
+      border: 1px solid rgba(255, 255, 255, 0.11) !important;
+      border-radius: 15px !important;
+      padding: 15px 18px !important;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 10px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    html body .clean-card:hover { border-color: rgba(251, 191, 36, 0.45) !important; }
+    html body .clean-card:hover { border-color: rgba(251, 191, 36, 0.48) !important; }
+    html body .clean-card.enrolled-highlight {
+      border: 1.5px solid #34d399 !important;
+      box-shadow: 0 0 22px rgba(52, 211, 153, 0.14) !important;
+    }
     html body .clean-pill {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       padding: 6px 13px !important;
       border-radius: 999px !important;
-      border: 1px solid rgba(255,255,255,0.14) !important;
-      background: rgba(15, 23, 42, 0.8) !important;
+      border: 1px solid rgba(255, 255, 255, 0.15) !important;
+      background: rgba(15, 23, 42, 0.85) !important;
       color: #e2e8f0 !important;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 700;
       text-decoration: none !important;
       cursor: pointer;
       font-family: inherit;
+      transition: all 0.18s ease;
     }
     html body .clean-pill.active, html body .clean-pill:hover {
       background: rgba(212, 175, 55, 0.22) !important;
       border-color: #fbbf24 !important;
       color: #fde68a !important;
     }
-    
+    html body .clean-pill.mint {
+      background: rgba(16, 185, 129, 0.16) !important;
+      border-color: rgba(52, 211, 153, 0.5) !important;
+      color: #6ee7b7 !important;
+    }
+    html body .gkd-ctrl-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: rgba(10, 18, 32, 0.82) !important;
+      border: 1px solid rgba(255, 255, 255, 0.09) !important;
+      border-radius: 13px !important;
+      padding: 10px 14px !important;
+      margin-bottom: 14px;
+    }
+    html body .gkd-select-inline {
+      background: rgba(15, 23, 42, 0.95) !important;
+      color: #f8fafc !important;
+      border: 1px solid rgba(251, 191, 36, 0.45) !important;
+      border-radius: 10px !important;
+      padding: 6px 11px !important;
+      font-size: 0.82rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    html body .gkd-timetable-wrap {
+      overflow-x: auto;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(9, 16, 29, 0.92);
+    }
+    html body .gkd-timetable {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+    }
+    html body .gkd-timetable th {
+      background: rgba(212, 175, 55, 0.15) !important;
+      color: #fde68a !important;
+      text-align: left;
+      padding: 10px 12px !important;
+      font-weight: 800;
+      border-bottom: 1px solid rgba(251, 191, 36, 0.28) !important;
+      white-space: nowrap;
+    }
+    html body .gkd-timetable td {
+      padding: 9px 12px !important;
+      color: #e2e8f0 !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+      vertical-align: top;
+      line-height: 1.45;
+    }
+    html body .gkd-timetable tr:last-child td { border-bottom: none !important; }
+    html body .gkd-timetable tr:nth-child(even) td { background: rgba(255, 255, 255, 0.02) !important; }
+    .gkd-week-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 11px;
+    }
+    html body .gkd-week-card {
+      background: rgba(12, 22, 36, 0.9) !important;
+      border: 1px solid rgba(255, 255, 255, 0.1) !important;
+      border-radius: 13px !important;
+      padding: 12px 14px !important;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 7px;
+    }
+    html body .gkd-week-card.done-week {
+      border-color: rgba(52, 211, 153, 0.55) !important;
+      background: rgba(10, 32, 30, 0.72) !important;
+    }
+    @media print {
+      .no-print, .gkd-site-nav, .gkd-site-footer, .gkd-mode-tabs, .gkd-ctrl-strip button { display: none !important; }
+      body, html { background: #ffffff !important; color: #0f172a !important; }
+      .gkd-mode-pane { display: none !important; }
+      .gkd-mode-pane.active { display: block !important; }
+      html body .gkd-timetable th { background: #f1f5f9 !important; color: #0f172a !important; border: 1px solid #94a3b8 !important; }
+      html body .gkd-timetable td { color: #0f172a !important; border: 1px solid #cbd5e1 !important; background: #ffffff !important; }
+      html body .clean-card, html body .gkd-week-card { background: #ffffff !important; color: #0f172a !important; border: 1px solid #94a3b8 !important; }
+    }
   </style>
 </head>
 <body class="gkd-unified-page">
@@ -130,55 +222,100 @@
       <a href="school.html" class="gkd-nav-cta">வகுப்பறை &rarr;</a>
     </div>
   </header>
+
   <main class="main-content">
     <div class="gkd-clean-header">
       <div>
-        <h1>வகுப்புகள் &amp; தினசரிப் பயிற்சி முறை</h1>
-        <p>இல்லத்திலிருந்தே தினமும் 25–30 நிமிடங்களில் பயிலக்கூடிய எளிய குருகுலப் பயிற்சி ஒழுங்கு.</p>
+        <h1>வகுப்புகள் &amp; தரப்படுத்தப்பட்ட கால அட்டவணை</h1>
+        <p>தரம் 1–12 (672 பாடங்கள் • தரம் ஒன்றுக்கு 56 பாடங்கள்) &amp; உயர்கல்விக்கான நிலையான வாராந்திர மற்றும் 36-வாரக் கல்வித் திட்ட வார்ப்புரு.</p>
       </div>
-      <a href="tharam-1.html" class="clean-pill active">தரம் 1 முதல் தொடங்க &rarr;</a>
+      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;" class="no-print">
+        <span id="clsEnrolledSummaryBadge" class="clean-pill mint">🪪 என் வகுப்பு: GKD-101</span>
+        <a href="admissions.html" class="clean-pill active">மாணவர் சேர்க்கை / ID &rarr;</a>
+      </div>
     </div>
 
-    <div class="gkd-mode-tabs" role="tablist">
-      <button type="button" class="gkd-mode-tab active" onclick="switchGkdModeTab('cls', 'academicPathways', this)">📚 1. கற்றல் வழிகள்</button>
-      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('cls', 'timetableSection', this)">⏰ 2. தினசரி 30-நிமிட ஒழுங்கு</button>
-      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('cls', 'tamilSacredCalendar', this)">🗓️ 3. பருவச் சுழற்சி</button>
+    <div class="gkd-mode-tabs no-print" role="tablist">
+      <button type="button" class="gkd-mode-tab active" id="tabBtnCatalog" onclick="switchGkdModeTab('cls', 'academicPathways', this)">📚 1. பாடநெறி அட்டவணை</button>
+      <button type="button" class="gkd-mode-tab" id="tabBtnTimetable" onclick="switchGkdModeTab('cls', 'timetableSection', this)">⏰ 2. வாராந்திர வகுப்பு மாதிரி</button>
+      <button type="button" class="gkd-mode-tab" id="tabBtn36Weeks" onclick="switchGkdModeTab('cls', 'tamilSacredCalendar', this)">🗓️ 3. 36-வாரப் பருவத் திட்டம்</button>
+      <button type="button" class="gkd-mode-tab" id="tabBtnSession30" onclick="switchGkdModeTab('cls', 'session30Section', this)">🔔 4. 30-நிமிட வகுப்பு ஒழுங்கு</button>
     </div>
 
+    <!-- TAB 1: INTERACTIVE COURSE CATALOG (GKD-101..112 + COLLEGIATE) -->
     <section id="academicPathways" data-mode-group="cls" class="gkd-mode-pane active">
-      <div class="clean-card-grid">
-        <div class="clean-card">
-          <div><h3 style="color:#fff; margin:0 0 6px;">💻 1. சுய-வேக இணைய வகுப்பறை</h3><p style="color:#cbd5e1; font-size:0.86rem; line-height:1.55; margin:0;">தரம் 1–12 பாடங்கள் அனைத்தும் எந்நேரமும் திறந்துள்ளன. மாணவர் தம் வேகத்திற்கேற்பப் படித்து முடிக்கலாம்.</p></div>
-          <a href="school.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">பள்ளி போர்டல் &rarr;</a>
+      <div class="gkd-ctrl-strip no-print">
+        <div style="display:flex; flex-wrap:wrap; gap:7px;" id="catalogStageFilters">
+          <button type="button" class="clean-pill active" data-stage="stage_primary" onclick="renderCourseCatalog('stage_primary', this)">🌱 தொடக்கப் பள்ளி (1–4)</button>
+          <button type="button" class="clean-pill" data-stage="stage_middle" onclick="renderCourseCatalog('stage_middle', this)">🌿 நடுநிலை (5–8)</button>
+          <button type="button" class="clean-pill" data-stage="stage_high" onclick="renderCourseCatalog('stage_high', this)">🛡️ உயர்நிலை (9–10)</button>
+          <button type="button" class="clean-pill" data-stage="stage_senior" onclick="renderCourseCatalog('stage_senior', this)">🏹 மேல்நிலை (11–12)</button>
+          <button type="button" class="clean-pill" data-stage="stage_college" onclick="renderCourseCatalog('stage_college', this)">🎓 உயர்கல்வி (18+)</button>
         </div>
-        <div class="clean-card">
-          <div><h3 style="color:#fff; margin:0 0 6px;">👨‍👩‍👧 2. இல்லச் சத்சங்க வாசிப்பு</h3><p style="color:#cbd5e1; font-size:0.86rem; line-height:1.55; margin:0;">வார இறுதியில் பெற்றோரும் குழந்தைகளும் இணைந்து புராணக் கதை மற்றும் திருக்குறள் அதிகாரத்தை வாசித்து உரையாடுதல்.</p></div>
-          <a href="puranas.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">கதை நூலகம் &rarr;</a>
-        </div>
-        <div class="clean-card">
-          <div><h3 style="color:#fff; margin:0 0 6px;">🎵 3. பண்ணிசைப் பாராயணம்</h3><p style="color:#cbd5e1; font-size:0.86rem; line-height:1.55; margin:0;">காலை/மாலை வேளையில் தேவாரம், திருப்புகழ் மற்றும் திருக்குறள் இசைப் படங்களைச் செவிமடுத்து உடன் பாடுதல்.</p></div>
-          <a href="youtube.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">இசைக் களஞ்சியம் &rarr;</a>
-        </div>
+        <span style="font-size:0.79rem; color:#94a3b8; font-weight:700;">4 நெறிகள் &times; 7 உட்பிரிவுகள் &times; 2 = <strong style="color:#fde68a;">56 பாடங்கள் / தரம்</strong></span>
       </div>
+      <div id="courseCatalogGrid" class="clean-card-grid"></div>
     </section>
 
+    <!-- TAB 2: STANDARD WEEKLY TIMETABLE TEMPLATE (ZERO CALENDAR DATES) -->
     <section id="timetableSection" data-mode-group="cls" class="gkd-mode-pane">
-      <div class="clean-card-grid">
-        <div class="clean-card"><div><div style="color:#38bdf8; font-size:0.78rem; font-weight:800;">காலை • 5 நிமிடங்கள்</div><h3 style="color:#fff; margin:4px 0;">🌅 பிரಾತಃ ஸ்மரணம்</h3><p style="color:#cbd5e1; font-size:0.85rem; margin:0;">தாய்-தந்தை-குரு வணக்கம், அமைதி மூச்சுப் பயிற்சி &amp; ஒரு திருக்குறள் சிந்தனை.</p></div></div>
-        <div class="clean-card"><div><div style="color:#fbbf24; font-size:0.78rem; font-weight:800;">மாலை • 20 நிமிடங்கள்</div><h3 style="color:#fff; margin:4px 0;">📖 ஒரு பாடப் பகுதி</h3><p style="color:#cbd5e1; font-size:0.85rem; margin:0;">உங்கள் தரத்தின் 4 வேத நெறிகளில் ஒரு பாட உட்பக்கத்தை நிதானமாக வாசித்தல்.</p></div></div>
-        <div class="clean-card"><div><div style="color:#34d399; font-size:0.78rem; font-weight:800;">இரவு • 5 நிமிடங்கள்</div><h3 style="color:#fff; margin:4px 0;">🪔 நன்றியுணர்வு</h3><p style="color:#cbd5e1; font-size:0.85rem; margin:0;">அன்று செய்த ஒரு நற்செயலை நினைவுகூர்ந்து இறை நாமத்துடன் உறங்குதல்.</p></div></div>
+      <div class="gkd-ctrl-strip">
+        <div style="display:flex; flex-wrap:wrap; gap:7px; align-items:center;" id="weeklyTrackPills"></div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+          <label for="weeklyStageSelect" style="font-size:0.8rem; color:#cbd5e1; font-weight:700;">வயதுப் பருவம்:</label>
+          <select id="weeklyStageSelect" class="gkd-select-inline" onchange="onWeeklyStageChange(this.value)">
+            <option value="stage_primary">தரம் 1–4 • 4–9 வயது (20 நிமி)</option>
+            <option value="stage_middle">தரம் 5–8 • 10–13 வயது (25 நிமி)</option>
+            <option value="stage_high">தரம் 9–10 • 14–15 வயது (30 நிமி)</option>
+            <option value="stage_senior">தரம் 11–12 • 16–18 வயது (35 நிமி)</option>
+            <option value="stage_college">உயர்கல்வி 18+ (45 நிமி)</option>
+          </select>
+          <button type="button" class="clean-pill active no-print" onclick="window.print()">🖨️ அட்டவணை அச்சிடுக</button>
+        </div>
+      </div>
+
+      <div id="weeklyTemplateBanner" style="margin-bottom:10px; padding:9px 14px; border-radius:11px; background:rgba(56,189,248,0.08); border:1px solid rgba(56,189,248,0.25); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:0.82rem; color:#e2e8f0;"></div>
+
+      <div class="gkd-timetable-wrap">
+        <table class="gkd-timetable" aria-label="தரப்படுத்தப்பட்ட வாராந்திர வகுப்பு அட்டவணை">
+          <thead>
+            <tr>
+              <th style="width:13%;">கிழமை (நாள் 1–7)</th>
+              <th style="width:27%;">🌅 காலை பிராதಃ ஸ்மரணம்</th>
+              <th style="width:38%;">📖 முதன்மைப் பாட வகுப்பு</th>
+              <th style="width:22%;">🪔 இரவு ஆத்ம பரிசீலனை</th>
+            </tr>
+          </thead>
+          <tbody id="weeklyTimetableBody" data-gkd-inner-paged="1"></tbody>
+        </table>
       </div>
     </section>
 
+    <!-- TAB 3: 36-WEEK ACADEMIC PACING TEMPLATE (4 TERMS x 9 WEEKS) -->
     <section id="tamilSacredCalendar" data-mode-group="cls" class="gkd-mode-pane">
-      <div class="clean-card-grid">
-        <div class="clean-card"><div><h3 style="color:#fde68a; margin:0 0 6px;">சித்திரை – ஆனி (இல்லற பருவம்)</h3><p style="color:#cbd5e1; font-size:0.85rem; margin:0;">இல்லற நெறி 7 உட்பிரிவுகள்: அன்பு, பெற்றோர் வணக்கம், விருந்தோம்பல் &amp; ஆரோக்கியம்.</p></div><a href="books.html?neri=illara_neri" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">இல்லற நெறி &rarr;</a></div>
-        <div class="clean-card"><div><h3 style="color:#6ee7b7; margin:0 0 6px;">ஆடி – புரட்டாசி (தர்ம பருவம்)</h3><p style="color:#cbd5e1; font-size:0.85rem; margin:0;">தர்ம நெறி 7 உட்பிரிவுகள்: வாய்மை, ஜீவகாருண்யம், கல்வி ஊக்கம் &amp; கர்ம யோகம்.</p></div><a href="books.html?neri=dharma_neri" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">தர்ம நெறி &rarr;</a></div>
-        <div class="clean-card"><div><h3 style="color:#fdba74; margin:0 0 6px;">ஐப்பசி – மார்கழி (பக்தி பருவம்)</h3><p style="color:#cbd5e1; font-size:0.85rem; margin:0;">பக்தி நெறி 7 உட்பிரிவுகள்: திருமுறை, திருப்பாவை-திருவெம்பாவை, திருப்புகழ் &amp; புராணம்.</p></div><a href="books.html?neri=bhakti_neri" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">பக்தி நெறி &rarr;</a></div>
-        <div class="clean-card"><div><h3 style="color:#d8b4fe; margin:0 0 6px;">தை – பங்குனி (ஞான பருவம்)</h3><p style="color:#cbd5e1; font-size:0.85rem; margin:0;">ஞான நெறி 7 உட்பிரிவுகள்: தியான யோகம், உபநிடதம், சித்தாந்தம் &amp; வள்ளலார் சன்மார்க்கம்.</p></div><a href="books.html?neri=gnana_neri" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">ஞான நெறி &rarr;</a></div>
+      <div class="gkd-ctrl-strip no-print">
+        <div style="display:flex; flex-wrap:wrap; gap:7px;" id="term36Buttons"></div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <label for="termGradeSelect" style="font-size:0.8rem; color:#cbd5e1; font-weight:700;">வகுப்பு:</label>
+          <select id="termGradeSelect" class="gkd-select-inline" onchange="onTermGradeChange(this.value)"></select>
+        </div>
       </div>
+      <div id="term36SummaryBar" style="margin-bottom:11px; padding:9px 14px; border-radius:11px; background:rgba(212,175,55,0.09); border:1px solid rgba(251,191,36,0.26); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; font-size:0.82rem; color:#f1f5f9;"></div>
+      <div id="term36WeeksGrid" class="gkd-week-grid"></div>
+    </section>
+
+    <!-- TAB 4: 30-MINUTE STANDARD CLASS CONDUCT BLUEPRINT -->
+    <section id="session30Section" data-mode-group="cls" class="gkd-mode-pane">
+      <div class="gkd-ctrl-strip">
+        <div style="font-size:0.84rem; color:#e2e8f0;">
+          <strong style="color:#fde68a;">🔔 30-நிமிட குருகுல வகுப்பு ஒழுங்கு வார்ப்புரு:</strong> சுய-கற்றல் மாணவர்கள், பெற்றோர்கள் மற்றும் நேரலை ஆச்சார்யர்களுக்கான தரப்படுத்தப்பட்ட 5-படி வகுப்பு முறை.
+        </div>
+        <a id="sessionStartLessonLink" href="books.html?grade=1&amp;part=1" class="clean-pill active no-print">இன்றைய பாடம் தொடங்குக &rarr;</a>
+      </div>
+      <div id="session30Grid" class="clean-card-grid"></div>
     </section>
   </main>
+
   <!-- UNIFIED WHISPER-QUIET 1-LINE FOOTER -->
   <footer class="gkd-site-footer no-print" id="siteFooter">
     <div class="gkd-site-footer-inner">
@@ -195,6 +332,294 @@
       </div>
     </div>
   </footer>
+
+  <script src="assets/data/online_school_courses.js?v=6.0"></script>
   <script src="assets/js/main.js?v=6.0"></script>
+  <script>
+    (function () {
+      var S = window.GKD_ONLINE_SCHOOL;
+      var P = window.GkdSchoolProfile;
+      if (!S || !P) return;
+
+      var activeCatalogStage = 'stage_primary';
+      var activeTrackId = 'track_daily_self';
+      var activeStageId = 'stage_primary';
+      var activeTermNum = 1;
+      var activeTermGrade = 1;
+
+      function stageFromGrade(gradeVal) {
+        if (gradeVal === 'higher') return 'stage_college';
+        var g = parseInt(gradeVal, 10) || 1;
+        if (g <= 4) return 'stage_primary';
+        if (g <= 8) return 'stage_middle';
+        if (g <= 10) return 'stage_high';
+        return 'stage_senior';
+      }
+
+      function syncHeaderBadge() {
+        var prof = P.getProfile();
+        var course = P.getCourseForGrade(prof.enrolledGrade);
+        var badge = document.getElementById('clsEnrolledSummaryBadge');
+        if (badge) {
+          var who = prof.studentName ? (prof.studentName + ' • ') : '';
+          badge.textContent = '🪪 ' + who + course.courseCode + (prof.enrolledGrade === 'higher' ? ' (உயர்கல்வி)' : ' (தரம் ' + prof.enrolledGrade + ')');
+        }
+        var startBtn = document.getElementById('sessionStartLessonLink');
+        if (startBtn) {
+          startBtn.href = prof.enrolledGrade === 'higher'
+            ? 'higher-studies.html'
+            : ('books.html?grade=' + prof.enrolledGrade + '&part=1');
+        }
+      }
+
+      window.selectCourseAsMine = function (gradeOrHigher) {
+        var updated = P.setEnrolledGrade(gradeOrHigher);
+        if (gradeOrHigher !== 'higher') {
+          activeTermGrade = parseInt(gradeOrHigher, 10) || 1;
+          var sel = document.getElementById('termGradeSelect');
+          if (sel) sel.value = String(activeTermGrade);
+        }
+        activeStageId = stageFromGrade(updated.enrolledGrade);
+        var stSel = document.getElementById('weeklyStageSelect');
+        if (stSel) stSel.value = activeStageId;
+
+        syncHeaderBadge();
+        renderCourseCatalog(activeCatalogStage);
+        renderWeeklyTimetable();
+        render36WeekTerm(activeTermNum);
+      };
+
+      window.renderCourseCatalog = function (stageId, btnEl) {
+        activeCatalogStage = stageId || 'stage_primary';
+        var wrap = document.getElementById('catalogStageFilters');
+        if (wrap) {
+          Array.prototype.forEach.call(wrap.querySelectorAll('.clean-pill'), function (b) {
+            b.classList.toggle('active', b.getAttribute('data-stage') === activeCatalogStage);
+          });
+        }
+        if (btnEl) btnEl.classList.add('active');
+
+        var prof = P.getProfile();
+        var grid = document.getElementById('courseCatalogGrid');
+        if (!grid) return;
+
+        var items = activeCatalogStage === 'stage_college'
+          ? S.collegiateTiersCatalog
+          : S.gradeCoursesCatalog.filter(function (c) { return c.stageId === activeCatalogStage; });
+
+        grid.innerHTML = items.map(function (c) {
+          var isCollege = activeCatalogStage === 'stage_college';
+          var isMine = isCollege
+            ? (prof.enrolledGrade === 'higher' && prof.enrolledCourseCode === c.courseCode)
+            : (prof.enrolledGrade === c.grade);
+          var lessonsMeta = isCollege
+            ? (c.programsCount + ' துறைகள் • ' + c.credits + ' Credits')
+            : (c.totalLessons + ' பாடங்கள் • ' + c.credits + ' Credits');
+          var selectArg = isCollege ? "'higher'" : String(c.grade);
+
+          return (
+            '<div class="clean-card' + (isMine ? ' enrolled-highlight' : '') + '">' +
+              '<div>' +
+                '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:6px;">' +
+                  '<span style="font-family:monospace; font-size:0.78rem; font-weight:800; color:#fde68a; background:rgba(212,175,55,0.18); border:1px solid rgba(251,191,36,0.35); padding:2px 8px; border-radius:6px;">' + c.courseCode + '</span>' +
+                  '<span style="font-size:0.75rem; color:#5eead4; font-weight:800;">' + c.age_band + ' வயது • வாரம் ' + c.weeklyHours + '</span>' +
+                '</div>' +
+                '<h3 style="color:#fff; font-size:1.02rem; margin:4px 0 6px;">' + c.icon + ' ' + c.title_ta + '</h3>' +
+                '<div style="font-size:0.77rem; color:#fbbf24; font-weight:700; margin-bottom:6px;">📐 ' + lessonsMeta + '</div>' +
+                '<p style="color:#cbd5e1; font-size:0.81rem; line-height:1.5; margin:0 0 6px;"><strong>மூல நூல்கள்:</strong> ' + c.coreScriptures_ta + '</p>' +
+                (c.corePuranas_ta ? '<p style="color:#94a3b8; font-size:0.79rem; line-height:1.45; margin:0 0 6px;"><strong>புராண மரபு:</strong> ' + c.corePuranas_ta + '</p>' : '') +
+                '<p style="color:#a7f3d0; font-size:0.78rem; line-height:1.45; margin:0;"><strong>தேர்ச்சிப் பயன்:</strong> ' + c.graduationOutcome_ta + '</p>' +
+              '</div>' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; padding-top:8px; border-top:1px solid rgba(255,255,255,0.08);">' +
+                '<a href="' + c.classroomHref + '" class="clean-pill active">வகுப்பறை நுழைக &rarr;</a>' +
+                '<button type="button" class="clean-pill' + (isMine ? ' mint' : '') + '" onclick="selectCourseAsMine(' + selectArg + ')">' +
+                  (isMine ? '✓ என் வகுப்பு' : 'என் வகுப்பாகத் தேர்ந்தெடு') +
+                '</button>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+      };
+
+      window.selectWeeklyTrack = function (trackId) {
+        activeTrackId = trackId;
+        P.saveProfile({ studyTrack: trackId });
+        renderWeeklyTrackPills();
+        renderWeeklyTimetable();
+      };
+
+      window.onWeeklyStageChange = function (stageId) {
+        activeStageId = stageId;
+        renderWeeklyTimetable();
+      };
+
+      function renderWeeklyTrackPills() {
+        var box = document.getElementById('weeklyTrackPills');
+        if (!box) return;
+        box.innerHTML = S.studyTracks.map(function (t) {
+          var act = t.id === activeTrackId ? ' active' : '';
+          return '<button type="button" class="clean-pill' + act + '" onclick="selectWeeklyTrack(\'' + t.id + '\')">' + t.icon + ' ' + t.short_ta + '</button>';
+        }).join('');
+      }
+
+      function renderWeeklyTimetable() {
+        var tpl = S.getWeeklyTimetable(activeStageId, activeTrackId);
+        var banner = document.getElementById('weeklyTemplateBanner');
+        if (banner && tpl) {
+          banner.innerHTML =
+            '<span><strong>' + tpl.activeTrack.icon + ' ' + tpl.activeTrack.title_ta + '</strong> — ' + tpl.badge_ta + '</span>' +
+            '<span style="color:#fde68a; font-weight:700;">⏱️ ' + tpl.weeklyTotal_ta + ' (எந்த வாரத்திலும் வாரம் 1-லிருந்து தொடங்கலாம்)</span>';
+        }
+        var tbody = document.getElementById('weeklyTimetableBody');
+        if (!tbody || !tpl) return;
+        tbody.innerHTML = tpl.days.map(function (d) {
+          return (
+            '<tr>' +
+              '<td><strong style="color:#fde68a;">' + d.day_ta + '</strong><div style="font-size:0.72rem; color:#94a3b8;">நாள் ' + d.dayNum + '</div></td>' +
+              '<td>' + d.morning_ta + '</td>' +
+              '<td><strong style="color:#f8fafc;">' + d.session_ta + '</strong></td>' +
+              '<td>' + d.night_ta + '</td>' +
+            '</tr>'
+          );
+        }).join('');
+      }
+
+      function initTermControls() {
+        var sel = document.getElementById('termGradeSelect');
+        if (sel) {
+          var opts = '';
+          for (var g = 1; g <= 12; g++) {
+            opts += '<option value="' + g + '"' + (g === activeTermGrade ? ' selected' : '') + '>தரம் ' + g + ' (GKD-' + (100 + g) + ')</option>';
+          }
+          sel.innerHTML = opts;
+        }
+        renderTermButtons();
+      }
+
+      function renderTermButtons() {
+        var box = document.getElementById('term36Buttons');
+        if (!box) return;
+        box.innerHTML = S.academicYearTemplate36Weeks.map(function (tm) {
+          var act = tm.termNumber === activeTermNum ? ' active' : '';
+          return '<button type="button" class="clean-pill' + act + '" onclick="render36WeekTerm(' + tm.termNumber + ')">' +
+            tm.neriIcon + ' பருவம் ' + tm.termNumber + ': ' + tm.neriTitle_ta.replace(/^[0-9.]+\s*/, '') + ' (' + tm.weeksRange_ta + ')' +
+          '</button>';
+        }).join('');
+      }
+
+      window.onTermGradeChange = function (val) {
+        activeTermGrade = parseInt(val, 10) || 1;
+        render36WeekTerm(activeTermNum);
+      };
+
+      window.toggleWeekDone = function (cpKey) {
+        P.toggleCheckpoint(cpKey);
+        render36WeekTerm(activeTermNum);
+      };
+
+      window.render36WeekTerm = function (termNum) {
+        activeTermNum = termNum || 1;
+        renderTermButtons();
+        var term = S.academicYearTemplate36Weeks[activeTermNum - 1] || S.academicYearTemplate36Weeks[0];
+        var prof = P.getProfile();
+        var sumBar = document.getElementById('term36SummaryBar');
+        if (sumBar) {
+          sumBar.innerHTML =
+            '<span><strong style="color:' + term.neriColor + ';">' + term.neriIcon + ' ' + term.title_ta + '</strong> — 7 உட்பிரிவுகள் &times; 2 பாடங்கள் = <strong>14 பாடங்கள் (1 Credit)</strong> + செயல்திட்டம் &amp; மீள்பார்வை</span>' +
+            '<span style="color:#6ee7b7; font-weight:700;">தேர்ந்தெடுத்த வகுப்பு: தரம் ' + activeTermGrade + '</span>';
+        }
+        var grid = document.getElementById('term36WeeksGrid');
+        if (!grid) return;
+        grid.innerHTML = term.weeks.map(function (w) {
+          var cpKey = 'g' + activeTermGrade + '_w' + w.week;
+          var isDone = prof.completedCheckpoints.indexOf(cpKey) >= 0;
+          var lessonHref = 'books.html?grade=' + activeTermGrade + '&neri=' + term.neriId + '&sub=' + (w.subNumber || 1);
+          var badgeCol = w.type === 'study' ? '#38bdf8' : (w.type === 'project' ? '#34d399' : '#fbbf24');
+
+          return (
+            '<div class="gkd-week-card' + (isDone ? ' done-week' : '') + '">' +
+              '<div>' +
+                '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">' +
+                  '<span style="font-size:0.76rem; font-weight:800; color:' + badgeCol + ';">வாரம் ' + w.week + ' • ' + w.typeBadge_ta + '</span>' +
+                  '<span style="font-size:0.74rem; color:#fde68a; font-weight:700;">' + w.lessonsLabel_ta + '</span>' +
+                '</div>' +
+                '<div style="color:#fff; font-weight:800; font-size:0.89rem; line-height:1.4; margin-bottom:4px;">' + w.title_ta + '</div>' +
+                '<div style="color:#cbd5e1; font-size:0.77rem; line-height:1.45;">' + w.sadhana_ta + '</div>' +
+              '</div>' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px; padding-top:6px; border-top:1px solid rgba(255,255,255,0.07);">' +
+                '<a href="' + lessonHref + '" style="color:#fbbf24; font-size:0.78rem; font-weight:800; text-decoration:none;">பாடம் திறக்க &rarr;</a>' +
+                '<button type="button" onclick="toggleWeekDone(\'' + cpKey + '\')" style="background:' + (isDone ? 'rgba(16,185,129,0.22)' : 'rgba(255,255,255,0.06)') + '; border:1px solid ' + (isDone ? '#34d399' : 'rgba(255,255,255,0.16)') + '; color:' + (isDone ? '#6ee7b7' : '#cbd5e1') + '; border-radius:999px; padding:3px 9px; font-size:0.73rem; font-weight:700; cursor:pointer; font-family:inherit;">' +
+                  (isDone ? '✓ நிறைவு' : '○ குறிக்க') +
+                '</button>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+      };
+
+      function renderSession30Blueprint() {
+        var grid = document.getElementById('session30Grid');
+        if (!grid) return;
+        var prof = P.getProfile();
+        var gNum = prof.enrolledGrade === 'higher' ? 12 : (prof.enrolledGrade || 1);
+
+        grid.innerHTML = S.classSessionTemplate.map(function (s) {
+          var stepLink = s.lessonPart
+            ? '<a href="books.html?grade=' + gNum + '&amp;part=' + s.lessonPart + '" style="color:#fbbf24; font-weight:800; font-size:0.79rem; text-decoration:none;">' + s.lessonPartLabel_ta + ' திறக்க &rarr;</a>'
+            : '<span style="color:#6ee7b7; font-weight:700; font-size:0.78rem;">🧘 தியானத் தொடக்கம்</span>';
+          return (
+            '<div class="clean-card">' +
+              '<div>' +
+                '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;">' +
+                  '<span style="font-size:0.76rem; font-weight:800; color:' + s.color + '; background:rgba(255,255,255,0.05); padding:2px 9px; border-radius:999px;">⏱️ ' + s.minutes + '</span>' +
+                  '<span style="font-size:0.74rem; color:#94a3b8; font-weight:700;">கட்டம் ' + s.phase + ' / 5</span>' +
+                '</div>' +
+                '<h3 style="color:#fff; font-size:0.98rem; margin:4px 0 6px;">' + s.icon + ' ' + s.title_ta + '</h3>' +
+                '<div style="font-size:0.77rem; color:#fde68a; margin-bottom:6px;">' + s.sanskritAnchor_ta + '</div>' +
+                '<p style="color:#cbd5e1; font-size:0.8rem; line-height:1.48; margin:0 0 5px;"><strong>மாணவர்:</strong> ' + s.studentRole_ta + '</p>' +
+                '<p style="color:#94a3b8; font-size:0.78rem; line-height:1.45; margin:0;"><strong>ஆச்சார்யர் / பெற்றோர்:</strong> ' + s.acharyaOrParentRole_ta + '</p>' +
+              '</div>' +
+              '<div style="padding-top:6px; border-top:1px solid rgba(255,255,255,0.07);">' + stepLink + '</div>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      function handleHashNavigation() {
+        var h = (location.hash || '').replace('#', '');
+        var tabMap = {
+          academicPathways: ['academicPathways', 'tabBtnCatalog'],
+          timetableSection: ['timetableSection', 'tabBtnTimetable'],
+          tamilSacredCalendar: ['tamilSacredCalendar', 'tabBtn36Weeks'],
+          session30Section: ['session30Section', 'tabBtnSession30']
+        };
+        if (tabMap[h] && window.switchGkdModeTab) {
+          var btn = document.getElementById(tabMap[h][1]);
+          window.switchGkdModeTab('cls', tabMap[h][0], btn);
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        var prof = P.getProfile();
+        activeTrackId = prof.studyTrack || 'track_daily_self';
+        activeStageId = stageFromGrade(prof.enrolledGrade);
+        activeCatalogStage = activeStageId;
+        activeTermGrade = prof.enrolledGrade === 'higher' ? 12 : (parseInt(prof.enrolledGrade, 10) || 1);
+
+        var stSel = document.getElementById('weeklyStageSelect');
+        if (stSel) stSel.value = activeStageId;
+
+        syncHeaderBadge();
+        renderCourseCatalog(activeCatalogStage);
+        renderWeeklyTrackPills();
+        renderWeeklyTimetable();
+        initTermControls();
+        render36WeekTerm(1);
+        renderSession30Blueprint();
+        handleHashNavigation();
+        window.addEventListener('hashchange', handleHashNavigation);
+      });
+    })();
+  </script>
 </body>
 </html>

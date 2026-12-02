@@ -508,7 +508,10 @@
         <h1>வேதாந்த வித்யாபீடம் — உயர்கல்வி &amp; ஆராய்ச்சி (18+ வயது)</h1>
         <p>உபநிடதங்கள், பிரம்ம சூத்திரம், சைவ சித்தாந்த சாத்திரங்கள், யோக உளவியல் மற்றும் நவீன அறிவியல் ஒப்பாய்வு.</p>
       </div>
-      <a href="moola-nool.html" class="gkd-nav-cta" style="background:rgba(212,175,55,0.2)!important;color:#fde68a!important;border:1px solid #fbbf24!important;">மூல சாத்திர நூலகம் &rarr;</a>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <a href="admissions.html?grade=higher" class="gkd-nav-cta" style="background:rgba(16,185,129,0.18)!important;color:#6ee7b7!important;border:1px solid rgba(52,211,153,0.45)!important;">🪪 உயர்கல்வி சேர்க்கை</a>
+        <a href="moola-nool.html" class="gkd-nav-cta" style="background:rgba(212,175,55,0.2)!important;color:#fde68a!important;border:1px solid #fbbf24!important;">மூல சாத்திர நூலகம் &rarr;</a>
+      </div>
     </div>
 
     <div class="gkd-mode-tabs" role="tablist" id="hsTierTabs">
@@ -1578,8 +1581,11 @@
     window.addEventListener('DOMContentLoaded', handleInitialDegreeFilter);
     window.addEventListener('hashchange', handleInitialDegreeFilter);
 
-    // Select track into certificate generator
+    // Select track into certificate generator or Online School Enrollment Portal
     function selectTrackForCert(trackName) {
+      if (window.GkdSchoolProfile && typeof window.GkdSchoolProfile.setEnrolledGrade === 'function') {
+        window.GkdSchoolProfile.setEnrolledGrade('higher', trackName);
+      }
       var select = document.getElementById('fellowshipTrackSelect');
       if (select) {
         for (var i = 0; i < select.options.length; i++) {
@@ -1590,7 +1596,9 @@
         }
         updateFellowshipPreview();
         scrollToId('fellowshipSection');
+        return;
       }
+      window.location.href = 'admissions.html?grade=higher&program=' + encodeURIComponent(trackName || '');
     }
 
     // Comprehensive 28-Term Indic Epistemic Glossary
@@ -1784,6 +1792,7 @@
       updateFellowshipPreview();
     });
   </script>
+  <script src="assets/data/online_school_courses.js?v=6.0"></script>
   <script src="assets/js/main.js?v=6.0"></script>
 
   <!-- MOOLA NOOL MODAL VIEWER -->

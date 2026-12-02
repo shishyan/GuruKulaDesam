@@ -1,13 +1,14 @@
-// Auto-generated 12-Grade x 4 Vedic Neris (4x7=28 Sub-Categories) Course Directory
+// Auto-generated 12-Grade x 4 Vedic Neris (4x7=28 Sub-Categories, 56 Lessons/Grade = 672 Total Lessons) Course Directory
 window.GKD_GRADE_COURSE_DIRECTORY = [
   {
     "grade": 1,
     "gradeTitle": "தரம் 1 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 1: தொடக்கப் பள்ளி (வியப்பும் வடிவங்களும்)",
+    "phase": "Phase 1: தொடக்கப் பள்ளி (மழலை வியப்பும் நற்பழக்க விதைப்பும்)",
     "age_band": "6-9",
     "age_label": "6–9 வயது • பாலப் பருவம் (தரம் 1–4)",
-    "literatureBase": "புராணங்கள் — விநாயகர், அனுமன், பால புத்தர், கிருஷ்ணன்",
-    "psychologicalGoal": "மழலை விளையாட்டு, அச்சமின்மை, துணிவு, எளிய பகிர்வு, விழிப்புணர்வு",
+    "totalLessons": 56,
+    "literatureBase": "ஆத்திசூடி, கொன்றை வேந்தன், பெரியாழ்வார் தாலாட்டு & பால புராணக் கதைகள்",
+    "psychologicalGoal": "மழலை விளையாட்டு, பெற்றோர் அரவணைப்பு, எளிய பகிர்வு, அச்சமின்மை & நற்பழக்க விதைப்பு",
     "categories": [
       {
         "id": "illara_neri",
@@ -27,7 +28,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "8. சிபி சக்கரவர்த்தியும் எளிய புறாவைக் காத்த ஒப்பற்ற தியாகமும் (King Sibi & The Dove)"
+        "sampleStory": "4. பால கிருஷ்ணனின் வெண்ணெய் திருட்டும் வாய் திறந்து காட்டிய பிரபஞ்சமும் (Little Krishna's Universal Darshan)"
       },
       {
         "id": "dharma_neri",
@@ -36,7 +37,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -47,7 +48,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 8: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 8"
+        "sampleStory": "ஹரிச்சந்திரன் வாய்மை சரிதம் (Harishchandra Charitra)"
       },
       {
         "id": "bhakti_neri",
@@ -56,7 +57,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -67,7 +68,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 8: பிரம்மா புராணக் கதைகள் — பாகம் 8"
+        "sampleStory": "சூரிய ஆராதனை & கொனார்க் தத்துவம் (Surya Upasana)"
       },
       {
         "id": "gnana_neri",
@@ -76,7 +77,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -87,18 +88,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 8: வாயு புராணக் கதைகள் — பாகம் 8"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 2,
     "gradeTitle": "தரம் 2 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 1: தொடக்கப் பள்ளி (வடிவங்களும் தூய்மையும்)",
+    "phase": "Phase 1: தொடக்கப் பள்ளி (தூய்மையும் திருக்கோயில் அறிமுகமும்)",
     "age_band": "6-9",
     "age_label": "6–9 வயது • பாலப் பருவம் (தரம் 1–4)",
-    "literatureBase": "புராணங்கள் — சிவ சின்னங்கள், முருகன், இயற்கை வழிபாடு",
-    "psychologicalGoal": "ஆலய மரியாதை, இயற்கை வழிபாடு, குரங்கு மனதை அடக்குதல், ஒழுக்கம்",
+    "totalLessons": 56,
+    "literatureBase": "கொன்றை வேந்தன், மூவர் தேவார எளிய பாடல்கள் & விநாயகர்-முருகன் பால லீலைகள்",
+    "psychologicalGoal": "ஆலய மரியாதை, தன் சுத்தம், இன்சொல் பேசுதல், உயிர்களிடம் பரிவு & தினசரி ஒழுக்கம்",
     "categories": [
       {
         "id": "illara_neri",
@@ -118,7 +120,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "18. திருநாவுக்கரசரின் கல்லைத் தெப்பமாக மாற்றி கரையேறிய பெருநம்பிக்கை (Appar's Miraculous Faith)"
+        "sampleStory": "59. குமரகுருபரரின் மழலை நாவில் முத்துக்களாய் உதித்த மீனாட்சி பிள்ளைத்தமிழ் (Kumaraguruparar's Poetry)"
       },
       {
         "id": "dharma_neri",
@@ -127,7 +129,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -138,7 +140,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 19: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 19"
+        "sampleStory": "தர்ம காண்டம் (Dharma Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -147,7 +149,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -158,7 +160,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 16: பிரம்மா புராணக் கதைகள் — பாகம் 16"
+        "sampleStory": "வித்யேஸ்வர சம்ஹிதை (Vidyeshvara Samhita)"
       },
       {
         "id": "gnana_neri",
@@ -167,7 +169,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -178,18 +180,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 16: வாயு புராணக் கதைகள் — பாகம் 16"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 3,
     "gradeTitle": "தரம் 3 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 1: தொடக்கப் பள்ளி (காலச் சுழற்சி & யுகங்கள்)",
+    "phase": "Phase 1: தொடக்கப் பள்ளி (சமய குரவர் & இயற்கை நல்லிணக்கம்)",
     "age_band": "6-9",
     "age_label": "6–9 வயது • பாலப் பருவம் (தரம் 1–4)",
-    "literatureBase": "புராணங்கள் — நான்கு யுகங்கள், சமய குரவர் நால்வர், புத்தர் கதைகள்",
-    "psychologicalGoal": "காலச் சுழற்சி, எளிய பூஜை, காயத்ரி ஒளி, இல்லற உதவி, கட்டுப்பாடு",
+    "totalLessons": 56,
+    "literatureBase": "மூதுரை, திருவெம்பாவை, திருப்பாவை & பஞ்ச பூதத் தல வரலாறுகள்",
+    "psychologicalGoal": "நினைவாற்றல் மலர்ச்சி, அதிகாலை விழிப்பு, ஐம்பூத நன்றி & வீர-நீதிக் கதை ஈர்ப்பு",
     "categories": [
       {
         "id": "illara_neri",
@@ -209,7 +212,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "27. குகனின் தூய சகோதரப் பாசமும் ராமன் அருளிய உடன்பிறப்பு அன்பும் (Guha & Rama's Brotherhood)"
+        "sampleStory": "1. விநாயகர் பெற்ற ஞானப்பழமும் தாய்-தந்தை வழிபாடும் (Ganesha's Wisdom Fruit)"
       },
       {
         "id": "dharma_neri",
@@ -218,7 +221,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -229,7 +232,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 30: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 30"
+        "sampleStory": "ஆசார காண்டம் (Achara Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -238,7 +241,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -249,7 +252,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 24: பிரம்மா புராணக் கதைகள் — பாகம் 24"
+        "sampleStory": "ருத்ர சம்ஹிதை — சதி கண்டம் (Rudra Samhita - Sati Khanda)"
       },
       {
         "id": "gnana_neri",
@@ -258,7 +261,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -269,18 +272,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 24: வாயு புராணக் கதைகள் — பாகம் 24"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 4,
     "gradeTitle": "தரம் 4 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 1: தொடக்கப் பள்ளி (பிரபஞ்ச நல்லிணக்கம்)",
+    "phase": "Phase 1: தொடக்கப் பள்ளி (3 Ds நற்பண்பு & சத்துவ வாழ்வியல்)",
     "age_band": "6-9",
     "age_label": "6–9 வயது • பாலப் பருவம் (தரம் 1–4)",
-    "literatureBase": "புராணங்கள் — பாற்கடல் கடைதல், நீலகண்டர், திருமுறை, தம்மபதம்",
-    "psychologicalGoal": "அனிச்சம் (மாற்றம்), அபிஷேகம், மஹாமிருத்யுஞ்ஜயம், நேர்மை, கண்ணியம்",
+    "totalLessons": 56,
+    "literatureBase": "நல்வழி, நன்னெறி, திருக்குறள் எளிய அதிகாரங்கள் & நாயன்மார்-ஆழ்வார் சிறார் சரிதம்",
+    "psychologicalGoal": "கடமை • கட்டுப்பாடு • கண்ணியம் (3 Ds) பழக்க உருவாக்கம், உழவாரத் தொண்டு & சத்துவ உணவு",
     "categories": [
       {
         "id": "illara_neri",
@@ -300,7 +304,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "36. விதுரனின் இல்லத்தில் கண்ணன் உண்ட அன்புக் கீரையின் ருசி (Vidura's Sacred Greens)"
+        "sampleStory": "3. பக்த பிரகலாதனும் தூணில் தோன்றிய நரசிம்ம மூர்த்தியும் (Bhakta Prahlada & Narasimha)"
       },
       {
         "id": "dharma_neri",
@@ -309,7 +313,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -320,7 +324,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 41: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 41"
+        "sampleStory": "ஹரிச்சந்திரன் வாய்மை சரிதம் (Harishchandra Charitra)"
       },
       {
         "id": "bhakti_neri",
@@ -329,7 +333,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -340,7 +344,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 32: பிரம்மா புராணக் கதைகள் — பாகம் 32"
+        "sampleStory": "ருத்ர சம்ஹிதை — யுத்த கண்டம் (Rudra Samhita - Yuddha Khanda)"
       },
       {
         "id": "gnana_neri",
@@ -349,7 +353,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -360,18 +364,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 32: வாயு புராணக் கதைகள் — பாகம் 32"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 5,
     "gradeTitle": "தரம் 5 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 1: தொடக்கப் பள்ளி (நோக்கத்தின் வேர் - Root of Intent)",
+    "phase": "Phase 2: நடுநிலைப் பள்ளி (நோக்கத்தின் தூய்மையும் நல்நட்பும்)",
     "age_band": "10-13",
     "age_label": "10–13 வயது • இளம் பருவம் (தரம் 5–8)",
-    "literatureBase": "புராணங்கள் & தம்மபதம் — நச்சு அம்பு, வரங்கள், சாபங்கள், பஞ்சாட்சரம்",
-    "psychologicalGoal": "செயலின் நோக்கமே கர்மத்தை உருவாக்குகிறது; பஞ்ச மகா யக்ஞம்; 3 Ds",
+    "totalLessons": 56,
+    "literatureBase": "திருக்குறள் அறத்துப்பால், நாலடியார், சுந்தரர் திருத்தொண்டர் தொகை & தம்மபதம்",
+    "psychologicalGoal": "உள்ளத்தூய்மை, நல்நட்புத் தேர்தல், ஐம்பொறி விழிப்புணர்வு & கேள்வி ஞானம்",
     "categories": [
       {
         "id": "illara_neri",
@@ -391,7 +396,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "45. திருநீலகண்ட நாயனாரின் இளமை மீண்ட வாய்மைச் சத்தியம் (Tiruneelakantar's Truth)"
+        "sampleStory": "4. பால கிருஷ்ணனின் வெண்ணெய் திருட்டும் வாய் திறந்து காட்டிய பிரபஞ்சமும் (Little Krishna's Universal Darshan)"
       },
       {
         "id": "dharma_neri",
@@ -400,7 +405,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -411,7 +416,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 52: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 52"
+        "sampleStory": "தர்ம காண்டம் (Dharma Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -420,7 +425,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -431,7 +436,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 40: பிரம்மா புராணக் கதைகள் — பாகம் 40"
+        "sampleStory": "கைலாச சம்ஹிதை (Kailasa Samhita)"
       },
       {
         "id": "gnana_neri",
@@ -440,7 +445,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -451,18 +456,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 40: வாயு புராணக் கதைகள் — பாகம் 40"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 6,
     "gradeTitle": "தரம் 6 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 2: உயர்நிலைப் பள்ளி (கடமையின் வரைபடம் - Ramayana)",
+    "phase": "Phase 2: நடுநிலைப் பள்ளி (கடமையின் வரைபடமும் வேதக் கட்டமைப்பும்)",
     "age_band": "10-13",
     "age_label": "10–13 வயது • இளம் பருவம் (தரம் 5–8)",
-    "literatureBase": "இராமாயணம் & சதுர ஆரிய சத்தியங்கள் — அயோத்தியா காண்டம், பித்ரு வாக்கியம்",
-    "psychologicalGoal": "குடும்பப் பாத்திரக் கடமை, சதுர ஆரிய சத்தியங்கள், ஆகமக் கட்டமைப்பு, கல்வித் தவம்",
+    "totalLessons": 56,
+    "literatureBase": "கம்பராமாயணம், நான்கு வேத அறிமுகம், திருமந்திரம் & பஞ்ச மகா யக்ஞ நெறி",
+    "psychologicalGoal": "உணர்ச்சிச் சமநிலை, பெற்றோர்-குரு வாக்கு பரிபாலனம், விடாமுயற்சி & கூட்டுறவுப் பண்பு",
     "categories": [
       {
         "id": "illara_neri",
@@ -482,7 +488,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "54. பழமுதிர்சோலையில் ஔவையாருக்கு சுட்ட பழமும் சுடாத பழமும் காட்டிய முருகன் (Muruga's Riddle to Avvaiyar)"
+        "sampleStory": "59. குமரகுருபரரின் மழலை நாவில் முத்துக்களாய் உதித்த மீனாட்சி பிள்ளைத்தமிழ் (Kumaraguruparar's Poetry)"
       },
       {
         "id": "dharma_neri",
@@ -491,7 +497,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -502,7 +508,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 63: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 63"
+        "sampleStory": "ஆசார காண்டம் (Achara Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -511,7 +517,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -522,7 +528,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 48: பிரம்மா புராணக் கதைகள் — பாகம் 48"
+        "sampleStory": "கதை 10: பிரம்மனைச் சிறையிலிட்ட பால சுப்பிரமணியர்"
       },
       {
         "id": "gnana_neri",
@@ -531,7 +537,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -542,18 +548,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 48: வாயு புராணக் கதைகள் — பாகம் 48"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 7,
     "gradeTitle": "தரம் 7 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 2: உயர்நிலைப் பள்ளி (அற நுட்பங்களும் உளவியல் உறுதியும்)",
+    "phase": "Phase 2: நடுநிலைப் பள்ளி (புருஷார்த்தங்களும் தியாகச் சான்றாண்மையும்)",
     "age_band": "10-13",
     "age_label": "10–13 வயது • இளம் பருவம் (தரம் 5–8)",
-    "literatureBase": "இராமாயணம் & அஷ்டாங்க மார்க்கம் (சீலம்) — கிஷ்கிந்தா & சுந்தர காண்டம்",
-    "psychologicalGoal": "அஷ்டாங்க சீலம், வாக் தபஸ், அக்னிஹோத்ரம், சோம்பலின்மை, கண்ணியம்",
+    "totalLessons": 56,
+    "literatureBase": "பெரியபுராணம், திருமந்திரம், திருப்புகழ் சந்தம் & திருக்குறள் அறிவியல்",
+    "psychologicalGoal": "அறம்-பொருள்-இன்பம்-வீடு தெளிவு, மன்னிக்கும் மாண்பு, அஷ்டாங்க யோக அடிப்படை & தியாக உணர்வு",
     "categories": [
       {
         "id": "illara_neri",
@@ -573,7 +580,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "63. ததீசி முனிவரின் எலும்புகளை வஜ்ராயுதமாக ஈந்த உலக நலம் காக்கும் தியாகம் (Sage Dadhichi's Sacrifice)"
+        "sampleStory": "1. விநாயகர் பெற்ற ஞானப்பழமும் தாய்-தந்தை வழிபாடும் (Ganesha's Wisdom Fruit)"
       },
       {
         "id": "dharma_neri",
@@ -582,7 +589,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -593,7 +600,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 74: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 74"
+        "sampleStory": "ஹரிச்சந்திரன் வாய்மை சரிதம் (Harishchandra Charitra)"
       },
       {
         "id": "bhakti_neri",
@@ -602,7 +609,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -613,7 +620,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 56: பிரம்மா புராணக் கதைகள் — பாகம் 56"
+        "sampleStory": "கதை 25: சீறிப்பாய்ந்த சக்திவேலும் பிளபட்ட மாமரமும்"
       },
       {
         "id": "gnana_neri",
@@ -622,7 +629,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -633,18 +640,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 56: வாயு புராணக் கதைகள் — பாகம் 56"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 8,
     "gradeTitle": "தரம் 8 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 2: உயர்நிலைப் பள்ளி (இல்லறத் தலைமை & சதுர் ஆசிரமம்)",
+    "phase": "Phase 2: நடுநிலைப் பள்ளி (ஆள்வினையுடைமையும் ஆன்மநேய ஒருமைப்பாடும்)",
     "age_band": "10-13",
     "age_label": "10–13 வயது • இளம் பருவம் (தரம் 5–8)",
-    "literatureBase": "இராமாயணம் & தம்மபதம் அப்பமாத வர்க்கம் — சதுர் ஆசிரம தர்மம்",
-    "psychologicalGoal": "அஷ்டாங்க சமாதி & பிரக்ஞை, காரண பஞ்சாட்சரம், ஷோடசோபசார பூஜை, தன்மானம்",
+    "totalLessons": 56,
+    "literatureBase": "திருக்குறள் பொருட்பால், திருவருட்பா ஜீவகாருண்ய ஒழுக்கம், அபிராமி அந்தாதி & சதுர் ஆசிரமம்",
+    "psychologicalGoal": "சோம்பல் ஒழித்தல், வள்ளலார் உயிரிரக்கம், தமிழ்ப் பண்ணிசைப் பயிற்சி & சுய ஒழுக்க உறுதி",
     "categories": [
       {
         "id": "illara_neri",
@@ -664,7 +672,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "72. ஆண்டாளின் திருப்பாவை தவமும் ஸ்ரீரங்கநாதருடன் இணைந்த தூய காதலும் (Andal's Tiruppavai)"
+        "sampleStory": "3. பக்த பிரகலாதனும் தூணில் தோன்றிய நரசிம்ம மூர்த்தியும் (Bhakta Prahlada & Narasimha)"
       },
       {
         "id": "dharma_neri",
@@ -673,7 +681,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -684,7 +692,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 85: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 85"
+        "sampleStory": "தர்ம காண்டம் (Dharma Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -693,7 +701,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -704,7 +712,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 64: பிரம்மா புராணக் கதைகள் — பாகம் 64"
+        "sampleStory": "கதை 31: வேடனாக வந்த முருகன் தினை மாவு உண்ட லீலை"
       },
       {
         "id": "gnana_neri",
@@ -713,7 +721,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -724,18 +732,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 64: வாயு புராணக் கதைகள் — பாகம் 64"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 9,
     "gradeTitle": "தரம் 9 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 2: உயர்நிலைப் பள்ளி (முரண்பாடுகளின் பொறிமுறை - Mahabharata)",
+    "phase": "Phase 3: உயர்நிலைப் பள்ளி (தர்க்க அறிவும் ஆகம-அரசியல் விஞ்ஞானமும்)",
     "age_band": "14-15",
     "age_label": "14–15 வயது • உயர்நிலைப் பருவம் (தரம் 9–10)",
-    "literatureBase": "மகாபாரதம் & சார்புத் தோற்றம் — சபா பர்வம், விதுர நீதி, யக்ஷ பிரஸ்னம்",
-    "psychologicalGoal": "பிரதித்ய சமுத்பாதம், அஜபா ஜபம், அந்தர் யாகம், கைவினை உழைப்பின் கண்ணியம்",
+    "totalLessons": 56,
+    "literatureBase": "மகாபாரத விதுர நீதி, தர்க்க சங்கிரஹம், 28 சைவ ஆகமங்கள் & திருக்குறள் அரசியல்",
+    "psychologicalGoal": "பகுத்தறிவு ஆராய்ச்சி, நாவடக்கம் (வாக்குத் தவம்), சமூக-குடிமைப் பொறுப்பு & உடலே ஆலய விழிப்பு",
     "categories": [
       {
         "id": "illara_neri",
@@ -755,7 +764,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "81. அம்பரீஷ மகாராஜாவின் ஏகாதசி விரதமும் துர்வாச முனிவரின் சினத்தை வென்ற பொறுமையும் (Ambarisha & Durvasa)"
+        "sampleStory": "4. பால கிருஷ்ணனின் வெண்ணெய் திருட்டும் வாய் திறந்து காட்டிய பிரபஞ்சமும் (Little Krishna's Universal Darshan)"
       },
       {
         "id": "dharma_neri",
@@ -764,7 +773,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -775,7 +784,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 96: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 96"
+        "sampleStory": "ஆசார காண்டம் (Achara Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -784,7 +793,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -795,7 +804,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 72: பிரம்மா புராணக் கதைகள் — பாகம் 72"
+        "sampleStory": "கதை 33: மதயானையாய் ஓடிவந்த அண்ணன் விநாயகர்"
       },
       {
         "id": "gnana_neri",
@@ -804,7 +813,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -815,18 +824,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 72: வாயு புராணக் கதைகள் — பாகம் 72"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 10,
     "gradeTitle": "தரம் 10 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 2: உயர்நிலைப் பள்ளி (உடைவு நிலைகளும் சாந்தியும் - Mahabharata)",
+    "phase": "Phase 3: உயர்நிலைப் பள்ளி (சித்தாந்தத் தெளிவும் அறப் பொருளியலும்)",
     "age_band": "14-15",
     "age_label": "14–15 வயது • உயர்நிலைப் பருவம் (தரம் 9–10)",
-    "literatureBase": "மகாபாரதம் & சாந்தி பர்வம் — பீஷ்மர் உபதேசம், சூன்யவாதம்",
-    "psychologicalGoal": "சூன்யவாதம் & அனத்தா, மஹாவாக்கியங்கள், கும்பாபிஷேக விஞ்ஞானம், லஞ்சமின்மை",
+    "totalLessons": 56,
+    "literatureBase": "மகாபாரத சாந்தி பர்வம், சிவஞான சித்தியார், அர்த்தசாஸ்திர நீதி & திருக்கோயில் தல விஞ்ஞானம்",
+    "psychologicalGoal": "மன அழுத்த மேலாண்மை, அறவழிப் பொருளியல், பதி-பசு-பாசத் தெளிவு & தலைமைத்துவ நேர்மை",
     "categories": [
       {
         "id": "illara_neri",
@@ -846,7 +856,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "90. பாரி வள்ளலின் தேரையே முல்லைக் கொடிக்கு ஈந்த இயற்கைப் பெருங்கொடை (Paari Gifting Chariot to Vine)"
+        "sampleStory": "59. குமரகுருபரரின் மழலை நாவில் முத்துக்களாய் உதித்த மீனாட்சி பிள்ளைத்தமிழ் (Kumaraguruparar's Poetry)"
       },
       {
         "id": "dharma_neri",
@@ -855,7 +865,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -866,7 +876,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 107: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 107"
+        "sampleStory": "ஹரிச்சந்திரன் வாய்மை சரிதம் (Harishchandra Charitra)"
       },
       {
         "id": "bhakti_neri",
@@ -875,7 +885,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -886,7 +896,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 80: பிரம்மா புராணக் கதைகள் — பாகம் 80"
+        "sampleStory": "ருத்ர சம்ஹிதை — பார்வதி கண்டம் (Rudra Samhita - Parvati Khanda)"
       },
       {
         "id": "gnana_neri",
@@ -895,7 +905,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -906,18 +916,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 80: வாயு புராணக் கதைகள் — பாகம் 80"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 11,
     "gradeTitle": "தரம் 11 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 2: உயர்நிலைப் பள்ளி (மன அழுத்த மேலாண்மை & கர்ம யோகம்)",
+    "phase": "Phase 4: மேல்நிலைப் பள்ளி (நிஷ்காம கர்ம யோகமும் உபநிடத பிரம்மவித்யாவும்)",
     "age_band": "16-18",
-    "age_label": "16–18 வயது • மேல்நிலைப் பருவம் (தரம் 11–12+)",
-    "literatureBase": "பகவத் கீதை (அத்தியாயங்கள் 1 - 9), தம்மபதம் பிராமண வர்க்கம் & திருமந்திரம்",
-    "psychologicalGoal": "Burnout சிகிச்சை, உபநிடத யக்ஞம், மௌன யோகம், நியாயமான செல்வம் (Nyaya Artha)",
+    "age_label": "16–18 வயது • மேல்நிலைப் பருவம் (தரம் 11–12)",
+    "totalLessons": 56,
+    "literatureBase": "ஸ்ரீமத் பகவத் கீதை (அத். 1–9), தச உபநிடதங்கள், சிவஞானபோதம் & பதஞ்சலி யோக சூத்திரம்",
+    "psychologicalGoal": "சுயதர்மத் தேர்தல், ஸ்திதப்பிரக்ஞ மன உறுதி, பஞ்ச கோச விவேகம் & கிருஹஸ்த தர்மத் தகுதி",
     "categories": [
       {
         "id": "illara_neri",
@@ -937,7 +948,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "99. புண்டரீகனின் பெற்றோர் சேவையும் விட்டலன் செங்கல்லின் மீது நின்ற பேரன்பும் (Pundarika & Vitthala)"
+        "sampleStory": "1. விநாயகர் பெற்ற ஞானப்பழமும் தாய்-தந்தை வழிபாடும் (Ganesha's Wisdom Fruit)"
       },
       {
         "id": "dharma_neri",
@@ -946,7 +957,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -957,7 +968,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 10: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 10"
+        "sampleStory": "தர்ம காண்டம் (Dharma Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -966,7 +977,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -977,7 +988,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 88: பிரம்மா புராணக் கதைகள் — பாகம் 88"
+        "sampleStory": "ருத்ர சம்ஹிதை — சிருஷ்டி கண்டம் (Rudra Samhita - Srishti Khanda)"
       },
       {
         "id": "gnana_neri",
@@ -986,7 +997,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -997,18 +1008,19 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 88: வாயு புராணக் கதைகள் — பாகம் 88"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   },
   {
     "grade": 12,
     "gradeTitle": "தரம் 12 — 4 வேத நெறிகள் & 28 உட்பிரிவுகள்",
-    "phase": "Phase 2: உயர்நிலைப் பள்ளி (முழுமையான ஆன்ம ஆளுமை & முக்தி)",
+    "phase": "Phase 4: மேல்நிலைப் பள்ளி (பூரண சான்றாண்மை, ஜீவன்முக்தி & அண்ட அறிவியல்)",
     "age_band": "16-18",
-    "age_label": "16–18 வயது • மேல்நிலைப் பருவம் (தரம் 11–12+)",
-    "literatureBase": "பகவத் கீதை (அத். 10 - 18), நிர்வாணம் & நாத பிரம்மம்",
-    "psychologicalGoal": "நிர்வாணம், லோகசங்கிரகம், நாத பிரம்ம பரமௌனம், தலைநிமிர்ந்த கண்ணிய பெருவாழ்வு",
+    "age_label": "16–18 வயது • மேல்நிலைப் பருவம் (தரம் 11–12)",
+    "totalLessons": 56,
+    "literatureBase": "பகவத் கீதை (அத். 10–18), பிரஸ்தானத்ரயம், அருட்பெருஞ்ஜோதி அகவல், நாசதீய சூக்தம் & நவீன இயற்பியல்",
+    "psychologicalGoal": "லோகசங்கிரஹ உலகத் தொண்டு, ஆத்ம விசாரணை, வேதாந்த-அறிவியல் ஒருமைப்பாடு & பரிபூரண ஆளுமை",
     "categories": [
       {
         "id": "illara_neri",
@@ -1028,7 +1040,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
         ],
         "sampleScripture": "ஔவையார் நல்வழி & நீதி நூல்கள்",
-        "sampleStory": "108. பாரத தேசத்தின் தர்மச் சக்கரம் — சத்தியமே வெல்லும் (சத்யமேவ ஜெயதே) பெருநெறி (Satyameva Jayate)"
+        "sampleStory": "3. பக்த பிரகலாதனும் தூணில் தோன்றிய நரசிம்ம மூர்த்தியும் (Bhakta Prahlada & Narasimha)"
       },
       {
         "id": "dharma_neri",
@@ -1037,7 +1049,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Dharma Neri — Ethics, Vedangas, Civic Justice & Karma Yoga",
         "vedicRoot": "யஜுர்வேத கர்ம காண்டம் • 6 வேதாங்கங்கள் • தர்ம சூத்திரங்கள் • அர்த்த-தனுர் உபவேதங்கள் • திருக்குறள் அறம் & பொருள் • கீதை கர்ம யோகம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 21,
+        "lessonsCount": 14,
         "subTitles": [
           "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
           "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
@@ -1048,7 +1060,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
         ],
         "sampleScripture": "திருக்குறள்: அறத்துப்பால்",
-        "sampleStory": "கதை 21: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 21"
+        "sampleStory": "ஆசார காண்டம் (Achara Kanda)"
       },
       {
         "id": "bhakti_neri",
@@ -1057,7 +1069,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Bhakti Neri — Samaveda Music, Agamas, Puranas & Sacred Hymns",
         "vedicRoot": "சாமவேத கானம் • காந்தர்வ-ஸ்தாபத்ய உபவேதங்கள் • 28 ஆகமங்கள் • இதிகாச-18 புராணங்கள் • பன்னிரு திருமுறை & நாலாயிர திவ்வியப் பிரபந்தம்",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
           "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
@@ -1068,7 +1080,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
         ],
         "sampleScripture": "தேவாரம் & திருவாசகம்",
-        "sampleStory": "கதை 96: பிரம்மா புராணக் கதைகள் — பாகம் 96"
+        "sampleStory": "ருத்ர சம்ஹிதை — குமார கண்டம் (Rudra Samhita - Kumara Khanda)"
       },
       {
         "id": "gnana_neri",
@@ -1077,7 +1089,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
         "englishTitle": "Gnana Neri — Upanishads, Yoga, Saiva Siddhanta, Sanmargam & Science",
         "vedicRoot": "ரிக்-அதர்வ பிரம்மவித்யா • ஆரண்யகங்கள் & 108 உபநிடதங்கள் • 6 தர்சனங்கள் • 14 மெய்கண்ட சாத்திரங்கள் • திருமந்திரம் • திருவருட்பா",
         "subCategoriesCount": 7,
-        "lessonsCount": 7,
+        "lessonsCount": 14,
         "subTitles": [
           "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
           "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
@@ -1088,7 +1100,7 @@ window.GKD_GRADE_COURSE_DIRECTORY = [
           "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
         ],
         "sampleScripture": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-        "sampleStory": "கதை 96: வாயு புராணக் கதைகள் — பாகம் 96"
+        "sampleStory": "பிரக்ரியா பாதம் (Prakriya Pada)"
       }
     ]
   }

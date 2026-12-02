@@ -8,19 +8,19 @@
   <meta property="og:site_name" content="குரு குல தேசம்">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
-  <meta name="description" content="குரு குல தேசம் முழு பாடத்திட்ட வரைபடம்: 4 வேத நெறிகள், 28 உட்பிரிவுகள், 4–18+ வயது வளர்ச்சி மற்றும் ஆசிரியர் நெறி.">
+  <meta name="description" content="குரு குல தேசம் முழு பாடத்திட்ட வரைபடம்: 4 வேத நெறிகள், 28 உட்பிரிவுகள், தரம் ஒன்றுக்கு 56 பாடங்கள் (672 பள்ளிப் பாடங்கள்), 4 Credits மற்றும் மதிப்பீட்டு விதி.">
   <link rel="stylesheet" href="assets/css/style.css?v=6.0">
   <style>
-    .clean-card-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+    .clean-card-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; }
     html body .clean-card {
       background: rgba(12, 22, 36, 0.88) !important;
       border: 1px solid rgba(255, 255, 255, 0.1) !important;
       border-radius: 16px !important;
-      padding: 18px 20px !important;
+      padding: 16px 18px !important;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 10px;
+      gap: 9px;
     }
     html body .clean-card:hover { border-color: rgba(251, 191, 36, 0.45) !important; }
     html body .clean-pill {
@@ -30,7 +30,7 @@
       border: 1px solid rgba(255,255,255,0.14) !important;
       background: rgba(15, 23, 42, 0.8) !important;
       color: #e2e8f0 !important;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 700;
       text-decoration: none !important;
       cursor: pointer;
@@ -41,7 +41,6 @@
       border-color: #fbbf24 !important;
       color: #fde68a !important;
     }
-    
   </style>
 </head>
 <body class="gkd-unified-page">
@@ -130,61 +129,77 @@
       <a href="school.html" class="gkd-nav-cta">வகுப்பறை &rarr;</a>
     </div>
   </header>
+
   <main class="main-content">
     <div class="gkd-clean-header">
       <div>
-        <h1>பாடத்திட்ட வரைபடம் (Curriculum Matrix)</h1>
-        <p>4 வேத வாழ்வியல் நெறிகள் &times; 7 உட்பிரிவுகள் (28 வேதக் கிளைகள்) — மழலைப் பருவம் முதல் உயர்கல்வி வரை.</p>
+        <h1>பாடத்திட்ட வரைபடம் &amp; மதிப்பீட்டு முறை (Curriculum Matrix)</h1>
+        <p>4 வேத நெறிகள் &times; 7 உட்பிரிவுகள் &times; 2 பாடங்கள் = தரம் ஒன்றுக்கு 56 பாடங்கள் (4 Credits • தரம் 1–12 மொத்தம் 672 பாடங்கள்).</p>
       </div>
-      <a href="books.html" class="clean-pill active">4 வேத நெறிப் பாடங்கள் &rarr;</a>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a href="classes.html" class="clean-pill">⏰ 36-வார அட்டவணை</a>
+        <a href="books.html" class="clean-pill active">4 வேத நெறிப் பாடங்கள் &rarr;</a>
+      </div>
     </div>
 
     <div class="gkd-mode-tabs" role="tablist">
       <button type="button" class="gkd-mode-tab active" onclick="switchGkdModeTab('syl', 'sevenBooksArchitecture', this)">🌳 1. 4 வேத நெறிகள் &amp; 28 உட்பிரிவுகள்</button>
-      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('syl', 'sylStagesMatrix', this)">📈 2. வயதுவாரி வளர்ச்சி (4–18+)</button>
+      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('syl', 'sylStagesMatrix', this)">📈 2. வயதுவாரி பாடநெறிகள் (4–18+)</button>
       <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('syl', 'patanjaliSyllabus', this)">🧘 3. 7 யோகப் படிகள் &amp; 64 கலைகள்</button>
-      <button type="button" class="gkd-mode-tab" id="teacherTabBtn" onclick="switchGkdModeTab('syl', 'teacherPedagogySection', this)">👨‍🏫 4. ஆசிரியர் கற்பித்தல் நெறி</button>
+      <button type="button" class="gkd-mode-tab" id="teacherTabBtn" onclick="switchGkdModeTab('syl', 'teacherPedagogySection', this)">👨‍🏫 4. ஆசிரியர் நெறி &amp; மதிப்பீட்டு முறை</button>
     </div>
 
     <!-- TAB 1: 4x7 = 28 VEDIC TREE -->
     <section id="sevenBooksArchitecture" data-mode-group="syl" class="gkd-mode-pane active">
+      <div style="margin-bottom:12px; padding:9px 14px; border-radius:11px; background:rgba(212,175,55,0.09); border:1px solid rgba(251,191,36,0.28); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; font-size:0.82rem; color:#f1f5f9;">
+        <span>📐 <strong>பாடக் கட்டமைப்பு விதி:</strong> ஒவ்வொரு தரத்திலும் 28 வேத உட்பிரிவுகளுக்கும் தலா <strong>2 பாடங்கள்</strong> (1 நெறி = 14 பாடங்கள் = 1 Credit &rarr; 1 தரம் = <strong>56 பாடங்கள் = 4 Credits</strong>).</span>
+        <a href="admissions.html" style="color:#6ee7b7; font-weight:800; text-decoration:none;">🪪 இலவச மாணவர் சேர்க்கை &rarr;</a>
+      </div>
       <div id="gkdVedic28Explorer"></div>
     </section>
 
-    <!-- TAB 2: 5-STAGE AGE MATRIX -->
+    <!-- TAB 2: 5-STAGE AGE & COURSE CODE MATRIX -->
     <section id="sylStagesMatrix" data-mode-group="syl" class="gkd-mode-pane">
       <div class="clean-card-grid">
         <div class="clean-card">
           <div>
-            <div style="font-size:0.75rem; color:#38bdf8; font-weight:800;">4 – 9 வயது • தரம் 1–4</div>
-            <h3 style="color:#fff; font-size:1.08rem; margin:6px 0;">1. பாலப் பருவம் (புராண அடித்தளம்)</h3>
-            <p style="color:#cbd5e1; font-size:0.85rem; line-height:1.55; margin:0;">ஆத்திசூடி, கொன்றைவேந்தன், விநாயகர்-அனுமன்-கிருஷ்ணன் கதைகள், தாய்-தந்தை வணக்கம் &amp; எளிய பண்ணிசை.</p>
+            <div style="font-size:0.75rem; color:#38bdf8; font-weight:800;">4 – 9 வயது • GKD-101..104 (224 பாடங்கள்)</div>
+            <h3 style="color:#fff; font-size:1.05rem; margin:5px 0;">🌱 1. தொடக்கப் பள்ளி (தரம் 1–4)</h3>
+            <p style="color:#cbd5e1; font-size:0.84rem; line-height:1.52; margin:0;">ஆத்திசூடி, கொன்றைவேந்தன், விநாயகர்-அனுமன்-கிருஷ்ணன் கதைகள், தாய்-தந்தை வணக்கம் &amp; எளிய பண்ணிசை (தரம் ஒன்றுக்கு 56 பாடங்கள் • 4 Credits).</p>
           </div>
-          <a href="tharam-1.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">தரம் 1–4 திறக்க &rarr;</a>
+          <a href="tharam-1.html" style="color:#fbbf24; font-weight:800; font-size:0.83rem; text-decoration:none;">தரம் 1–4 வகுப்பறை &rarr;</a>
         </div>
         <div class="clean-card">
           <div>
-            <div style="font-size:0.75rem; color:#34d399; font-weight:800;">10 – 13 வயது • தரம் 5–8</div>
-            <h3 style="color:#fff; font-size:1.08rem; margin:6px 0;">2. இளம் பருவம் (திருமுறை &amp; ஒழுக்கம்)</h3>
-            <p style="color:#cbd5e1; font-size:0.85rem; line-height:1.55; margin:0;">நாலடியார், மூதுரை, தேவார-திருவாசகப் பதிகங்கள், 63 நாயன்மார் சரிதம் &amp; ஜீவகாருண்யப் பயிற்சி.</p>
+            <div style="font-size:0.75rem; color:#34d399; font-weight:800;">10 – 13 வயது • GKD-105..108 (224 பாடங்கள்)</div>
+            <h3 style="color:#fff; font-size:1.05rem; margin:5px 0;">🌿 2. நடுநிலைப் பள்ளி (தரம் 5–8)</h3>
+            <p style="color:#cbd5e1; font-size:0.84rem; line-height:1.52; margin:0;">நாலடியார், மூதுரை, தேவார-திருவாசகப் பதிகங்கள், இராமாயணக் கடமை நெறி, 63 நாயன்மார் சரிதம் &amp; ஜீவகாருண்யப் பயிற்சி (56 பாடங்கள் / தரம்).</p>
           </div>
-          <a href="tharam-5.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">தரம் 5–8 திறக்க &rarr;</a>
+          <a href="tharam-5.html" style="color:#fbbf24; font-weight:800; font-size:0.83rem; text-decoration:none;">தரம் 5–8 வகுப்பறை &rarr;</a>
         </div>
         <div class="clean-card">
           <div>
-            <div style="font-size:0.75rem; color:#fbbf24; font-weight:800;">14 – 15 வயது • தரம் 9–10</div>
-            <h3 style="color:#fff; font-size:1.08rem; margin:6px 0;">3. உயர்நிலைப் பருவம் (அறம் &amp; இதிகாசம்)</h3>
-            <p style="color:#cbd5e1; font-size:0.85rem; line-height:1.55; margin:0;">திருக்குறள் அறத்துப்பால்-பொருட்பால், இராமாயண-மகாபாரத தர்ம விசாரணை &amp; சிவஞானபோத அடிப்படை.</p>
+            <div style="font-size:0.75rem; color:#fbbf24; font-weight:800;">14 – 15 வயது • GKD-109..110 (112 பாடங்கள்)</div>
+            <h3 style="color:#fff; font-size:1.05rem; margin:5px 0;">🛡️ 3. உயர்நிலைப் பள்ளி (தரம் 9–10)</h3>
+            <p style="color:#cbd5e1; font-size:0.84rem; line-height:1.52; margin:0;">திருக்குறள் பொருட்பால், மகாபாரத தர்ம விசாரணை, தர்க்க சாத்திரம், ஆகமக் கட்டிடக்கலை விஞ்ஞானம் &amp; சிவஞானபோத அடிப்படை (56 பாடங்கள் / தரம்).</p>
           </div>
-          <a href="tharam-9.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">தரம் 9–10 திறக்க &rarr;</a>
+          <a href="tharam-9.html" style="color:#fbbf24; font-weight:800; font-size:0.83rem; text-decoration:none;">தரம் 9–10 வகுப்பறை &rarr;</a>
         </div>
         <div class="clean-card">
           <div>
-            <div style="font-size:0.75rem; color:#fb7185; font-weight:800;">16 – 18 வயது • தரம் 11–12</div>
-            <h3 style="color:#fff; font-size:1.08rem; margin:6px 0;">4. மேல்நிலைப் பருவம் (கீதை &amp; உபநிடதம்)</h3>
-            <p style="color:#cbd5e1; font-size:0.85rem; line-height:1.55; margin:0;">பகவத் கீதை நிஷ்காம கர்ம யோகம், கடோபநிடதம், திருமந்திர யோகம் &amp; அருட்பெருஞ்ஜோதி சன்மார்க்கம்.</p>
+            <div style="font-size:0.75rem; color:#fb7185; font-weight:800;">16 – 18 வயது • GKD-111..112 (112 பாடங்கள்)</div>
+            <h3 style="color:#fff; font-size:1.05rem; margin:5px 0;">🏹 4. மேல்நிலைப் பள்ளி (தரம் 11–12)</h3>
+            <p style="color:#cbd5e1; font-size:0.84rem; line-height:1.52; margin:0;">பகவத் கீதை நிஷ்காம கர்ம யோகம், தச உபநிடதம், பதஞ்சலி-திருமந்திர யோகம் &amp; அருட்பெருஞ்ஜோதி சன்மார்க்க ஒருமைப்பாடு (56 பாடங்கள் / தரம்).</p>
           </div>
-          <a href="tharam-11.html" style="color:#fbbf24; font-weight:800; font-size:0.84rem; text-decoration:none;">தரம் 11–12 திறக்க &rarr;</a>
+          <a href="tharam-11.html" style="color:#fbbf24; font-weight:800; font-size:0.83rem; text-decoration:none;">தரம் 11–12 வகுப்பறை &rarr;</a>
+        </div>
+        <div class="clean-card">
+          <div>
+            <div style="font-size:0.75rem; color:#c084fc; font-weight:800;">18+ வயது • GKD-UG / PG / PHD / DIP</div>
+            <h3 style="color:#fff; font-size:1.05rem; margin:5px 0;">🎓 5. வேதாந்த வித்யாபீடம் (உயர்கல்வி)</h3>
+            <p style="color:#cbd5e1; font-size:0.84rem; line-height:1.52; margin:0;">B.A./B.Sc., M.A. ஆச்சார்யா, Ph.D. முனைவர் ஆய்வு &amp; உயர் பட்டயங்கள்: இல்லற தர்மம், பிரஸ்தானத்ரய பாஷ்யம், 14 மெய்கண்ட சாத்திரங்கள் &amp; குவாண்டம் அறிவியல்.</p>
+          </div>
+          <a href="higher-studies.html" style="color:#fbbf24; font-weight:800; font-size:0.83rem; text-decoration:none;">உயர்கல்வி வித்யாபீடம் &rarr;</a>
         </div>
       </div>
     </section>
@@ -213,30 +228,56 @@
       </div>
     </section>
 
-    <!-- TAB 4: TEACHER PEDAGOGY -->
+    <!-- TAB 4: COURSE CREDIT & ASSESSMENT RUBRIC + TEACHER PEDAGOGY -->
     <section id="teacherPedagogySection" data-mode-group="syl" class="gkd-mode-pane">
-      <div class="clean-card-grid">
+      <div style="margin-bottom:12px; padding:11px 16px; border-radius:13px; background:rgba(12,22,36,0.92); border:1px solid rgba(52,211,153,0.35); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <div style="font-size:0.83rem; color:#e2e8f0; line-height:1.5;">
+          <strong style="color:#6ee7b7;">🎓 பாடப்புள்ளி &amp; பட்டய விதி (Course Credit Matrix):</strong>
+          1 நெறி (14 பாடங்கள் • 9 வாரம்) = <strong>1 Credit</strong> &bull;
+          1 தரம் (4 நெறிகள் • 56 பாடங்கள் • 36 வாரம்) = <strong>4 Credits</strong> &bull;
+          தரம் 1–12 முழுமை (672 பாடங்கள்) = <strong>48 Credits (வித்யா குடீரம் சான்றோன் பட்டயம்)</strong>.
+        </div>
+        <a href="classes.html#session30Section" class="clean-pill active">🔔 30-நிமிட வகுப்பு ஒழுங்கு &rarr;</a>
+      </div>
+
+      <div class="clean-card-grid" style="margin-bottom:14px;">
         <div class="clean-card">
           <div>
-            <h3 style="color:#38bdf8; font-size:1.05rem; margin:0 0 6px;">1. ஸ்ரவணம் (கேட்டல் • 10 நிமி)</h3>
-            <p style="color:#cbd5e1; font-size:0.85rem; line-height:1.6; margin:0;">திருவாக்கு மற்றும் மூல சுலோகத்தை இனிய பண்ணோடு உச்சரித்துக் குழந்தைகளைச் செவிமடுக்கச் செய்தல்.</p>
+            <div style="font-size:0.75rem; color:#38bdf8; font-weight:800;">மதிப்பீட்டுத் தூண் 1 • 40% மதிப்பெண்</div>
+            <h3 style="color:#fff; font-size:0.98rem; margin:4px 0 6px;">📚 5-படிப் பாட நிறைவு (5-Step Mastery)</h3>
+            <p style="color:#cbd5e1; font-size:0.82rem; line-height:1.52; margin:0;">ஒவ்வொரு பாடத்திலும் திருவாக்கு, விரிவுரை, புராணக் கதை, இசை தரிசனம் மற்றும் சாதனா ஆகிய 5 படிகளையும் நிதானமாகப் பயின்று முடித்தல்.</p>
           </div>
         </div>
         <div class="clean-card">
           <div>
-            <h3 style="color:#fbbf24; font-size:1.05rem; margin:0 0 6px;">2. மனனம் (கதை &amp; உரையாடல் • 15 நிமி)</h3>
-            <p style="color:#cbd5e1; font-size:0.85rem; line-height:1.6; margin:0;">புராணக் கதை மற்றும் வர்ணனை வழியே "ஏன்? எவ்வாறு?" என வினா எழுப்பி அறத்தின் பொருளைச் சிந்திக்க வைத்தல்.</p>
+            <div style="font-size:0.75rem; color:#fbbf24; font-weight:800;">மதிப்பீட்டுத் தூண் 2 • 25% மதிப்பெண்</div>
+            <h3 style="color:#fff; font-size:0.98rem; margin:4px 0 6px;">✅ சுய-பரிசோதனை வினாத்தாள் தேர்ச்சி</h3>
+            <p style="color:#cbd5e1; font-size:0.82rem; line-height:1.52; margin:0;">மனப்பாட அழுத்தமின்றி, ஒவ்வொரு உட்பிரிவின் முடிவிலும் உள்ள அற-மெய்யியல் சிந்தனை வினாக்களுக்குச் சரியான விடையளித்துத் தெளிவு பெறுதல்.</p>
           </div>
         </div>
         <div class="clean-card">
           <div>
-            <h3 style="color:#34d399; font-size:1.05rem; margin:0 0 6px;">3. நிதித்யாசனம் (வாழ்ந்து காட்டல் • 5 நிமி)</h3>
-            <p style="color:#cbd5e1; font-size:0.85rem; line-height:1.6; margin:0;">ஒவ்வொரு பாடத்தின் முடிவிலும் உள்ள ஒரு எளிய 3 Ds செயலை அவ்வார முழுவதும் இல்லத்தில் நடைமுறைப்படுத்துதல்.</p>
+            <div style="font-size:0.75rem; color:#34d399; font-weight:800;">மதிப்பீட்டுத் தூண் 3 • 25% மதிப்பெண்</div>
+            <h3 style="color:#fff; font-size:0.98rem; margin:4px 0 6px;">🌿 3 Ds வாழ்வியல் சாதனா நடைமுறை</h3>
+            <p style="color:#cbd5e1; font-size:0.82rem; line-height:1.52; margin:0;">கடமை (Duty), கட்டுப்பாடு (Discipline), கண்ணியம் (Dignity) ஆகிய 3 Ds நற்செயல்களை அவ்வார முழுவதும் இல்லத்தில் வாழ்ந்து காட்டுதல்.</p>
+          </div>
+        </div>
+        <div class="clean-card">
+          <div>
+            <div style="font-size:0.75rem; color:#c084fc; font-weight:800;">மதிப்பீட்டுத் தூண் 4 • 10% மதிப்பெண்</div>
+            <h3 style="color:#fff; font-size:0.98rem; margin:4px 0 6px;">🪔 பருவச் செயல்திட்டம் &amp; பண்ணிசை</h3>
+            <p style="color:#cbd5e1; font-size:0.82rem; line-height:1.52; margin:0;">ஒவ்வொரு 9-வாரப் பருவ நிறைவிலும் பஞ்ச யக்ஞம், ஜீவகாருண்யத் தொண்டு, திருமுறைப் பாராயணம் அல்லது தியானப் பதிவை நிறைவு செய்தல்.</p>
           </div>
         </div>
       </div>
+
+      <div style="padding:12px 16px; border-radius:13px; background:rgba(15,23,42,0.86); border:1px solid rgba(255,255,255,0.1); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:0.82rem; color:#cbd5e1;">
+        <span><strong>👨‍🏫 ஆச்சார்யர் &amp; பெற்றோர் முத்திறன் கற்பித்தல் நெறி:</strong> 1. ஸ்ரவணம் (கேட்டல் • 7 நிமி) &rarr; 2. மனனம் (கதை &amp; உரையாடல் • 10 நிமி) &rarr; 3. நிதித்யாசனம் (பண்ணிசை &amp; 3 Ds செயல் • 10 நிமி).</span>
+        <a href="kalvi.html#kalviOverview" style="color:#fbbf24; font-weight:800; text-decoration:none;">கற்பித்தல் நெறி விரிவு &rarr;</a>
+      </div>
     </section>
   </main>
+
   <!-- UNIFIED WHISPER-QUIET 1-LINE FOOTER -->
   <footer class="gkd-site-footer no-print" id="siteFooter">
     <div class="gkd-site-footer-inner">
@@ -253,7 +294,9 @@
       </div>
     </div>
   </footer>
+
   <script src="assets/data/vedic_taxonomy.js"></script>
+  <script src="assets/data/online_school_courses.js?v=6.0"></script>
   <script src="assets/js/vedic-explorer.js?v=6.0"></script>
   <script src="assets/js/main.js?v=6.0"></script>
   <script>

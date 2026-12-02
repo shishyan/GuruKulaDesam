@@ -47,8 +47,11 @@ Every curriculum shelf, filter bar, school explorer, library, and video page acr
 - **Strict Moola Nool vs Purana Separation**:
   - `moola-nool.html` (`moola-nool-data.js`) holds **ONLY pure Canonical Shastras** (`15` texts — Yoga Sutras, Gita, Upanishads, Sivajnana Bodham, Thirumandhiram, Thirukkural, Thiruvarutpa, Nanneri, Nalvazhi, Tarka Sangraha, Dhammapada, Thevaram/Thiruvasagam, Vedic Mantras).
   - `puranas.html` (`puranas_index.json`) holds **ONLY Puranas & Itihasas** (`23` storybooks — Ramayanam, Mahabharatam, 18 Mahapuranas, Periyapuranam, Thiruvilaiyadal, Kandha Puranam, Children's 108 Stories). Zero overlap!
-- **Strict Grade 1–12 Lesson Alignment (`588` Lessons)**:
-  - Every lesson's `moola_ref`, `purana_ref`, `primary_video`, and `narration_video` must belong strictly to that lesson's exact `neri` and `sub_neri` (`1.1`..`4.7`). If a sub-category has no video yet, leave `primary_video: null` rather than attaching an unrelated fallback video!
+- **Strict Grade 1–12 Spiral Lesson Alignment (`672` Lessons = `56` Lessons/Grade)**:
+  - Each of the `12` Grades (`GKD-101`..`GKD-112`) contains **`4` Neris × `7` Sub-Categories (`1.1`..`4.7`) × `2` Spiral Lessons = `56` Lessons (`4 Credits`) per Grade (`672` total school lessons)**, built reproducibly via `tools/curriculum/build_perfect_vedic_curriculum.py`.
+  - Every lesson's `moola_ref`, `purana_ref`, `primary_video`, and `narration_video` must belong strictly to that lesson's exact `neri` and `sub_neri` (`1.1`..`4.7`). If a sub-category has no video yet (`1.4`, `1.7`), leave `primary_video: null` rather than attaching an unrelated fallback video!
+- **Date-Agnostic Online Vedic School Operations (`online_school_courses.js`)**:
+  - `docs/assets/data/online_school_courses.js` (`window.GKD_ONLINE_SCHOOL` & `window.GkdSchoolProfile`) powers the **100% Free Dharma Instant Enrollment & Digital Student ID Card** (`admissions.html`), **Course Catalog, Weekly Timetable Templates & 36-Week Academic Pacing Template** (`classes.html`, strictly date-agnostic `Week 1..36` / `திங்கள்..ஞாயிறு` templates with zero calendar dates!), and **4-Mode Classroom LMS** (`books.html`, `tharam-1..12.html`, `school.html`: `1. பாட வகுப்பறை`, `2. 36-வாரப் பருவத் திட்டம்`, `3. தேர்ச்சிப் பலகை`, `4. பட்டயச் சான்றிதழ்`, plus JSON progress backup/restore).
 
 > **Legacy URL Compatibility**: Keep `LEGACY_BOOK_TO_NERI` inside `docs/assets/js/books-reader.js` and `PURANA_REDIRECT_MAP` inside `moola-nool-data.js` so old external bookmarks resolve cleanly without cross-polluting shelves.
 
