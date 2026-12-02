@@ -57,8 +57,8 @@
         <div class="gkd-nav-item">
           <a href="puranas.html" class="gkd-nav-link active">நூலகம் &#9662;</a>
           <div class="gkd-nav-drop">
-            <a href="puranas.html">📚 24 புராண இதிகாசக் கதைகள்</a>
-            <a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a>
+            <a href="puranas.html">📚 23 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 15 மூல சாத்திர நூலகம்</a>
             <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
             <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
           </div>
@@ -73,7 +73,9 @@
             <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
             <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
             <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="thala-varalaru.html">🛕 திருக்கோயில் தல வரலாறு</a>
             <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="vedanta-yoga.html">☸️ உபநிடத &amp; யோக தியானம்</a>
             <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
           </div>
         </div>
@@ -97,17 +99,17 @@
     </div>
   </header>
 
-  <!-- OFFCANVAS DRAWER FOR 24 PURANA BOOKS -->
+  <!-- OFFCANVAS DRAWER FOR 23 PURANA BOOKS -->
   <div class="books-drawer-overlay" id="booksDrawerOverlay" onclick="closeBooksDrawer()">
     <div class="books-sliding-drawer" onclick="event.stopPropagation()">
       <div class="books-drawer-header">
-        <div style="font-weight:800; font-size:1.1rem; color:#ffd700;">📚 24 புராண இதிகாச நூல்கள்</div>
+        <div style="font-weight:800; font-size:1.1rem; color:#ffd700;">📚 23 புராண இதிகாச நூல்கள்</div>
         <button type="button" onclick="closeBooksDrawer()" style="background:transparent; border:none; color:#cbd5e1; font-size:1.5rem; cursor:pointer;">&times;</button>
       </div>
       <div style="padding:12px 18px; border-bottom:1px solid rgba(255,255,255,0.08);">
         <input type="text" id="puranaDrawerSearch" oninput="filterPuranaList(this)" placeholder="நூல் தேடுக..." style="width:100%; background:rgba(0,0,0,0.5); border:1px solid rgba(255,255,255,0.2); border-radius:8px; padding:8px 12px; color:#ffffff; font-size:0.88rem; outline:none; margin-bottom:8px;">
         <div id="puranaNeriPills" style="display:flex; flex-wrap:wrap; gap:6px;">
-          <button type="button" onclick="setPuranaNeriFilter('all', this)" class="purana-mini-pill active" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(251,191,36,0.22); color:#fde68a; border:1px solid rgba(251,191,36,0.45);">அனைத்தும் (24)</button>
+          <button type="button" onclick="setPuranaNeriFilter('all', this)" class="purana-mini-pill active" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(251,191,36,0.22); color:#fde68a; border:1px solid rgba(251,191,36,0.45);">அனைத்தும் (23)</button>
           <button type="button" onclick="setPuranaNeriFilter('illara_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#7dd3fc; border:1px solid rgba(56,189,248,0.3);">🏠 இல்லறம்</button>
           <button type="button" onclick="setPuranaNeriFilter('dharma_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#6ee7b7; border:1px solid rgba(52,211,153,0.3);">⚖️ தர்மம்</button>
           <button type="button" onclick="setPuranaNeriFilter('bhakti_neri', this)" class="purana-mini-pill" style="padding:4px 10px; border-radius:999px; font-size:0.75rem; font-weight:700; cursor:pointer; background:rgba(255,255,255,0.06); color:#fde68a; border:1px solid rgba(251,191,36,0.3);">🪔 பக்தி</button>
@@ -125,7 +127,7 @@
         <p id="currentBookNeriMeta" style="font-size:0.82rem !important;">பக்கவாரியான எளிய வாசிப்பு &amp; குரல் வர்ணனை</p>
       </div>
       <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-        <button type="button" class="library-btn library-btn-gold" onclick="openBooksDrawer()">📚 24 புராண நூல்கள்</button>
+        <button type="button" class="library-btn library-btn-gold" onclick="openBooksDrawer()">📚 23 புராண நூல்கள்</button>
         <select id="chapterSelectDropdown" class="story-select-dropdown" onchange="window.switchPuranaChapter(parseInt(this.value, 10))" style="max-width:260px;"></select>
         <button type="button" class="library-btn" onclick="window.prevChapterQuick()">&larr;</button>
         <button type="button" class="library-btn" onclick="window.nextChapterQuick()">&rarr;</button>

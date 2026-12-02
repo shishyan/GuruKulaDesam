@@ -540,8 +540,8 @@
         <div class="gkd-nav-item">
           <a href="puranas.html" class="gkd-nav-link active">நூலகம் &#9662;</a>
           <div class="gkd-nav-drop">
-            <a href="puranas.html">📚 24 புராண இதிகாசக் கதைகள்</a>
-            <a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a>
+            <a href="puranas.html">📚 23 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 15 மூல சாத்திர நூலகம்</a>
             <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
             <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
           </div>
@@ -556,7 +556,9 @@
             <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
             <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
             <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="thala-varalaru.html">🛕 திருக்கோயில் தல வரலாறு</a>
             <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="vedanta-yoga.html">☸️ உபநிடத &amp; யோக தியானம்</a>
             <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
           </div>
         </div>
@@ -582,7 +584,7 @@
   <main class="main-content">
     <div class="gkd-clean-header" style="padding:14px 20px !important; margin-bottom:16px !important;">
       <div>
-        <h1 style="font-size:1.35rem !important;">மூல சாத்திர நூலகம் (26 மூல நூல்கள்)</h1>
+        <h1 style="font-size:1.35rem !important;">மூல சாத்திர நூலகம் (15 மூல சாத்திரங்கள்)</h1>
         <p style="font-size:0.84rem !important;">மூலச் சுலோகங்கள், சொல்-பொருள் பதவுரை மற்றும் பாஷ்ய உரைகளைப் பக்கவாரியாக வாசியுங்கள்.</p>
       </div>
       <a href="puranas.html" class="gkd-nav-cta" style="background:rgba(212,175,55,0.2)!important;color:#fde68a!important;border:1px solid #fbbf24!important;">புராணக் கதைகள் &rarr;</a>
@@ -597,7 +599,7 @@
         </div>
 
         <div id="moolaNeriFilterBar" style="display:flex; flex-wrap:wrap; gap:5px; margin-bottom:10px;">
-          <button type="button" class="sec-tab-btn active" style="padding:4px 9px; font-size:0.74rem;" data-mneri="all" onclick="setMoolaNeriFilter('all', this)">அனைத்தும் (26)</button>
+          <button type="button" class="sec-tab-btn active" style="padding:4px 9px; font-size:0.74rem;" id="moolaAllBtn" data-mneri="all" onclick="setMoolaNeriFilter('all', this)">அனைத்தும் (15)</button>
           <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="illara_neri" onclick="setMoolaNeriFilter('illara_neri', this)">🏡 இல்லறம்</button>
           <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="dharma_neri" onclick="setMoolaNeriFilter('dharma_neri', this)">⚖️ தர்மம்</button>
           <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="bhakti_neri" onclick="setMoolaNeriFilter('bhakti_neri', this)">🪔 பக்தி</button>
@@ -645,8 +647,7 @@
   </footer>
   <!-- SCRIPTS -->
   <script src="assets/js/main.js?v=6.0"></script>
-  <script src="assets/js/authentic-srilanka-canon.js"></script>
-  <script src="assets/js/moola-nool-data.js"></script>
+  <script src="assets/js/moola-nool-data.js?v=7.0"></script>
   <script>
     var currentScriptureId = 'patanjali-yoga-sutras';
     var currentSectionId = '';
@@ -729,7 +730,7 @@ function setViewMode(mode) {
 
       var db = window.MOOLA_NOOL_DATABASE;
       var html = '';
-      var allCats = db.categories.concat([{ id: 'sannyasa-bhakti', name: 'சந்நியாச உபநிடதம் & சுத்த சன்மார்க்கம்' }]);
+      var allCats = db.categories;
 
       allCats.forEach(function(cat) {
         var matching = Object.values(db.scriptures).filter(function(sc) {

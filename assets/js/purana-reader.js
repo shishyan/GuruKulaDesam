@@ -25,6 +25,10 @@
     const cParam = urlParams.get('chapter');
     const pgParam = urlParams.get('page');
 
+    if (pParam === 'thirumandhiram') {
+      window.location.href = 'moola-nool.html?text=tirumandiram-yoga';
+      return;
+    }
     if (pParam) currentPuranaId = pParam;
     if (urlParams.get('neri')) activePuranaNeri = urlParams.get('neri');
     if (urlParams.get('age')) activePuranaAge = urlParams.get('age');

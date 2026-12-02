@@ -56,8 +56,8 @@
         <div class="gkd-nav-item">
           <a href="puranas.html" class="gkd-nav-link">நூலகம் &#9662;</a>
           <div class="gkd-nav-drop">
-            <a href="puranas.html">📚 24 புராண இதிகாசக் கதைகள்</a>
-            <a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a>
+            <a href="puranas.html">📚 23 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 15 மூல சாத்திர நூலகம்</a>
             <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
             <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
           </div>
@@ -72,7 +72,9 @@
             <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
             <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
             <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="thala-varalaru.html">🛕 திருக்கோயில் தல வரலாறு</a>
             <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="vedanta-yoga.html">☸️ உபநிடத &amp; யோக தியானம்</a>
             <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
           </div>
         </div>
@@ -110,7 +112,7 @@
     <!-- COMPACT 2-ROW FILTER BAR (NO CLUTTER) -->
     <section id="allChannelVideosSection">
       <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px;" id="ytNeriPills">
-        <button type="button" class="filter-btn active" data-neri="all" onclick="selectFourNeri('all', this)">அனைத்தும் (924)</button>
+        <button type="button" class="filter-btn active" data-neri="all" id="ytAllNeriBtn" onclick="selectFourNeri('all', this)">அனைத்தும்</button>
         <button type="button" class="filter-btn" data-neri="illara_neri" onclick="selectFourNeri('illara_neri', this)">🏠 இல்லற நெறி</button>
         <button type="button" class="filter-btn" data-neri="dharma_neri" onclick="selectFourNeri('dharma_neri', this)">⚖️ தர்ம நெறி</button>
         <button type="button" class="filter-btn" data-neri="bhakti_neri" onclick="selectFourNeri('bhakti_neri', this)">🪔 பக்தி நெறி</button>
@@ -127,10 +129,16 @@
         <div class="filter-actions" id="ytCategoryPills">
           <button type="button" class="filter-btn active" data-cat="all" onclick="filterYtHubCat('all', this)">அனைத்துத் துறைகள்</button>
           <button type="button" class="filter-btn" data-cat="thirukkural" onclick="filterYtHubCat('thirukkural', this)">📖 திருக்குறள்</button>
-          <button type="button" class="filter-btn" data-cat="shiva" onclick="filterYtHubCat('shiva', this)">🔱 சிவன்</button>
+          <button type="button" class="filter-btn" data-cat="shiva" onclick="filterYtHubCat('shiva', this)">🔱 சிவம்</button>
           <button type="button" class="filter-btn" data-cat="murugan" onclick="filterYtHubCat('murugan', this)">🦚 முருகன்</button>
-          <button type="button" class="filter-btn" data-cat="thala" onclick="filterYtHubCat('thala', this)">🛕 தல வரலாறு</button>
-          <button type="button" class="filter-btn" data-cat="vallalar_cultural" onclick="filterYtHubCat('vallalar_cultural', this)">🔥 சன்மார்க்கம்</button>
+          <button type="button" class="filter-btn" data-cat="vinayagar" onclick="filterYtHubCat('vinayagar', this)">🐘 விநாயகர்</button>
+          <button type="button" class="filter-btn" data-cat="vishnu_krishna" onclick="filterYtHubCat('vishnu_krishna', this)">🪷 வைணவம்</button>
+          <button type="button" class="filter-btn" data-cat="amman" onclick="filterYtHubCat('amman', this)">🌺 சக்தி</button>
+          <button type="button" class="filter-btn" data-cat="thala_varalaru" onclick="filterYtHubCat('thala_varalaru', this)">🛕 தல வரலாறு</button>
+          <button type="button" class="filter-btn" data-cat="sanmargam" onclick="filterYtHubCat('sanmargam', this)">🔥 சன்மார்க்கம்</button>
+          <button type="button" class="filter-btn" data-cat="dharma_ethics" onclick="filterYtHubCat('dharma_ethics', this)">⚖️ தர்ம நீதி</button>
+          <button type="button" class="filter-btn" data-cat="gnana_vedanta" onclick="filterYtHubCat('gnana_vedanta', this)">☸️ வேதாந்த யோகம்</button>
+          <button type="button" class="filter-btn" data-cat="illara_family" onclick="filterYtHubCat('illara_family', this)">🏠 இல்லறம்</button>
         </div>
       </div>
 
@@ -178,16 +186,35 @@
   <script>
     (function() {
       const cat = window.GKD_SITE_CATALOG || {};
-      const order = ['shiva', 'murugan', 'thirukkural', 'vishnu_krishna', 'amman', 'vinayagar', 'vallalar_cultural'];
+      const order = ['thirukkural', 'shiva', 'murugan', 'sanmargam', 'vishnu_krishna', 'vinayagar', 'thala_varalaru', 'amman', 'dharma_ethics', 'gnana_vedanta', 'illara_family'];
       let allItems = [];
+      const seenIds = new Set();
       order.forEach(k => {
         if (Array.isArray(cat[k])) {
-          cat[k].forEach(it => allItems.push(Object.assign({}, it, { category: k })));
+          cat[k].forEach(it => {
+            if (!seenIds.has(it.id)) {
+              seenIds.add(it.id);
+              allItems.push(Object.assign({}, it, { category: k }));
+            }
+          });
         }
       });
       const rank = { film: 0, audio: 1, short: 2 };
       allItems.sort((a, b) => (rank[a.type] ?? 1) - (rank[b.type] ?? 1));
       window.ALL_YT_HUB_ITEMS = allItems;
+      const allBtn = document.getElementById('ytAllNeriBtn');
+      if (allBtn) allBtn.textContent = `அனைத்தும் (${allItems.length})`;
+      // Update sub-neri option counts dynamically from live catalog
+      const subCounts = {};
+      allItems.forEach(it => { if (it.sub_neri) subCounts[it.sub_neri] = (subCounts[it.sub_neri] || 0) + 1; });
+      const selEl = document.getElementById('ytSubNeriSelect');
+      if (selEl) {
+        selEl.querySelectorAll('option[data-parent-neri]').forEach(opt => {
+          const code = opt.value;
+          const baseTxt = opt.textContent.replace(/\s*\(\d+\)\s*$/, '');
+          opt.textContent = `${baseTxt} (${subCounts[code] || 0})`;
+        });
+      }
 
       let activeNeri = 'all';
       let activeSubNeri = 'all';
@@ -215,14 +242,8 @@
           subset = subset.filter(it => it.age_band === activeAge);
         }
         if (activeSubCat !== 'all') {
-          if (activeSubCat === 'thala') {
-            subset = subset.filter(it =>
-              (it.playlists && it.playlists.some(p => p.includes('தல வரலாறு'))) ||
-              /தல வரலாறு|தல அதிசயம்|கோயில் வரலாறு/.test(it.title || '')
-            );
-          } else {
-            subset = subset.filter(it => it.category === activeSubCat);
-          }
+          const mapped = (activeSubCat === 'thala') ? 'thala_varalaru' : ((activeSubCat === 'vallalar_cultural') ? 'sanmargam' : activeSubCat);
+          subset = subset.filter(it => it.category === mapped);
         }
         window.pageItems = subset.map(enrichItem);
         renderCards();

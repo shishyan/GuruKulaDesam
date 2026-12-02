@@ -1402,8 +1402,8 @@ function handleUniversalSearchQuery(q) {
               catalogMatches.push({
                 title: item.title,
                 desc: (item.meaning || item.lyrics || '').slice(0, 90) + '...',
-                url: (cat === 'thirukkural') ? 'thirukkural.html' : (cat === 'shiva' ? 'saiva-neri.html' : 'index.html'),
-                category: cat === 'thirukkural' ? 'திருக்குறள்' : (cat === 'shiva' ? 'சிவ நெறி' : 'பக்தி இசை'),
+                url: `${item.home_page || 'youtube.html'}?v=${encodeURIComponent(item.id)}`,
+                category: item.neri_ta || 'குரு குல தேசம்',
                 badge: item.type === 'film' ? '<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg> படம்' : '<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> பாடல்'
               });
             }
@@ -4980,9 +4980,9 @@ window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
       }
 
       const items = Array.from(box.querySelectorAll(
-        ':scope > article, :scope > .pat-level-card, :scope > .prajapati-card, :scope > .manu-card, :scope > .degree-program-card, :scope > .sb-phase-card, :scope > .virtue-card, :scope > .grade-virtue-block, :scope > .sannidhi-card, :scope > .faq-item, :scope > .festival-card'
+        ':scope > article, :scope > .pat-level-card, :scope > .prajapati-card, :scope > .manu-card, :scope > .degree-program-card, :scope > .sb-phase-card, :scope > .virtue-card, :scope > .virtue-grade-block, :scope > .grade-virtue-block, :scope > .sannidhi-card, :scope > .faq-item, :scope > .festival-card'
       ));
-      const perPg = box.classList.contains('degree-tier-section') ? 1 : ((box.classList.contains('faq-grid') || box.id === 'sannidhisGrid' || box.classList.contains('sannidhi-grid') || box.classList.contains('prajapati-grid') || box.classList.contains('manus-grid')) ? 4 : 2);
+      const perPg = (box.classList.contains('degree-tier-section') || box.id === 'virtuesContainer') ? 1 : ((box.classList.contains('faq-grid') || box.id === 'sannidhisGrid' || box.classList.contains('sannidhi-grid') || box.classList.contains('prajapati-grid') || box.classList.contains('manus-grid')) ? 4 : 2);
       if (items.length <= perPg) return;
       box.dataset.gkdInnerPaged = '1';
       let curPg = 1;
@@ -5009,26 +5009,13 @@ window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
     });
   }
 
-  function initGlobalSlowRevealSubPages() {
-    const path = (window.location.pathname || '').split('/').pop() || 'index.html';
-    if (path === 'index.html' || path === '' || path === 'puranas.html' || path === 'books.html' || path === 'moola-nool.html' || /^tharam-\d+\.html$/.test(path)) {
-      return;
-    }
-
-    const mainEl = document.querySelector('main');
-    if (!mainEl || mainEl.dataset.gkdSlowReveal === '1') return;
-
-    paginateTallInnerBlocks(mainEl);
-
-    // If page already uses bespoke .gkd-mode-tabs, inner pagination is all it needs!
-    if (mainEl.querySelector('.gkd-mode-tabs')) return;
-
-    const totalH = document.documentElement.scrollHeight;
+  function foldSingleContainerIntoSubPages(containerEl) {
+    if (!containerEl || containerEl.dataset.gkdSlowReveal === '1') return;
     const vh = window.innerHeight || 900;
-    if (totalH <= vh * 2.3) return;
+    if ((containerEl.offsetHeight || document.documentElement.scrollHeight) <= vh * 2.3) return;
 
-    const pinnedHeader = mainEl.querySelector(':scope > .gkd-clean-header');
-    const rawChildren = Array.from(mainEl.children).filter(el => {
+    const pinnedHeader = containerEl.querySelector(':scope > .gkd-clean-header');
+    const rawChildren = Array.from(containerEl.children).filter(el => {
       if (el === pinnedHeader) return false;
       if (el.tagName === 'SCRIPT' || el.tagName === 'STYLE') return false;
       if (el.classList.contains('inpage-content-nav') || el.classList.contains('degree-nav-filters')) return false;
@@ -5037,9 +5024,9 @@ window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
     });
 
     if (rawChildren.length < 2) return;
-    mainEl.dataset.gkdSlowReveal = '1';
+    containerEl.dataset.gkdSlowReveal = '1';
 
-    Array.from(mainEl.querySelectorAll(':scope > .inpage-content-nav, :scope > .degree-nav-filters')).forEach(n => {
+    Array.from(containerEl.querySelectorAll(':scope > .inpage-content-nav, :scope > .degree-nav-filters')).forEach(n => {
       n.style.display = 'none';
     });
 
@@ -5073,11 +5060,11 @@ window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
     botNav.style.cssText = 'display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin:20px 0 6px; padding:12px 18px;';
 
     if (pinnedHeader && pinnedHeader.nextSibling) {
-      mainEl.insertBefore(topNav, pinnedHeader.nextSibling);
+      containerEl.insertBefore(topNav, pinnedHeader.nextSibling);
     } else {
-      mainEl.insertBefore(topNav, mainEl.firstChild);
+      containerEl.insertBefore(topNav, containerEl.firstChild);
     }
-    mainEl.appendChild(botNav);
+    containerEl.appendChild(botNav);
 
     const labels = groups.map((grp, idx) => extractShortLabel(grp[0], idx + 1));
 
@@ -5098,14 +5085,13 @@ window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
       });
 
       botNav.innerHTML = `
-        <button type="button" class="gkd-pager-btn" id="gkdSpPrev" ${activeSubPage <= 1 ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>&larr; முந்தைய பகுதி</button>
+        <button type="button" class="gkd-pager-btn" ${activeSubPage <= 1 ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>&larr; முந்தைய பகுதி</button>
         <span style="color:#ffd700; font-weight:800; font-size:0.88rem;">பகுதி ${activeSubPage} / ${groups.length}</span>
-        <button type="button" class="gkd-pager-btn next" id="gkdSpNext" ${activeSubPage >= groups.length ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>அடுத்த பகுதி: ${activeSubPage < groups.length ? labels[activeSubPage] : ''} &rarr;</button>
+        <button type="button" class="gkd-pager-btn next" ${activeSubPage >= groups.length ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>அடுத்த பகுதி: ${activeSubPage < groups.length ? labels[activeSubPage] : ''} &rarr;</button>
       `;
-      const prevB = botNav.querySelector('#gkdSpPrev');
-      const nextB = botNav.querySelector('#gkdSpNext');
-      if (prevB && activeSubPage > 1) prevB.onclick = () => showSubPage(activeSubPage - 1, true);
-      if (nextB && activeSubPage < groups.length) nextB.onclick = () => showSubPage(activeSubPage + 1, true);
+      const btns = botNav.querySelectorAll('button');
+      if (btns[0] && activeSubPage > 1) btns[0].onclick = () => showSubPage(activeSubPage - 1, true);
+      if (btns[1] && activeSubPage < groups.length) btns[1].onclick = () => showSubPage(activeSubPage + 1, true);
 
       if (doScroll) {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -5141,6 +5127,29 @@ window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
     if (window.location.hash) {
       jumpToElementSubPage(window.location.hash);
     }
+  }
+
+  function initGlobalSlowRevealSubPages() {
+    const path = (window.location.pathname || '').split('/').pop() || 'index.html';
+    if (path === 'index.html' || path === '' || path === 'puranas.html' || path === 'books.html' || path === 'moola-nool.html' || /^tharam-\d+\.html$/.test(path)) {
+      return;
+    }
+
+    const mainEl = document.querySelector('main');
+    if (!mainEl) return;
+
+    paginateTallInnerBlocks(mainEl);
+
+    if (mainEl.querySelector('.gkd-mode-tabs')) {
+      mainEl.querySelectorAll('.gkd-mode-pane').forEach(pane => {
+        if (pane.id !== 'tradVideosPane' && pane.id !== 'grihVideosPane' && pane.id !== 'virtVideosPane') {
+          foldSingleContainerIntoSubPages(pane);
+        }
+      });
+      return;
+    }
+
+    foldSingleContainerIntoSubPages(mainEl);
   }
 
   window.addEventListener('load', () => {

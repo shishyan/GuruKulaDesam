@@ -5154,31 +5154,41 @@
               "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "principal-upanishads",
-                "sec": "taittiriya-upanishad",
-                "title": "முதன்மை உபநிடதங்கள்",
-                "sectionTitle": "தைத்திரீய உபநிடதம் (Taittiriya Upanishad - பஞ்ச கோச விவேகம்)",
-                "verseCount": 2
+                "id": "avvaiyar-nalvazhi",
+                "sec": "moodhurai-konrai",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "மூதுரை & கொன்றைவேந்தன் வாழ்வியல் நீதிகள்",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=moodhurai-konrai"
               },
               "purana_ref": {
                 "puranaId": "children-purana-stories",
+                "bookId": "children-purana-stories",
                 "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 35,
-                "chapterTitle": "கண்ணனின் கீதோபதேசமும் அர்ஜுனனின் கடமை உணர்வும்"
+                "bookTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "chapterNumber": 72,
+                "chapterIndex": 72,
+                "chapterTitle": "72. ஆண்டாளின் திருப்பாவை தவமும் ஸ்ரீரங்கநாதருடன் இணைந்த தூய காதலும் (Andal's Tiruppavai)",
+                "storyTitle": "72. ஆண்டாளின் திருப்பாவை தவமும் ஸ்ரீரங்கநாதருடன் இணைந்த தூய காதலும் (Andal's Tiruppavai)",
+                "link": "puranas.html?id=children-purana-stories&chapter=72"
               },
               "primary_video": {
-                "id": "F6PrK6E9qB0",
-                "title": "திருக்குறள்: அதிகாரம் 52 - தெரிந்து வினையாடல் | Therinthu Vinaiyaadal",
-                "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 52: தெரிந்து வினையாடல்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
+                "id": "GCea1CAcjl8",
+                "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (II)",
+                "type": "audio",
+                "author": "பெரியாழ்வார்",
+                "sub_neri": "1.1",
+                "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு",
+                "home_page": "grihastha.html"
               },
               "narration_video": {
-                "id": "OeE8vQixMrU",
-                "title": "Two Birds Story | Mundaka Upanishad",
-                "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்"
+                "id": "dUYaclHH6Tk",
+                "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (I)",
+                "type": "audio",
+                "author": "பெரியாழ்வார்",
+                "sub_neri": "1.1",
+                "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு",
+                "home_page": "grihastha.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'முதன்மை உபநிடதங்கள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — கண்ணனின் கீதோபதேசமும் அர்ஜுனனின் கடமை உணர்வும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narcheyal",
@@ -5258,31 +5268,41 @@
               "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "avvaiyar-nalvazhi",
+                "sec": "moodhurai-konrai",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "மூதுரை & கொன்றைவேந்தன் வாழ்வியல் நீதிகள்",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=moodhurai-konrai"
               },
               "purana_ref": {
                 "puranaId": "children-purana-stories",
+                "bookId": "children-purana-stories",
                 "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 27,
-                "chapterTitle": "குகனின் தூய சகோதரப் பாசமும் ராமன் அருளிய உடன்பிறப்பு அன்பும்"
+                "bookTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "chapterNumber": 73,
+                "chapterIndex": 73,
+                "chapterTitle": "73. பெரியாழ்வாரின் திருப்பல்லாண்டு பாடி இறைவனுக்கே பல்லாண்டு பாடிய தாய்மை (Periyalwar's Pallandu)",
+                "storyTitle": "73. பெரியாழ்வாரின் திருப்பல்லாண்டு பாடி இறைவனுக்கே பல்லாண்டு பாடிய தாய்மை (Periyalwar's Pallandu)",
+                "link": "puranas.html?id=children-purana-stories&chapter=73"
               },
               "primary_video": {
-                "id": "bRZWpFGGNoc",
-                "title": "திருமுல்லைவாயில் | வெளியே திரும்பி நிற்கும் நந்தியும் வாள் பட்ட லிங்கமும்!",
-                "type": "film",
-                "author": "நால்வர் பெருமக்கள் / திருமூலர் / சேந்தனார்",
-                "source": "பன்னிரு திருமுறை & பாடல் பெற்ற சிவத்தல வரலாறு",
-                "neri_ta": "பக்தி நெறி",
-                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+                "id": "dUYaclHH6Tk",
+                "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (I)",
+                "type": "audio",
+                "author": "பெரியாழ்வார்",
+                "sub_neri": "1.1",
+                "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு",
+                "home_page": "grihastha.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "3JQffYMRUq4",
+                "title": "📖 நற்சொல் — பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 2) | Periyazhvar Lullaby Part 2 #Shorts",
+                "type": "short",
+                "author": "பெரியாழ்வார் / பாரம்பரிய மழலைத் தாலாட்டு",
+                "sub_neri": "1.1",
+                "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு",
+                "home_page": "grihastha.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — குகனின் தூய சகோதரப் பாசமும் ராமன் அருளிய உடன்பிறப்பு அன்பும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narcheyal",
@@ -5372,31 +5392,41 @@
               "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "avvaiyar-nalvazhi",
+                "sec": "moodhurai-konrai",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "மூதுரை & கொன்றைவேந்தன் வாழ்வியல் நீதிகள்",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=moodhurai-konrai"
               },
               "purana_ref": {
                 "puranaId": "children-purana-stories",
+                "bookId": "children-purana-stories",
                 "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 10,
-                "chapterTitle": "அரிச்சந்திர மகாராஜாவின் அழியாத சத்தியப் பெருநெறி"
+                "bookTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "chapterNumber": 73,
+                "chapterIndex": 73,
+                "chapterTitle": "73. பெரியாழ்வாரின் திருப்பல்லாண்டு பாடி இறைவனுக்கே பல்லாண்டு பாடிய தாய்மை (Periyalwar's Pallandu)",
+                "storyTitle": "73. பெரியாழ்வாரின் திருப்பல்லாண்டு பாடி இறைவனுக்கே பல்லாண்டு பாடிய தாய்மை (Periyalwar's Pallandu)",
+                "link": "puranas.html?id=children-purana-stories&chapter=73"
               },
               "primary_video": {
-                "id": "5RTBMEIozEg",
-                "title": "கந்தர் அலங்காரம்: நாள் என் செய்யும் | Kandhar Alangaram: Naal En Seyyum [Film]",
-                "type": "film",
-                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
-                "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
-                "neri_ta": "பக்தி நெறி",
-                "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்"
+                "id": "HRN77i6Kio8",
+                "title": "திருக்குறள்: அதிகாரம் 45 - பெரியாரைத் துணைக்கோடல் | Periyarai Thunaikodal Remix Cinematic Thirukk...",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.2",
+                "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "aTFvlXMPBSE",
+                "title": "திருக்குறள்: அதிகாரம் 45 - பெரியாரைத் துணைக்கோடல் (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.2",
+                "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — அரிச்சந்திர மகாராஜாவின் அழியாத சத்தியப் பெருநெறி' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narcheyal",
@@ -5476,31 +5506,41 @@
               "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "tirumandiram-yoga",
-                "sec": "tm-sec-1-50",
-                "title": "திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி",
-                "sectionTitle": "முதலாம் & இரண்டாம் தந்திரம் — பகுதி 1 (பாடல்கள் 1 - 50)",
-                "verseCount": 50
+                "id": "avvaiyar-nalvazhi",
+                "sec": "moodhurai-konrai",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "மூதுரை & கொன்றைவேந்தன் வாழ்வியல் நீதிகள்",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=moodhurai-konrai"
               },
               "purana_ref": {
-                "puranaId": "thirumandhiram",
-                "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
-                "chapterNumber": 2,
-                "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+                "puranaId": "children-purana-stories",
+                "bookId": "children-purana-stories",
+                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "bookTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "chapterNumber": 74,
+                "chapterIndex": 74,
+                "chapterTitle": "74. திருமங்கை ஆழ்வாரின் வழிப்பறி கொள்ளையிலிருந்து பெரும் தொண்டனான மாற்றம் (Tirumangai Alwar)",
+                "storyTitle": "74. திருமங்கை ஆழ்வாரின் வழிப்பறி கொள்ளையிலிருந்து பெரும் தொண்டனான மாற்றம் (Tirumangai Alwar)",
+                "link": "puranas.html?id=children-purana-stories&chapter=74"
               },
               "primary_video": {
-                "id": "Yg2b_xJGGEQ",
-                "title": "திருவருட்பா: எழுத்தறியும் பெருமான் மாலை | Thiruvarutpa: Ezhuthariyum Peruman [Film]",
-                "type": "film",
-                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
-                "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+                "id": "aTFvlXMPBSE",
+                "title": "திருக்குறள்: அதிகாரம் 45 - பெரியாரைத் துணைக்கோடல் (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.2",
+                "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+                "id": "2Pun6K7h984",
+                "title": "திருக்குறள்: அதிகாரம் 45 - பெரியாரைத் துணைக்கோடல் (Remix)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.2",
+                "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி' மூலப் பாடலின் பதவுரையை விளக்கி, 'திருமந்திரம் முழு மூல நூல் — மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchol",
@@ -5590,31 +5630,41 @@
               "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "bhagavad-gita",
-                "sec": "gita-ch2",
-                "title": "ஸ்ரீமத் பகவத் கீதை",
-                "sectionTitle": "அத்தியாயம் 2: சாங்கிய யோகம் & ஸ்திதபிரக்ஞ லக்ஷணம்",
-                "verseCount": 2
+                "id": "avvaiyar-nalvazhi",
+                "sec": "nalvazhi-core",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "நல்வழி முதன்மை வெண்பாக்கள் (Nalvazhi Core Verses)",
+                "verseCount": 3,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=nalvazhi-core"
               },
               "purana_ref": {
-                "puranaId": "brahmanda-puranam",
-                "puranaTitle": "ஸ்ரீ பிரம்மாண்ட மகாபுராணம்",
-                "chapterNumber": 3,
-                "chapterTitle": "பரசுராம சரிதம் & வம்சாவளிகள்"
+                "puranaId": "ramayanam",
+                "bookId": "ramayanam",
+                "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "bookTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "chapterNumber": 71,
+                "chapterIndex": 71,
+                "chapterTitle": "கதை 71: கம்ப ராமாயணக் கதைகள் — பாகம் 71",
+                "storyTitle": "கதை 71: கம்ப ராமாயணக் கதைகள் — பாகம் 71",
+                "link": "puranas.html?id=ramayanam&chapter=71"
               },
               "primary_video": {
-                "id": "GJJW8gIHJ0E",
-                "title": "சிவ நாமாவளி: ஆதி யோகீஸ்வரர் சரணம் | Shiva Namavali: Aadhi Yogeeswarar [Film]",
-                "type": "film",
-                "author": "ஆழ்வார்கள் / நாலாயிர திவ்வியப் பிரபந்தம்",
-                "source": "திருப்பாவை & நாலாயிர திவ்வியப் பிரபந்தம்",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "id": "28Xnfhctf0I",
+                "title": "சம்சாரம் என்பது வீணை (REMIX) 2026",
+                "type": "audio",
+                "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
+                "sub_neri": "1.3",
+                "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
+                "home_page": "grihastha.html"
               },
               "narration_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "id": "6ofQ9hrD1RQ",
+                "title": "திருக்குறள்: அதிகாரம் 6 - Thirukkural Vaazkkai Thunai (வாழ்க்கை துணை)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.3",
+                "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'ஸ்ரீமத் பகவத் கீதை' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ பிரம்மாண்ட மகாபுராணம் — பரசுராம சரிதம் & வம்சாவளிகள்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narcheyal",
@@ -5694,31 +5744,41 @@
               "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "tirumandiram-yoga",
-                "sec": "tm-sec-1-50",
-                "title": "திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி",
-                "sectionTitle": "முதலாம் & இரண்டாம் தந்திரம் — பகுதி 1 (பாடல்கள் 1 - 50)",
-                "verseCount": 50
+                "id": "avvaiyar-nalvazhi",
+                "sec": "nalvazhi-core",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "நல்வழி முதன்மை வெண்பாக்கள் (Nalvazhi Core Verses)",
+                "verseCount": 3,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=nalvazhi-core"
               },
               "purana_ref": {
-                "puranaId": "thirumandhiram",
-                "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
-                "chapterNumber": 2,
-                "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+                "puranaId": "ramayanam",
+                "bookId": "ramayanam",
+                "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "bookTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "chapterNumber": 72,
+                "chapterIndex": 72,
+                "chapterTitle": "கதை 72: கம்ப ராமாயணக் கதைகள் — பாகம் 72",
+                "storyTitle": "கதை 72: கம்ப ராமாயணக் கதைகள் — பாகம் 72",
+                "link": "puranas.html?id=ramayanam&chapter=72"
               },
               "primary_video": {
-                "id": "GYH3tnKYidU",
-                "title": "திருமந்திரம்: முதலாம் தந்திரம் | Thirumanthiram: Mudhal Thanthiram [Film]",
-                "type": "film",
-                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
-                "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.4 சைவ சித்தாந்த மெய்ப்பொருள் & பதினான்கு சாத்திரங்கள்"
+                "id": "6ofQ9hrD1RQ",
+                "title": "திருக்குறள்: அதிகாரம் 6 - Thirukkural Vaazkkai Thunai (வாழ்க்கை துணை)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.3",
+                "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+                "id": "0NMXbOoKvs0",
+                "title": "திருக்குறள்: அதிகாரம் 6 - வாழ்க்கைத் துணை நலம் | Vaazhkkai Thunainalam [1080p Master]",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.3",
+                "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருமந்திரம்: மூன்றாம் தந்திரம் — யோகப் பகுதி' மூலப் பாடலின் பதவுரையை விளக்கி, 'திருமந்திரம் முழு மூல நூல் — மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchol",
@@ -5808,32 +5868,26 @@
               "sub_neri_ta": "1.4 விருந்தோம்பல் & பஞ்ச மகா யக்ஞம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "illara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
-                "verseCount": 2
+                "id": "sivaprakasar-nanneri",
+                "sec": "nanneri-jeevakarunyam",
+                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+                "sectionTitle": "உயிரிரக்கமும் பொதுநலமும் (Universal Compassion)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=sivaprakasar-nanneri&sec=nanneri-jeevakarunyam"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 29,
-                "chapterTitle": "சபரியின் எச்சில் கனிகளும் ஸ்ரீ ராமரின் பேதமில்லாப் பரிவும்"
+                "puranaId": "padma-puranam",
+                "bookId": "padma-puranam",
+                "puranaTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "chapterNumber": 71,
+                "chapterIndex": 71,
+                "chapterTitle": "கதை 71: பத்ம புராணக் கதைகள் — பாகம் 71",
+                "storyTitle": "கதை 71: பத்ம புராணக் கதைகள் — பாகம் 71",
+                "link": "puranas.html?id=padma-puranam&chapter=71"
               },
-              "primary_video": {
-                "id": "G6NSHWKhQcY",
-                "title": "திருக்குறள்: அதிகாரம் 16 - பொறையுடைமை | Thirukkural: Porai Udaimai [Film]",
-                "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம்: பொறையுடைமை",
-                "neri_ta": "இல்லற நெறி",
-                "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை"
-              },
-              "narration_video": {
-                "id": "xfLNV2LM8aw",
-                "title": "திருக்கோஷ்டியூர் |  நரக பயம் தாண்டி உலகிற்கு மந்திரம் தந்த ராமானுஜர்!",
-                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
-              },
+              "primary_video": null,
+              "narration_video": null,
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — சபரியின் எச்சில் கனிகளும் ஸ்ரீ ராமரின் பேதமில்லாப் பரிவும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narcheyal",
               "legacyBookTitle": "நற்செய்கை",
@@ -5912,32 +5966,26 @@
               "sub_neri_ta": "1.4 விருந்தோம்பல் & பஞ்ச மகா யக்ஞம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "sivaprakasar-nanneri",
+                "sec": "nanneri-jeevakarunyam",
+                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+                "sectionTitle": "உயிரிரக்கமும் பொதுநலமும் (Universal Compassion)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=sivaprakasar-nanneri&sec=nanneri-jeevakarunyam"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 101,
-                "chapterTitle": "போகர் சித்தரின் பழனி நவபாஷாண முருகனின் சிலையை வடித்த அற்புத அறிவியல்"
+                "puranaId": "padma-puranam",
+                "bookId": "padma-puranam",
+                "puranaTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "chapterNumber": 72,
+                "chapterIndex": 72,
+                "chapterTitle": "கதை 72: பத்ம புராணக் கதைகள் — பாகம் 72",
+                "storyTitle": "கதை 72: பத்ம புராணக் கதைகள் — பாகம் 72",
+                "link": "puranas.html?id=padma-puranam&chapter=72"
               },
-              "primary_video": {
-                "id": "3XgXUBbi-tw",
-                "title": "உருவமற்ற ஆகாய லிங்கத்தின் மர்மம் & பொன்னம்பலத்தின் அறிவியல் ரகசியம்! | சிதம்பரம் தல வரலாறு",
-                "type": "film",
-                "author": "நால்வர் பெருமக்கள் / திருமூலர் / சேந்தனார்",
-                "source": "பன்னிரு திருமுறை & பாடல் பெற்ற சிவத்தல வரலாறு",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி"
-              },
-              "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
-              },
+              "primary_video": null,
+              "narration_video": null,
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — போகர் சித்தரின் பழனி நவபாஷாண முருகனின் சிலையை வடித்த அற்புத அறிவியல்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchol",
               "legacyBookTitle": "நற்சொல்",
@@ -6026,31 +6074,41 @@
               "sub_neri_ta": "1.5 சுற்றந்தழால், நல்நட்பு & சத்சங்கம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "sivaprakasar-nanneri",
+                "sec": "nanneri-incol",
+                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=sivaprakasar-nanneri&sec=nanneri-incol"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 14,
-                "chapterTitle": "அனுமனின் தன்னலமற்ற ராம பக்தியும் சஞ்சீவி மலையைத் தாங்கிய வீரமும்"
+                "puranaId": "ramayanam",
+                "bookId": "ramayanam",
+                "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "bookTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "chapterNumber": 70,
+                "chapterIndex": 70,
+                "chapterTitle": "கதை 70: கம்ப ராமாயணக் கதைகள் — பாகம் 70",
+                "storyTitle": "கதை 70: கம்ப ராமாயணக் கதைகள் — பாகம் 70",
+                "link": "puranas.html?id=ramayanam&chapter=70"
               },
               "primary_video": {
-                "id": "0fD-z3s_g2A",
-                "title": "திருக்குறள்: அதிகாரம் 25 - அருளுடைமை | Thirukkural: Aruludaimai [Film]",
+                "id": "4zff_qi_G1E",
+                "title": "திருக்குறள்: அதிகாரம் 82 - தீ நட்பு | Thee Natpu | Full Song Film",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்"
+                "sub_neri": "1.5",
+                "sub_neri_ta": "1.5 சுற்றந்தழால், நல்நட்பு & சத்சங்கம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "8uX2yl_EnMI",
+                "title": "திருக்குறள்: அதிகாரம் 83 - கூடா நட்பு | Kooda Natpu | Full Song Film",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.5",
+                "sub_neri_ta": "1.5 சுற்றந்தழால், நல்நட்பு & சத்சங்கம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — அனுமனின் தன்னலமற்ற ராம பக்தியும் சஞ்சீவி மலையைத் தாங்கிய வீரமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narcheyal",
@@ -6130,31 +6188,41 @@
               "sub_neri_ta": "1.5 சுற்றந்தழால், நல்நட்பு & சத்சங்கம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "sivaprakasar-nanneri",
+                "sec": "nanneri-incol",
+                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=sivaprakasar-nanneri&sec=nanneri-incol"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 102,
-                "chapterTitle": "திருமூலரின் மூவாயிரம் மந்திரங்களும் 'ஒன்றே குலமும் ஒருவனே தேவனும்' உபதேசமும்"
+                "puranaId": "ramayanam",
+                "bookId": "ramayanam",
+                "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "bookTitle": "கம்பராமாயணம் முழு மூல நூல்",
+                "chapterNumber": 71,
+                "chapterIndex": 71,
+                "chapterTitle": "கதை 71: கம்ப ராமாயணக் கதைகள் — பாகம் 71",
+                "storyTitle": "கதை 71: கம்ப ராமாயணக் கதைகள் — பாகம் 71",
+                "link": "puranas.html?id=ramayanam&chapter=71"
               },
               "primary_video": {
-                "id": "LoyBQZKr6QI",
-                "title": "திருக்குறள்: அதிகாரம் 3 - நீத்தார் பெருமை | Thirukkural: Neethar Perumai [1080p Master Film]",
+                "id": "8uX2yl_EnMI",
+                "title": "திருக்குறள்: அதிகாரம் 83 - கூடா நட்பு | Kooda Natpu | Full Song Film",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 3: நீத்தார் பெருமை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "sub_neri": "1.5",
+                "sub_neri_ta": "1.5 சுற்றந்தழால், நல்நட்பு & சத்சங்கம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+                "id": "Nb1nAcrGNeU",
+                "title": "திருக்குறள்: அதிகாரம் 53 - சுற்றந்தழால் | Suttranthazhaal | Full Song Film",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.5",
+                "sub_neri_ta": "1.5 சுற்றந்தழால், நல்நட்பு & சத்சங்கம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — திருமூலரின் மூவாயிரம் மந்திரங்களும் 'ஒன்றே குலமும் ஒருவனே தேவனும்' உபதேசமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchol",
@@ -6244,31 +6312,41 @@
               "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "sivaprakasar-nanneri",
+                "sec": "nanneri-incol",
+                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=sivaprakasar-nanneri&sec=nanneri-incol"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 26,
-                "chapterTitle": "ஸ்ரீ ராமனின் வில் முறிப்பும் மிதிலை நகர் சீதா கல்யாணமும்"
+                "puranaId": "padma-puranam",
+                "bookId": "padma-puranam",
+                "puranaTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "chapterNumber": 71,
+                "chapterIndex": 71,
+                "chapterTitle": "கதை 71: பத்ம புராணக் கதைகள் — பாகம் 71",
+                "storyTitle": "கதை 71: பத்ம புராணக் கதைகள் — பாகம் 71",
+                "link": "puranas.html?id=padma-puranam&chapter=71"
               },
               "primary_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
+                "id": "618cwjyo1R0",
+                "title": "அதிகாரம் 8 - அன்புடைமை | Anbudaimai - Loving-Kindness & Universal Affection | Guru Kula Desam",
                 "type": "film",
-                "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
-                "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.6",
+                "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "G6NSHWKhQcY",
+                "title": "அதிகாரம் 16 - பொறையுடைமை | Poraiyudaimai - Forbearance & Supreme Forgiveness | Guru Kula Desam",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.6",
+                "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — ஸ்ரீ ராமனின் வில் முறிப்பும் மிதிலை நகர் சீதா கல்யாணமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narcheyal",
@@ -6348,31 +6426,41 @@
               "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "sivaprakasar-nanneri",
+                "sec": "nanneri-incol",
+                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
+                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=sivaprakasar-nanneri&sec=nanneri-incol"
               },
               "purana_ref": {
-                "puranaId": "thirumandhiram",
-                "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
-                "chapterNumber": 2,
-                "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+                "puranaId": "padma-puranam",
+                "bookId": "padma-puranam",
+                "puranaTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பத்ம மகாபுராணம்",
+                "chapterNumber": 72,
+                "chapterIndex": 72,
+                "chapterTitle": "கதை 72: பத்ம புராணக் கதைகள் — பாகம் 72",
+                "storyTitle": "கதை 72: பத்ம புராணக் கதைகள் — பாகம் 72",
+                "link": "puranas.html?id=padma-puranam&chapter=72"
               },
               "primary_video": {
-                "id": "qsj9Kud48L8",
-                "title": "அதிகாரம் 101 - நன்றியில் செல்வம் | Nandriyil Selvam - Wealth Without Beneficence | Guru Kula Desam",
+                "id": "G6NSHWKhQcY",
+                "title": "அதிகாரம் 16 - பொறையுடைமை | Poraiyudaimai - Forbearance & Supreme Forgiveness | Guru Kula Desam",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 101: நன்றியில் செல்வம்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "sub_neri": "1.6",
+                "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+                "id": "WM8EPZ4KK2s",
+                "title": "திருக்குறள் - வெகுளாமை 2026",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "1.6",
+                "sub_neri_ta": "1.6 இன்சொல், பொறையுடைமை & அன்புடைமை",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'திருமந்திரம் முழு மூல நூல் — மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchol",
@@ -6462,32 +6550,26 @@
               "sub_neri_ta": "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "avvaiyar-nalvazhi",
+                "sec": "nalvazhi-core",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "நல்வழி முதன்மை வெண்பாக்கள் (Nalvazhi Core Verses)",
+                "verseCount": 3,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=nalvazhi-core"
               },
               "purana_ref": {
                 "puranaId": "children-purana-stories",
+                "bookId": "children-purana-stories",
                 "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 77,
-                "chapterTitle": "ராமானுஜரின் திருக்கோட்டியூர் கோபுர ஏறி திருமந்திரத்தை அனைவருக்கும் பகிர்ந்த கருணை"
+                "bookTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "chapterNumber": 69,
+                "chapterIndex": 69,
+                "chapterTitle": "69. கபில முனிவரின் சாங்கிய தத்துவமும் தாயார் தேவஹூதிக்கு அருளிய உபதேசமும் (Kapila Muni's Teachings)",
+                "storyTitle": "69. கபில முனிவரின் சாங்கிய தத்துவமும் தாயார் தேவஹூதிக்கு அருளிய உபதேசமும் (Kapila Muni's Teachings)",
+                "link": "puranas.html?id=children-purana-stories&chapter=69"
               },
-              "primary_video": {
-                "id": "n9lAyAdzo60",
-                "title": "திருக்குறள்: அதிகாரம் 26 - புலால் உண்ணாமை | Thirukkural: Pulaal Unnaamai [Film]",
-                "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 26: புலால் உண்ணாமை",
-                "neri_ta": "இல்லற நெறி",
-                "sub_neri_ta": "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு"
-              },
-              "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
-              },
+              "primary_video": null,
+              "narration_video": null,
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — ராமானுஜரின் திருக்கோட்டியூர் கோபுர ஏறி திருமந்திரத்தை அனைவருக்கும் பகிர்ந்த கருணை' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchol",
               "legacyBookTitle": "நற்சொல்",
@@ -6566,32 +6648,26 @@
               "sub_neri_ta": "1.7 சத்துவ உணவு, ஆயுர்வேத & சித்த நல்வாழ்வு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "avvaiyar-nalvazhi",
+                "sec": "nalvazhi-core",
+                "title": "ஔவையார் நல்வழி & நீதி நூல்கள்",
+                "sectionTitle": "நல்வழி முதன்மை வெண்பாக்கள் (Nalvazhi Core Verses)",
+                "verseCount": 3,
+                "link": "moola-nool.html?text=avvaiyar-nalvazhi&sec=nalvazhi-core"
               },
               "purana_ref": {
-                "puranaId": "thirumandhiram",
-                "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
-                "chapterNumber": 2,
-                "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+                "puranaId": "children-purana-stories",
+                "bookId": "children-purana-stories",
+                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "bookTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
+                "chapterNumber": 70,
+                "chapterIndex": 70,
+                "chapterTitle": "70. பதஞ்சலி முனிவரின் யோக நெறியும் மனதை ஒருமுகப்படுத்தும் சூத்திர ரகசியமும் (Patanjali's Yoga)",
+                "storyTitle": "70. பதஞ்சலி முனிவரின் யோக நெறியும் மனதை ஒருமுகப்படுத்தும் சூத்திர ரகசியமும் (Patanjali's Yoga)",
+                "link": "puranas.html?id=children-purana-stories&chapter=70"
               },
-              "primary_video": {
-                "id": "MXK8vB3_fBE",
-                "title": "திருக்குறள்: அதிகாரம் 25 - அருளுடைமை (Original) | Thirukkural: Aruludaimai [Audio]",
-                "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம்: அருளுடைமை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்"
-              },
-              "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
-              },
+              "primary_video": null,
+              "narration_video": null,
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'திருமந்திரம் முழு மூல நூல் — மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchol",
               "legacyBookTitle": "நற்சொல்",
@@ -6693,30 +6769,40 @@
               "age_band": "10-13",
               "moola_ref": {
                 "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
+                "sec": "illara-iyal",
                 "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thirukkural-arathuppal&sec=illara-iyal"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 7,
-                "chapterTitle": "கங்கை பூமிக்கு வந்த பகீரதனின் அயராத விடாமுயற்சி"
+                "puranaId": "markandeya-puranam",
+                "bookId": "markandeya-puranam",
+                "puranaTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
+                "chapterNumber": 85,
+                "chapterIndex": 85,
+                "chapterTitle": "கதை 85: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 85",
+                "storyTitle": "கதை 85: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 85",
+                "link": "puranas.html?id=markandeya-puranam&chapter=85"
               },
               "primary_video": {
+                "id": "fRoTy3NdaLo",
+                "title": "கொன்றை வேந்தன் (ஔவையார்) | Konrai Vendhan Cinematic Educational Film",
+                "type": "film",
+                "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "virtues.html"
+              },
+              "narration_video": {
                 "id": "qUbTlVfZMuI",
                 "title": "திருக்குறள்: அதிகாரம் 4 - அறன் வலியுறுத்தல் | Cinematic Devotional Film",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 4: அறன் வலியுறுத்தல்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
-              },
-              "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — கங்கை பூமிக்கு வந்த பகீரதனின் அயராத விடாமுயற்சி' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nalvazhi",
@@ -6797,30 +6883,40 @@
               "age_band": "10-13",
               "moola_ref": {
                 "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
+                "sec": "illara-iyal",
                 "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thirukkural-arathuppal&sec=illara-iyal"
               },
               "purana_ref": {
-                "puranaId": "kandha-puranam",
-                "puranaTitle": "கந்த புராணம் முழு மூல நூல்",
-                "chapterNumber": 5,
-                "chapterTitle": "கதை 5: மகேந்திரபுரியின் பிரம்மாண்டமும் இந்திரன் சிறைப்பட்டதும்"
+                "puranaId": "markandeya-puranam",
+                "bookId": "markandeya-puranam",
+                "puranaTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
+                "chapterNumber": 86,
+                "chapterIndex": 86,
+                "chapterTitle": "கதை 86: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 86",
+                "storyTitle": "கதை 86: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 86",
+                "link": "puranas.html?id=markandeya-puranam&chapter=86"
               },
               "primary_video": {
-                "id": "yFdF-MjQbHQ",
-                "title": "திருக்குறள்: அதிகாரம் 61 - மடியின்மை | Thirukkural: Madiyinmai [Film]",
+                "id": "qUbTlVfZMuI",
+                "title": "திருக்குறள்: அதிகாரம் 4 - அறன் வலியுறுத்தல் | Cinematic Devotional Film",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 61: மடியின்மை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "tzAYLpH3TkI",
+                "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை | Kallaamai Symphony Cinematic Thirukkural Film",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'கந்த புராணம் முழு மூல நூல் — கதை 5: மகேந்திரபுரியின் பிரம்மாண்டமும் இந்திரன் சிறைப்பட்டதும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nalvazhi",
@@ -6901,30 +6997,40 @@
               "age_band": "10-13",
               "moola_ref": {
                 "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
+                "sec": "illara-iyal",
                 "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thirukkural-arathuppal&sec=illara-iyal"
               },
               "purana_ref": {
                 "puranaId": "markandeya-puranam",
+                "bookId": "markandeya-puranam",
                 "puranaTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
-                "chapterNumber": 1,
-                "chapterTitle": "விதுர வினாக்களும் பட்சி உபதேசமும்"
+                "bookTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
+                "chapterNumber": 87,
+                "chapterIndex": 87,
+                "chapterTitle": "கதை 87: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 87",
+                "storyTitle": "கதை 87: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 87",
+                "link": "puranas.html?id=markandeya-puranam&chapter=87"
               },
               "primary_video": {
-                "id": "diUv8fkOqv0",
-                "title": "திருக்குறள்: அதிகாரம் 49 - காலமறிதல் (Original) | Thirukkural: Kaalamarithal [Audio]",
-                "type": "audio",
+                "id": "tzAYLpH3TkI",
+                "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை | Kallaamai Symphony Cinematic Thirukkural Film",
+                "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "wPT_1jgn2Ys",
+                "title": "திருக்குறள்: அதிகாரம் 28 - கூடா ஒழுக்கம் | Kooda Ozhukkam Symphony Cinematic Thirukkural Film",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ மார்க்கண்டேய மகாபுராணம் — விதுர வினாக்களும் பட்சி உபதேசமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nallaram",
@@ -7004,31 +7110,41 @@
               "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "sivaprakasar-nanneri",
-                "sec": "nanneri-incol",
-                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
-                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
-                "verseCount": 2
+                "id": "thirukkural-arathuppal",
+                "sec": "illara-iyal",
+                "title": "திருக்குறள்: அறத்துப்பால்",
+                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thirukkural-arathuppal&sec=illara-iyal"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 25,
-                "chapterTitle": "பரசுராமரின் அதர்ம ஒழிப்பும் தாய்ப்பாசமும் சினம் தணிதலும்"
+                "puranaId": "markandeya-puranam",
+                "bookId": "markandeya-puranam",
+                "puranaTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
+                "chapterNumber": 88,
+                "chapterIndex": 88,
+                "chapterTitle": "கதை 88: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 88",
+                "storyTitle": "கதை 88: மார்க்கண்டேய புராணக் கதைகள் — பாகம் 88",
+                "link": "puranas.html?id=markandeya-puranam&chapter=88"
               },
               "primary_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
+                "id": "wPT_1jgn2Ys",
+                "title": "திருக்குறள்: அதிகாரம் 28 - கூடா ஒழுக்கம் | Kooda Ozhukkam Symphony Cinematic Thirukkural Film",
                 "type": "film",
-                "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
-                "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "ciIX9c6YO28",
-                "title": "வேத விஞ்ஞானம் | மந்திர ஒலியும் மூச்சுக் காற்றும் நரம்புகளை இணைப்பது எப்படி?",
-                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்"
+                "id": "2_TfLljo1qg",
+                "title": "திருக்குறள்: அதிகாரம் 44 - குற்றங்கடிதல் (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.1",
+                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — பரசுராமரின் அதர்ம ஒழிப்பும் தாய்ப்பாசமும் சினம் தணிதலும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nanneri",
@@ -7118,31 +7234,41 @@
               "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "dhammapada-buddha",
+                "sec": "yamaka-vagga",
+                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=dhammapada-buddha&sec=yamaka-vagga"
               },
               "purana_ref": {
-                "puranaId": "mahabharatam",
-                "puranaTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
-                "chapterNumber": 10,
-                "chapterTitle": "சௌப்திக பர்வம்"
+                "puranaId": "matsya-puranam",
+                "bookId": "matsya-puranam",
+                "puranaTitle": "ஸ்ரீ மத்ஸ்ய புராணம்",
+                "bookTitle": "ஸ்ரீ மத்ஸ்ய புராணம்",
+                "chapterNumber": 79,
+                "chapterIndex": 79,
+                "chapterTitle": "கதை 79: மத்ஸ்ய புராணக் கதைகள் — பாகம் 79",
+                "storyTitle": "கதை 79: மத்ஸ்ய புராணக் கதைகள் — பாகம் 79",
+                "link": "puranas.html?id=matsya-puranam&chapter=79"
               },
               "primary_video": {
-                "id": "QXWB2raWKXE",
-                "title": "திருக்குறள்: அதிகாரம் 63 - இடுக்கண் அழியாமை (Remix) | Thirukkural: Idukkan Azhiyamai [Remix]",
-                "type": "film",
+                "id": "rBeSH7tNEzA",
+                "title": "திருக்குறள் - கொல்லாமை",
+                "type": "audio",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+                "sub_neri": "2.2",
+                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "tX4JtRSOuxE",
+                "title": "திருக்குறள்: அதிகாரம் 2 - Thirukkural Vaan Sirappu (வான் சிறப்பு)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.2",
+                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'வில்லிபாரதம் & வியாச மகாபாரதம் — சௌப்திக பர்வம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nalvazhi",
@@ -7222,31 +7348,41 @@
               "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "dhammapada-buddha",
+                "sec": "yamaka-vagga",
+                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=dhammapada-buddha&sec=yamaka-vagga"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 8,
-                "chapterTitle": "சிபி சக்கரவர்த்தியும் எளிய புறாவைக் காத்த ஒப்பற்ற தியாகமும்"
+                "puranaId": "matsya-puranam",
+                "bookId": "matsya-puranam",
+                "puranaTitle": "ஸ்ரீ மத்ஸ்ய புராணம்",
+                "bookTitle": "ஸ்ரீ மத்ஸ்ய புராணம்",
+                "chapterNumber": 80,
+                "chapterIndex": 80,
+                "chapterTitle": "கதை 80: மத்ஸ்ய புராணக் கதைகள் — பாகம் 80",
+                "storyTitle": "கதை 80: மத்ஸ்ய புராணக் கதைகள் — பாகம் 80",
+                "link": "puranas.html?id=matsya-puranam&chapter=80"
               },
               "primary_video": {
-                "id": "cEF4K6M-8LU",
-                "title": "திருக்குறள்: அதிகாரம் 4 - அறன் வலியுறுத்தல் | Thirukkural: Aran Valiyuruthal [1080p Master Film]",
-                "type": "film",
+                "id": "tX4JtRSOuxE",
+                "title": "திருக்குறள்: அதிகாரம் 2 - Thirukkural Vaan Sirappu (வான் சிறப்பு)",
+                "type": "audio",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 4: அறன் வலியுறுத்தல்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "sub_neri": "2.2",
+                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "EChaj0wXk_0",
+                "title": "திருக்குறள் - அருளுடைமை",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.2",
+                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — சிபி சக்கரவர்த்தியும் எளிய புறாவைக் காத்த ஒப்பற்ற தியாகமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nallaram",
@@ -7326,31 +7462,41 @@
               "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "sivaprakasar-nanneri",
-                "sec": "nanneri-incol",
-                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
-                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
-                "verseCount": 2
+                "id": "dhammapada-buddha",
+                "sec": "yamaka-vagga",
+                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=dhammapada-buddha&sec=yamaka-vagga"
               },
               "purana_ref": {
-                "puranaId": "mahabharatam",
-                "puranaTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
-                "chapterNumber": 15,
-                "chapterTitle": "ஆசிரமவாசிக பர்வம்"
+                "puranaId": "matsya-puranam",
+                "bookId": "matsya-puranam",
+                "puranaTitle": "ஸ்ரீ மத்ஸ்ய புராணம்",
+                "bookTitle": "ஸ்ரீ மத்ஸ்ய புராணம்",
+                "chapterNumber": 81,
+                "chapterIndex": 81,
+                "chapterTitle": "கதை 81: மத்ஸ்ய புராணக் கதைகள் — பாகம் 81",
+                "storyTitle": "கதை 81: மத்ஸ்ய புராணக் கதைகள் — பாகம் 81",
+                "link": "puranas.html?id=matsya-puranam&chapter=81"
               },
               "primary_video": {
-                "id": "DIDV-3cHhag",
-                "title": "திருக்குறள்: அதிகாரம் 49 - காலமறிதல் | Thirukkural: Kaalamarithal [Film]",
+                "id": "EChaj0wXk_0",
+                "title": "திருக்குறள் - அருளுடைமை",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+                "sub_neri": "2.2",
+                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "KOroiTQUE0g",
+                "title": "வான் முகில் வழாது பெய்க | கந்தபுராணம் வாழ்த்துப் பாடல்",
+                "type": "film",
+                "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
+                "sub_neri": "2.2",
+                "sub_neri_ta": "2.2 ஜீவகாருண்யம், அஹிம்சை & இயற்கை அறம்",
+                "home_page": "murugan.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி' மூலப் பாடலின் பதவுரையை விளக்கி, 'வில்லிபாரதம் & வியாச மகாபாரதம் — ஆசிரமவாசிக பர்வம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nanneri",
@@ -7440,31 +7586,41 @@
               "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "tarka-sangraha",
+                "sec": "padartha-pramana",
+                "title": "தர்க்க சங்கிரஹம்",
+                "sectionTitle": "சப்த பதார்த்தங்களும் பிரமாணங்களும்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=tarka-sangraha&sec=padartha-pramana"
               },
               "purana_ref": {
-                "puranaId": "kandha-puranam",
-                "puranaTitle": "கந்த புராணம் முழு மூல நூல்",
-                "chapterNumber": 3,
-                "chapterTitle": "கதை 3: சூரபத்மன், சிம்மமுகன், தாரகாசுரன் பிறப்பு"
+                "puranaId": "garuda-puranam",
+                "bookId": "garuda-puranam",
+                "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ கருட மகாபுராணம்",
+                "chapterNumber": 78,
+                "chapterIndex": 78,
+                "chapterTitle": "கதை 78: கருட புராணக் கதைகள் — பாகம் 78",
+                "storyTitle": "கதை 78: கருட புராணக் கதைகள் — பாகம் 78",
+                "link": "puranas.html?id=garuda-puranam&chapter=78"
               },
               "primary_video": {
-                "id": "peEwj9A2blw",
-                "title": "சிவ பக்திப் பாடல்: திருவசிய மந்திரம் II | Shiva Devotional: Thiruvasiyam Mantra II [Film]",
-                "type": "film",
-                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
-                "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
-                "neri_ta": "பக்தி நெறி",
-                "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி"
+                "id": "9mOpq9daQVs",
+                "title": "திருக்குறள்: அதிகாரம் 72 - அவையறிதல் (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.3",
+                "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "xfLNV2LM8aw",
-                "title": "திருக்கோஷ்டியூர் |  நரக பயம் தாண்டி உலகிற்கு மந்திரம் தந்த ராமானுஜர்!",
-                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+                "id": "FkQqysk6vmE",
+                "title": "திருக்குறள்: அதிகாரம் 43 - அறிவுடைமை (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.3",
+                "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'கந்த புராணம் முழு மூல நூல் — கதை 3: சூரபத்மன், சிம்மமுகன், தாரகாசுரன் பிறப்பு' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nalvazhi",
@@ -7544,31 +7700,41 @@
               "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "tarka-sangraha",
+                "sec": "padartha-pramana",
+                "title": "தர்க்க சங்கிரஹம்",
+                "sectionTitle": "சப்த பதார்த்தங்களும் பிரமாணங்களும்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=tarka-sangraha&sec=padartha-pramana"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 105,
-                "chapterTitle": "வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்"
+                "puranaId": "garuda-puranam",
+                "bookId": "garuda-puranam",
+                "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ கருட மகாபுராணம்",
+                "chapterNumber": 79,
+                "chapterIndex": 79,
+                "chapterTitle": "கதை 79: கருட புராணக் கதைகள் — பாகம் 79",
+                "storyTitle": "கதை 79: கருட புராணக் கதைகள் — பாகம் 79",
+                "link": "puranas.html?id=garuda-puranam&chapter=79"
               },
               "primary_video": {
-                "id": "TlaBaW3-ckI",
-                "title": "திருவருட்பா: கொடைமடப் புகழ்ச்சி | Thiruvarutpa: Kodaimada Pugazhchi [Film]",
-                "type": "film",
-                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
-                "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "FkQqysk6vmE",
+                "title": "திருக்குறள்: அதிகாரம் 43 - அறிவுடைமை (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.3",
+                "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "FrZmyvY3sEc",
+                "title": "திருக்குறள்: அதிகாரம் 73 - அவை அஞ்சாமை (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.3",
+                "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — வள்ளலார் ராமலிங்க அடிகளாரின் வாடிய பயிரைக் கண்டபோதெல்லாம் வாடிய ஜீவகாருண்யம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nallaram",
@@ -7648,31 +7814,41 @@
               "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "sivaprakasar-nanneri",
-                "sec": "nanneri-incol",
-                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
-                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
-                "verseCount": 2
+                "id": "tarka-sangraha",
+                "sec": "padartha-pramana",
+                "title": "தர்க்க சங்கிரஹம்",
+                "sectionTitle": "சப்த பதார்த்தங்களும் பிரமாணங்களும்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=tarka-sangraha&sec=padartha-pramana"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 65,
-                "chapterTitle": "வால்மீகி முனிவராக மாறிய கொள்ளைக்காரன் ரத்னாகரனின் திருந்திய உள்ளம்"
+                "puranaId": "garuda-puranam",
+                "bookId": "garuda-puranam",
+                "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ கருட மகாபுராணம்",
+                "chapterNumber": 80,
+                "chapterIndex": 80,
+                "chapterTitle": "கதை 80: கருட புராணக் கதைகள் — பாகம் 80",
+                "storyTitle": "கதை 80: கருட புராணக் கதைகள் — பாகம் 80",
+                "link": "puranas.html?id=garuda-puranam&chapter=80"
               },
               "primary_video": {
-                "id": "M6_ZiNtpfZc",
-                "title": "திருக்குறள்: அதிகாரம் 5 - இல்வாழ்க்கை | Thirukkural: Ilvazhkkai [1080p Master Film]",
-                "type": "film",
+                "id": "FrZmyvY3sEc",
+                "title": "திருக்குறள்: அதிகாரம் 73 - அவை அஞ்சாமை (Original)",
+                "type": "audio",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 5: இல்வாழ்க்கை",
-                "neri_ta": "இல்லற நெறி",
-                "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்"
+                "sub_neri": "2.3",
+                "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0gIy8a9J4A4",
-                "title": "புற்றுமண் லிங்கமும் கர்ப்பரட்சாம்பிகை தாயன்பும்! | திருக்கருகாவூர் தல வரலாறு",
-                "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு"
+                "id": "GN181JJ1lXU",
+                "title": "திருக்குறள்: அதிகாரம் 71 - குறிப்பறிதல் (Remix)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.3",
+                "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — வால்மீகி முனிவராக மாறிய கொள்ளைக்காரன் ரத்னாகரனின் திருந்திய உள்ளம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nanneri",
@@ -7762,31 +7938,41 @@
               "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "dhammapada-buddha",
+                "sec": "appamada-vagga",
+                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+                "sectionTitle": "அப்பமாத வர்க்கம் (Appamada Vagga - விழிப்புணர்வின் அமிர்தம்)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=dhammapada-buddha&sec=appamada-vagga"
               },
               "purana_ref": {
-                "puranaId": "garuda-puranam",
-                "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
-                "chapterNumber": 3,
-                "chapterTitle": "பிரம்ம காண்டம்"
+                "puranaId": "varaha-puranam",
+                "bookId": "varaha-puranam",
+                "puranaTitle": "ஸ்ரீ வராஹ மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ வராஹ மகாபுராணம்",
+                "chapterNumber": 79,
+                "chapterIndex": 79,
+                "chapterTitle": "கதை 79: வராக புராணக் கதைகள் — பாகம் 79",
+                "storyTitle": "கதை 79: வராக புராணக் கதைகள் — பாகம் 79",
+                "link": "puranas.html?id=varaha-puranam&chapter=79"
               },
               "primary_video": {
-                "id": "zj4_pEqa_cs",
-                "title": "திருக்குறள்: அதிகாரம் 62 - ஆள்வினையுடைமை | Thirukkural: Aalvinaiyudaimai [Film]",
-                "type": "film",
+                "id": "FS5fUOxZySE",
+                "title": "திருக்குறள்: அதிகாரம் 48 - வலியறிதல் (Remix)",
+                "type": "audio",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்"
+                "sub_neri": "2.4",
+                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "FXMVQIidbJU",
+                "title": "திருக்குறள்: அதிகாரம் 60 - ஊக்கமுடைமை (Remix)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.4",
+                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ கருட மகாபுராணம் — பிரம்ம காண்டம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nalvazhi",
@@ -7866,31 +8052,41 @@
               "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "dhammapada-buddha",
+                "sec": "appamada-vagga",
+                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+                "sectionTitle": "அப்பமாத வர்க்கம் (Appamada Vagga - விழிப்புணர்வின் அமிர்தம்)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=dhammapada-buddha&sec=appamada-vagga"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 49,
-                "chapterTitle": "பூசலார் நாயனாரின் இதயக் கோயிலுக்கு முதலிடம் தந்த கைலாசநாதர்"
+                "puranaId": "varaha-puranam",
+                "bookId": "varaha-puranam",
+                "puranaTitle": "ஸ்ரீ வராஹ மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ வராஹ மகாபுராணம்",
+                "chapterNumber": 80,
+                "chapterIndex": 80,
+                "chapterTitle": "கதை 80: வராக புராணக் கதைகள் — பாகம் 80",
+                "storyTitle": "கதை 80: வராக புராணக் கதைகள் — பாகம் 80",
+                "link": "puranas.html?id=varaha-puranam&chapter=80"
               },
               "primary_video": {
-                "id": "KhopzUh8oTg",
-                "title": "திருமந்திரம்: முதலாம் தந்திரம் II | Thirumanthiram: Mudhal Thanthiram II [Film]",
-                "type": "film",
-                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
-                "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.4 சைவ சித்தாந்த மெய்ப்பொருள் & பதினான்கு சாத்திரங்கள்"
+                "id": "FXMVQIidbJU",
+                "title": "திருக்குறள்: அதிகாரம் 60 - ஊக்கமுடைமை (Remix)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.4",
+                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "Fh3HfGUObmg",
+                "title": "திருக்குறள்: அதிகாரம் 61 - மடியின்மை (Remix)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.4",
+                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — பூசலார் நாயனாரின் இதயக் கோயிலுக்கு முதலிடம் தந்த கைலாசநாதர்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nallaram",
@@ -7970,31 +8166,41 @@
               "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "sivaprakasar-nanneri",
-                "sec": "nanneri-incol",
-                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
-                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
-                "verseCount": 2
+                "id": "dhammapada-buddha",
+                "sec": "appamada-vagga",
+                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
+                "sectionTitle": "அப்பமாத வர்க்கம் (Appamada Vagga - விழிப்புணர்வின் அமிர்தம்)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=dhammapada-buddha&sec=appamada-vagga"
               },
               "purana_ref": {
-                "puranaId": "garuda-puranam",
-                "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
-                "chapterNumber": 2,
-                "chapterTitle": "தர்ம காண்டம்"
+                "puranaId": "varaha-puranam",
+                "bookId": "varaha-puranam",
+                "puranaTitle": "ஸ்ரீ வராஹ மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ வராஹ மகாபுராணம்",
+                "chapterNumber": 81,
+                "chapterIndex": 81,
+                "chapterTitle": "கதை 81: வராக புராணக் கதைகள் — பாகம் 81",
+                "storyTitle": "கதை 81: வராக புராணக் கதைகள் — பாகம் 81",
+                "link": "puranas.html?id=varaha-puranam&chapter=81"
               },
               "primary_video": {
-                "id": "tzqg3CvnLmg",
-                "title": "திருக்குறள்: அதிகாரம் 42 - கேள்வி (Remix) | Thirukkural: Kelvi Selvam [Remix]",
-                "type": "film",
+                "id": "Fh3HfGUObmg",
+                "title": "திருக்குறள்: அதிகாரம் 61 - மடியின்மை (Remix)",
+                "type": "audio",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம்: கேள்வி",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.3 கல்வி, கேள்வி & ஆறு வேதாங்கக் கலைகள்"
+                "sub_neri": "2.4",
+                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "GfGlO3RQuik",
+                "title": "திருக்குறள்: அதிகாரம் 61 - மடியின்மை (Original)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.4",
+                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ கருட மகாபுராணம் — தர்ம காண்டம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nanneri",
@@ -8085,30 +8291,40 @@
               "age_band": "10-13",
               "moola_ref": {
                 "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
+                "sec": "illara-iyal",
                 "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thirukkural-arathuppal&sec=illara-iyal"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 87,
-                "chapterTitle": "முசுகுந்த சக்கரவர்த்தியின் தேவ லோக உதவியும் தியாகராஜரின் தரிசனமும்"
+                "puranaId": "vamana-puranam",
+                "bookId": "vamana-puranam",
+                "puranaTitle": "ஸ்ரீ வாமன மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ வாமன மகாபுராணம்",
+                "chapterNumber": 77,
+                "chapterIndex": 77,
+                "chapterTitle": "கதை 77: வாமன புராணக் கதைகள் — பாகம் 77",
+                "storyTitle": "கதை 77: வாமன புராணக் கதைகள் — பாகம் 77",
+                "link": "puranas.html?id=vamana-puranam&chapter=77"
               },
               "primary_video": {
-                "id": "NzaTbubjfnQ",
-                "title": "நல்லறம் செய்திட | மனதில் உறுதி வேண்டும் | Manathil Urudhi Vendum",
-                "type": "film",
-                "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
-                "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
-              },
-              "narration_video": {
                 "id": "0bxp_mds8N8",
                 "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "type": "film",
+                "author": "காஞ்சி மகா பெரியவா அருளுரை • தர்ம வாழ்வியல்",
+                "sub_neri": "2.5",
+                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
+                "home_page": "virtues.html"
+              },
+              "narration_video": {
+                "id": "qsj9Kud48L8",
+                "title": "அதிகாரம் 101 - நன்றியில் செல்வம் | Nandriyil Selvam - Wealth Without Beneficence | Guru Kula Desam",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.5",
+                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — முசுகுந்த சக்கரவர்த்தியின் தேவ லோக உதவியும் தியாகராஜரின் தரிசனமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nalvazhi",
@@ -8189,30 +8405,40 @@
               "age_band": "10-13",
               "moola_ref": {
                 "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
+                "sec": "illara-iyal",
                 "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thirukkural-arathuppal&sec=illara-iyal"
               },
               "purana_ref": {
-                "puranaId": "markandeya-puranam",
-                "puranaTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
-                "chapterNumber": 2,
-                "chapterTitle": "ஹரிச்சந்திரன் வாய்மை சரிதம்"
+                "puranaId": "vamana-puranam",
+                "bookId": "vamana-puranam",
+                "puranaTitle": "ஸ்ரீ வாமன மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ வாமன மகாபுராணம்",
+                "chapterNumber": 78,
+                "chapterIndex": 78,
+                "chapterTitle": "கதை 78: வாமன புராணக் கதைகள் — பாகம் 78",
+                "storyTitle": "கதை 78: வாமன புராணக் கதைகள் — பாகம் 78",
+                "link": "puranas.html?id=vamana-puranam&chapter=78"
               },
               "primary_video": {
-                "id": "LoyBQZKr6QI",
-                "title": "திருக்குறள்: அதிகாரம் 3 - நீத்தார் பெருமை | Thirukkural: Neethar Perumai [1080p Master Film]",
+                "id": "qsj9Kud48L8",
+                "title": "அதிகாரம் 101 - நன்றியில் செல்வம் | Nandriyil Selvam - Wealth Without Beneficence | Guru Kula Desam",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 3: நீத்தார் பெருமை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "sub_neri": "2.5",
+                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
                 "id": "0bxp_mds8N8",
                 "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "type": "film",
+                "author": "காஞ்சி மகா பெரியவா அருளுரை • தர்ம வாழ்வியல்",
+                "sub_neri": "2.5",
+                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
+                "home_page": "virtues.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ மார்க்கண்டேய மகாபுராணம் — ஹரிச்சந்திரன் வாய்மை சரிதம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nallaram",
@@ -8292,31 +8518,41 @@
               "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "sivaprakasar-nanneri",
-                "sec": "nanneri-incol",
-                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
-                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
-                "verseCount": 2
+                "id": "thirukkural-arathuppal",
+                "sec": "illara-iyal",
+                "title": "திருக்குறள்: அறத்துப்பால்",
+                "sectionTitle": "இல்லறவியல் (Grihastha Dharma - அதிகாரம் 5, 8, 11)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thirukkural-arathuppal&sec=illara-iyal"
               },
               "purana_ref": {
-                "puranaId": "ramayanam",
-                "puranaTitle": "கம்பராமாயணம் முழு மூல நூல்",
-                "chapterNumber": 6,
-                "chapterTitle": "யுத்த காண்டம் — சேது பந்தனம், ராவண வதம் & ராம ராஜ்யம்"
+                "puranaId": "vamana-puranam",
+                "bookId": "vamana-puranam",
+                "puranaTitle": "ஸ்ரீ வாமன மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ வாமன மகாபுராணம்",
+                "chapterNumber": 79,
+                "chapterIndex": 79,
+                "chapterTitle": "கதை 79: வாமன புராணக் கதைகள் — பாகம் 79",
+                "storyTitle": "கதை 79: வாமன புராணக் கதைகள் — பாகம் 79",
+                "link": "puranas.html?id=vamana-puranam&chapter=79"
               },
               "primary_video": {
-                "id": "5K9FBjQn6s4",
-                "title": "உலக நீதி 2026 | Ulaga Needhi",
-                "type": "film",
-                "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
-                "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
-              },
-              "narration_video": {
                 "id": "0bxp_mds8N8",
                 "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "type": "film",
+                "author": "காஞ்சி மகா பெரியவா அருளுரை • தர்ம வாழ்வியல்",
+                "sub_neri": "2.5",
+                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
+                "home_page": "virtues.html"
+              },
+              "narration_video": {
+                "id": "qsj9Kud48L8",
+                "title": "அதிகாரம் 101 - நன்றியில் செல்வம் | Nandriyil Selvam - Wealth Without Beneficence | Guru Kula Desam",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.5",
+                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி' மூலப் பாடலின் பதவுரையை விளக்கி, 'கம்பராமாயணம் முழு மூல நூல் — யுத்த காண்டம் — சேது பந்தனம், ராவண வதம் & ராம ராஜ்யம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nanneri",
@@ -8406,31 +8642,41 @@
               "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "bhagavad-gita",
+                "sec": "gita-ch2",
+                "title": "ஸ்ரீமத் பகவத் கீதை",
+                "sectionTitle": "அத்தியாயம் 2: சாங்கிய யோகம் & ஸ்திதபிரக்ஞ லக்ஷணம்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=bhagavad-gita&sec=gita-ch2"
               },
               "purana_ref": {
-                "puranaId": "kandha-puranam",
-                "puranaTitle": "கந்த புராணம் முழு மூல நூல்",
-                "chapterNumber": 105,
-                "chapterTitle": "கதை 105: ஈழத்து நல்லூர் கந்தசுவாமி ஆலயத் திருவிழா"
+                "puranaId": "mahabharatam",
+                "bookId": "mahabharatam",
+                "puranaTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
+                "bookTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
+                "chapterNumber": 77,
+                "chapterIndex": 77,
+                "chapterTitle": "கதை 77: மகாபாரதக் கதைகள் — பாகம் 77",
+                "storyTitle": "கதை 77: மகாபாரதக் கதைகள் — பாகம் 77",
+                "link": "puranas.html?id=mahabharatam&chapter=77"
               },
               "primary_video": {
-                "id": "wPT_1jgn2Ys",
-                "title": "திருக்குறள்: அதிகாரம் 28 - கூடா ஒழுக்கம் (Symphony) | Kooda Ozhukkam Symphony [Film]",
+                "id": "x3CyxNH5bpQ",
+                "title": "திருக்குறள்: அதிகாரம் 69 - தூது | Thoothu Remix Cinematic Thirukkural Film",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "sub_neri": "2.6",
+                "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "01g0sJdaL2I",
+                "title": "திருக்குறள்: அதிகாரம் 56 - கொடுங்கோன்மை (Remix)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.6",
+                "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'கந்த புராணம் முழு மூல நூல் — கதை 105: ஈழத்து நல்லூர் கந்தசுவாமி ஆலயத் திருவிழா' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nalvazhi",
@@ -8510,31 +8756,41 @@
               "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "bhagavad-gita",
+                "sec": "gita-ch2",
+                "title": "ஸ்ரீமத் பகவத் கீதை",
+                "sectionTitle": "அத்தியாயம் 2: சாங்கிய யோகம் & ஸ்திதபிரக்ஞ லக்ஷணம்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=bhagavad-gita&sec=gita-ch2"
               },
               "purana_ref": {
-                "puranaId": "garuda-puranam",
-                "puranaTitle": "ஸ்ரீ கருட மகாபுராணம்",
-                "chapterNumber": 1,
-                "chapterTitle": "ஆசார காண்டம்"
+                "puranaId": "mahabharatam",
+                "bookId": "mahabharatam",
+                "puranaTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
+                "bookTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
+                "chapterNumber": 78,
+                "chapterIndex": 78,
+                "chapterTitle": "கதை 78: மகாபாரதக் கதைகள் — பாகம் 78",
+                "storyTitle": "கதை 78: மகாபாரதக் கதைகள் — பாகம் 78",
+                "link": "puranas.html?id=mahabharatam&chapter=78"
               },
               "primary_video": {
-                "id": "NOsGFGa-fA0",
-                "title": "திருக்குறள்: அதிகாரம் 3 - நீத்தார் பெருமை | Cinematic Devotional Film",
-                "type": "film",
+                "id": "01g0sJdaL2I",
+                "title": "திருக்குறள்: அதிகாரம் 56 - கொடுங்கோன்மை (Remix)",
+                "type": "audio",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 3: நீத்தார் பெருமை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "sub_neri": "2.6",
+                "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "4qnq1zW63hI",
+                "title": "பாரதியார்: தாயின் மணிக்கொடி பாரீர் | Bharathiyar: Thayin Manikkodi Paareer [Audio]",
+                "type": "audio",
+                "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
+                "sub_neri": "2.6",
+                "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+                "home_page": "virtues.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ கருட மகாபுராணம் — ஆசார காண்டம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nallaram",
@@ -8614,31 +8870,41 @@
               "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "sivaprakasar-nanneri",
-                "sec": "nanneri-incol",
-                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
-                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
-                "verseCount": 2
+                "id": "bhagavad-gita",
+                "sec": "gita-ch2",
+                "title": "ஸ்ரீமத் பகவத் கீதை",
+                "sectionTitle": "அத்தியாயம் 2: சாங்கிய யோகம் & ஸ்திதபிரக்ஞ லக்ஷணம்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=bhagavad-gita&sec=gita-ch2"
               },
               "purana_ref": {
-                "puranaId": "markandeya-puranam",
-                "puranaTitle": "ஸ்ரீ மார்க்கண்டேய மகாபுராணம்",
-                "chapterNumber": 3,
-                "chapterTitle": "தேவி மகாத்மியம் / சப்தசதி"
+                "puranaId": "mahabharatam",
+                "bookId": "mahabharatam",
+                "puranaTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
+                "bookTitle": "வில்லிபாரதம் & வியாச மகாபாரதம்",
+                "chapterNumber": 79,
+                "chapterIndex": 79,
+                "chapterTitle": "கதை 79: மகாபாரதக் கதைகள் — பாகம் 79",
+                "storyTitle": "கதை 79: மகாபாரதக் கதைகள் — பாகம் 79",
+                "link": "puranas.html?id=mahabharatam&chapter=79"
               },
               "primary_video": {
-                "id": "Mi_wbWnCBqg",
-                "title": "அதிகாரம் 102 - நாணுடைமை | Naanudaimai - Moral Conscience & Noble Modesty | Guru Kula Desam",
-                "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 102: நாணுடைமை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "id": "4qnq1zW63hI",
+                "title": "பாரதியார்: தாயின் மணிக்கொடி பாரீர் | Bharathiyar: Thayin Manikkodi Paareer [Audio]",
+                "type": "audio",
+                "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
+                "sub_neri": "2.6",
+                "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+                "home_page": "virtues.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "5coBrJy6a5M",
+                "title": "திருக்குறள்: அதிகாரம் 55 - செங்கோன்மை (Remix)",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.6",
+                "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ மார்க்கண்டேய மகாபுராணம் — தேவி மகாத்மியம் / சப்தசதி' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nanneri",
@@ -8728,31 +8994,41 @@
               "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "bhagavad-gita",
+                "sec": "gita-ch3",
+                "title": "ஸ்ரீமத் பகவத் கீதை",
+                "sectionTitle": "அத்தியாயம் 3: கர்ம யோகம் & லோகசங்கிரஹம்",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=bhagavad-gita&sec=gita-ch3"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 108,
-                "chapterTitle": "பாரத தேசத்தின் தர்மச் சக்கரம் — சத்தியமே வெல்லும்"
+                "puranaId": "kurma-puranam",
+                "bookId": "kurma-puranam",
+                "puranaTitle": "ஸ்ரீ கூர்ம மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ கூர்ம மகாபுராணம்",
+                "chapterNumber": 71,
+                "chapterIndex": 71,
+                "chapterTitle": "கதை 71: கூர்ம புராணக் கதைகள் — பாகம் 71",
+                "storyTitle": "கதை 71: கூர்ம புராணக் கதைகள் — பாகம் 71",
+                "link": "puranas.html?id=kurma-puranam&chapter=71"
               },
               "primary_video": {
-                "id": "XQtBJhrXujU",
-                "title": "திருக்குறள்: அதிகாரம் 39 - இறைமாட்சி | Thirukkural: Irai Maatchi [Film]",
+                "id": "dD_cXqU_XVQ",
+                "title": "திருக்குறள்: அதிகாரம் 38 - ஊழ் | Oozh Vinai | Full Song Film",
                 "type": "film",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம்: இறைமாட்சி",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்"
+                "sub_neri": "2.7",
+                "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "scUcWDtCge8",
+                "title": "திருக்குறள் - ஊழ் வினை",
+                "type": "audio",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.7",
+                "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — பாரத தேசத்தின் தர்மச் சக்கரம் — சத்தியமே வெல்லும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nallaram",
@@ -8832,31 +9108,41 @@
               "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "sivaprakasar-nanneri",
-                "sec": "nanneri-incol",
-                "title": "சிவப்பிரகாச சுவாமிகள் நன்னெறி",
-                "sectionTitle": "இன்சொல்லும் சான்றோர் பணிவும் (Gentle Speech & Humility)",
-                "verseCount": 2
+                "id": "bhagavad-gita",
+                "sec": "gita-ch3",
+                "title": "ஸ்ரீமத் பகவத் கீதை",
+                "sectionTitle": "அத்தியாயம் 3: கர்ம யோகம் & லோகசங்கிரஹம்",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=bhagavad-gita&sec=gita-ch3"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 30,
-                "chapterTitle": "விபீஷணனின் தர்ம வழி சரணாகதியும் ராமனின் அடைக்கல மாண்பும்"
+                "puranaId": "kurma-puranam",
+                "bookId": "kurma-puranam",
+                "puranaTitle": "ஸ்ரீ கூர்ம மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ கூர்ம மகாபுராணம்",
+                "chapterNumber": 72,
+                "chapterIndex": 72,
+                "chapterTitle": "கதை 72: கூர்ம புராணக் கதைகள் — பாகம் 72",
+                "storyTitle": "கதை 72: கூர்ம புராணக் கதைகள் — பாகம் 72",
+                "link": "puranas.html?id=kurma-puranam&chapter=72"
               },
               "primary_video": {
-                "id": "dVYI3ZgpDC8",
-                "title": "திருக்குறள்: அதிகாரம் 49 - காலமறிதல் (Remix) | Thirukkural: Kaalamarithal [Remix]",
-                "type": "film",
+                "id": "scUcWDtCge8",
+                "title": "திருக்குறள் - ஊழ் வினை",
+                "type": "audio",
                 "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+                "sub_neri": "2.7",
+                "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "dD_cXqU_XVQ",
+                "title": "திருக்குறள்: அதிகாரம் 38 - ஊழ் | Oozh Vinai | Full Song Film",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "2.7",
+                "sub_neri_ta": "2.7 நிஷ்காம கர்ம யோகம் & சுயதர்மம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'சிவப்பிரகாச சுவாமிகள் நன்னெறி' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — விபீஷணனின் தர்ம வழி சரணாகதியும் ராமனின் அடைக்கல மாண்பும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "nanneri",
@@ -8958,31 +9244,41 @@
               "sub_neri_ta": "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "vedic-mantras-canon",
-                "sec": "shanti-mantras",
-                "title": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
-                "sectionTitle": "சாந்தி மந்திரங்கள் & வாக்-தபஸ் (Peace Mantras & Mindful Speech)",
-                "verseCount": 2
+                "id": "thevaram-thiruvasagam",
+                "sec": "appar-thevaram",
+                "title": "தேவாரம் & திருவாசகம்",
+                "sectionTitle": "திருநாவுக்கரசர் தேவாரம் (Appar Thevaram - நற்றுணையாவது நமச்சிவாயவே)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=thevaram-thiruvasagam&sec=appar-thevaram"
               },
               "purana_ref": {
-                "puranaId": "kandha-puranam",
-                "puranaTitle": "கந்த புராணம் முழு மூல நூல்",
-                "chapterNumber": 96,
-                "chapterTitle": "கதை 96: முருகனின் பன்னிரு விழிகளின் கருணை நோக்கு"
+                "puranaId": "brahma-puranam",
+                "bookId": "brahma-puranam",
+                "puranaTitle": "ஸ்ரீ பிரம்ம மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பிரம்ம மகாபுராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: பிரம்மா புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: பிரம்மா புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=brahma-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "NK2PqzKz3aI",
-                "title": "பன்னிரு திருமுறை: திருப்பல்லாண்டு (சேந்தனார்) | Panniru Thirumurai: Thiru Pallaandu [Film]",
+                "id": "VKWNnHC4tbU",
+                "title": "திருக்குறள்: அதிகாரம் 1 - கடவுள் வாழ்த்து | Cinematic Devotional Film",
                 "type": "film",
-                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
-                "source": "பன்னிரு திருமுறைகள் / தேவாரம் & திருவாசகம்",
-                "neri_ta": "பக்தி நெறி",
-                "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி"
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "3.1",
+                "sub_neri_ta": "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "dd3x2HfeE0I",
+                "title": "Ganesha Thiruppugazh | கைத்தல நிறைகனி (திருப்புகழ்) | Kaiththala Niraigani [Vinayagar]",
+                "type": "film",
+                "author": "ஔவையார் / அருணகிரிநாதர் / ஆதிசங்கரர்",
+                "sub_neri": "3.1",
+                "sub_neri_ta": "3.1 முழுமுதற் கணபதி, குரு & நவக்கிரக வணக்கம்",
+                "home_page": "vinayagar.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'வேத மூல மந்திரங்கள் & நாத தத்துவம்' மூலப் பாடலின் பதவுரையை விளக்கி, 'கந்த புராணம் முழு மூல நூல் — கதை 96: முருகனின் பன்னிரு விழிகளின் கருணை நோக்கு' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narthunai",
@@ -9072,31 +9368,41 @@
               "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "kamba-ramayanam",
-                "sec": "kamba-sec-51-100",
-                "title": "கம்பராமாயணம்",
-                "sectionTitle": "பாலகாண்டம் — பகுதி 2 (பாடல்கள் 51 - 100)",
-                "verseCount": 50
+                "id": "thevaram-thiruvasagam",
+                "sec": "appar-thevaram",
+                "title": "தேவாரம் & திருவாசகம்",
+                "sectionTitle": "திருநாவுக்கரசர் தேவாரம் (Appar Thevaram - நற்றுணையாவது நமச்சிவாயவே)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=thevaram-thiruvasagam&sec=appar-thevaram"
               },
               "purana_ref": {
-                "puranaId": "brahma-puranam",
-                "puranaTitle": "ஸ்ரீ பிரம்ம மகாபுராணம்",
-                "chapterNumber": 2,
-                "chapterTitle": "சூரிய ஆராதனை & கொனார்க் தத்துவம்"
+                "puranaId": "shiva-puranam",
+                "bookId": "shiva-puranam",
+                "puranaTitle": "ஸ்ரீ சிவ மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ சிவ மகாபுராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: சிவ புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: சிவ புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=shiva-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "-GJzzDf_umo",
-                "title": "சிவபெருமான் காலை நேர பக்திப் பாடல்கள் & திருமுறை தல தரிசனம் | திங்கள்கிழமை வழிபாட்டுத் தொகுப்பு",
+                "id": "40ML9b--tg4",
+                "title": "திருவாசகம்: சிவ புராணம் (II) | Thiruvasagam: Sivapuranam II [Film]",
                 "type": "film",
-                "author": "நால்வர் பெருமக்கள் / திருமூலர் / சேந்தனார்",
-                "source": "பன்னிரு திருமுறை & பாடல் பெற்ற சிவத்தல வரலாறு",
-                "neri_ta": "பக்தி நெறி",
-                "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி"
+                "author": "மாணிக்கவாசகப் பெருமான்",
+                "sub_neri": "3.2",
+                "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
+                "home_page": "saiva-neri.html"
               },
               "narration_video": {
-                "id": "79CVA_yKnv4",
-                "title": "முருகனின் முதல் படைவீடு! | திருப்பரங்குன்றம் தல வரலாறு",
-                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+                "id": "4QpJHz2SAbU",
+                "title": "கள்ளப் பிழையும் | Kalla Pizhaiyum Cinematic Devotional Film",
+                "type": "film",
+                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+                "sub_neri": "3.2",
+                "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
+                "home_page": "saiva-neri.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'கம்பராமாயணம்' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ பிரம்ம மகாபுராணம் — சூரிய ஆராதனை & கொனார்க் தத்துவம்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narthunai",
@@ -9186,31 +9492,41 @@
               "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "thevaram-thiruvasagam",
+                "sec": "thiruvasagam-mani",
+                "title": "தேவாரம் & திருவாசகம்",
+                "sectionTitle": "மாணிக்கவாசகர் திருவாசகம் (Thiruvasagam - தாய் போன்ற பெருங்கருணை)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=thevaram-thiruvasagam&sec=thiruvasagam-mani"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 44,
-                "chapterTitle": "நரி பரியாக்கியதும் நரி நரியானதும் — மாணிக்கவாசகரின் பக்தி மாண்பு"
+                "puranaId": "kandha-puranam",
+                "bookId": "kandha-puranam",
+                "puranaTitle": "கந்த புராணம் முழு மூல நூல்",
+                "bookTitle": "கந்த புராணம் முழு மூல நூல்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: திருச்செந்தூர்க் கடலில் பிரளய அலைகள் அடங்கியது",
+                "storyTitle": "கதை 64: திருச்செந்தூர்க் கடலில் பிரளய அலைகள் அடங்கியது",
+                "link": "puranas.html?id=kandha-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "fQS1tTxBq_E",
-                "title": "திருக்குறள்: அதிகாரம் 45 - பெரியாரைத் துணைக்கோடல் (Remix) | Periyarai Thunaikodal [Remix]",
+                "id": "CN3YpAt0Fc4",
+                "title": "முருகப்பெருமான் காலை நேர திருப்புகழ் & கவசப் பாடல்கள் தொகுப்பு | செவ்வாய்க்கிழமை வழிபாட்டு இசை",
                 "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம்: பெரியாரைத் துணைக்கோடல்",
-                "neri_ta": "இல்லற நெறி",
-                "sub_neri_ta": "1.2 தாய், தந்தை & குரு வழிபாடு"
+                "author": "அருணகிரிநாதர் / நக்கீரர் / பாம்பன் சுவாமிகள்",
+                "sub_neri": "3.3",
+                "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்",
+                "home_page": "murugan.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "CWh0TXSSACQ",
+                "title": "நாத விந்துகள் (பழனி திருப்புகழ்) | Naatha Vindhugal [Murugan]",
+                "type": "film",
+                "author": "அருணகிரிநாதர் / நக்கீரர் / பாம்பன் சுவாமிகள்",
+                "sub_neri": "3.3",
+                "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்",
+                "home_page": "murugan.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — நரி பரியாக்கியதும் நரி நரியானதும் — மாணிக்கவாசகரின் பக்தி மாண்பு' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narthunai",
@@ -9300,31 +9616,41 @@
               "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "thevaram-thiruvasagam",
+                "sec": "thiruvasagam-mani",
+                "title": "தேவாரம் & திருவாசகம்",
+                "sectionTitle": "மாணிக்கவாசகர் திருவாசகம் (Thiruvasagam - தாய் போன்ற பெருங்கருணை)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=thevaram-thiruvasagam&sec=thiruvasagam-mani"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 87,
-                "chapterTitle": "முசுகுந்த சக்கரவர்த்தியின் தேவ லோக உதவியும் தியாகராஜரின் தரிசனமும்"
+                "puranaId": "bhagavata-puranam",
+                "bookId": "bhagavata-puranam",
+                "puranaTitle": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+                "bookTitle": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+                "chapterNumber": 65,
+                "chapterIndex": 65,
+                "chapterTitle": "கதை 65: ஸ்ரீமத் பாகவதக் கதைகள் — பாகம் 65",
+                "storyTitle": "கதை 65: ஸ்ரீமத் பாகவதக் கதைகள் — பாகம் 65",
+                "link": "puranas.html?id=bhagavata-puranam&chapter=65"
               },
               "primary_video": {
-                "id": "tzAYLpH3TkI",
-                "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை (Symphony) | Thirukkural: Kallaamai Symphony [Film]",
+                "id": "WIDyQVQY2X8",
+                "title": "Om Namo Narayanaya Vishnu | ஓம் நமோ நாராயணாய | தசாவதாரம் | Namo Narayanam Cinematic Devotional Film",
                 "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+                "sub_neri": "3.4",
+                "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+                "home_page": "vaishnava.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "WhbLmu2bJog",
+                "title": "ஸ்ரீ கோவிந்த நாமாவளி | கோவிந்தா ஹரி கோவிந்தா | Sri Govinda Namavali 1080p | Guru Kula Desam",
+                "type": "film",
+                "author": "ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+                "sub_neri": "3.4",
+                "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+                "home_page": "vaishnava.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — முசுகுந்த சக்கரவர்த்தியின் தேவ லோக உதவியும் தியாகராஜரின் தரிசனமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narthunai",
@@ -9414,31 +9740,41 @@
               "sub_neri_ta": "3.5 சாக்த வழிபாடு, அம்பிகை & முப்பெரும் தேவியர் துதி",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "thevaram-thiruvasagam",
+                "sec": "thiruvasagam-mani",
+                "title": "தேவாரம் & திருவாசகம்",
+                "sectionTitle": "மாணிக்கவாசகர் திருவாசகம் (Thiruvasagam - தாய் போன்ற பெருங்கருணை)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=thevaram-thiruvasagam&sec=thiruvasagam-mani"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 93,
-                "chapterTitle": "அதியமான் ஔவையாருக்கு ஈந்த நெல்லிக்கனியும் தமிழ்ச் சமூகக் காதலும்"
+                "puranaId": "brahmavaivarta-puranam",
+                "bookId": "brahmavaivarta-puranam",
+                "puranaTitle": "ஸ்ரீ பிரம்மவைவர்த்த மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பிரம்மவைவர்த்த மகாபுராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: பிரம்மவைவர்த்த புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: பிரம்மவைவர்த்த புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=brahmavaivarta-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "9EAskIS2xuc",
-                "title": "திருக்குறள்: அதிகாரம் 29 - கள்ளாமை | Thirukkural: Kallaamai [Film]",
-                "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "id": "K0N0k3mNh_w",
+                "title": "அன்னை ரேணுகாம்பாள் துதி",
+                "type": "audio",
+                "author": "அபிராமி பட்டர் / தேவி உபாசகர்கள்",
+                "sub_neri": "3.5",
+                "sub_neri_ta": "3.5 சாக்த வழிபாடு, அம்பிகை & முப்பெரும் தேவியர் துதி",
+                "home_page": "sakthi.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "Q2xax9mIhZw",
+                "title": "Dhanam Tharum Abhirami",
+                "type": "audio",
+                "author": "அபிராமி பட்டர்",
+                "sub_neri": "3.5",
+                "sub_neri_ta": "3.5 சாக்த வழிபாடு, அம்பிகை & முப்பெரும் தேவியர் துதி",
+                "home_page": "sakthi.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — அதியமான் ஔவையாருக்கு ஈந்த நெல்லிக்கனியும் தமிழ்ச் சமூகக் காதலும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narthunai",
@@ -9528,31 +9864,41 @@
               "sub_neri_ta": "3.6 இரு இதிகாசங்கள், 18 மகாபுராணங்கள் & அடியார் சரிதம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "kandha-puranam-jaffna",
-                "sec": "kandha-sec-1-50",
-                "title": "கந்த புராணம்",
-                "sectionTitle": "பகுதி 1: உற்பத்திக் காண்டம் (பாடல்கள் 1 - 50)",
-                "verseCount": 50
+                "id": "thevaram-thiruvasagam",
+                "sec": "appar-thevaram",
+                "title": "தேவாரம் & திருவாசகம்",
+                "sectionTitle": "திருநாவுக்கரசர் தேவாரம் (Appar Thevaram - நற்றுணையாவது நமச்சிவாயவே)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=thevaram-thiruvasagam&sec=appar-thevaram"
               },
               "purana_ref": {
-                "puranaId": "kandha-puranam",
-                "puranaTitle": "கந்த புராணம் முழு மூல நூல்",
-                "chapterNumber": 107,
-                "chapterTitle": "கதை 107: கந்த சஷ்டி விரதத்தின் வாழ்வியல் அறிவியல்"
+                "puranaId": "periyapuranam",
+                "bookId": "periyapuranam",
+                "puranaTitle": "பெரியபுராணம் முழு மூல நூல்",
+                "bookTitle": "பெரியபுராணம் முழு மூல நூல்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: பெரியபுராண நாயன்மார் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: பெரியபுராண நாயன்மார் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=periyapuranam&chapter=64"
               },
               "primary_video": {
-                "id": "2xCDL6uPfbk",
-                "title": "Kanda Sashti Kavasam Murugan | கந்த சஷ்டி கவசம் | Kandha Sashti Kavasam",
-                "type": "film",
-                "author": "அருணகிரிநாதர் / நக்கீரர் / பாம்பன் சுவாமிகள்",
-                "source": "திருப்புகழ் & கௌமாரத் திருமுறை",
-                "neri_ta": "பக்தி நெறி",
-                "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்"
+                "id": "xqM-FFGFDC4",
+                "title": "தில்லை வாழ் அந்தணர்!",
+                "type": "audio",
+                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+                "sub_neri": "3.6",
+                "sub_neri_ta": "3.6 இரு இதிகாசங்கள், 18 மகாபுராணங்கள் & அடியார் சரிதம்",
+                "home_page": "saiva-neri.html"
               },
               "narration_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "id": "3TViq5NW7Xo",
+                "title": "📖 நற்சொல் — தில்லை வாழ் அந்தணர் சருக்கம் | Thillai Vazh Anthanar #Shorts",
+                "type": "short",
+                "author": "நால்வர் பெருமக்கள் / திருமூலர் / சேந்தனார்",
+                "sub_neri": "3.6",
+                "sub_neri_ta": "3.6 இரு இதிகாசங்கள், 18 மகாபுராணங்கள் & அடியார் சரிதம்",
+                "home_page": "saiva-neri.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'கந்த புராணம்' மூலப் பாடலின் பதவுரையை விளக்கி, 'கந்த புராணம் முழு மூல நூல் — கதை 107: கந்த சஷ்டி விரதத்தின் வாழ்வியல் அறிவியல்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narthunai",
@@ -9642,31 +9988,41 @@
               "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "thirukkural-arathuppal",
-                "sec": "thuravara-iyal",
-                "title": "திருக்குறள்: அறத்துப்பால்",
-                "sectionTitle": "துறவறவியல் (Sannyasa Dharma - அதிகாரம் 35: துறவு, அதிகாரம் 36: மெய்யுணர்தல்)",
-                "verseCount": 2
+                "id": "thevaram-thiruvasagam",
+                "sec": "thiruvasagam-mani",
+                "title": "தேவாரம் & திருவாசகம்",
+                "sectionTitle": "மாணிக்கவாசகர் திருவாசகம் (Thiruvasagam - தாய் போன்ற பெருங்கருணை)",
+                "verseCount": 1,
+                "link": "moola-nool.html?text=thevaram-thiruvasagam&sec=thiruvasagam-mani"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 6,
-                "chapterTitle": "சிறுவன் மார்க்கண்டேயரின் பக்தியும் காலனை உதைத்த சிவபெருமானும்"
+                "puranaId": "skanda-puranam-sanskrit",
+                "bookId": "skanda-puranam-sanskrit",
+                "puranaTitle": "ஸ்ரீ கந்த மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ கந்த மகாபுராணம்",
+                "chapterNumber": 63,
+                "chapterIndex": 63,
+                "chapterTitle": "கதை 63: சமஸ்கிருத கந்த புராணக் கதைகள் — பாகம் 63",
+                "storyTitle": "கதை 63: சமஸ்கிருத கந்த புராணக் கதைகள் — பாகம் 63",
+                "link": "puranas.html?id=skanda-puranam-sanskrit&chapter=63"
               },
               "primary_video": {
-                "id": "ThUcBBV4Fp4",
-                "title": "திருக்கோளிலி பாடல் பெற்ற தலம்! | திருக்குவளை தல வரலாறு",
+                "id": "HRJhb6uVrzc",
+                "title": "கூத்தனூர் | தமிழ்நாட்டின் ஒரே சரஸ்வதி கோயில்! | கூத்தனூர் மகா சரஸ்வதி",
                 "type": "film",
-                "author": "நால்வர் பெருமக்கள் / திருமூலர் / சேந்தனார்",
-                "source": "பன்னிரு திருமுறை & பாடல் பெற்ற சிவத்தல வரலாறு",
-                "neri_ta": "பக்தி நெறி",
-                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+                "author": "குரு குல தேசம் — ஆகம & திருத்தல வரலாற்று ஆய்வுக் குழு",
+                "sub_neri": "3.7",
+                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
+                "home_page": "thala-varalaru.html"
               },
               "narration_video": {
-                "id": "Bzww8Jdfus0",
-                "title": "அட்டவீரட்டத் திருத்தலம்! | திருக்கண்டியூர் தல வரலாறு",
-                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு"
+                "id": "I2DaenSFvcg",
+                "title": "மும்முக லிங்கம் • வக்ரகாளி • 2 கோடி ஆண்டு கல்மரம்! | திருவக்கரை தல வரலாறு",
+                "type": "film",
+                "author": "குரு குல தேசம் — ஆகம & திருத்தல வரலாற்று ஆய்வுக் குழு",
+                "sub_neri": "3.7",
+                "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
+                "home_page": "thala-varalaru.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'திருக்குறள்: அறத்துப்பால்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — சிறுவன் மார்க்கண்டேயரின் பக்தியும் காலனை உதைத்த சிவபெருமானும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narthunai",
@@ -9768,31 +10124,41 @@
               "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "dhammapada-buddha",
-                "sec": "appamada-vagga",
-                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
-                "sectionTitle": "அப்பமாத வர்க்கம் (Appamada Vagga - விழிப்புணர்வின் அமிர்தம்)",
-                "verseCount": 1
+                "id": "vedic-mantras-canon",
+                "sec": "maha-mantras",
+                "title": "வேத மூல மந்திரங்கள் & நாத தத்துவம்",
+                "sectionTitle": "முதன்மை வேத மகா மந்திரங்கள் (Gayatri & Mahamrityunjaya)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=vedic-mantras-canon&sec=maha-mantras"
               },
               "purana_ref": {
-                "puranaId": "thirumandhiram",
-                "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
-                "chapterNumber": 2,
-                "chapterTitle": "மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்"
+                "puranaId": "vayu-puranam",
+                "bookId": "vayu-puranam",
+                "puranaTitle": "ஸ்ரீ வாயு புராணம்",
+                "bookTitle": "ஸ்ரீ வாயு புராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: வாயு புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: வாயு புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=vayu-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "Mata6vtnrjQ",
-                "title": "திருக்குறள்: அதிகாரம் 61 - மடியின்மை | Madiyinmai [Film]",
+                "id": "rYUfISYky0g",
+                "title": "Gayatri Mantra Meditation | காயத்ரி மந்திரம் 2026 | Gayathri Mantra Cinematic Devotional Film",
                 "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம் 61: மடியின்மை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+                "author": "வேத பாரம்பரியம்",
+                "sub_neri": "4.1",
+                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
+                "home_page": "vedanta-yoga.html"
               },
               "narration_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "id": "d4-qZaYo-4g",
+                "title": "Gayathri Mantra (காயத்ரி மந்திரம்) 2026",
+                "type": "audio",
+                "author": "வேத பாரம்பரியம்",
+                "sub_neri": "4.1",
+                "sub_neri_ta": "4.1 வேத மந்திர விஞ்ஞானம், பிரணவ நாதம் & வாக்குத் தவம்",
+                "home_page": "vedanta-yoga.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'தம்மபதம் — புத்தர் அருள்மொழிகள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'திருமந்திரம் முழு மூல நூல் — மூவாயிரம் ஆண்டுகளும் மூவாயிரம் திருமந்திரங்களும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchinthanai",
@@ -9882,31 +10248,41 @@
               "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "dhammapada-buddha",
-                "sec": "appamada-vagga",
-                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
-                "sectionTitle": "அப்பமாத வர்க்கம் (Appamada Vagga - விழிப்புணர்வின் அமிர்தம்)",
-                "verseCount": 1
+                "id": "patanjali-yoga-sutras",
+                "sec": "sadhana-pada",
+                "title": "பதஞ்சலி யோக சூத்திரம்",
+                "sectionTitle": "2. சாதன பாதம் (Sadhana Pada - அஷ்டாங்க யோகப் படிகள்)",
+                "verseCount": 4,
+                "link": "moola-nool.html?text=patanjali-yoga-sutras&sec=sadhana-pada"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 98,
-                "chapterTitle": "உத்தங்க முனிவரின் சத்தியமும் கண்ணன் அருளிய பாலைவன அமிர்தமும்"
+                "puranaId": "vayu-puranam",
+                "bookId": "vayu-puranam",
+                "puranaTitle": "ஸ்ரீ வாயு புராணம்",
+                "bookTitle": "ஸ்ரீ வாயு புராணம்",
+                "chapterNumber": 65,
+                "chapterIndex": 65,
+                "chapterTitle": "கதை 65: வாயு புராணக் கதைகள் — பாகம் 65",
+                "storyTitle": "கதை 65: வாயு புராணக் கதைகள் — பாகம் 65",
+                "link": "puranas.html?id=vayu-puranam&chapter=65"
               },
               "primary_video": {
-                "id": "AD6LgqNksFQ",
-                "title": "திருக்குறள்: அதிகாரம் 30 - வாய்மை (Remix) | Thirukkural: Vaaymai [Remix]",
+                "id": "FRgU3X-GIeU",
+                "title": "விநாயகர் அகவல் — முழு பாடல் வரிகளுடன் | Vinayagar Agaval [1080p Full Master Film] | Guru Kula Desam",
                 "type": "film",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் — அதிகாரம்: வாய்மை",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "author": "ஔவையார் / அருணகிரிநாதர் / ஆதிசங்கரர்",
+                "sub_neri": "4.2",
+                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
+                "home_page": "vinayagar.html"
               },
               "narration_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "id": "FvpGjzaW2TA",
+                "title": "திருக்குறள்: அதிகாரம் 27 - தவம் | Thavam [Film]",
+                "type": "film",
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "4.2",
+                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்",
+                "home_page": "thirukkural.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'தம்மபதம் — புத்தர் அருள்மொழிகள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — உத்தங்க முனிவரின் சத்தியமும் கண்ணன் அருளிய பாலைவன அமிர்தமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchinthanai",
@@ -9996,31 +10372,41 @@
               "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "dhammapada-buddha",
-                "sec": "yamaka-vagga",
-                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
-                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
-                "verseCount": 2
+                "id": "principal-upanishads",
+                "sec": "taittiriya-upanishad",
+                "title": "முதன்மை உபநிடதங்கள்",
+                "sectionTitle": "தைத்திரீய உபநிடதம் (Taittiriya Upanishad - பஞ்ச கோச விவேகம்)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=principal-upanishads&sec=taittiriya-upanishad"
               },
               "purana_ref": {
-                "puranaId": "thirumandhiram",
-                "puranaTitle": "திருமந்திரம் முழு மூல நூல்",
-                "chapterNumber": 3,
-                "chapterTitle": "அன்பே சிவம் & உடம்பினை முன்னம் இழுக்கென்று இருந்தேன்"
+                "puranaId": "linga-puranam",
+                "bookId": "linga-puranam",
+                "puranaTitle": "ஸ்ரீ லிங்க மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ லிங்க மகாபுராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: லிங்க புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: லிங்க புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=linga-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "coUEhVQH0Uk",
-                "title": "ஆலய நாதம்: இந்திய ஹார்மோனிக்கா தியானம் | Aalaya Naatham: Harmonica Meditation [Film]",
-                "type": "film",
+                "id": "5gO0xpY_Y3E",
+                "title": "Hans Zimmer - Interstellar (Space Sounds)",
+                "type": "audio",
                 "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
-                "source": "திருவருட்பா / தேசிய ஆன்மீகப் பனுவல்",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "sub_neri": "4.3",
+                "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்",
+                "home_page": "vedanta-yoga.html"
               },
               "narration_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "id": "gKrb6k1ziwk",
+                "title": "இரு பறவைகள்!",
+                "type": "short",
+                "author": "உபநிடத மகரிஷிகள் & ஆதி சங்கர பகவத் பாதர்",
+                "sub_neri": "4.3",
+                "sub_neri_ta": "4.3 108 உபநிடத பிரம்மவித்யா & பிரஸ்தானத்ரய வேதாந்தம்",
+                "home_page": "vedanta-yoga.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'தம்மபதம் — புத்தர் அருள்மொழிகள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'திருமந்திரம் முழு மூல நூல் — அன்பே சிவம் & உடம்பினை முன்னம் இழுக்கென்று இருந்தேன்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchinthanai",
@@ -10110,31 +10496,41 @@
               "sub_neri_ta": "4.4 சைவ சித்தாந்த மெய்ப்பொருள் & பதினான்கு சாத்திரங்கள்",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "dhammapada-buddha",
-                "sec": "yamaka-vagga",
-                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
-                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
-                "verseCount": 2
+                "id": "sivajnana-bodham",
+                "sec": "pramana-iyal",
+                "title": "சிவஞானபோதம்",
+                "sectionTitle": "பொதுவதிகாரம்: பிரமாண இயல் (சூத்திரங்கள் 1-3: பதி & பசு உண்மை)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=sivajnana-bodham&sec=pramana-iyal"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 70,
-                "chapterTitle": "பதஞ்சலி முனிவரின் யோக நெறியும் மனதை ஒருமுகப்படுத்தும் சூத்திர ரகசியமும்"
+                "puranaId": "linga-puranam",
+                "bookId": "linga-puranam",
+                "puranaTitle": "ஸ்ரீ லிங்க மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ லிங்க மகாபுராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: லிங்க புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: லிங்க புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=linga-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
-                "type": "film",
-                "author": "வள்ளலார் / மகாகவி பாரதியார் / உபநிடத ரிஷிகள்",
-                "source": "திருவருட்பா, வேதாந்தம் & தமிழ் நீதி நூல்கள்",
-                "neri_ta": "ஞான நெறி",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
+                "id": "CHWHsVF0V70",
+                "title": "திருமந்திரம் (முதல் தந்திரம்)",
+                "type": "audio",
+                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+                "sub_neri": "4.4",
+                "sub_neri_ta": "4.4 சைவ சித்தாந்த மெய்ப்பொருள் & பதினான்கு சாத்திரங்கள்",
+                "home_page": "vedanta-yoga.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "gwTtvj-h77g",
+                "title": "திருமந்திரம் (முதல் தந்திரம்) 2026",
+                "type": "audio",
+                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+                "sub_neri": "4.4",
+                "sub_neri_ta": "4.4 சைவ சித்தாந்த மெய்ப்பொருள் & பதினான்கு சாத்திரங்கள்",
+                "home_page": "vedanta-yoga.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'தம்மபதம் — புத்தர் அருள்மொழிகள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — பதஞ்சலி முனிவரின் யோக நெறியும் மனதை ஒருமுகப்படுத்தும் சூத்திர ரகசியமும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchinthanai",
@@ -10224,31 +10620,41 @@
               "sub_neri_ta": "4.5 அருட்பெருஞ்ஜோதி சுத்த சன்மார்க்கம் & ஆன்மநேய ஒருமைப்பாடு",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "dhammapada-buddha",
-                "sec": "yamaka-vagga",
-                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
-                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
-                "verseCount": 2
+                "id": "thiruvarutpa",
+                "sec": "jivakarunya-ozhukkam",
+                "title": "திருவருட்பா: ஜீவகாருண்ய ஒழுக்கம் & அருட்பெருஞ்சோதி",
+                "sectionTitle": "ஜீவகாருண்ய ஒழுக்கம் & அகவல் வரிகள்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=thiruvarutpa&sec=jivakarunya-ozhukkam"
               },
               "purana_ref": {
-                "puranaId": "children-purana-stories",
-                "puranaTitle": "குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள்",
-                "chapterNumber": 108,
-                "chapterTitle": "பாரத தேசத்தின் தர்மச் சக்கரம் — சத்தியமே வெல்லும்"
+                "puranaId": "vayu-puranam",
+                "bookId": "vayu-puranam",
+                "puranaTitle": "ஸ்ரீ வாயு புராணம்",
+                "bookTitle": "ஸ்ரீ வாயு புராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: வாயு புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: வாயு புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=vayu-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "cUt716Zafy0",
-                "title": "திருக்குறள்: அதிகாரம் 49 - காலமறிதல் (Remix) | Thirukkural: Kaalamarithal [Remix]",
-                "type": "audio",
-                "author": "திருவள்ளுவர் (Thiruvalluvar)",
-                "source": "திருக்குறள் (Thirukkural)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.4 ஊக்கம், வினைத்திட்பம் & காலமறிதல்"
+                "id": "BxQ4c9VPwAo",
+                "title": "திருவருட்பா: அபராத விண்ணப்பம் II | Thiruvarutpa: Aparadha Vinnappam II [Film]",
+                "type": "film",
+                "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்",
+                "sub_neri": "4.5",
+                "sub_neri_ta": "4.5 அருட்பெருஞ்ஜோதி சுத்த சன்மார்க்கம் & ஆன்மநேய ஒருமைப்பாடு",
+                "home_page": "sanmargam.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "FGeahfpAbiw",
+                "title": "திருவருட்பா: அன்பு மாலை II | Thiruvarutpa: Anbu Maalai II [Film]",
+                "type": "film",
+                "author": "சமயக்குரவர் பெருமக்கள் (திருமுறை)",
+                "sub_neri": "4.5",
+                "sub_neri_ta": "4.5 அருட்பெருஞ்ஜோதி சுத்த சன்மார்க்கம் & ஆன்மநேய ஒருமைப்பாடு",
+                "home_page": "sanmargam.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'தம்மபதம் — புத்தர் அருள்மொழிகள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'குழந்தைகளுக்கான 108 புராண இதிகாசக் கதைகள் — பாரத தேசத்தின் தர்மச் சக்கரம் — சத்தியமே வெல்லும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchinthanai",
@@ -10338,31 +10744,41 @@
               "sub_neri_ta": "4.6 ஆத்ம விசாரணை, மெய்யுணர்தல் & ஜீவன்முக்தி",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "dhammapada-buddha",
-                "sec": "yamaka-vagga",
-                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
-                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
-                "verseCount": 2
+                "id": "vivekachudamani",
+                "sec": "sadhana-chatushtaya",
+                "title": "விவேகசூடாமணி",
+                "sectionTitle": "சாதனா சதுஷ்டய சம்பத்தி & அதிகாரி லக்ஷணம்",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=vivekachudamani&sec=sadhana-chatushtaya"
               },
               "purana_ref": {
-                "puranaId": "vamana-puranam",
-                "puranaTitle": "ஸ்ரீ வாமன மகாபுராணம்",
-                "chapterNumber": 3,
-                "chapterTitle": "சிவ-பார்வதி தவமும் தீர்த்தங்களும்"
+                "puranaId": "brahmanda-puranam",
+                "bookId": "brahmanda-puranam",
+                "puranaTitle": "ஸ்ரீ பிரம்மாண்ட மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பிரம்மாண்ட மகாபுராணம்",
+                "chapterNumber": 64,
+                "chapterIndex": 64,
+                "chapterTitle": "கதை 64: பிரம்மாண்ட புராணக் கதைகள் — பாகம் 64",
+                "storyTitle": "கதை 64: பிரம்மாண்ட புராணக் கதைகள் — பாகம் 64",
+                "link": "puranas.html?id=brahmanda-puranam&chapter=64"
               },
               "primary_video": {
-                "id": "AW4cljBWy2w",
-                "title": "விநாயகர் நான்மணிமாலை: பாலும் தெளிதேனும் | Vinayagar Nanmanimalai: Paalum Thelithenum [Film]",
+                "id": "NOsGFGa-fA0",
+                "title": "திருக்குறள்: அதிகாரம் 3 - நீத்தார் பெருமை | Cinematic Devotional Film",
                 "type": "film",
-                "author": "ஔவையார்",
-                "source": "நல்வழி (விநாயகர் வணக்கம்)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "author": "திருவள்ளுவர் (Thiruvalluvar)",
+                "sub_neri": "4.6",
+                "sub_neri_ta": "4.6 ஆத்ம விசாரணை, மெய்யுணர்தல் & ஜீவன்முக்தி",
+                "home_page": "thirukkural.html"
               },
               "narration_video": {
-                "id": "0bxp_mds8N8",
-                "title": "வாழும் தர்மம் | ஒரு பிடி அரிசி சேமிப்பு எப்படி ஊரையே வாழ வைக்கும்?",
-                "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு"
+                "id": "zMhemBjkes0",
+                "title": "உருவாய் அருவாய் (கந்தர் அனுபூதி) | Uruvaai Aruvaai [Murugan]",
+                "type": "film",
+                "author": "அருணகிரிநாதர் / நக்கீரர் / பாம்பன் சுவாமிகள்",
+                "sub_neri": "4.6",
+                "sub_neri_ta": "4.6 ஆத்ம விசாரணை, மெய்யுணர்தல் & ஜீவன்முக்தி",
+                "home_page": "murugan.html"
               },
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'தம்மபதம் — புத்தர் அருள்மொழிகள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ வாமன மகாபுராணம் — சிவ-பார்வதி தவமும் தீர்த்தங்களும்' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchinthanai",
@@ -10452,32 +10868,34 @@
               "sub_neri_ta": "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி",
               "age_band": "10-13",
               "moola_ref": {
-                "id": "dhammapada-buddha",
-                "sec": "yamaka-vagga",
-                "title": "தம்மபதம் — புத்தர் அருள்மொழிகள்",
-                "sectionTitle": "யமக வர்க்கம் (Yamaka Vagga - மனமும் சனாதன தர்மமும்)",
-                "verseCount": 2
+                "id": "principal-upanishads",
+                "sec": "mandukya-upanishad",
+                "title": "முதன்மை உபநிடதங்கள்",
+                "sectionTitle": "மாண்டூக்ய உபநிடதம் (Mandukya Upanishad - துரீயமும் ஓங்காரமும்)",
+                "verseCount": 2,
+                "link": "moola-nool.html?text=principal-upanishads&sec=mandukya-upanishad"
               },
               "purana_ref": {
-                "puranaId": "kurma-puranam",
-                "puranaTitle": "ஸ்ரீ கூர்ம மகாபுராணம்",
-                "chapterNumber": 2,
-                "chapterTitle": "ஈஸ்வர கீதை"
+                "puranaId": "brahmanda-puranam",
+                "bookId": "brahmanda-puranam",
+                "puranaTitle": "ஸ்ரீ பிரம்மாண்ட மகாபுராணம்",
+                "bookTitle": "ஸ்ரீ பிரம்மாண்ட மகாபுராணம்",
+                "chapterNumber": 63,
+                "chapterIndex": 63,
+                "chapterTitle": "கதை 63: பிரம்மாண்ட புராணக் கதைகள் — பாகம் 63",
+                "storyTitle": "கதை 63: பிரம்மாண்ட புராணக் கதைகள் — பாகம் 63",
+                "link": "puranas.html?id=brahmanda-puranam&chapter=63"
               },
               "primary_video": {
-                "id": "RVMUEr1MOFo",
-                "title": "விநாயகர் நான்மணிமாலை: பாலும் தெளிதேனும் | Vinayagar Nanmanimalai: Paalum Thelithenum [Film]",
+                "id": "NBi0tP4TfLw",
+                "title": "ஆலய ரகசியம் | எங்கும் நிறைந்த இறைவனுக்குக் கற்கோயிலும் கருவறையும் ஏன்?",
                 "type": "film",
-                "author": "ஔவையார்",
-                "source": "நல்வழி (விநாயகர் வணக்கம்)",
-                "neri_ta": "தர்ம நெறி",
-                "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை"
+                "author": "வேத ஆகம & மெய்ஞ்ஞான ஆய்வுக் குழு",
+                "sub_neri": "4.7",
+                "sub_neri_ta": "4.7 வேத-நவீன அறிவியல், அண்டவியல் & உணர்வு ஆராய்ச்சி",
+                "home_page": "vedanta-yoga.html"
               },
-              "narration_video": {
-                "id": "1tgJYW_3VJk",
-                "title": "அகக் கண்ணாடி | அலைபாயும் மனதைப் போராடாமல் அமைதியாக்கும் உள்முக ரகசியம்!",
-                "sub_neri_ta": "4.2 தியானம், பிராணாயாமம் & அஷ்டாங்க ராஜ யோகம்"
-              },
+              "narration_video": null,
               "oral_narration_guide": "🎙️ ஸ்ரவண-மனனக் கதை அரங்கம் (இளம் பருவம் • தரம் 8): 'தம்மபதம் — புத்தர் அருள்மொழிகள்' மூலப் பாடலின் பதவுரையை விளக்கி, 'ஸ்ரீ கூர்ம மகாபுராணம் — ஈஸ்வர கீதை' நிகழ்வை மாணவர்களே கதாபாத்திரங்களாகப் பிரிந்து உரையாடச் செய்யுங்கள். கதையின் தர்ம முடிவை அன்றாட நட்பு மற்றும் குடும்பச் சூழலோடு ஒப்பிட்டுக் கலந்துரையாடுங்கள்.",
               "legacyBookId": "narchinthanai",
               "legacyBookTitle": "நற்சிந்தனை",

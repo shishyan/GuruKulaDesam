@@ -765,18 +765,8 @@ function renderCurrentChapterContent() {
   `;
 }
 
-// Curricular Fallback Media Integrator (when JSON lacks primary_video)
+// Curricular Media Integrator — strictly uses lesson's verified hierarchy-matched video (zero random cross-Neri fallbacks!)
 function getCurriculumMediaForChapter(grade, bookKey, chapterNum) {
-  const cat = window.GURUKULA_CATALOG;
-  if (!cat) return null;
-  if (bookKey === 'nallaram' || bookKey === 'nalvazhi') {
-    if (cat.thirukkural && cat.thirukkural.length > 0) {
-      return cat.thirukkural[(grade * 7 + chapterNum * 3) % cat.thirukkural.length];
-    }
-  }
-  if (cat.shiva && cat.shiva.length > 0) {
-    return cat.shiva[(grade * 5 + chapterNum) % cat.shiva.length];
-  }
   return null;
 }
 
@@ -785,13 +775,25 @@ function renderCurriculumMediaSection(grade, bookKey, chapOrNum) {
   const chapterNum = chapObj ? chapObj.chapterNumber : chapOrNum;
 
   const rawPrimary = chapObj?.primary_video || getCurriculumMediaForChapter(grade, bookKey, chapterNum);
-  if (!rawPrimary || !rawPrimary.id) return '';
+  const resolvedPrimary = rawPrimary && rawPrimary.id ? lookupCatalogVideoById(rawPrimary.id) : null;
+  if (!resolvedPrimary) {
+    const neriKey = chapObj?.neri || bookKey || 'illara_neri';
+    const subCode = chapObj?.sub_neri || '';
+    return `
+      <div class="reading-section-block chapter-media-card gkd-dual-media-section" id="gkdChapterDualMedia">
+        <div class="gkd-course-enrich-card" style="text-align:center; padding:28px 22px;">
+          <div style="font-size:1.05rem; font-weight:800; color:#fde68a; margin-bottom:8px;">🎬 இப்பாட உட்பிரிவுக்கான (${subCode}) பிரத்யேக காணொளி தயாரிப்பில் உள்ளது</div>
+          <p style="color:#cbd5e1; font-size:0.9rem; margin:0 0 14px;">தொடர்பில்லாத மாற்றுத் தலைப்புக் காணொளிகளைத் தவிர்த்து, <strong>${chapObj?.neri_ta || 'இந்நெறி'}</strong> பிரிவின் காணொளிகளை மட்டும் கீழே காணலாம்.</p>
+          <a href="youtube.html?neri=${encodeURIComponent(neriKey)}" class="sheet-btn sheet-btn-view" style="text-decoration:none; padding:8px 18px;">${chapObj?.neri_ta || ''} காணொளிகள் காண்க &rarr;</a>
+        </div>
+      </div>
+    `;
+  }
 
-  const fullPrimary = Object.assign({}, lookupCatalogVideoById(rawPrimary.id) || {}, rawPrimary);
+  const fullPrimary = Object.assign({}, resolvedPrimary, rawPrimary, { title: resolvedPrimary.title, author: resolvedPrimary.author, source: resolvedPrimary.source });
   const rawNarr = chapObj?.narration_video || null;
-  const fullNarr = (rawNarr && rawNarr.id && rawNarr.id !== fullPrimary.id)
-    ? Object.assign({}, lookupCatalogVideoById(rawNarr.id) || {}, rawNarr)
-    : null;
+  const resolvedNarr = (rawNarr && rawNarr.id && rawNarr.id !== fullPrimary.id) ? lookupCatalogVideoById(rawNarr.id) : null;
+  const fullNarr = resolvedNarr ? Object.assign({}, resolvedNarr, rawNarr, { title: resolvedNarr.title, author: resolvedNarr.author, source: resolvedNarr.source }) : null;
 
   const hasLyrics = Boolean(fullPrimary.lyrics);
   const hasMeaning = Boolean(fullPrimary.meaning);
@@ -803,7 +805,7 @@ function renderCurriculumMediaSection(grade, bookKey, chapOrNum) {
           <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
           <span>🎬 பிரிவு 6 • பாட இசைத் திரைப்படம் &amp; வர்ணனை ஆவணப்பட அரங்கம்</span>
         </div>
-        <a href="youtube.html" class="chap-badge" style="font-size:0.76rem; text-decoration:none;">924 காணொளிக் களஞ்சியம் ↗</a>
+        <a href="youtube.html?neri=${encodeURIComponent(chapObj?.neri || 'all')}" class="chap-badge" style="font-size:0.76rem; text-decoration:none;">காணொளிக் களஞ்சியம் ↗</a>
       </div>
 
       <div class="gkd-dual-media-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:20px;">

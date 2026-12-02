@@ -23,14 +23,34 @@ Activate this skill whenever creating a new page, expanding grade courses (`Grad
   - **Landing, School, Pedagogy & Admin Hubs** (`index.html`, `school.html`, `kalvi.html`, `classes.html`, `admissions.html`, `help.html`, `about.html`): **`1.00x` (`900px`, single-screen zero scroll)** via `.gkd-mode-tabs`.
   - **Readers, Video Vaults & Reference Pages** (`books.html`, `tharam-1..12.html`, `puranas.html`, `moola-nool.html`, `higher-studies.html`, `youtube.html`, `saiva-neri.html`, `thirukkural.html`, `who-we-are.html`, etc.): **`1.1x–2.7x`** (never exceed `4.5x`; `> 7.0x` fails CI/QA).
 
-### 1.2 Only 4 Earthly Vedic Categories Everywhere (`4 × 7 = 28` Sub-Categories — Never 7 Books)
-Every curriculum shelf, filter bar, school explorer, and navigation menu across the entire site uses **ONLY the 4 Earthly Vedic Categories** (never the legacy 7-book shelf tabs):
-1. **`🏠 1. இல்லற நெறி` (`illara_neri`)** — Sub-categories `1.1`–`1.7` (Childhood, Parents/Guru, Grihastha, Hospitality, Sweet Speech, Siddha/Ayurveda Health, Pancha Maha Yajna & 3 Ds).
-2. **`⚖️ 2. தர்ம நெறி` (`dharma_neri`)** — Sub-categories `2.1`–`2.7` (Truth, Jeeva Karunyam/Ahimsa, Learning & 6 Vedangas, Perseverance, Noble Friendship, Justice, Charity & Nishkama Karma Yoga).
-3. **`🪔 3. பக்தி நெறி` (`bhakti_neri`)** — Sub-categories `3.1`–`3.7` (Vinayagar & Guru, 12 Thirumurais & Samaveda Pann, Murugan/Thiruppugazh, Vaishnava Divya Prabandham, Sakthi/Ambikai, Nayanmar/Alvar Lives, Agamas/Temple History/18 Puranas).
-4. **`☸️ 4. ஞான நெறி` (`gnana_neri`)** — Sub-categories `4.1`–`4.7` (Vedic Mantra/Pranava, Pranayama & Ashtanga Raja Yoga, 108 Upanishads & Vedanta, Saiva Siddhanta 14 Shastras, Self-Inquiry, Vallalar Suddha Sanmargam, Vedic-Modern Science).
+### 1.2 Only 4 Earthly Vedic Categories & Strict Top-Down Single-Home Hierarchy (Zero Randomness)
+Every curriculum shelf, filter bar, school explorer, library, and video page across the entire site follows a **strict top-down tree** (`Root -> 4 Earthly Vedic Categories -> 28 Vedic Sub-Categories -> Exact Single Home Page`):
+1. **`🏠 1. இல்லற நெறி` (`illara_neri`)** — Sub-categories `1.1`–`1.7` (Childhood/Lullabies, Parents/Guru, Grihastha, Hospitality, Sweet Speech, Forgiveness, Siddha/Ayurveda Health).
+2. **`⚖️ 2. தர்ம நெறி` (`dharma_neri`)** — Sub-categories `2.1`–`2.7` (Truth, Jeeva Karunyam/Ahimsa, Learning & 6 Vedangas, Perseverance, Charity, Civic Justice, Nishkama Karma Yoga).
+3. **`🪔 3. பக்தி நெறி` (`bhakti_neri`)** — Sub-categories `3.1`–`3.7` (Vinayagar & Guru, 12 Thirumurais & Samaveda Pann, Murugan/Thiruppugazh, Vaishnava Divya Prabandham, Sakthi/Ambikai, 23 Puranas/Itihasas & Nayanmars, Agamas & Temple History / *தல வரலாறு*).
+4. **`☸️ 4. ஞான நெறி` (`gnana_neri`)** — Sub-categories `4.1`–`4.7` (Vedic Mantra/Pranava, Pranayama & Ashtanga Raja Yoga, 108 Upanishads & Vedanta, Saiva Siddhanta 14 Shastras, Vallalar Suddha Sanmargam, Self-Inquiry, Vedic-Modern Science).
 
-> **Legacy URL Compatibility**: Keep `LEGACY_BOOK_TO_NERI` inside `docs/assets/js/books-reader.js` so old external bookmarks (`?book=nanneri`, `?book=narcheyal`, etc.) resolve silently to their matching Neri without ever rendering 7 book tabs.
+#### Single-Home Placement Laws (Enforced by `scripts/validate_taxonomy_hierarchy.py`):
+- **Every Video Lives in ONE Dedicated Page Only (`tools/youtube/taxonomy_router.py`)**:
+  - `thirukkural` -> `thirukkural.html`
+  - `illara_family` -> `grihastha.html`
+  - `dharma_ethics` -> `virtues.html`
+  - `vinayagar` -> `vinayagar.html`
+  - `shiva` -> `saiva-neri.html`
+  - `murugan` -> `murugan.html`
+  - `vishnu_krishna` -> `vaishnava.html`
+  - `amman` -> `sakthi.html`
+  - `thala_varalaru` -> `thala-varalaru.html` (`3.7` Temple Histories — never mixed into deity song pages!)
+  - `sanmargam` -> `sanmargam.html` (`4.5` strictly Vallalar / Thiruvarutpa!)
+  - `gnana_vedanta` -> `vedanta-yoga.html` (`4.1–4.7` Upanishads, Yoga, Thirumandhiram, 432Hz Meditation)
+  - `youtube.html` serves purely as the master search/filter directory across all 11 buckets.
+- **Strict Moola Nool vs Purana Separation**:
+  - `moola-nool.html` (`moola-nool-data.js`) holds **ONLY pure Canonical Shastras** (`15` texts — Yoga Sutras, Gita, Upanishads, Sivajnana Bodham, Thirumandhiram, Thirukkural, Thiruvarutpa, Nanneri, Nalvazhi, Tarka Sangraha, Dhammapada, Thevaram/Thiruvasagam, Vedic Mantras).
+  - `puranas.html` (`puranas_index.json`) holds **ONLY Puranas & Itihasas** (`23` storybooks — Ramayanam, Mahabharatam, 18 Mahapuranas, Periyapuranam, Thiruvilaiyadal, Kandha Puranam, Children's 108 Stories). Zero overlap!
+- **Strict Grade 1–12 Lesson Alignment (`588` Lessons)**:
+  - Every lesson's `moola_ref`, `purana_ref`, `primary_video`, and `narration_video` must belong strictly to that lesson's exact `neri` and `sub_neri` (`1.1`..`4.7`). If a sub-category has no video yet, leave `primary_video: null` rather than attaching an unrelated fallback video!
+
+> **Legacy URL Compatibility**: Keep `LEGACY_BOOK_TO_NERI` inside `docs/assets/js/books-reader.js` and `PURANA_REDIRECT_MAP` inside `moola-nool-data.js` so old external bookmarks resolve cleanly without cross-polluting shelves.
 
 ### 1.3 Unified Minimal Global Shell (`body.gkd-unified-page`) & Zero Clutter
 Every page uses `<body class="gkd-unified-page">` (generated by `scripts/gkd_page_scaffold.py`):
@@ -110,16 +130,25 @@ The repository maintains three mirrored web roots (`docs/`, repo root `./`, and 
    ```
 3. **Service Worker (`docs/sw.js`)**: Whenever changing global shell HTML/CSS/JS, increment `CACHE_NAME = 'gurukuladesam-v<N>'` in `docs/sw.js` (keeping the Network-First fetch handler + `activate` stale-cache purge) before running `sync_trifolder.py`.
 
-### 3.3 Mandatory Pre-Push Headless Chrome Scroll & Visual QA Audit
-Run the bundled auditor before every commit/push:
+### 3.3 Mandatory Pre-Push Hierarchy Validator & Headless Chrome Visual QA Audit
+Run both validators before every commit/push:
 ```bash
+# 1. Top-Down Hierarchy & Single-Home Placement Validator (0 violations required)
+python3 ~/.gemini/config/skills/gurukuladesam-website-architecture/scripts/validate_taxonomy_hierarchy.py \
+  /home/shishyan/GitHub/Shishyan/GuruKulaDesam/docs
+
+# 2. Headless Chrome Scroll & JS Error Auditor across all pages
 /home/shishyan/GuruKulaDesam_Local/.venv/bin/python \
   ~/.gemini/config/skills/gurukuladesam-website-architecture/scripts/audit_site_pages.py \
   --site-dir /home/shishyan/GitHub/Shishyan/GuruKulaDesam/site \
   --screenshots-dir /tmp/gkd_qa_shots
 ```
-- Must pass with **`0` inline script syntax errors**, **`0` runtime `pageerror` exceptions**, **`unified_nav=1` on all pages**, and **every page `<= 4.5x` scrolls** (`<= 3.0x` expected).
+- Must pass with **`0` hierarchy violations**, **`0` inline script syntax errors**, **`0` runtime `pageerror` exceptions**, **`unified_nav=1` on all pages**, and **every page `<= 4.5x` scrolls** (`<= 3.0x` expected).
 - Visually inspect screenshots of modified pages with `read_file` to verify contrast, alignment, and closed modal states.
+
+### 3.5 Autonomous GitHub Actions YouTube Sync (`.github/workflows/sync-youtube.yml`)
+- Runs every 3 hours (`0 */3 * * *`) + `workflow_dispatch`.
+- Executes `python tools/youtube/sync_live_youtube_to_site.py`, which fetches `/videos` and `/shorts` from `@guru-kula-desam`, `@GuruKulaDesam`, and `@GuruKulaDesam2` via zero-quota `yt-dlp --flat-playlist`, classifies every video through `tools/youtube/taxonomy_router.py` into its exact `neri -> sub_neri -> home_page`, rebuilds `catalog.json`, `catalog.js`, and all 11 subpage `PAGE_ITEMS`, runs `validate_taxonomy_hierarchy.py` + `sync_trifolder.py --source docs`, commits/pushes to `master`, and **deploys `site/` directly to GitHub Pages** (`deploy_pages` job).
 
 ### 3.4 Clean Git-Worktree Deployment (Never Touch Uncommitted Root Files)
 `/home/shishyan/GitHub/Shishyan/GuruKulaDesam` frequently holds active video-production or lyrics files in its working tree. Always deploy website changes through an isolated detached worktree:

@@ -2,21 +2,30 @@ name: Near-Live YouTube Sync
 
 on:
   schedule:
-    # Runs every 3 hours
+    # Automatically syncs newly published YouTube videos every 3 hours
     - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-youtube-sync"
+  cancel-in-progress: false
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    outputs:
+      updated: ${{ steps.commit_changes.outputs.updated }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          lfs: false
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,19 +37,49 @@ jobs:
           python -m pip install --upgrade pip
           pip install yt-dlp
 
-      - name: Run YouTube Near-Live Sync
+      - name: Run Top-Down YouTube Sync & Hierarchy Validator
         run: |
           python tools/youtube/sync_live_youtube_to_site.py
+          python tools/website_architecture/scripts/validate_taxonomy_hierarchy.py docs
 
-      - name: Commit and Push if Changes Detected
+      - name: Commit and Push if New Videos Detected
+        id: commit_changes
         run: |
           git config --global user.name "Guru Kula Desam Bot"
           git config --global user.email "bot@gurukuladesam.org"
           if [ -n "$(git status --porcelain docs/ site/ assets/ *.html master_all_598_songs_catalog.json)" ]; then
             git add docs/ site/ assets/ *.html master_all_598_songs_catalog.json
-            git commit -m "chore(youtube): automated sync of newly published YouTube videos"
+            git commit -m "chore(youtube): automated top-down sync of newly published YouTube videos"
+            git pull --rebase origin master
             git push origin master
+            echo "updated=true" >> "$GITHUB_OUTPUT"
           else
             echo "No new YouTube videos detected. Repository is already in sync."
+            echo "updated=false" >> "$GITHUB_OUTPUT"
           fi
 
+  deploy_pages:
+    needs: sync
+    if: needs.sync.outputs.updated == 'true' || github.event_name == 'workflow_dispatch'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Latest Master
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          lfs: false
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

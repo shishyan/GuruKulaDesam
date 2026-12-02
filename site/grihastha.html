@@ -176,8 +176,8 @@
         <div class="gkd-nav-item">
           <a href="puranas.html" class="gkd-nav-link">நூலகம் &#9662;</a>
           <div class="gkd-nav-drop">
-            <a href="puranas.html">📚 24 புராண இதிகாசக் கதைகள்</a>
-            <a href="moola-nool.html">📜 26 மூல சாத்திர நூலகம்</a>
+            <a href="puranas.html">📚 23 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 15 மூல சாத்திர நூலகம்</a>
             <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
             <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
           </div>
@@ -192,7 +192,9 @@
             <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
             <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
             <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="thala-varalaru.html">🛕 திருக்கோயில் தல வரலாறு</a>
             <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="vedanta-yoga.html">☸️ உபநிடத &amp; யோக தியானம்</a>
             <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
           </div>
         </div>
@@ -216,8 +218,35 @@
     </div>
   </header>
   <main class="main-content">
-    <div class="gkd-clean-header"><div><h1>🏠 இல்லற தர்மம் &amp; மாண்புறு குடும்ப சாசனம்</h1><p>பஞ்ச மகா யக்ஞ தினசரி டிராக்கர் மற்றும் குடும்ப நல்லிணக்க நெறிமுறைகள்.</p></div></div>
+    <div class="gkd-clean-header">
+      <div>
+        <h1>🏠 இல்லற தர்மம் &amp; மாண்புறு குடும்ப சாசனம்</h1>
+        <p>இல்லற நெறி (1.1–1.7) • பஞ்ச மகா யக்ஞ தினசரி டிராக்கர், குடும்ப சாசனம் &amp; இல்லற இசைப் பாடல்கள்.</p>
+      </div>
+      <span class="item-count-badge" id="itemCountBadge" style="font-size:0.84rem;"></span>
+    </div>
 
+    <div class="gkd-mode-tabs no-print" role="tablist">
+      <button type="button" class="gkd-mode-tab active" onclick="switchGkdModeTab('grih', 'grihPracticePane', this)">🏠 1. பஞ்ச மகா யக்ஞ டிராக்கர் &amp; குடும்ப சாசனம்</button>
+      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('grih', 'grihVideosPane', this)">🎬 2. இல்லற நெறி &amp; தாலாட்டுப் பாடல்கள்</button>
+    </div>
+
+    <section id="grihVideosPane" data-mode-group="grih" class="gkd-mode-pane no-print">
+      <div class="controls-panel" style="margin-bottom:16px; padding:12px 16px;">
+        <div class="search-box">
+          <input type="text" placeholder="சம்சாரம் என்பது வீணை, தாலாட்டு, இல்லறப் பாடல்கள் தேடுக..." oninput="onSearchInput(this.value)">
+        </div>
+        <div class="filter-actions">
+          <button class="filter-btn active" id="filter-all" onclick="setTypeFilter('all')">அனைத்தும்</button>
+          <button class="filter-btn" id="filter-film" onclick="setTypeFilter('film')">🎬 படங்கள்</button>
+          <button class="filter-btn" id="filter-audio" onclick="setTypeFilter('audio')">🎵 இசை</button>
+          <button class="filter-btn" id="filter-short" onclick="setTypeFilter('short')">⚡ Shorts</button>
+        </div>
+      </div>
+      <div class="cards-grid" id="cardsGrid"></div>
+    </section>
+
+    <section id="grihPracticePane" data-mode-group="grih" class="gkd-mode-pane active">
     <div class="hero-banner" id="grihasthaHero">
       <div class="sacred-tag"><svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;margin-right:6px;vertical-align:middle;"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg> உன்னத இல்லற தர்ம சாதனா மையம் • GRIHASTHA DHARMA</div>
       <h1>இல்லற தர்மம் &amp; மாண்புறு குடும்ப சாசனம்</h1>
@@ -648,13 +677,26 @@
       </div>
     </div>
     </section>
-
-
-    
-
-    <!-- ============================================================== -->
+    </section>
 
 </main>
+
+  <div class="player-modal no-print" id="playerModal" onclick="if(event.target === this) closePlayer()">
+    <div class="player-modal-box" id="playerModalBox">
+      <div class="modal-header">
+        <div class="modal-title" id="modalTitle">இப்போது ஒலிக்கிறது</div>
+        <div class="modal-header-actions">
+          <button type="button" class="modal-fullscreen-btn" onclick="toggleModalFullscreen()">முழுத்திரை</button>
+          <button type="button" class="modal-scroll-btn" onclick="scrollToModalDetails()">வரிகள் &amp; பொருள்</button>
+          <button type="button" class="modal-close-btn" onclick="closePlayer()">மூடுக &#10005;</button>
+        </div>
+      </div>
+      <div class="modal-iframe-wrapper" id="modalIframeWrapper">
+        <iframe id="modalIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <div class="modal-details" id="modalDetails"></div>
+    </div>
+  </div>
 
             <!-- UNIFIED WHISPER-QUIET 1-LINE FOOTER -->
   <footer class="gkd-site-footer no-print" id="siteFooter">
@@ -673,9 +715,12 @@
     </div>
   </footer>
 
+  <script src="assets/data/vedic_taxonomy.js"></script>
   <script src="assets/data/catalog.js"></script>
   <script src="assets/js/main.js?v=6.0"></script>
   <script>
+    const PAGE_ITEMS = [{"id": "b-FcuF06jHI", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 1) | Periyazhvar Lullaby Part 1 Cinematic Film", "type": "film", "is_short": false, "duration": 296, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 1) | Periyazhvar Lullaby Part 1 Cinematic Film\n\nOfficial YouTube: https://www.youtube.com/watch?v=b-FcuF06jHI\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "LBcuDwnrypQ", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 2) | Periyazhvar Lullaby Part 2 Cinematic Film", "type": "film", "is_short": false, "duration": 253, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 2) | Periyazhvar Lullaby Part 2 Cinematic Film\n\nOfficial YouTube: https://www.youtube.com/watch?v=LBcuDwnrypQ\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "wCyrA4Be7cE", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 3) | Periyazhvar Lullaby Part 3 Cinematic Film", "type": "film", "is_short": false, "duration": 327, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 3) | Periyazhvar Lullaby Part 3 Cinematic Film\n\nOfficial YouTube: https://www.youtube.com/watch?v=wCyrA4Be7cE\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "JGslKeAreOE", "title": "சம்சாரம் என்பது வீணை (REMIX) 2026 | Samsaram Enbathu Veenai | Full Song Film", "type": "film", "is_short": false, "duration": 304, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "சம்சாரம் என்பது வீணை (REMIX) 2026 | Samsaram Enbathu Veenai | Full Song Film\n\nOfficial YouTube: https://www.youtube.com/watch?v=JGslKeAreOE\n#GuruKulaDesam", "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்", "source": "திருவருட்பா / தேசிய ஆன்மீகப் பனுவல்", "lyrics": "அருட்பெருஞ் சோதி அருட்பெருஞ் சோதி\nதனிப்பெருங் கருணை அருட்பெருஞ் சோதி!\nஎல்லா உயிர்களும் இன்புற்று வாழ்க!", "meaning": "உயிர்களிடத்தில் காட்டும் இரக்கமே கடவுள் நிலை என்னும் சுத்த சன்மார்க்க நெறியும், ஆன்ம நேய ஒருமைப்பாடும் விளக்கும் அருள் பனுவல்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.3", "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்", "age_band": "16-18", "age_label": "16–18 வயது • மேல்நிலை"}, {"id": "dUYaclHH6Tk", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (I)", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (I)\n\nOfficial YouTube: https://www.youtube.com/watch?v=dUYaclHH6Tk\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "GCea1CAcjl8", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (II)", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (II)\n\nOfficial YouTube: https://www.youtube.com/watch?v=GCea1CAcjl8\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "0W1FqHOYwDc", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (III)", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (III)\n\nOfficial YouTube: https://www.youtube.com/watch?v=0W1FqHOYwDc\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "28Xnfhctf0I", "title": "சம்சாரம் என்பது வீணை (REMIX) 2026", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "சம்சாரம் என்பது வீணை (REMIX) 2026\n\nOfficial YouTube: https://www.youtube.com/watch?v=28Xnfhctf0I\n#GuruKulaDesam", "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்", "source": "திருவருட்பா / தேசிய ஆன்மீகப் பனுவல்", "lyrics": "அருட்பெருஞ் சோதி அருட்பெருஞ் சோதி\nதனிப்பெருங் கருணை அருட்பெருஞ் சோதி!\nஎல்லா உயிர்களும் இன்புற்று வாழ்க!", "meaning": "உயிர்களிடத்தில் காட்டும் இரக்கமே கடவுள் நிலை என்னும் சுத்த சன்மார்க்க நெறியும், ஆன்ம நேய ஒருமைப்பாடும் விளக்கும் அருள் பனுவல்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.3", "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்", "age_band": "16-18", "age_label": "16–18 வயது • மேல்நிலை"}, {"id": "nPUPoPv-q4k", "title": "📖 நற்செய்கை — பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 1) | Periyazhvar Lullaby Part 1 #Shorts", "type": "short", "is_short": true, "duration": 55, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies", "YouTube Shorts"], "category": "illara_family", "home_page": "grihastha.html", "description": "📖 நற்செய்கை — பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 1) | Periyazhvar Lullaby Part 1 #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=nPUPoPv-q4k\n#GuruKulaDesam", "author": "பெரியாழ்வார் / பாரம்பரிய மழலைத் தாலாட்டு", "source": "பெரியாழ்வார் பிள்ளைத்தமிழ் & மழலை அன்பு மரபு", "lyrics": "", "meaning": "அன்பும் அறனும் நிறைந்த இல்வாழ்க்கை நல்லிணக்கத்தையும் மழலைப் பண்பையும் வளர்க்கும் இல்லற நெறிப் படைப்பு.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "O24x-Wu_8UU", "title": "📖 நற்செய்கை — பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 3) | Periyazhvar Lullaby Part 3 #Shorts", "type": "short", "is_short": true, "duration": 55, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies", "YouTube Shorts"], "category": "illara_family", "home_page": "grihastha.html", "description": "📖 நற்செய்கை — பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 3) | Periyazhvar Lullaby Part 3 #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=O24x-Wu_8UU\n#GuruKulaDesam", "author": "பெரியாழ்வார் / பாரம்பரிய மழலைத் தாலாட்டு", "source": "பெரியாழ்வார் பிள்ளைத்தமிழ் & மழலை அன்பு மரபு", "lyrics": "", "meaning": "அன்பும் அறனும் நிறைந்த இல்வாழ்க்கை நல்லிணக்கத்தையும் மழலைப் பண்பையும் வளர்க்கும் இல்லற நெறிப் படைப்பு.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "3JQffYMRUq4", "title": "📖 நற்சொல் — பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 2) | Periyazhvar Lullaby Part 2 #Shorts", "type": "short", "is_short": true, "duration": 55, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies", "YouTube Shorts"], "category": "illara_family", "home_page": "grihastha.html", "description": "📖 நற்சொல் — பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 2) | Periyazhvar Lullaby Part 2 #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=3JQffYMRUq4\n#GuruKulaDesam", "author": "பெரியாழ்வார் / பாரம்பரிய மழலைத் தாலாட்டு", "source": "பெரியாழ்வார் பிள்ளைத்தமிழ் & மழலை அன்பு மரபு", "lyrics": "", "meaning": "அன்பும் அறனும் நிறைந்த இல்வாழ்க்கை நல்லிணக்கத்தையும் மழலைப் பண்பையும் வளர்க்கும் இல்லற நெறிப் படைப்பு.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}];
+    initPage(PAGE_ITEMS);
     // --- Daily Grihastha Dharma Habit Tracker Logic ---
     function updateDharmaTracker() {
       const yajnas = ['brahma', 'deva', 'pitru', 'manushya', 'bhuta'];
