@@ -39,12 +39,15 @@ DAILY_SLOTS_IST = [
     (20, 0),
 ]
 
-CHESS_KEYWORDS = ("chess", "carlsen", "gukesh", "sindarov", "praggnanandhaa", "anand", "grandmaster")
+CHESS_KEYWORDS = ("chess", "carlsen", "gukesh", "sindarov", "praggnanandhaa", "anand", "grandmaster", "kasparov", "fischer", "morphy", "polgar", "ding liren", "tal")
+PLAYLIST_CHESS_MASTER = "PLFSfdUEGuD-I"
+PLAYLIST_CHESS_WCH = "PLc3yFsNms_3s"
+PLAYLIST_CHESS_MAGNUS = "PLPrH_6w19AMM"
 
 # Explicit Wave Priority Map:
 #   Wave 0 (1..4): Newly completed 2026 World Championship Geneva Games 3–6 (Sindarov vs Gukesh)
-#   Wave 1 (5..15): Earlier World Championship & Sindarov/Gukesh battles
-#   Wave 2 (21..45): GM Masterpieces (Magnus Carlsen, Viswanathan Anand, Gukesh, Praggnanandhaa)
+#   Wave 1 (5..20): Gukesh & Sindarov World Championship, Candidates & Olympiad Gold Clashes
+#   Wave 2 (21..60): Iconic World Championship & Grandmaster Masterpieces (Magnus, Anand, Kasparov, Fischer, Tal, Polgar, Ding, Morphy)
 PRIORITY_ORDER_MAP = {
     # Wave 0: 2026 World Chess Championship Geneva Games 3, 4, 5, 6 (chronological match story!)
     "Ep32_WCh2026_Game3_Sindarov_Gukesh": 1,
@@ -60,15 +63,15 @@ PRIORITY_ORDER_MAP = {
     "Ep28_WeiYi_Sindarov_2025_WorldCup_Crown": 10,
     "Ep29_Sindarov_Caruana_2026_Candidates": 11,
     "Ep30_Nakamura_Sindarov_2026_Candidates": 12,
-    # Wave 1B: Gukesh & Sindarov Signature Super-GM Climbs
+    # Wave 1B: Gukesh & Sindarov Signature Super-GM & Olympiad Gold Climbs
     "Ep19_Gukesh_Carlsen_2025_Norway": 13,
     "Ep13_Sindarov_Firouzja_2021_WorldCup": 14,
     "Ep14_Carlsen_Sindarov_2024_Summit": 15,
     "Ep15_Gukesh_Abdusattorov_2022_Biel": 16,
     "Ep16_Gukesh_Firouzja_2023_Norway": 17,
-    "Ep17_Gukesh_Maghsoodloo_2024_Olympiad": 18,
-    "Ep24_Pragg_Gukesh_2025_Sinquefield": 19,
-    # Wave 2: World Championship & Grandmaster Masterpieces (Magnus, Anand, Gukesh, Pragg)
+    "Ep47_Gukesh_Caruana_2024_Olympiad_R10": 18,
+    "Ep48_Vidit_Gukesh_2024_Candidates_R8": 19,
+    # Wave 2: World Championship & Grandmaster Masterpieces (Magnus, Anand, Gukesh, Pragg, Kasparov, Fischer, Tal, Ding, Polgar, Morphy)
     "Ep36_Carlsen_Karjakin_2016_WCh_QueenSac": 20,
     "Ep37_Aronian_Anand_2013_TataSteel_Immortal": 21,
     "Ep38_Gukesh_WeiYi_2024_Olympiad_Gold": 22,
@@ -80,17 +83,30 @@ PRIORITY_ORDER_MAP = {
     "Ep44_Pragg_Gukesh_2024_Candidates_R2": 28,
     "Ep45_Nepo_Carlsen_2021_WCh_Game9_Crown": 29,
     "Ep46_Carlsen_Nakamura_2011_London_Crush": 30,
+    "Ep49_Kasparov_Topalov_1999_Wijk_Immortal": 37,
+    "Ep50_Nepo_Ding_2023_WCh_SelfPin_Crown": 38,
+    "Ep51_Fischer_Spassky_1972_WCh_Game6": 39,
+    "Ep52_BaiJinshi_DingLiren_2017_Immortal": 40,
+    "Ep53_Aronian_Carlsen_2017_Norway_GreekGift": 45,
+    "Ep54_Botvinnik_Tal_1960_WCh_Game6_KnightSac": 46,
+    "Ep55_Kramnik_Anand_2008_Bonn_WCh_Game3": 47,
+    "Ep56_Kasparov_Karpov_1990_Lyon_WCh_Game20": 48,
+    "Ep57_Polgar_Kasparov_2002_Historic_Victory": 49,
+    "Ep58_Carlsen_Firouzja_2021_Norway_Endgame": 50,
+    "Ep59_Ivanchuk_Kasparov_1991_Linares_Masterpiece": 51,
+    "Ep60_Morphy_DukeKarl_1858_Paris_Opera_Immortal": 52,
+    "Ep61_Carlsen_Pragg_2024_Kolkata_Attack": 53,
     # Earlier Magnus & Pragg episodes
-    "Ep07_Carlsen_Kramnik_2009_London": 31,
-    "Ep08_Carlsen_Topalov_2010_Nanjing": 32,
-    "Ep09_Carlsen_Aronian_2012_London": 33,
-    "Ep10_Carlsen_Nakamura_2013_TataSteel": 34,
-    "Ep11_Anand_Carlsen_2013_Chennai_WCh": 35,
-    "Ep12_Carlsen_Caruana_2014_Shamkir_Peak2882": 36,
-    "Ep20_Pragg_Topalov_2020_Gibraltar": 41,
-    "Ep21_Pragg_Nakamura_2023_WorldCup": 42,
-    "Ep22_Pragg_Ding_2024_TataSteel": 43,
-    "Ep23_Pragg_Carlsen_2024_Norway": 44,
+    "Ep07_Carlsen_Kramnik_2009_London": 61,
+    "Ep08_Carlsen_Topalov_2010_Nanjing": 62,
+    "Ep09_Carlsen_Aronian_2012_London": 63,
+    "Ep10_Carlsen_Nakamura_2013_TataSteel": 64,
+    "Ep11_Anand_Carlsen_2013_Chennai_WCh": 65,
+    "Ep12_Carlsen_Caruana_2014_Shamkir_Peak2882": 66,
+    "Ep20_Pragg_Topalov_2020_Gibraltar": 71,
+    "Ep21_Pragg_Nakamura_2023_WorldCup": 72,
+    "Ep22_Pragg_Ding_2024_TataSteel": 73,
+    "Ep23_Pragg_Carlsen_2024_Norway": 74,
 }
 
 BANNED_CTA_PHRASES = (
@@ -615,6 +631,21 @@ def main():
                 }
                 if pub_at:
                     entry["scheduledPublishAt"] = pub_at
+                else:
+                    # Immediately add newly public Chess episodes to canonical @influenzian Chess playlists
+                    for pl_id, cond in (
+                        (PLAYLIST_CHESS_MASTER, True),
+                        (PLAYLIST_CHESS_WCH, any(k in ep_id for k in ("WCh2026", "Sindarov", "Gukesh"))),
+                        (PLAYLIST_CHESS_MAGNUS, "Carlsen" in ep_id),
+                    ):
+                        if cond:
+                            try:
+                                yt.playlistItems().insert(
+                                    part="snippet",
+                                    body={"snippet": {"playlistId": pl_id, "resourceId": {"kind": "youtube#video", "videoId": vid}}},
+                                ).execute()
+                            except Exception:
+                                pass
                 registry["published"][ep_id] = entry
                 reg_path.write_text(json.dumps(registry, indent=2), encoding="utf-8")
                 uploaded_count += 1
