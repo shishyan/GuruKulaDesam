@@ -2,19 +2,19 @@ name: Multi-Channel Companion Short Auto-Scheduler (All 5 YouTube Channels)
 
 on:
   schedule:
-    # Runs every 2 hours to detect newly posted full-length videos across all 5 channels
+    # Runs every 2 hours (including 08:15 UTC = 01:45 PM IST right after YouTube Midnight PT quota reset)
     - cron: '15 */2 * * *'
   workflow_dispatch:
     inputs:
       channel:
-        description: 'Target channel (all, karmicgenie, guru-kula-desam, gurukuladesam, gurukuladesam2, influenzian)'
+        description: 'Target channel (all, guru-kula-desam, karmicgenie, gurukuladesam, gurukuladesam2, influenzian)'
         required: false
-        default: 'all'
+        default: 'guru-kula-desam,karmicgenie'
         type: string
       max_per_channel:
         description: 'Max new companion Shorts to create per channel in this run'
         required: false
-        default: '2'
+        default: '3'
         type: string
       publish_now:
         description: 'Publish immediately as Public instead of scheduling at next slot (true/false)'
@@ -24,6 +24,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: multi-channel-auto-shorts
+  cancel-in-progress: false
 
 jobs:
   companion_shorts:
@@ -36,37 +40,74 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python 3.11
+      - name: Set up Python 3.12 (required by google-colab-cli)
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
-      - name: Install FFmpeg, yt-dlp & YouTube API Dependencies
+      - name: Install FFmpeg, Tamil Fonts, rclone, Deno JS Runtime, Colab CLI & YouTube Dependencies
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg rclone unzip curl fonts-noto-core fonts-taml fonts-indic
+          fc-cache -f
+          curl -fsSL https://deno.land/install.sh | DENO_INSTALL=/usr/local sh >/dev/null 2>&1 || true
           python -m pip install --upgrade pip
-          pip install google-api-python-client google-auth-oauthlib google-auth-httplib2 yt-dlp
+          pip install -q google-colab-cli google-api-python-client google-auth-oauthlib google-auth-httplib2 yt-dlp numpy
 
-      - name: Restore OAuth Tokens for All 5 Channels from GitHub Secrets
+      - name: Restore Multi-Project OAuth Tokens, rclone Drive Remote & Colab ADC Credentials
         env:
           KARMICGENIE_OAUTH_TOKEN: ${{ secrets.KARMICGENIE_OAUTH_TOKEN }}
           KARMICGENIE_OAUTH_TOKEN_2: ${{ secrets.KARMICGENIE_OAUTH_TOKEN_2 }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
           GURUKULADESAM_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN }}
           GURUKULADESAM_OAUTH_TOKEN_2: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN_2 }}
           GURUKULADESAM2_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM2_OAUTH_TOKEN }}
           GURUKULADESAM2_OAUTH_TOKEN_2: ${{ secrets.GURUKULADESAM2_OAUTH_TOKEN_2 }}
           INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
+          YT_STORAGE_STATE_JSON: ${{ secrets.YT_STORAGE_STATE_JSON }}
         run: |
-          mkdir -p data/credentials/tokens data/credentials/tokens_karmicgenie data/credentials/tokens_gurukuladesam data/credentials/tokens_gurukuladesam2 data/credentials/tokens_influenzian
+          mkdir -p data/credentials/tokens data/credentials/tokens_karmicgenie data/credentials/tokens_gurukuladesam data/credentials/tokens_gurukuladesam2 data/credentials/tokens_influenzian ~/.config/rclone ~/.config/colab-cli
+          if [ -n "$YT_STORAGE_STATE_JSON" ]; then
+            printf "%s" "$YT_STORAGE_STATE_JSON" > /tmp/yt_storage_state.json
+            python - << 'PYEOF'
+import json
+from pathlib import Path
+raw = Path("/tmp/yt_storage_state.json").read_text(encoding="utf-8").strip()
+if raw.startswith("{"):
+    data = json.loads(raw)
+    lines = ["# Netscape HTTP Cookie File"]
+    for c in data.get("cookies", []):
+        dom = c.get("domain", "")
+        if not dom:
+            continue
+        sub = "TRUE" if dom.startswith(".") else "FALSE"
+        path = c.get("path", "/")
+        sec = "TRUE" if c.get("secure") else "FALSE"
+        exp = max(0, int(float(c.get("expires", 0) or 0)))
+        lines.append(f"{dom}\t{sub}\t{path}\t{sec}\t{exp}\t{c.get('name','')}\t{c.get('value','')}")
+    Path("/tmp/yt_cookies.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+else:
+    Path("/tmp/yt_cookies.txt").write_text(raw + "\n", encoding="utf-8")
+PYEOF
+          fi
           if [ -n "$KARMICGENIE_OAUTH_TOKEN_2" ]; then
             printf "%s" "$KARMICGENIE_OAUTH_TOKEN_2" > data/credentials/token_karmicgenie.json
             printf "%s" "$KARMICGENIE_OAUTH_TOKEN_2" > data/credentials/tokens_karmicgenie/token_472322435541.json
           fi
           if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
             printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token.json
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_472322435541.json
             printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/tokens/token_472322435541.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_gkd_942198183044.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" > data/credentials/token_gkd_839236964216.json
           fi
           if [ -n "$GURUKULADESAM_OAUTH_TOKEN" ]; then
             printf "%s" "$GURUKULADESAM_OAUTH_TOKEN" > data/credentials/token_gurukuladesam.json
@@ -86,11 +127,21 @@ jobs:
             printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/token_influenzian.json
             printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/tokens_influenzian/token_942198183044.json
           fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$COLAB_ADC_JSON" ]; then
+            printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
+            chmod 600 ~/.config/colab-cli/adc.json
+          fi
 
-      - name: Detect New Full-Length Videos & Schedule Companion Shorts Across Long-Form Channels
+      - name: Detect Music Videos & Full-Length Uploads and Schedule Companion Shorts
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
+          COLAB_CLI_AUTH: adc
         run: |
           CH="${{ github.event.inputs.channel || 'guru-kula-desam,karmicgenie' }}"
-          MAX_PER="${{ github.event.inputs.max_per_channel || '1' }}"
+          MAX_PER="${{ github.event.inputs.max_per_channel || '3' }}"
           PUB_NOW_FLAG=""
           if [ "${{ github.event.inputs.publish_now }}" = "true" ]; then
             PUB_NOW_FLAG="--publish-now"
