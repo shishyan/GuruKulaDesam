@@ -1,6 +1,23 @@
-// Complete Curated Web Catalog (4x7 Vedic Sub-Categories & Ages 4-18 Grouped Productions)
+// Complete Curated Web Catalog (Sacred Musical Productions & Films)
 window.GKD_SITE_CATALOG = {
   "thirukkural": [
+    {
+      "id": "x5LCIZF_vrM",
+      "title": "புதன்கிழமை பெருமாள் திவ்ய தரிசனம் & திருக்குறள் அறம் தொகுப்பு | காலை நேர மங்கள இசை",
+      "type": "audio",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "playlists": [
+        "Discography",
+        "திருக்குறள் | Thirukkural — Master Collection"
+      ],
+      "category": "thirukkural",
+      "description": "திருக்குறள் - அதிகாரம் None: அதிகாரம் None | Chapter None\n\nOfficial YouTube: https://www.youtube.com/watch?v=x5LCIZF_vrM\n\n#Thirukkural #Chapter None #GuruKulaDesam",
+      "author": "திருவள்ளுவர் (Thiruvalluvar)",
+      "source": "திருக்குறள் — அதிகாரம்: அதிகாரம் None",
+      "lyrics": "",
+      "meaning": "திருவள்ளுவர் அருளிய உலகப் பொதுமறை திருக்குறள் நன்னெறிப் பாடல்."
+    },
     {
       "id": "hUlWKw_f2d8",
       "title": "அதிகாரம் 109 - தகையணங்குறுத்தல் | Thagaiyanangurutthal - Beauty's Enchantment | Guru Kula Desam",
