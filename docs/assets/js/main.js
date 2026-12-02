@@ -5155,4 +5155,19 @@ window.openCurrentDiscographyVideo = openCurrentDiscographyVideo;
   window.addEventListener('load', () => {
     setTimeout(initGlobalSlowRevealSubPages, 100);
   });
+
+  // Auto-load universal Gmail / Google Sign-In & Sign-Up widget across all pages
+  function ensureGlobalGoogleAuthScript() {
+    if (window.GkdGoogleAuth || document.querySelector('script[src*="gkd-google-auth.js"]')) return;
+    if (!document.querySelector('.gkd-site-nav')) return;
+    const s = document.createElement('script');
+    s.src = 'assets/js/gkd-google-auth.js?v=6.0';
+    s.defer = true;
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', ensureGlobalGoogleAuthScript);
+  } else {
+    ensureGlobalGoogleAuthScript();
+  }
 })();

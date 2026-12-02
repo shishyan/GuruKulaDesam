@@ -250,9 +250,11 @@
         <!-- LEFT: ENROLLMENT FORM -->
         <div class="gkd-enroll-panel no-print">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
-            <h2 style="color:#fde68a; font-size:1.06rem; margin:0;">📝 உடனடி மாணவர் பதிவுப் படிவம்</h2>
+            <h2 style="color:#fde68a; font-size:1.06rem; margin:0;">📝 மாணவர் சேர்க்கை &amp; Gmail உள்நுழைவு</h2>
             <span style="font-size:0.74rem; font-weight:800; color:#6ee7b7; background:rgba(16,185,129,0.14); border:1px solid rgba(52,211,153,0.4); padding:2px 9px; border-radius:999px;">100% இலவசம்</span>
           </div>
+
+          <div id="gkdAdmissionsGoogleMount"></div>
 
           <form id="gkdEnrollmentForm" onsubmit="return handleGkdEnrollmentSubmit(event)">
             <div class="gkd-form-row">
@@ -260,6 +262,13 @@
                 <label for="enrStudentName">மாணவர் பெயர் *</label>
                 <input type="text" id="enrStudentName" placeholder="எ.கா: செல்வன் கவின் / செல்வி மீனாட்சி" required>
               </div>
+              <div class="gkd-field">
+                <label for="enrStudentEmail">Gmail முகவரி (Sign-Up / Sign-In)</label>
+                <input type="email" id="enrStudentEmail" placeholder="student.name@gmail.com" oninput="previewEnrollmentDraft()">
+              </div>
+            </div>
+
+            <div class="gkd-form-row">
               <div class="gkd-field">
                 <label for="enrAgeBand">வயதுப் பிரிவு *</label>
                 <select id="enrAgeBand" onchange="onAgeBandChange(this.value)">
@@ -271,24 +280,24 @@
                   <option value="18+">18+ வயது (உயர்கல்வி வித்யாபீடம்)</option>
                 </select>
               </div>
-            </div>
-
-            <div class="gkd-form-row">
               <div class="gkd-field">
                 <label for="enrGradeSelect">சேரும் வகுப்பு / பாடநெறி *</label>
                 <select id="enrGradeSelect" onchange="previewEnrollmentDraft()"></select>
               </div>
-              <div class="gkd-field">
-                <label for="enrTrackSelect">கற்றல் தடம் (வார்ப்புரு) *</label>
-                <select id="enrTrackSelect" onchange="previewEnrollmentDraft()"></select>
-              </div>
             </div>
 
             <div class="gkd-form-row">
               <div class="gkd-field">
+                <label for="enrTrackSelect">கற்றல் தடம் (வார்ப்புரு) *</label>
+                <select id="enrTrackSelect" onchange="previewEnrollmentDraft()"></select>
+              </div>
+              <div class="gkd-field">
                 <label for="enrSlotSelect">தினசரி விருப்பக் கற்றல் வேளை</label>
                 <select id="enrSlotSelect" onchange="previewEnrollmentDraft()"></select>
               </div>
+            </div>
+
+            <div class="gkd-form-row" style="grid-template-columns:1fr;">
               <div class="gkd-field">
                 <label for="enrParentName">பெற்றோர் / வழிகாட்டி பெயர் (விருப்பத்தேர்வு)</label>
                 <input type="text" id="enrParentName" placeholder="பெற்றோர் / ஆச்சார்ய வழிகாட்டி" oninput="previewEnrollmentDraft()">
@@ -336,6 +345,10 @@
               <div>
                 <div style="color:#94a3b8; font-size:0.71rem;">கற்றல் தடம் &amp; வேளை</div>
                 <div id="idCardTrackSlot" style="font-weight:700; color:#e2e8f0;">தினசரி 25-நிமிட நெறி</div>
+              </div>
+              <div id="idCardEmailWrap" style="grid-column: 1 / -1; display:none;">
+                <span style="color:#94a3b8; font-size:0.72rem;">Gmail கணக்கு: </span>
+                <strong id="idCardEmailText" style="color:#93c5fd; font-size:0.79rem;"></strong>
               </div>
               <div id="idCardMentorWrap" style="grid-column: 1 / -1; display:none;">
                 <span style="color:#94a3b8; font-size:0.72rem;">பெற்றோர் / வழிகாட்டி: </span>
@@ -424,6 +437,7 @@
   </footer>
 
   <script src="assets/data/online_school_courses.js?v=6.0"></script>
+  <script src="assets/js/gkd-google-auth.js?v=6.0"></script>
   <script src="assets/js/main.js?v=6.0"></script>
   <script>
     (function () {
@@ -513,6 +527,17 @@
         var trkEl = document.getElementById('idCardTrackSlot');
         if (trkEl) trkEl.textContent = track.short_ta + ' • ' + slot.short_ta;
 
+        var emWrap = document.getElementById('idCardEmailWrap');
+        var emTxt = document.getElementById('idCardEmailText');
+        if (emWrap && emTxt) {
+          if (prof.email) {
+            emWrap.style.display = 'block';
+            emTxt.textContent = prof.email + (prof.emailVerified ? ' ✓' : '');
+          } else {
+            emWrap.style.display = 'none';
+          }
+        }
+
         var mWrap = document.getElementById('idCardMentorWrap');
         var mName = document.getElementById('idCardMentorName');
         if (mWrap && mName) {
@@ -551,9 +576,13 @@
       window.previewEnrollmentDraft = function () {
         var cur = P.getProfile();
         var gVal = document.getElementById('enrGradeSelect').value;
+        var emVal = (document.getElementById('enrStudentEmail') ? document.getElementById('enrStudentEmail').value : '').trim().toLowerCase();
+        var draftId = emVal && P.deterministicStudentIdFromSeed ? P.deterministicStudentIdFromSeed(emVal) : cur.studentId;
         var draft = {
-          studentId: cur.studentId,
+          studentId: draftId,
           studentName: document.getElementById('enrStudentName').value.trim() || cur.studentName,
+          email: emVal || cur.email || '',
+          emailVerified: emVal && emVal === cur.email ? cur.emailVerified : false,
           ageBand: document.getElementById('enrAgeBand').value,
           enrolledGrade: gVal === 'higher' ? 'higher' : (parseInt(gVal, 10) || 1),
           collegiateProgram: pendingCollegiateProgram || cur.collegiateProgram,
@@ -568,17 +597,38 @@
       window.handleGkdEnrollmentSubmit = function (ev) {
         if (ev) ev.preventDefault();
         var gVal = document.getElementById('enrGradeSelect').value;
-        var saved = P.enrollStudent({
-          studentName: document.getElementById('enrStudentName').value.trim(),
-          ageBand: document.getElementById('enrAgeBand').value,
-          enrolledGrade: gVal === 'higher' ? 'higher' : (parseInt(gVal, 10) || 1),
-          collegiateProgram: pendingCollegiateProgram,
-          studyTrack: document.getElementById('enrTrackSelect').value,
-          preferredSlot: document.getElementById('enrSlotSelect').value,
-          parentOrMentorName: document.getElementById('enrParentName').value.trim()
-        });
+        var emVal = (document.getElementById('enrStudentEmail') ? document.getElementById('enrStudentEmail').value : '').trim().toLowerCase();
+        var nameVal = document.getElementById('enrStudentName').value.trim();
+        var enrolledGradeVal = gVal === 'higher' ? 'higher' : (parseInt(gVal, 10) || 1);
+        var saved;
+
+        if (emVal && window.GkdGoogleAuth && typeof window.GkdGoogleAuth.applyGmailIdentity === 'function') {
+          saved = window.GkdGoogleAuth.applyGmailIdentity(
+            { email: emVal, name: nameVal },
+            {
+              ageBand: document.getElementById('enrAgeBand').value,
+              enrolledGrade: enrolledGradeVal,
+              studyTrack: document.getElementById('enrTrackSelect').value,
+              preferredSlot: document.getElementById('enrSlotSelect').value,
+              parentOrMentorName: document.getElementById('enrParentName').value.trim()
+            }
+          );
+          if (pendingCollegiateProgram) {
+            saved = P.saveProfile({ collegiateProgram: pendingCollegiateProgram });
+          }
+        } else {
+          saved = P.enrollStudent({
+            studentName: nameVal,
+            ageBand: document.getElementById('enrAgeBand').value,
+            enrolledGrade: enrolledGradeVal,
+            collegiateProgram: pendingCollegiateProgram,
+            studyTrack: document.getElementById('enrTrackSelect').value,
+            preferredSlot: document.getElementById('enrSlotSelect').value,
+            parentOrMentorName: document.getElementById('enrParentName').value.trim()
+          });
+        }
         renderStudentIdCard(saved);
-        showToastMsg('✓ வாழ்த்துகள்! ' + saved.studentName + ' அவர்களின் சேர்க்கை (' + saved.studentId + ') உறுதி செய்யப்பட்டது.');
+        showToastMsg('✓ வாழ்த்துகள்! ' + saved.studentName + (saved.email ? ' (' + saved.email + ')' : '') + ' சேர்க்கை [' + saved.studentId + '] உறுதி செய்யப்பட்டது.');
         return false;
       };
 
@@ -644,6 +694,8 @@
 
       function hydrateFormFromProfile(prof) {
         document.getElementById('enrStudentName').value = prof.studentName || '';
+        var emInp = document.getElementById('enrStudentEmail');
+        if (emInp) emInp.value = prof.email || '';
         if (prof.ageBand && document.querySelector('#enrAgeBand option[value="' + prof.ageBand + '"]')) {
           document.getElementById('enrAgeBand').value = prof.ageBand;
         }
@@ -653,6 +705,12 @@
         document.getElementById('enrParentName').value = prof.parentOrMentorName || '';
         pendingCollegiateProgram = prof.collegiateProgram || '';
       }
+
+      window.addEventListener('gkd:auth-changed', function () {
+        var fresh = P.getProfile();
+        hydrateFormFromProfile(fresh);
+        renderStudentIdCard(fresh);
+      });
 
       document.addEventListener('DOMContentLoaded', function () {
         populateEnrollmentDropdowns();

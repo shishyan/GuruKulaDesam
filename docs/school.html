@@ -363,7 +363,8 @@
             '<div class="clean-card">' +
               '<div>' +
                 '<div style="font-size:0.75rem; color:#5eead4; font-weight:800;">🪪 ' + prof.studentId + ' • ' + course.courseCode + '</div>' +
-                '<h3 style="color:#fff; font-size:1.12rem; margin:6px 0;">' + (prof.studentName || 'வித்யா குடீரம் மாணவர்') + '</h3>' +
+                '<h3 style="color:#fff; font-size:1.12rem; margin:6px 0 4px;">' + (prof.studentName || 'வித்யா குடீரம் மாணவர்') + '</h3>' +
+                (prof.email ? '<div style="font-size:0.78rem; color:#93c5fd; margin-bottom:6px;">✉️ ' + prof.email + '</div>' : '') +
                 '<p style="color:#cbd5e1; font-size:0.84rem; line-height:1.55; margin:0 0 8px;">' + course.title_ta + ' • ' + track.short_ta + ' • ' + slot.short_ta + '</p>' +
                 '<div style="font-size:0.82rem; color:#fde68a; font-weight:700;">முன்னேற்றம்: ' + prog.gradeLessonsDone + ' / 56 பாடங்கள் (' + prog.gradePercent + '%)</div>' +
               '</div>' +
@@ -397,6 +398,18 @@
 
       window.selectSchoolGrade = renderExplorer;
       window.renderSchoolStudentDesk = renderSchoolStudentDesk;
+
+      window.addEventListener('gkd:auth-changed', function() {
+        syncHeaderStats();
+        if (window.GkdSchoolProfile) {
+          var p = window.GkdSchoolProfile.getProfile();
+          if (typeof p.enrolledGrade === 'number' && p.enrolledGrade >= 1 && p.enrolledGrade <= 12) {
+            activeG = p.enrolledGrade;
+          }
+        }
+        renderExplorer(activeG);
+        renderSchoolStudentDesk();
+      });
 
       document.addEventListener('DOMContentLoaded', function() {
         syncHeaderStats();
