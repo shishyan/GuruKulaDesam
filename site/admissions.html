@@ -218,7 +218,6 @@
             <a href="siddha.html">🌿 சித்த மருத்துவ நல்வாழ்வு</a>
             <a href="panpaadu.html">🎉 தமிழர் பண்பாடு &amp; விழாக்கள்</a>
             <a href="sannidhis.html">🛕 ஆசிரம மகா சந்நிதிகள்</a>
-            <a href="admissions.html">📋 மாணவர் சேர்க்கை</a>
             <a href="help.html">❓ உதவி வழிகாட்டி</a>
             <a href="about.html">🕉️ தத்துவ தரிசனம்</a>
           </div>
@@ -247,72 +246,28 @@
     <!-- TAB 1: INSTANT ENROLLMENT FORM + LIVE STUDENT ID CARD -->
     <section id="admStatus" data-mode-group="adm" class="gkd-mode-pane active">
       <div class="gkd-enroll-split">
-        <!-- LEFT: ENROLLMENT FORM -->
-        <div class="gkd-enroll-panel no-print">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
-            <h2 style="color:#fde68a; font-size:1.06rem; margin:0;">📝 மாணவர் சேர்க்கை &amp; Gmail உள்நுழைவு</h2>
-            <span style="font-size:0.74rem; font-weight:800; color:#6ee7b7; background:rgba(16,185,129,0.14); border:1px solid rgba(52,211,153,0.4); padding:2px 9px; border-radius:999px;">100% இலவசம்</span>
+        <!-- LEFT: ADMISSIONS PAUSED NOTICE -->
+        <div class="gkd-enroll-panel no-print" id="gkdAdmissionsPausedPanel">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+            <h2 style="color:#fde68a; font-size:1.08rem; margin:0;">🕊️ மாணவர் சேர்க்கை தற்காலிகமாக நிறுத்தப்பட்டுள்ளது</h2>
+            <span style="font-size:0.74rem; font-weight:800; color:#fca5a5; background:rgba(248,113,113,0.14); border:1px solid rgba(248,113,113,0.4); padding:2px 9px; border-radius:999px;">PAUSED</span>
           </div>
 
-          <div id="gkdAdmissionsGoogleMount"></div>
+          <p style="color:#cbd5e1; font-size:0.88rem; line-height:1.68; margin:0 0 14px;">
+            புதிய மாணவர் சேர்க்கை தற்போது தற்காலிகமாக நிறுத்தி வைக்கப்பட்டுள்ளது. அடுத்த சேர்க்கை அறிவிப்பு விரைவில் வெளியிடப்படும்.
+          </p>
+          <p style="color:#94a3b8; font-size:0.84rem; line-height:1.62; margin:0 0 16px;">
+            எனினும், தரம் 1 முதல் 12 வரையிலான அனைத்து வேத நெறிப் பாடங்களையும், புராணக் கதைகளையும், மூல சாத்திர நூல்களையும் எவ்விதப் பதிவும் இன்றித் திறந்தநிலையில் இலவசமாகப் பயிலலாம்.
+          </p>
 
-          <form id="gkdEnrollmentForm" onsubmit="return handleGkdEnrollmentSubmit(event)">
-            <div class="gkd-form-row">
-              <div class="gkd-field">
-                <label for="enrStudentName">மாணவர் பெயர் *</label>
-                <input type="text" id="enrStudentName" placeholder="எ.கா: செல்வன் கவின் / செல்வி மீனாட்சி" required>
-              </div>
-              <div class="gkd-field">
-                <label for="enrStudentEmail">Gmail முகவரி (Sign-Up / Sign-In)</label>
-                <input type="email" id="enrStudentEmail" placeholder="student.name@gmail.com" oninput="previewEnrollmentDraft()">
-              </div>
-            </div>
-
-            <div class="gkd-form-row">
-              <div class="gkd-field">
-                <label for="enrAgeBand">வயதுப் பிரிவு *</label>
-                <select id="enrAgeBand" onchange="onAgeBandChange(this.value)">
-                  <option value="4-6">4 – 6 வயது (மழலை &amp; பால அடிப்படை)</option>
-                  <option value="6-9" selected>6 – 9 வயது (தொடக்கப் பள்ளி 1–4)</option>
-                  <option value="10-13">10 – 13 வயது (நடுநிலைப் பள்ளி 5–8)</option>
-                  <option value="14-15">14 – 15 வயது (உயர்நிலைப் பள்ளி 9–10)</option>
-                  <option value="16-18">16 – 18 வயது (மேல்நிலைப் பள்ளி 11–12)</option>
-                  <option value="18+">18+ வயது (உயர்கல்வி வித்யாபீடம்)</option>
-                </select>
-              </div>
-              <div class="gkd-field">
-                <label for="enrGradeSelect">சேரும் வகுப்பு / பாடநெறி *</label>
-                <select id="enrGradeSelect" onchange="previewEnrollmentDraft()"></select>
-              </div>
-            </div>
-
-            <div class="gkd-form-row">
-              <div class="gkd-field">
-                <label for="enrTrackSelect">கற்றல் தடம் (வார்ப்புரு) *</label>
-                <select id="enrTrackSelect" onchange="previewEnrollmentDraft()"></select>
-              </div>
-              <div class="gkd-field">
-                <label for="enrSlotSelect">தினசரி விருப்பக் கற்றல் வேளை</label>
-                <select id="enrSlotSelect" onchange="previewEnrollmentDraft()"></select>
-              </div>
-            </div>
-
-            <div class="gkd-form-row" style="grid-template-columns:1fr;">
-              <div class="gkd-field">
-                <label for="enrParentName">பெற்றோர் / வழிகாட்டி பெயர் (விருப்பத்தேர்வு)</label>
-                <input type="text" id="enrParentName" placeholder="பெற்றோர் / ஆச்சார்ய வழிகாட்டி" oninput="previewEnrollmentDraft()">
-              </div>
-            </div>
-
-            <div id="enrAgeRecommendationHint" style="font-size:0.77rem; color:#7dd3fc; margin-bottom:8px;">
-              💡 பரிந்துரை: 6–9 வயதிற்கு தரம் 1–4 (GKD-101..104) • வாரம் 2 பாடங்கள் (56 பாடங்கள் / தரம்).
-            </div>
-
-            <button type="submit" class="gkd-enroll-submit-btn">
-              🪪 இப்போதே சேர்க்கையை உறுதி செய்க (100% இலவசம்)
-            </button>
-            <div id="enrStatusToast" style="display:none; margin-top:8px; padding:7px 11px; border-radius:9px; background:rgba(16,185,129,0.16); border:1px solid rgba(52,211,153,0.45); color:#a7f3d0; font-size:0.8rem; font-weight:700;"></div>
-          </form>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="school.html" class="gkd-enroll-submit-btn" style="text-decoration:none; text-align:center; flex:1; min-width:190px;">
+              🏛️ திறந்தநிலை வகுப்பறை போர்டல் &rarr;
+            </a>
+            <a href="syllabus.html" class="clean-pill" style="display:inline-flex; align-items:center; justify-content:center; padding:10px 16px;">
+              📋 பாடத்திட்ட வரைபடம்
+            </a>
+          </div>
         </div>
 
         <!-- RIGHT: DIGITAL GURUKULAM STUDENT IDENTITY CARD -->
@@ -431,7 +386,6 @@
         <a href="moola-nool.html">மூல நூல்கள்</a>
         <a href="syllabus.html">பாடத்திட்டம்</a>
         <a href="who-we-are.html">யார் நாம்?</a>
-        <a href="admissions.html">சேர்க்கை</a>
       </div>
     </div>
   </footer>
@@ -573,62 +527,10 @@
         }
       }
 
-      window.previewEnrollmentDraft = function () {
-        var cur = P.getProfile();
-        var gVal = document.getElementById('enrGradeSelect').value;
-        var emVal = (document.getElementById('enrStudentEmail') ? document.getElementById('enrStudentEmail').value : '').trim().toLowerCase();
-        var draftId = emVal && P.deterministicStudentIdFromSeed ? P.deterministicStudentIdFromSeed(emVal) : cur.studentId;
-        var draft = {
-          studentId: draftId,
-          studentName: document.getElementById('enrStudentName').value.trim() || cur.studentName,
-          email: emVal || cur.email || '',
-          emailVerified: emVal && emVal === cur.email ? cur.emailVerified : false,
-          ageBand: document.getElementById('enrAgeBand').value,
-          enrolledGrade: gVal === 'higher' ? 'higher' : (parseInt(gVal, 10) || 1),
-          collegiateProgram: pendingCollegiateProgram || cur.collegiateProgram,
-          studyTrack: document.getElementById('enrTrackSelect').value,
-          preferredSlot: document.getElementById('enrSlotSelect').value,
-          parentOrMentorName: document.getElementById('enrParentName').value.trim(),
-          enrolledStatus: cur.enrolledStatus
-        };
-        renderStudentIdCard(draft);
-      };
+      window.previewEnrollmentDraft = function () {};
 
       window.handleGkdEnrollmentSubmit = function (ev) {
         if (ev) ev.preventDefault();
-        var gVal = document.getElementById('enrGradeSelect').value;
-        var emVal = (document.getElementById('enrStudentEmail') ? document.getElementById('enrStudentEmail').value : '').trim().toLowerCase();
-        var nameVal = document.getElementById('enrStudentName').value.trim();
-        var enrolledGradeVal = gVal === 'higher' ? 'higher' : (parseInt(gVal, 10) || 1);
-        var saved;
-
-        if (emVal && window.GkdGoogleAuth && typeof window.GkdGoogleAuth.applyGmailIdentity === 'function') {
-          saved = window.GkdGoogleAuth.applyGmailIdentity(
-            { email: emVal, name: nameVal },
-            {
-              ageBand: document.getElementById('enrAgeBand').value,
-              enrolledGrade: enrolledGradeVal,
-              studyTrack: document.getElementById('enrTrackSelect').value,
-              preferredSlot: document.getElementById('enrSlotSelect').value,
-              parentOrMentorName: document.getElementById('enrParentName').value.trim()
-            }
-          );
-          if (pendingCollegiateProgram) {
-            saved = P.saveProfile({ collegiateProgram: pendingCollegiateProgram });
-          }
-        } else {
-          saved = P.enrollStudent({
-            studentName: nameVal,
-            ageBand: document.getElementById('enrAgeBand').value,
-            enrolledGrade: enrolledGradeVal,
-            collegiateProgram: pendingCollegiateProgram,
-            studyTrack: document.getElementById('enrTrackSelect').value,
-            preferredSlot: document.getElementById('enrSlotSelect').value,
-            parentOrMentorName: document.getElementById('enrParentName').value.trim()
-          });
-        }
-        renderStudentIdCard(saved);
-        showToastMsg('✓ வாழ்த்துகள்! ' + saved.studentName + (saved.email ? ' (' + saved.email + ')' : '') + ' சேர்க்கை [' + saved.studentId + '] உறுதி செய்யப்பட்டது.');
         return false;
       };
 
@@ -654,25 +556,12 @@
         reader.readAsText(inputEl.files[0], 'utf-8');
       };
 
-      window.choosePlacementBand = function (ageBand, gradeVal, trackId) {
-        var btn = document.getElementById('admTabEnrollBtn');
-        if (btn && window.switchGkdModeTab) {
-          window.switchGkdModeTab('adm', 'admStatus', btn);
-        }
-        document.getElementById('enrAgeBand').value = ageBand.replace(/\s+/g, '');
-        document.getElementById('enrGradeSelect').value = String(gradeVal);
-        document.getElementById('enrTrackSelect').value = trackId;
-        previewEnrollmentDraft();
-        document.getElementById('enrStudentName').focus();
-      };
+      window.choosePlacementBand = function () {};
 
       function renderPlacementGuide() {
         var grid = document.getElementById('placementGuideGrid');
         if (!grid) return;
-        var ageKeys = ['4-6', '6-9', '10-13', '14-15', '16-18', '18+'];
-        grid.innerHTML = S.placementGuide.map(function (pg, idx) {
-          var aKey = ageKeys[idx] || '6-9';
-          var gArg = pg.recommendedGrade === 'higher' ? "'higher'" : String(pg.recommendedGrade);
+        grid.innerHTML = S.placementGuide.map(function (pg) {
           return (
             '<div class="clean-card">' +
               '<div>' +
@@ -683,9 +572,8 @@
                 '<h3 style="color:#fff; font-size:0.99rem; margin:4px 0 6px;">' + pg.stage_ta + '</h3>' +
                 '<p style="color:#cbd5e1; font-size:0.82rem; line-height:1.52; margin:0;">' + pg.desc_ta + '</p>' +
               '</div>' +
-              '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.08);">' +
-                '<button type="button" class="clean-pill active" onclick="choosePlacementBand(\'' + aKey + '\', ' + gArg + ', \'' + pg.recommendedTrack + '\')">இந்த வகுப்பில் சேர் &rarr;</button>' +
-                '<a href="' + pg.href + '" style="color:#94a3b8; font-size:0.78rem; font-weight:700; text-decoration:none;">பாடங்கள் &rarr;</a>' +
+              '<div style="display:flex; justify-content:flex-end; align-items:center; gap:8px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.08);">' +
+                '<a href="' + pg.href + '" class="clean-pill active" style="text-decoration:none;">வகுப்பறை திறக்க &rarr;</a>' +
               '</div>' +
             '</div>'
           );
@@ -693,17 +581,8 @@
       }
 
       function hydrateFormFromProfile(prof) {
+        if (!document.getElementById('enrStudentName')) return;
         document.getElementById('enrStudentName').value = prof.studentName || '';
-        var emInp = document.getElementById('enrStudentEmail');
-        if (emInp) emInp.value = prof.email || '';
-        if (prof.ageBand && document.querySelector('#enrAgeBand option[value="' + prof.ageBand + '"]')) {
-          document.getElementById('enrAgeBand').value = prof.ageBand;
-        }
-        document.getElementById('enrGradeSelect').value = String(prof.enrolledGrade);
-        document.getElementById('enrTrackSelect').value = prof.studyTrack;
-        document.getElementById('enrSlotSelect').value = prof.preferredSlot;
-        document.getElementById('enrParentName').value = prof.parentOrMentorName || '';
-        pendingCollegiateProgram = prof.collegiateProgram || '';
       }
 
       window.addEventListener('gkd:auth-changed', function () {
@@ -713,26 +592,10 @@
       });
 
       document.addEventListener('DOMContentLoaded', function () {
-        populateEnrollmentDropdowns();
         renderPlacementGuide();
-
         var prof = P.getProfile();
-        var params = new URLSearchParams(window.location.search);
-        var qGrade = params.get('grade');
-        var qProg = params.get('program');
-
-        if (qGrade) {
-          prof.enrolledGrade = qGrade === 'higher' ? 'higher' : (parseInt(qGrade, 10) || prof.enrolledGrade);
-          if (qGrade === 'higher') prof.ageBand = '18+';
-        }
-        if (qProg) {
-          prof.collegiateProgram = qProg;
-          pendingCollegiateProgram = qProg;
-        }
-
         hydrateFormFromProfile(prof);
         renderStudentIdCard(prof);
-        document.getElementById('enrStudentName').addEventListener('input', previewEnrollmentDraft);
       });
     })();
   </script>

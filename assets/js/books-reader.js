@@ -2421,7 +2421,7 @@ function renderMasteryPanelHtml(grade) {
       <div style="margin: 16px 0 10px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
         <h3 style="color:#ffffff; font-size:1.08rem; font-weight:800; margin:0;">4 வேத வாழ்வியல் நெறிகளின் தேர்ச்சி நிலை (GKD-${100 + grade})</h3>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <a href="admissions.html?grade=${grade}" class="gkd-mode-tab active" style="font-size:0.78rem; padding:5px 12px !important; text-decoration:none;">🪪 மாணவர் அடையாள அட்டை &amp; JSON காப்பு &rarr;</a>
+          <a href="school.html" class="gkd-mode-tab active" style="font-size:0.78rem; padding:5px 12px !important; text-decoration:none;">🏛️ பள்ளி போர்டல் &rarr;</a>
         </div>
       </div>
 

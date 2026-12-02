@@ -648,7 +648,7 @@
 
         '<div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px;">' +
           '<a href="' + (user.enrolledGrade === 'higher' ? 'higher-studies.html' : ('tharam-' + (user.enrolledGrade || 1) + '.html')) + '" class="gkd-mode-tab active" style="text-align:center; text-decoration:none; font-size:0.81rem;">🏛️ என் வகுப்பறை &rarr;</a>' +
-          '<a href="admissions.html" class="gkd-mode-tab" style="text-align:center; text-decoration:none; font-size:0.81rem;">🪪 மாணவர் அட்டை</a>' +
+          '<a href="classes.html" class="gkd-mode-tab" style="text-align:center; text-decoration:none; font-size:0.81rem;">⏰ வகுப்பு அட்டவணை</a>' +
           (clientId
             ? '<button type="button" class="gkd-mode-tab" style="grid-column:1 / -1; font-size:0.8rem; color:#7dd3fc !important; border-color:rgba(56,189,248,0.4) !important;" onclick="window.GkdGoogleAuth.syncDrive()">☁️ Google Drive-உடன் முன்னேற்றம் ஒத்திசைக்க</button>'
             : '') +
