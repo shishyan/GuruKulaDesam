@@ -3,25 +3,26 @@ name: Influenzian World Championship & Rating-Climb Chess Scheduler
 on:
   schedule:
     # Primary Daily Quota-Reset Batch Scheduler (08:12 UTC / 01:42 PM IST — 12m after YouTube 10,000-unit reset)
-    # Uploads up to 6 episodes in priority order (Sindarov & Gukesh WCh -> Magnus -> Pragg)
-    # and schedules them into YouTube's native release slots (08:30, 13:30, 18:00, 21:30 IST).
+    # Uploads up to 10 episodes in priority order (Sindarov & Gukesh WCh -> Magnus -> Pragg -> Anand)
+    # and schedules them STRICTLY at 3 chess videos/day (10:30 AM, 03:30 PM, 08:00 PM IST).
     - cron: '12 8 * * *'
-    # Catch-up / Rolling-24h Cap Unlock & World Championship Syncs:
+    # Catch-up / Rolling-24h Cap Unlock & World Championship Syncs (including 21:55 UTC right after 21:50 UTC unlock!):
     - cron: '30 14 * * *'
     - cron: '15 18 * * *'
-    - cron: '30 20 * * *'
-    - cron: '30 2 * * *'
+    - cron: '55 21 * * *'
+    - cron: '15 22 * * *'
+    - cron: '05 3 * * *'
   workflow_dispatch:
     inputs:
       max_uploads:
-        description: 'Maximum chess episodes to upload per run (default 25 across 4 OAuth projects)'
+        description: 'Maximum chess episodes to upload & schedule per run (default 6 = 2 days of 3/day)'
         required: false
-        default: '25'
+        default: '6'
         type: string
       privacy:
-        description: 'Release mode: public, scheduled, or unlisted'
+        description: 'Release mode: scheduled (strict 3/day), public, or unlisted'
         required: false
-        default: 'public'
+        default: 'scheduled'
         type: string
       dry_run:
         description: 'Dry run (verify cloud Drive + OAuth readiness without uploading)'
@@ -89,14 +90,14 @@ jobs:
         run: |
           EXTRA_ARGS=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            MAX_UP="${{ github.event.inputs.max_uploads || '25' }}"
-            PRIV="${{ github.event.inputs.privacy || 'public' }}"
+            MAX_UP="${{ github.event.inputs.max_uploads || '10' }}"
+            PRIV="${{ github.event.inputs.privacy || 'scheduled' }}"
             if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
               EXTRA_ARGS="--dry-run"
             fi
           else
-            MAX_UP="25"
-            PRIV="public"
+            MAX_UP="10"
+            PRIV="scheduled"
           fi
           python tools/influenzian_chess_series_publisher.py \
             --drive-remote "gdrive:Influenzian/DailyQueue/CHESS" \

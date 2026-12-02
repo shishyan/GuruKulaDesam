@@ -86,8 +86,8 @@ jobs:
           fi
           echo "Running autonomous @influenzian publisher for category=$CAT (privacy=$PRIV)..."
           python tools/influenzian_daily_3category_publisher.py --category "$CAT" --privacy "$PRIV" || true
-          echo "Drip-publishing pending Top 50 India Essential Tutorials as rolling-24h slots open..."
-          python tools/influenzian_india_tutorials_cloud_drip.py --max-uploads 6 --privacy "$PRIV" || true
+          echo "Drip-publishing max 1 pending Top 50 India Essential Tutorial so >= 6 rolling-24h slots stay free for 3/day Chess..."
+          python tools/influenzian_india_tutorials_cloud_drip.py --max-uploads 1 --privacy "$PRIV" || true
 
       - name: Commit & Push Updated Published Registries
         run: |

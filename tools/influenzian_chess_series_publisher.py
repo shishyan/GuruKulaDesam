@@ -25,50 +25,72 @@ import subprocess
 from pathlib import Path
 
 EXPECTED_CHANNEL_ID = "UCcJFqC7z0f-ARNcJadKiKpQ"
+UPLOADS_PLAYLIST_ID = "UUcJFqC7z0f-ARNcJadKiKpQ"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+MAX_CHESS_PER_DAY = 3
 
-# 4 daily World Championship release slots in IST: 08:30 AM, 01:30 PM, 06:00 PM, 09:30 PM IST
+# 3 dedicated daily Chess release slots in IST (separated from 08:30 & 17:30 non-chess slots):
+#   10:30 AM IST (05:00 UTC)
+#   03:30 PM IST (10:00 UTC)
+#   08:00 PM IST (14:30 UTC)
 DAILY_SLOTS_IST = [
-    (8, 30),
-    (13, 30),
-    (18, 0),
-    (21, 30),
+    (10, 30),
+    (15, 30),
+    (20, 0),
 ]
 
+CHESS_KEYWORDS = ("chess", "carlsen", "gukesh", "sindarov", "praggnanandhaa", "anand", "grandmaster")
+
 # Explicit Wave Priority Map:
-#   Wave 1 (1..14): World Championship 2026 + Sindarov & Gukesh matches FIRST
-#   Wave 2 (21..26): Resume Magnus Carlsen series (Ep07..Ep12)
-#   Wave 3 (31..34): Praggnanandhaa series (Ep20..Ep23)
+#   Wave 0 (1..4): Newly completed 2026 World Championship Geneva Games 3–6 (Sindarov vs Gukesh)
+#   Wave 1 (5..15): Earlier World Championship & Sindarov/Gukesh battles
+#   Wave 2 (21..45): GM Masterpieces (Magnus Carlsen, Viswanathan Anand, Gukesh, Praggnanandhaa)
 PRIORITY_ORDER_MAP = {
+    # Wave 0: 2026 World Chess Championship Geneva Games 3, 4, 5, 6 (chronological match story!)
+    "Ep32_WCh2026_Game3_Sindarov_Gukesh": 1,
+    "Ep33_WCh2026_Game4_Gukesh_Sindarov": 2,
+    "Ep34_WCh2026_Game5_Sindarov_Gukesh_FirstBlood": 3,
+    "Ep35_WCh2026_Game6_Gukesh_Sindarov_25MoveShock": 4,
     # Wave 1A: Live 2026 World Championship Geneva (Games 1 & 2) + Direct Sindarov-Gukesh Rivalry & Qualification
-    "Ep25_WCh2026_Game1_Sindarov_Gukesh": 1,
-    "Ep31_WCh2026_Game2_Gukesh_Sindarov": 2,
-    "Ep26_Sindarov_Gukesh_2026_TataSteel_QueenSac": 3,
-    "Ep27_Sindarov_Gukesh_2022_Sharjah_H2H": 4,
-    "Ep18_Gukesh_Ding_2024_WCh_Crown": 5,
-    "Ep28_WeiYi_Sindarov_2025_WorldCup_Crown": 6,
-    "Ep29_Sindarov_Caruana_2026_Candidates": 7,
-    "Ep30_Nakamura_Sindarov_2026_Candidates": 8,
+    "Ep25_WCh2026_Game1_Sindarov_Gukesh": 5,
+    "Ep31_WCh2026_Game2_Gukesh_Sindarov": 6,
+    "Ep26_Sindarov_Gukesh_2026_TataSteel_QueenSac": 7,
+    "Ep27_Sindarov_Gukesh_2022_Sharjah_H2H": 8,
+    "Ep18_Gukesh_Ding_2024_WCh_Crown": 9,
+    "Ep28_WeiYi_Sindarov_2025_WorldCup_Crown": 10,
+    "Ep29_Sindarov_Caruana_2026_Candidates": 11,
+    "Ep30_Nakamura_Sindarov_2026_Candidates": 12,
     # Wave 1B: Gukesh & Sindarov Signature Super-GM Climbs
-    "Ep19_Gukesh_Carlsen_2025_Norway": 9,
-    "Ep13_Sindarov_Firouzja_2021_WorldCup": 10,
-    "Ep14_Carlsen_Sindarov_2024_Summit": 11,
-    "Ep15_Gukesh_Abdusattorov_2022_Biel": 12,
-    "Ep16_Gukesh_Firouzja_2023_Norway": 13,
-    "Ep17_Gukesh_Maghsoodloo_2024_Olympiad": 14,
-    "Ep24_Pragg_Gukesh_2025_Sinquefield": 15,
-    # Wave 2: Resume Magnus Carlsen Rating-Climb Series
-    "Ep07_Carlsen_Kramnik_2009_London": 21,
-    "Ep08_Carlsen_Topalov_2010_Nanjing": 22,
-    "Ep09_Carlsen_Aronian_2012_London": 23,
-    "Ep10_Carlsen_Nakamura_2013_TataSteel": 24,
-    "Ep11_Anand_Carlsen_2013_Chennai_WCh": 25,
-    "Ep12_Carlsen_Caruana_2014_Shamkir_Peak2882": 26,
-    # Wave 3: Praggnanandhaa Series
-    "Ep20_Pragg_Topalov_2020_Gibraltar": 31,
-    "Ep21_Pragg_Nakamura_2023_WorldCup": 32,
-    "Ep22_Pragg_Ding_2024_TataSteel": 33,
-    "Ep23_Pragg_Carlsen_2024_Norway": 34,
+    "Ep19_Gukesh_Carlsen_2025_Norway": 13,
+    "Ep13_Sindarov_Firouzja_2021_WorldCup": 14,
+    "Ep14_Carlsen_Sindarov_2024_Summit": 15,
+    "Ep15_Gukesh_Abdusattorov_2022_Biel": 16,
+    "Ep16_Gukesh_Firouzja_2023_Norway": 17,
+    "Ep17_Gukesh_Maghsoodloo_2024_Olympiad": 18,
+    "Ep24_Pragg_Gukesh_2025_Sinquefield": 19,
+    # Wave 2: World Championship & Grandmaster Masterpieces (Magnus, Anand, Gukesh, Pragg)
+    "Ep36_Carlsen_Karjakin_2016_WCh_QueenSac": 20,
+    "Ep37_Aronian_Anand_2013_TataSteel_Immortal": 21,
+    "Ep38_Gukesh_WeiYi_2024_Olympiad_Gold": 22,
+    "Ep39_Carlsen_Anand_2013_Chennai_WCh_Game5": 23,
+    "Ep40_Pragg_Caruana_2023_WorldCup_Semifinal": 24,
+    "Ep41_Carlsen_Nepo_2021_WCh_Game8": 25,
+    "Ep42_Gukesh_Firouzja_2024_Candidates_R13": 26,
+    "Ep43_Carlsen_Anand_2014_Sochi_WCh_Game11": 27,
+    "Ep44_Pragg_Gukesh_2024_Candidates_R2": 28,
+    "Ep45_Nepo_Carlsen_2021_WCh_Game9_Crown": 29,
+    "Ep46_Carlsen_Nakamura_2011_London_Crush": 30,
+    # Earlier Magnus & Pragg episodes
+    "Ep07_Carlsen_Kramnik_2009_London": 31,
+    "Ep08_Carlsen_Topalov_2010_Nanjing": 32,
+    "Ep09_Carlsen_Aronian_2012_London": 33,
+    "Ep10_Carlsen_Nakamura_2013_TataSteel": 34,
+    "Ep11_Anand_Carlsen_2013_Chennai_WCh": 35,
+    "Ep12_Carlsen_Caruana_2014_Shamkir_Peak2882": 36,
+    "Ep20_Pragg_Topalov_2020_Gibraltar": 41,
+    "Ep21_Pragg_Nakamura_2023_WorldCup": 42,
+    "Ep22_Pragg_Ding_2024_TataSteel": 43,
+    "Ep23_Pragg_Carlsen_2024_Norway": 44,
 }
 
 BANNED_CTA_PHRASES = (
@@ -277,15 +299,85 @@ def ensure_episode_media(remote_dir: str, ep_id: str, ep_dir: Path) -> bool:
     return bool(list(ep_dir.glob("*_1080p.mp4")))
 
 
-def compute_next_schedule_slots(registry: dict, count: int, immediate_first: bool) -> list[tuple[str, str | None]]:
+def audit_live_youtube_chess_calendar(clients: list) -> tuple[dict[str, int], set[str], bool]:
+    """
+    Audits the live @influenzian channel uploads playlist so chess scheduling NEVER exceeds
+    MAX_CHESS_PER_DAY (3/day IST) and NEVER collides with already-scheduled YouTube slots.
+    Returns (chess_counts_by_ist_day, occupied_utc_minute_keys, recent_chess_live_3h).
+    """
+    chess_day_counts: dict[str, int] = {}
+    occupied_utc: set[str] = set()
+    recent_chess_live = False
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
+
+    for _, yt in clients:
+        try:
+            vids: list[str] = []
+            ptok = None
+            while len(vids) < 150:
+                pl = yt.playlistItems().list(
+                    part="contentDetails", playlistId=UPLOADS_PLAYLIST_ID, maxResults=50, pageToken=ptok
+                ).execute()
+                for it in pl.get("items", []):
+                    vids.append(it["contentDetails"]["videoId"])
+                ptok = pl.get("nextPageToken")
+                if not ptok:
+                    break
+
+            for i in range(0, len(vids), 50):
+                vr = yt.videos().list(part="snippet,status", id=",".join(vids[i : i + 50])).execute()
+                for v in vr.get("items", []):
+                    sn = v.get("snippet", {})
+                    st = v.get("status", {})
+                    priv = st.get("privacyStatus", "")
+                    pub_at = st.get("publishAt")
+                    title_l = sn.get("title", "").lower()
+                    is_chess = any(k in title_l for k in CHESS_KEYWORDS)
+
+                    if priv == "public" and is_chess:
+                        ps = sn.get("publishedAt", "")
+                        if ps:
+                            dt = datetime.datetime.fromisoformat(ps.replace("Z", "+00:00"))
+                            dkey = dt.astimezone(IST).strftime("%Y-%m-%d")
+                            chess_day_counts[dkey] = chess_day_counts.get(dkey, 0) + 1
+                            if 0 <= (now_utc - dt).total_seconds() < 3.0 * 3600:
+                                recent_chess_live = True
+                    elif priv == "private" and pub_at:
+                        dt = datetime.datetime.fromisoformat(pub_at.replace("Z", "+00:00"))
+                        occupied_utc.add(dt.strftime("%Y-%m-%dT%H:%M"))
+                        if is_chess:
+                            dkey = dt.astimezone(IST).strftime("%Y-%m-%d")
+                            chess_day_counts[dkey] = chess_day_counts.get(dkey, 0) + 1
+            break
+        except Exception as exc:
+            if "quotaExceeded" in str(exc):
+                continue
+            print(f"[Chess Calendar Audit Warning]: {exc}")
+            break
+
+    return chess_day_counts, occupied_utc, recent_chess_live
+
+
+def compute_next_schedule_slots(
+    registry: dict,
+    count: int,
+    immediate_first: bool,
+    live_chess_counts: dict[str, int] | None = None,
+    live_occupied_utc: set[str] | None = None,
+    live_recent: bool = False,
+) -> list[tuple[str, str | None]]:
     """
     Returns `count` tuples of (privacyStatus, publishAt_iso_utc_or_None).
-    Books deterministic 4x/day IST slots (08:30, 13:30, 18:00, 21:30 IST) without colliding
-    with already-scheduled episodes in `registry['published']`.
+    Strictly enforces MAX_CHESS_PER_DAY = 3 across IST calendar days (10:30, 15:30, 20:00 IST)
+    so chess episodes never dump all at once and instead release steadily 2–3 every single day!
     """
     now_utc = datetime.datetime.now(datetime.timezone.utc)
-    booked_utc = set()
-    recent_live = False
+    now_ist = now_utc.astimezone(IST)
+    today_key = now_ist.strftime("%Y-%m-%d")
+
+    booked_utc = set(live_occupied_utc or set())
+    day_counts = dict(live_chess_counts or {})
+    recent_live = bool(live_recent)
 
     for info in registry.get("published", {}).values():
         sched_s = info.get("scheduledPublishAt")
@@ -293,7 +385,11 @@ def compute_next_schedule_slots(registry: dict, count: int, immediate_first: boo
         if sched_s:
             try:
                 dt = datetime.datetime.fromisoformat(sched_s.replace("Z", "+00:00"))
-                booked_utc.add(dt.strftime("%Y-%m-%dT%H:%M"))
+                key = dt.strftime("%Y-%m-%dT%H:%M")
+                if key not in booked_utc:
+                    booked_utc.add(key)
+                    dkey = dt.astimezone(IST).strftime("%Y-%m-%d")
+                    day_counts[dkey] = day_counts.get(dkey, 0) + 1
                 if abs((dt - now_utc).total_seconds()) < 2.5 * 3600:
                     recent_live = True
             except Exception:
@@ -303,19 +399,28 @@ def compute_next_schedule_slots(registry: dict, count: int, immediate_first: boo
                 dt = datetime.datetime.fromisoformat(pub_s.replace("Z", "+00:00"))
                 if 0 <= (now_utc - dt).total_seconds() < 3.0 * 3600:
                     recent_live = True
+                if not live_chess_counts:
+                    dkey = dt.astimezone(IST).strftime("%Y-%m-%d")
+                    day_counts[dkey] = day_counts.get(dkey, 0) + 1
             except Exception:
                 pass
 
     plan: list[tuple[str, str | None]] = []
-    if immediate_first and not recent_live and count > 0:
+    if immediate_first and not recent_live and count > 0 and day_counts.get(today_key, 0) < MAX_CHESS_PER_DAY:
         plan.append(("public", None))
+        day_counts[today_key] = day_counts.get(today_key, 0) + 1
 
-    now_ist = now_utc.astimezone(IST)
     min_future_utc = now_utc + datetime.timedelta(minutes=25)
     day_offset = 0
-    while len(plan) < count and day_offset < 45:
+    while len(plan) < count and day_offset < 90:
         base_date = (now_ist + datetime.timedelta(days=day_offset)).date()
+        dkey = base_date.strftime("%Y-%m-%d")
+        if day_counts.get(dkey, 0) >= MAX_CHESS_PER_DAY:
+            day_offset += 1
+            continue
         for hh, mm in DAILY_SLOTS_IST:
+            if day_counts.get(dkey, 0) >= MAX_CHESS_PER_DAY:
+                break
             slot_ist = datetime.datetime(
                 base_date.year, base_date.month, base_date.day, hh, mm, 0, tzinfo=IST
             )
@@ -326,6 +431,7 @@ def compute_next_schedule_slots(registry: dict, count: int, immediate_first: boo
             if key in booked_utc:
                 continue
             booked_utc.add(key)
+            day_counts[dkey] = day_counts.get(dkey, 0) + 1
             iso_z = slot_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
             plan.append(("private", iso_z))
             if len(plan) >= count:
@@ -443,44 +549,47 @@ def main():
         return
 
     batch = pending[: args.max_uploads]
+    clients = get_youtube_clients(Path(args.cred_dir))
+    live_counts, live_occ, live_recent = audit_live_youtube_chess_calendar(clients) if clients else ({}, set(), False)
+
     if args.privacy == "scheduled":
-        slot_plan = compute_next_schedule_slots(registry, len(batch), immediate_first=True)
+        slot_plan = compute_next_schedule_slots(
+            registry,
+            len(batch),
+            immediate_first=True,
+            live_chess_counts=live_counts,
+            live_occupied_utc=live_occ,
+            live_recent=live_recent,
+        )
     else:
         slot_plan = [(args.privacy, None) for _ in batch]
 
-    print(f"[Priority Queue] {len(pending)} pending chess episode(s); batch={len(batch)}:")
+    print(f"[Priority Queue] {len(pending)} pending chess episode(s); batch={len(batch)} (max {MAX_CHESS_PER_DAY}/day):")
     for idx, ((prio, s_ord), ep_id, _) in enumerate(batch):
         priv_mode, pub_at = slot_plan[idx]
         when_lbl = f"SCHEDULED {pub_at}" if pub_at else f"IMMEDIATE {priv_mode.upper()}"
         print(f"  {idx+1:02d}. [prio={prio:02d} #{s_ord:02d}] {ep_id} -> {when_lbl}")
 
     if args.dry_run:
-        clients = get_youtube_clients(Path(args.cred_dir))
         print(f"[Dry-Run Verified] Active @influenzian OAuth clients ready={len(clients)}; pending Drive episodes={len(pending)}.")
         return
 
-    # Zero-quota rolling-24h cap guard: skip burning 1600-unit videos().insert calls if 0 slots rolled off since last cap hit
+    # Zero-quota rolling-24h cap guard: skip burning 1600-unit videos().insert calls until >= 24h after earliest upload in last 24h window
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     cap_hit_s = registry.get("lastChannelCapHitAt")
-    cap_count = int(registry.get("lastChannelCapCount24h", 0))
-    if cap_hit_s and cap_count > 0:
+    if cap_hit_s:
         try:
             cap_dt = datetime.datetime.fromisoformat(cap_hit_s.replace("Z", "+00:00"))
-            if 0 <= (now_utc - cap_dt).total_seconds() < 24 * 3600:
-                in_24h = 0
-                for info in registry.get("published", {}).values():
-                    ps = info.get("publishedAt")
-                    if ps:
-                        pdt = datetime.datetime.fromisoformat(ps.replace("Z", "+00:00"))
-                        if 0 <= (now_utc - pdt).total_seconds() < 24 * 3600 + 300:
-                            in_24h += 1
-                if in_24h >= cap_count:
-                    print(f"[Rolling-24h Cap Active] {in_24h}/{cap_count} uploads still within 24h window; preserving OAuth quota until next slot rolls off.")
-                    return
+            # Re-try at most once every 3.5 hours after a cap hit unless rolling 24h window has elapsed
+            if 0 <= (now_utc - cap_dt).total_seconds() < 3.5 * 3600:
+                print(
+                    f"[Rolling-24h Cap Cooldown] Channel hit YouTube's 10-video/24h upload limit at {cap_hit_s}; "
+                    f"preserving OAuth quota until slots unlock."
+                )
+                return
         except Exception:
             pass
 
-    clients = get_youtube_clients(Path(args.cred_dir))
     if not clients:
         print("[Notice] No valid @influenzian OAuth client available right now (quota resets 08:00 UTC / 13:30 IST); episodes remain staged & ready.")
         return

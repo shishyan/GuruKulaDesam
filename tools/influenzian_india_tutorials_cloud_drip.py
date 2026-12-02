@@ -161,6 +161,8 @@ def main() -> None:
     ap.add_argument("--drive-remote", default="gdrive:Influenzian/India_Top_50_Tutorials")
     ap.add_argument("--cred-dir", default="data/credentials")
     ap.add_argument("--registry", default="production/influenzian_india_tutorials_registry.json")
+    ap.add_argument("--chess-registry", default="production/influenzian_chess_published_registry.json")
+    ap.add_argument("--chess-remote", default="gdrive:Influenzian/DailyQueue/CHESS")
     ap.add_argument("--max-uploads", type=int, default=6)
     ap.add_argument("--privacy", choices=["public", "unlisted"], default="public")
     ap.add_argument("--dry-run", action="store_true")
@@ -169,6 +171,17 @@ def main() -> None:
     reg_path = Path(args.registry)
     reg_path.parent.mkdir(parents=True, exist_ok=True)
     reg = json.loads(reg_path.read_text(encoding="utf-8")) if reg_path.exists() else {"channelId": TARGET_CHANNEL_ID, "published": {}}
+
+    # Yield rolling-24h YouTube upload slots whenever Chess episodes are pending on Drive!
+    chess_reg_p = Path(args.chess_registry)
+    if chess_reg_p.exists() and not args.dry_run:
+        chess_pub = set(json.loads(chess_reg_p.read_text(encoding="utf-8")).get("published", {}).keys())
+        cres = subprocess.run(["rclone", "lsf", args.chess_remote, "--dirs-only"], capture_output=True, text=True)
+        if cres.returncode == 0:
+            unpub_chess = [ln.strip().rstrip("/") for ln in cres.stdout.splitlines() if ln.strip() and ln.strip().rstrip("/") not in chess_pub]
+            if unpub_chess:
+                print(f"[Chess Priority Yield] {len(unpub_chess)} Chess episode(s) pending on Drive — yielding rolling-24h upload slots to Chess first!")
+                return
 
     work_dir = Path("/tmp/influenzian_india_drip")
     work_dir.mkdir(parents=True, exist_ok=True)
