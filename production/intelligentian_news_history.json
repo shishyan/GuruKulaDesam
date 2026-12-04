@@ -6,7 +6,8 @@
     "b6188ad672a5eb2d",
     "331502cf711fe25e",
     "e3c0d32f54f6c513",
-    "c3f718313682659d"
+    "c3f718313682659d",
+    "2f5d4cd8336c1e95"
   ],
   "urls": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
@@ -14,7 +15,8 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFY0SElHQ0RrOTRlUDBnQkl2YlNuaGJOWDNKQ0p5X2R6SUtCZHpGZkFlVF9fVGljN09rdzRuT0ZZcWNyTUxyNEhKNHI0aExDbjVQRHVfRVlRRlU3SUhKNHdvTGU1ak9kelk2ZHVlWXM5R240eFNmNEZHSjF0a01UWWJ6a3ZnUWpET205NlRIbFU4UGtTRGNQU28xWWp0Y28?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PdVV2VmRYcWJ5VUhqZE1neE8tdFJCN0hjeGQ4akY1RjlvR3pXSFJTNmJScVQ0cWgzVHV0U1VHQnd6WHNyMno1dWtLV0FDTHFDRGtqU3ZVaUVvV2d1TDRRNlp1WmxHOF9VYmhUVGs4QzExUEFzb3c?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCdXNGRFhLRzFEMUh5eGJHa3k5b1E4blVnSmtKUEtRQWktNEY1Y29qLXVKSmlaSVJDd19sSGlNUU1EcnVmd0RjMHpnRVpfRDIzejdtTUpDa21MNUNwSmVrN3BsRzItOXpnM0YxN1JWMGstT0ZsbnFhYjRlSm9Jdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLURlRHZjWVVnd0YtODYxMXR2V2ozQU9BakszVEc0U2Y0UjhWOVQ5dXZXUW1lZlFHbWNTc1RXdm8wSjdLSzFUSHhjOTlWQUNOS1VLY0hOS3RPU0dIQnBFNEhZYkhkSjJFTHUxUEhMUEU4MDFiQ0hwWVJiVVdveVdEcDln?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLURlRHZjWVVnd0YtODYxMXR2V2ozQU9BakszVEc0U2Y0UjhWOVQ5dXZXUW1lZlFHbWNTc1RXdm8wSjdLSzFUSHhjOTlWQUNOS1VLY0hOS3RPU0dIQnBFNEhZYkhkSjJFTHUxUEhMUEU4MDFiQ0hwWVJiVVdveVdEcDln?oc=5",
+    "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3"
   ],
   "stories": [
     {
@@ -76,6 +78,16 @@
       "publishedAt": "2026-12-02T18:50:53+00:00",
       "harvestedAt": "2026-12-03T00:58:34.213347+00:00",
       "fingerprint": "c3f718313682659d"
+    },
+    {
+      "episodeId": "NEWS_20261204_OPENAI_Addendum_to_OpenAI_o3_and_o4_mini_syst",
+      "company": "OPENAI",
+      "title": "Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator",
+      "publisher": "OpenAI Official Blog",
+      "url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
+      "publishedAt": "2025-05-23T00:00:00+00:00",
+      "harvestedAt": "2026-12-04T03:31:28.746442+00:00",
+      "fingerprint": "2f5d4cd8336c1e95"
     }
   ]
 }
