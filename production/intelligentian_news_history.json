@@ -8,7 +8,8 @@
     "e3c0d32f54f6c513",
     "c3f718313682659d",
     "2f5d4cd8336c1e95",
-    "52250345ead9ee33"
+    "52250345ead9ee33",
+    "26cf41b72f128a17"
   ],
   "urls": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
@@ -18,7 +19,8 @@
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCdXNGRFhLRzFEMUh5eGJHa3k5b1E4blVnSmtKUEtRQWktNEY1Y29qLXVKSmlaSVJDd19sSGlNUU1EcnVmd0RjMHpnRVpfRDIzejdtTUpDa21MNUNwSmVrN3BsRzItOXpnM0YxN1JWMGstT0ZsbnFhYjRlSm9Jdw?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLURlRHZjWVVnd0YtODYxMXR2V2ozQU9BakszVEc0U2Y0UjhWOVQ5dXZXUW1lZlFHbWNTc1RXdm8wSjdLSzFUSHhjOTlWQUNOS1VLY0hOS3RPU0dIQnBFNEhZYkhkSjJFTHUxUEhMUEU4MDFiQ0hwWVJiVVdveVdEcDln?oc=5",
     "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
-    "https://openai.com/index/coderabbit"
+    "https://openai.com/index/coderabbit",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5"
   ],
   "stories": [
     {
@@ -100,6 +102,16 @@
       "publishedAt": "2025-05-22T10:25:00+00:00",
       "harvestedAt": "2026-12-05T11:05:50.745803+00:00",
       "fingerprint": "52250345ead9ee33"
+    },
+    {
+      "episodeId": "NEWS_20261206_ANTHROPIC_Which_Claude_model_should_you_use_Fabl",
+      "company": "ANTHROPIC",
+      "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task",
+      "publisher": "OpenTools",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+      "publishedAt": "2026-12-06T05:09:55+00:00",
+      "harvestedAt": "2026-12-06T10:46:17.288211+00:00",
+      "fingerprint": "26cf41b72f128a17"
     }
   ]
 }
