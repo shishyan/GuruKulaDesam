@@ -34,7 +34,7 @@ const THIRUKKURAL_DETAILED_KURALS = {
     "pappaiah": "எழுத்துக்கள் எல்லாம் அகரத்தில் தொடங்குகின்றன; அதுபோல உலகம் கடவுளில் தொடங்குகிறது.",
     "english": "As the letter 'A' is the first of all letters, so the eternal God is the first of all the worlds.",
     "livingSadhana": "எந்த ஒரு காரியத்தையும் தொடங்கும் முன், அகந்தை இன்றி முழுமுதற் பரம்பொருளை வணங்கி, சுயநலமற்ற தர்ம சிந்தனையோடு காரியத்தைத் தொடங்குதல்.",
-    "videoId": "02C8glMmetw",
+    "videoId": "gvg-um6fU40",
     "videoTitle": "அதிகாரம் 1 - கடவுள் வாழ்த்து (அகர முதல) திரைப்படம்"
   },
   "2": {
