@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-"இன்றைய ஆலய விசேஷம்" — Daily Temple Alankaram, Abhishekam, Darshan & Pilgrimage Guide Series
-============================================================================================
+"இந்நாள், நன்னாள்!" — Daily Temple Alankaram, Abhishekam, Darshan & Pilgrimage Guide Series
+===========================================================================================
 Channel: `@guru-kula-desam` (`UCPqB1A_WzpLJec6q69BOO3Q` — குரு குல தேசம் (Guru Kula Desam))
 
 Features:
@@ -254,15 +254,15 @@ def plan_daily_temples(
 
 def format_aalaya_vishesham_post(day_entry: dict[str, Any], slot_entry: dict[str, Any]) -> str:
     """
-    Formats a clean, zero-emoji, zero-CTA, dignified literary Tamil 'இன்றைய ஆலய விசேஷம்'
-    YouTube Community Post (< 3,800 chars) with full ritual, timing, ticket, and travel details.
+    Formats a clean, zero-emoji, zero-CTA, dignified literary Tamil 'இந்நாள், நன்னாள்!'
+    YouTube Community Post (< 4,850 chars) with full ritual, timing, ticket, and travel details.
     """
     t = slot_entry["temple"]
     edition_ta = slot_entry["edition_ta"]
     panchangam_line = day_entry["panchangam_line"]
 
     sections = [
-        f"இன்றைய ஆலய விசேஷம் ({edition_ta}) | {t['temple_name_ta']}",
+        f"இந்நாள், நன்னாள்! ({edition_ta}) | {t['temple_name_ta']}",
         f"வழிபாட்டு நன்னாள்: {panchangam_line}",
         f"சிறப்பு வைபவம்: {t['vishesham_headline_ta']}",
         f"தல வரலாற்றுச் சிறப்பு:\n{t['history_significance_ta'].strip()}",
@@ -892,7 +892,10 @@ def publish_slot_live(page, pkg: dict[str, Any], dry_run: bool = False) -> str:
 
 
 def schedule_slot_youtube_cloud(page, pkg: dict[str, Any], target_dt: datetime.date, dry_run: bool = False) -> str:
-    """Schedules a future slot into YouTube's native first-party `SCHEDULED` queue (`7:30 AM` or `5:00 PM IST`)."""
+    """
+    Schedules a future slot into YouTube's native first-party `SCHEDULED` queue (`7:30 AM` or `5:00 PM IST`)
+    using `ytd-date-time-picker-renderer` (`#date-picker` -> `input#textbox` + `#time-picker` -> `#time-listbox`).
+    """
     _populate_post_composer(page, pkg["post_text"], pkg["images"])
     time_label_12h = pkg["meta"]["schedule_time_12h"]
 
@@ -911,37 +914,60 @@ def schedule_slot_youtube_cloud(page, pkg: dict[str, Any], target_dt: datetime.d
     ).first.click()
     page.wait_for_timeout(1800)
 
+    # 1. Open #date-picker first so input#textbox inside ytd-calendar-date-picker becomes visible!
     date_label = target_dt.strftime("%b %-d, %Y")
-    date_input = page.locator("ytd-backstage-post-dialog-renderer input#textbox:visible").first
+    date_trigger = page.locator("ytd-date-time-picker-renderer #date-picker").first
+    date_trigger.click()
+    page.wait_for_timeout(900)
+    date_input = page.locator("ytd-calendar-date-picker input#textbox:visible").first
     if date_input.count() > 0:
         date_input.click()
         page.keyboard.press("Control+A")
         page.keyboard.press("Backspace")
         date_input.fill(date_label)
         page.keyboard.press("Enter")
-        page.wait_for_timeout(1000)
+        page.wait_for_timeout(900)
+        # Close date dropdown cleanly if still open
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(500)
 
-    time_trigger = page.locator(
-        "ytd-backstage-post-dialog-renderer tp-yt-paper-dropdown-menu:visible, "
-        "ytd-backstage-post-dialog-renderer #time-of-day-trigger:visible"
-    ).first
-    if time_trigger.count() > 0 and time_trigger.is_visible():
-        time_trigger.click()
-        page.wait_for_timeout(1000)
-        t_opt = page.locator(f"tp-yt-paper-item:has-text('{time_label_12h}')").first
-        if t_opt.count() > 0:
-            t_opt.scroll_into_view_if_needed()
-            t_opt.click()
-            page.wait_for_timeout(900)
+    # 2. Open #time-picker and click exact time in #time-listbox (normalizing Unicode \u202f narrow NBSP!)
+    time_trigger = page.locator("ytd-date-time-picker-renderer #time-picker").first
+    time_trigger.click()
+    page.wait_for_timeout(900)
+    clicked_time = page.evaluate(
+        """(want) => {
+            const norm = (s) => (s || '').replace(/[\\s\\u00a0\\u202f]+/g, ' ').trim().toUpperCase();
+            const target = norm(want);
+            const items = Array.from(document.querySelectorAll('#time-listbox tp-yt-paper-item'));
+            const match = items.find(el => norm(el.innerText || el.textContent) === target);
+            if (match) {
+                match.scrollIntoView({block: 'center'});
+                match.click();
+                return norm(match.innerText || match.textContent);
+            }
+            return null;
+        }""",
+        time_label_12h,
+    )
+    if not clicked_time:
+        raise RuntimeError(f"Could not select schedule time '{time_label_12h}' in #time-listbox")
+    page.wait_for_timeout(800)
+
+    # Read back both trigger labels to assert exact future date & time before clicking Schedule!
+    picked_date = (date_trigger.inner_text() or "").strip()
+    picked_time = (time_trigger.inner_text() or "").strip()
+    if date_label.lower() not in picked_date.lower():
+        raise RuntimeError(f"Date picker mismatch: wanted '{date_label}', got '{picked_date}'")
 
     if dry_run:
-        shot = f"/tmp/aalaya_vishesham_sched_dryrun_{pkg['meta']['date']}_{pkg['meta']['slot_key']}.png"
+        shot = f"/tmp/innal_nannal_sched_dryrun_{pkg['meta']['date']}_{pkg['meta']['slot_key']}.png"
         page.screenshot(path=shot)
         return shot
 
     sched_btn = page.locator(
-        "ytd-backstage-post-dialog-renderer button[aria-label='Schedule']:visible, "
-        "ytd-backstage-post-dialog-renderer button:has-text('Schedule'):visible"
+        "ytd-backstage-post-dialog-renderer #submit-button button:has-text('Schedule'), "
+        "ytd-backstage-post-dialog-renderer button[aria-label='Schedule']:visible"
     ).last
     for _ in range(12):
         if sched_btn.is_enabled():
@@ -959,7 +985,7 @@ def schedule_slot_youtube_cloud(page, pkg: dict[str, Any], target_dt: datetime.d
         if any(k in t_txt.lower() for k in ("limit", "try again", "too many", "couldn't", "error")):
             raise RuntimeError(f"RATE_LIMITED: {t_txt}")
 
-    return f"youtube_scheduled://{GKD_CHANNEL_ID}/{pkg['meta']['date']}/{time_label_12h}"
+    return f"youtube_scheduled://{GKD_CHANNEL_ID}/{pkg['meta']['date']}/{picked_time}"
 
 
 def main() -> None:
@@ -1010,8 +1036,9 @@ def main() -> None:
     existing_manifest = (
         json.loads(manifest_path.read_text(encoding="utf-8"))
         if manifest_path.exists()
-        else {"series": "இன்றைய ஆலய விசேஷம்", "channel_id": GKD_CHANNEL_ID, "max_per_day": args.max_per_day, "days": {}}
+        else {"series": "இந்நாள், நன்னாள்!", "channel_id": GKD_CHANNEL_ID, "max_per_day": args.max_per_day, "days": {}}
     )
+    existing_manifest["series"] = "இந்நாள், நன்னாள்!"
 
     packages_by_day: dict[str, list[dict[str, Any]]] = {}
     print(f"[Aalaya Vishesham] Materializing {len(plan)} days x {args.max_per_day} posts/day ({len(plan)*args.max_per_day} posts)...")
