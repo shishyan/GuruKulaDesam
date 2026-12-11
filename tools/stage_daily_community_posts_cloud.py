@@ -23,7 +23,11 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "tools"))
 
-from publish_daily_gkd_community_post import strip_decorative_unicode, to_editorial_literary_tamil
+from publish_daily_gkd_community_post import (
+    apply_mobile_teaser_to_editorial_post,
+    strip_decorative_unicode,
+    to_editorial_literary_tamil,
+)
 from tdl_astro_panchangam_builder import (
     build_cat1_panchangam_post,
     build_cat2_raasi_jothidam_post,
@@ -75,7 +79,7 @@ def stage_one_date(ds: str, gdrive_base: str, dry_run: bool = False) -> dict:
         script_text = script_file.read_text(encoding="utf-8")
         meta = json.loads(meta_file.read_text(encoding="utf-8")) if meta_file.exists() else {}
         post_text, prompts = to_editorial_literary_tamil(script_text, meta)
-        post_text = strip_decorative_unicode(post_text).strip()
+        post_text = apply_mobile_teaser_to_editorial_post(strip_decorative_unicode(post_text).strip())
         ed_file.write_text(post_text, encoding="utf-8")
         prompts_file.write_text(json.dumps({"date": ds, "prompts": prompts}, ensure_ascii=False, indent=2), encoding="utf-8")
         if not dry_run:

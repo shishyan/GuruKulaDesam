@@ -185,9 +185,9 @@ def materialize_all_54_days() -> list[dict]:
             f1.exists()
             and f2.exists()
             and f3.exists()
-            and "#TamilDailyLife" in f1.read_text(encoding="utf-8")
-            and "#TamilDailyLife" in f2.read_text(encoding="utf-8")
-            and "#TamilDailyLife" in f3.read_text(encoding="utf-8")
+            and "உள்ளே ->" in f1.read_text(encoding="utf-8")
+            and "உள்ளே ->" in f2.read_text(encoding="utf-8")
+            and "உள்ளே ->" in f3.read_text(encoding="utf-8")
         ):
             cat1_txt = f1.read_text(encoding="utf-8")
             cat2_txt = f2.read_text(encoding="utf-8")
@@ -203,6 +203,40 @@ def materialize_all_54_days() -> list[dict]:
 
         arts = select_artworks_for_date(idx, dt, astro_ctx)
         cached_arts = {k: get_cached_artwork(p) for k, p in arts.items()}
+
+        # Stamp mobile-first Tamil hero banner on each category's 1:1 image
+        try:
+            from community_post_visual_cards import stamp_hero_banner_1x1
+            date_sub = f"{astro_ctx['m_ta']} {astro_ctx['tamil_day']}, {astro_ctx['wd_ta']}"
+            stamped_c1 = day_post_dir / f"hero_cat1_{ds}.jpg"
+            stamped_c2 = day_post_dir / f"hero_cat2_{ds}.jpg"
+            stamped_c3 = day_post_dir / f"hero_cat3_{ds}.jpg"
+            if not stamped_c1.exists() and cached_arts["cat1"].exists():
+                stamp_hero_banner_1x1(
+                    cached_arts["cat1"], stamped_c1,
+                    f"தமிழ் பஞ்சாங்கம் | {date_sub}",
+                    f"திதி: {astro_ctx['tithi_ta']} | நட்சத்திரம்: {astro_ctx['nak_ta']}",
+                    "நல்ல நேரம் | சுப ஓரைகள் | மகளிர் வழிபாடு உள்ளே ->",
+                )
+            if not stamped_c2.exists() and cached_arts["cat2"].exists():
+                stamp_hero_banner_1x1(
+                    cached_arts["cat2"], stamped_c2,
+                    f"இன்றைய ராசி பலன்கள் | {date_sub}",
+                    "மேஷம் முதல் மீனம் வரை 12 ராசி பலன்கள்",
+                    f"சந்திராஷ்டமம்: {astro_ctx['chandrashtama_rasi_ta']} | வாஸ்து குறிப்பு உள்ளே ->",
+                )
+            if not stamped_c3.exists() and cached_arts["cat3"].exists():
+                stamp_hero_banner_1x1(
+                    cached_arts["cat3"], stamped_c3,
+                    f"மகளிர் நலம் மற்றும் இல்லறம் | {date_sub}",
+                    "சமையல், இயற்கை ஆரோக்கியம் மற்றும் குடும்ப நலம்",
+                    "இன்றைய 7 பயனுள்ள இல்லறக் குறிப்புகள் உள்ளே ->",
+                )
+            if stamped_c1.exists(): cached_arts["cat1"] = stamped_c1
+            if stamped_c2.exists(): cached_arts["cat2"] = stamped_c2
+            if stamped_c3.exists(): cached_arts["cat3"] = stamped_c3
+        except Exception:
+            pass
 
         records.append(
             {

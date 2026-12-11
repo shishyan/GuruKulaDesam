@@ -166,7 +166,8 @@ def build_cat3_women_lifestyle_post(date_str: str, tamil_date_header: str | None
     assert len(family_tips) == 2, f"Expected 2 family harmony tips on {date_str}, got {len(family_tips)}"
 
     lines = [
-        f"இல்லறம், சமையல் & மகளிர் நல வழிகாட்டி | {header_ta}",
+        f"இல்லறம் & மகளிர் நலம் | {header_ta}",
+        "சமையல் குறிப்புகள், இயற்கை ஆரோக்கியம் மற்றும் குடும்ப நலம் உள்ளே ->",
         "",
         "சமையலறைக் குறிப்புகள் (சுவையும் நேரச் சேமிப்பும்):",
         f"- {kitchen_tips[0]}",
@@ -261,7 +262,7 @@ def verify_all_54_days(
         # Verify zero emojis / decorative Unicode & strict structure
         assert not has_forbidden_unicode(post_default), f"Forbidden Unicode in rendered post for {ds}"
         assert post_default == strip_decorative_unicode(post_default), f"Strip mismatch on {ds}"
-        assert post_default.startswith("இல்லறம், சமையல் & மகளிர் நல வழிகாட்டி | "), f"Bad title on {ds}"
+        assert post_default.startswith("இல்லறம் & மகளிர் நலம் | "), f"Bad title on {ds}"
         assert "சமையலறைக் குறிப்புகள் (சுவையும் நேரச் சேமிப்பும்):" in post_default
         assert "மகளிர் ஆரோக்கியம் & இயற்கை பராமரிப்பு:" in post_default
         assert "குடும்ப நலம், சேமிப்பு & இல்லற மேன்மை:" in post_default

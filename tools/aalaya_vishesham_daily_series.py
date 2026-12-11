@@ -48,6 +48,12 @@ TOOLS_DIR = Path(__file__).resolve().parent
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
+from community_post_visual_cards import (  # noqa: E402
+    build_mobile_first_header,
+    compact_subject_ta,
+    render_summary_slide_1x1,
+    stamp_hero_banner_1x1,
+)
 from publish_daily_gkd_community_post import strip_decorative_unicode  # noqa: E402
 from tdl_astro_panchangam_builder import get_daily_astro_context  # noqa: E402
 
@@ -67,7 +73,8 @@ BANNED_IMAGE_TOKENS = (
     "_map", "map_", "locator", "location_map", "icon", "logo", "symbol", "flag",
     "coat_of_arms", "diagram", "floor_plan", "plan_of", ".svg", "signature", "stamp",
     "ambox", "commons-logo", "painting", "drawing", "sketch", "lithograph", "engraving",
-    "manuscript", "inscription", "coin", "statue_in_museum",
+    "manuscript", "inscription", "coin", "statue_in_museum", "collage", "montage",
+    "_all.", " all.", "composite",
 )
 
 SLOT_SPECS = [
@@ -254,17 +261,25 @@ def plan_daily_temples(
 
 def format_aalaya_vishesham_post(day_entry: dict[str, Any], slot_entry: dict[str, Any]) -> str:
     """
-    Formats a clean, zero-emoji, zero-CTA, dignified literary Tamil 'இந்நாள், நன்னாள்!'
-    YouTube Community Post (< 4,850 chars) with full ritual, timing, ticket, and travel details.
+    Formats a clean, zero-emoji, zero-CTA, mobile-first literary Tamil 'இந்நாள், நன்னாள்!'
+    YouTube Community Post (< 4,850 chars):
+      - Lines 1–2 have ZERO blank line between them so both Mobile (2-line clamp) and Desktop
+        (4-line clamp) show the temple name AND `சிறப்பு அபிஷேகம், பூஜை நேரம், சீட்டு & பயண வழி உள்ளே ->`.
     """
     t = slot_entry["temple"]
     edition_ta = slot_entry["edition_ta"]
     panchangam_line = day_entry["panchangam_line"]
 
+    opening_header = build_mobile_first_header(
+        series_ta="இந்நாள், நன்னாள்!",
+        subject_ta=t["temple_name_ta"],
+        contents_cue_ta="சிறப்பு அபிஷேகம், பூஜை நேரம், தரிசனச் சீட்டு மற்றும் பயண வழி உள்ளே ->",
+        sub_context_ta=f"{edition_ta} | {panchangam_line}",
+    )
+
     sections = [
-        f"இந்நாள், நன்னாள்! ({edition_ta}) | {t['temple_name_ta']}",
-        f"வழிபாட்டு நன்னாள்: {panchangam_line}",
-        f"சிறப்பு வைபவம்: {t['vishesham_headline_ta']}",
+        opening_header,
+        f"திருக்கோயில்: {t['temple_name_ta']}\nசிறப்பு வைபவம்: {t['vishesham_headline_ta']}",
         f"தல வரலாற்றுச் சிறப்பு:\n{t['history_significance_ta'].strip()}",
         "சிறப்பு அபிஷேகம் மற்றும் அலங்கார விவரம்:\n" + "\n".join(t["alankaram_abhishekam_ta"]),
         "நடை திறப்பு மற்றும் பூஜை நேரங்கள்:\n" + "\n".join(t["pooja_darshan_timings_ta"]),
@@ -637,21 +652,50 @@ def prepare_slot_package(
     if art_img is None and (temple_cache_dir / "sacred_art_03.jpg").exists():
         art_img = temple_cache_dir / "sacred_art_03.jpg"
 
-    # Assemble ordered carousel: Actual real temple photo #1 first, then sacred artwork + real photo #2
-    images: list[Path] = []
-    if real_imgs:
-        images.append(real_imgs[0])
-    if art_img and art_img.exists():
-        images.append(art_img)
-    if len(real_imgs) >= 2:
-        images.append(real_imgs[1])
+    # Build mobile-first visual carousel:
+    #   Slide 1: Real temple photograph with subtle bottom Tamil hero title & contents ribbon
+    #   Slide 2: High-contrast Tamil Darshan & Timings Summary Card
+    #   Slide 3..4: Unobstructed sacred sanctum artwork + 2nd real temple photograph
+    for old_f in day_slot_dir.glob("img_*.jpg"):
+        old_f.unlink(missing_ok=True)
 
-    # Copy staged images into the day_slot_dir for self-contained archival
+    hero_bg = real_imgs[0] if real_imgs else art_img
     staged_imgs: list[Path] = []
-    for idx, src in enumerate(images, start=1):
-        dst = day_slot_dir / f"img_{idx:02d}_{src.name}"
-        shutil.copy2(src, dst)
-        staged_imgs.append(dst)
+    if hero_bg and hero_bg.exists():
+        slide1 = day_slot_dir / "img_01_hero_banner.jpg"
+        ed_short = "காலை சிறப்பிதழ்" if slot_entry["slot_num"] == 1 else "மாலை சிறப்பிதழ்"
+        stamp_hero_banner_1x1(
+            hero_bg,
+            slide1,
+            series_badge_ta=f"இந்நாள், நன்னாள்! | {ed_short}",
+            title_ta=temple["temple_name_ta"].replace("அருள்மிகு ", ""),
+            subtitle_ta="சிறப்பு அபிஷேகம் | பூஜை நேரம் | தரிசனச் சீட்டு | பயண வழி ->",
+        )
+        staged_imgs.append(slide1)
+
+        slide2 = day_slot_dir / "img_02_darshan_summary_card.jpg"
+        render_summary_slide_1x1(
+            hero_bg,
+            slide2,
+            series_badge_ta="இந்நாள், நன்னாள்! | தரிசனக் கையேடு",
+            title_ta=compact_subject_ta(temple["temple_name_ta"], 54),
+            meta_line_ta=temple["vishesham_headline_ta"],
+            sections=[
+                ("சிறப்பு அலங்காரம் மற்றும் அபிஷேகம்:", temple["alankaram_abhishekam_ta"][:2]),
+                ("நடை திறப்பு மற்றும் பூஜை நேரங்கள்:", temple["pooja_darshan_timings_ta"][:2]),
+                ("தரிசனச் சீட்டு மற்றும் பயண வழி:", [temple["ticket_processing_ta"][0], temple["how_to_reach_ta"][0]]),
+            ],
+        )
+        staged_imgs.append(slide2)
+
+    if art_img and art_img.exists():
+        slide3 = day_slot_dir / "img_03_sacred_art.jpg"
+        shutil.copy2(art_img, slide3)
+        staged_imgs.append(slide3)
+    if len(real_imgs) >= 2:
+        slide4 = day_slot_dir / "img_04_real_temple_02.jpg"
+        shutil.copy2(real_imgs[1], slide4)
+        staged_imgs.append(slide4)
 
     meta = {
         "date": ds,
@@ -907,21 +951,21 @@ def schedule_slot_youtube_cloud(page, pkg: dict[str, Any], target_dt: datetime.d
     if not action_btn.is_enabled():
         raise RuntimeError("Schedule Action menu chevron remained disabled")
 
-    action_btn.click()
+    action_btn.click(no_wait_after=True)
     page.wait_for_timeout(1200)
     page.locator(
         "tp-yt-paper-item:has-text('Schedule post'), ytd-menu-service-item-renderer:has-text('Schedule post')"
-    ).first.click()
+    ).first.click(no_wait_after=True)
     page.wait_for_timeout(1800)
 
     # 1. Open #date-picker first so input#textbox inside ytd-calendar-date-picker becomes visible!
     date_label = target_dt.strftime("%b %-d, %Y")
     date_trigger = page.locator("ytd-date-time-picker-renderer #date-picker").first
-    date_trigger.click()
+    date_trigger.click(no_wait_after=True)
     page.wait_for_timeout(900)
     date_input = page.locator("ytd-calendar-date-picker input#textbox:visible").first
     if date_input.count() > 0:
-        date_input.click()
+        date_input.click(no_wait_after=True)
         page.keyboard.press("Control+A")
         page.keyboard.press("Backspace")
         date_input.fill(date_label)
@@ -933,7 +977,7 @@ def schedule_slot_youtube_cloud(page, pkg: dict[str, Any], target_dt: datetime.d
 
     # 2. Open #time-picker and click exact time in #time-listbox (normalizing Unicode \u202f narrow NBSP!)
     time_trigger = page.locator("ytd-date-time-picker-renderer #time-picker").first
-    time_trigger.click()
+    time_trigger.click(no_wait_after=True)
     page.wait_for_timeout(900)
     clicked_time = page.evaluate(
         """(want) => {
@@ -976,7 +1020,7 @@ def schedule_slot_youtube_cloud(page, pkg: dict[str, Any], target_dt: datetime.d
     if not sched_btn.is_enabled():
         raise RuntimeError("Schedule submit button remained disabled")
 
-    sched_btn.click()
+    sched_btn.click(no_wait_after=True)
     page.wait_for_timeout(5500)
 
     toast = page.locator("tp-yt-paper-toast:visible")
@@ -1021,9 +1065,10 @@ def main() -> None:
     start_dt = datetime.date.fromisoformat(args.start_date) if args.start_date else ist_now.date()
 
     ASSETS_ROOT.mkdir(parents=True, exist_ok=True)
-    if shutil.which("rclone"):
+    manifest_path = ASSETS_ROOT / "AALAYA_VISHESHAM_MANIFEST.json"
+    if shutil.which("rclone") and not manifest_path.exists():
         subprocess.run(
-            ["rclone", "copyto", f"{RCLONE_REMOTE_BASE}/AALAYA_VISHESHAM_MANIFEST.json", str(ASSETS_ROOT / "AALAYA_VISHESHAM_MANIFEST.json")],
+            ["rclone", "copyto", f"{RCLONE_REMOTE_BASE}/AALAYA_VISHESHAM_MANIFEST.json", str(manifest_path)],
             check=False,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
@@ -1053,6 +1098,12 @@ def main() -> None:
             )
             packages_by_day[ds].append(pkg)
             prev_rec = existing_manifest["days"][ds].get(skey, {})
+            if prev_rec.get("status") not in ("published_live", "scheduled_youtube_cloud"):
+                for rname in ("published_receipt.json", "scheduled_receipt.json"):
+                    rp = pkg["day_slot_dir"] / rname
+                    if rp.exists():
+                        prev_rec = json.loads(rp.read_text(encoding="utf-8"))
+                        break
             existing_manifest["days"][ds][skey] = {
                 **pkg["meta"],
                 "status": prev_rec.get("status", "staged"),
@@ -1139,7 +1190,17 @@ def main() -> None:
                                     if rec.get("status") in ("published_live", "scheduled_youtube_cloud") and not args.dry_run:
                                         print(f"  [Skip] {f_ds} {skey} already {rec.get('status')}")
                                         continue
-                                    sched_uri = schedule_slot_youtube_cloud(page, pkg, f_dt, dry_run=args.dry_run)
+                                    for attempt in range(2):
+                                        try:
+                                            sched_uri = schedule_slot_youtube_cloud(page, pkg, f_dt, dry_run=args.dry_run)
+                                            break
+                                        except Exception as e:
+                                            if attempt == 0:
+                                                print(f"    [Retry] {f_ds} {skey} after UI stall: {e}")
+                                                page.goto(POSTS_URL, wait_until="domcontentloaded", timeout=45000)
+                                                page.wait_for_timeout(3500)
+                                            else:
+                                                raise
                                     print(
                                         f"  [SCHEDULED ON YOUTUBE CLOUD] {f_ds} @ {pkg['meta']['schedule_time_12h']} IST "
                                         f"({pkg['meta']['temple_name_ta']}) -> {sched_uri}"

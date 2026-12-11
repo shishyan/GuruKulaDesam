@@ -36,6 +36,22 @@ def strip_decorative_unicode(text: str) -> str:
     return "".join(cleaned)
 
 
+def apply_mobile_teaser_to_editorial_post(post_text: str) -> str:
+    """Ensures Line 2 immediately previews the Purana story + moral with zero blank line after Line 1."""
+    lines = [ln.rstrip() for ln in post_text.strip().splitlines()]
+    if not lines:
+        return post_text
+    headline = lines[0].strip()
+    rest_idx = 1
+    while rest_idx < len(lines) and not lines[rest_idx].strip():
+        rest_idx += 1
+    if rest_idx < len(lines) and "உள்ளே ->" in lines[rest_idx]:
+        return post_text
+    body = "\n".join(lines[rest_idx:]).strip()
+    cue = "புராண வரலாறு, வாழ்வியல் அறம் மற்றும் வழிபாட்டு மரபு உள்ளே ->"
+    return f"{headline}\n{cue}\n\n{body}"
+
+
 def to_editorial_literary_tamil(script_text: str, meta: dict) -> tuple[str, list[str]]:
     """
     Use Gemini API (if GEMINI_API_KEY / GOOGLE_API_KEY is available) or clean deterministic rules
@@ -91,7 +107,7 @@ SOURCE SCRIPT:
                     res_json = json.loads(resp.read().decode("utf-8"))
                 raw_txt = res_json["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = json.loads(raw_txt)
-                post_ta = strip_decorative_unicode(parsed["post_ta"]).strip()
+                post_ta = apply_mobile_teaser_to_editorial_post(strip_decorative_unicode(parsed["post_ta"]).strip())
                 prompts = [p for p in parsed.get("image_prompts", []) if isinstance(p, str)][:3]
                 if post_ta and len(prompts) >= 3:
                     return post_ta, prompts
@@ -208,7 +224,7 @@ def build_editorial_post_fallback(script_text: str, meta: dict) -> tuple[str, li
     else:
         sections.append("சிவாயநம.")
 
-    full_post = strip_decorative_unicode("\n\n".join(sections))
+    full_post = apply_mobile_teaser_to_editorial_post(strip_decorative_unicode("\n\n".join(sections)))
 
     # Build 3 context-specific gflow prompts from the story
     prompts = [
@@ -416,17 +432,36 @@ def main():
         return
 
     post_file = post_dir / f"editorial_post_{date_str}.txt"
-    if post_file.exists() and post_file.stat().st_size > 100 and os.environ.get("USE_EXISTING_EDITORIAL") == "1":
+    existing_imgs = sorted(post_dir.glob("gflow_0*.jpg")) + sorted(post_dir.glob("gflow_0*.png"))
+    if post_file.exists() and post_file.stat().st_size > 100 and os.environ.get("USE_EXISTING_EDITORIAL", "1") != "0":
         post_text = strip_decorative_unicode(post_file.read_text(encoding="utf-8")).strip()
-        _, prompts = to_editorial_literary_tamil(script_text, meta)
+        prompts = [] if len(existing_imgs) >= 3 else to_editorial_literary_tamil(script_text, meta)[1]
     else:
         post_text, prompts = to_editorial_literary_tamil(script_text, meta)
         post_file.write_text(post_text, encoding="utf-8")
+    post_text = apply_mobile_teaser_to_editorial_post(post_text)
     print("=== EDITORIAL POST TEXT ===")
     print(post_text)
     print("===========================")
 
-    images = ensure_gflow_images(post_dir, prompts)
+    raw_images = ensure_gflow_images(post_dir, prompts)
+    try:
+        from community_post_visual_cards import stamp_hero_banner_1x1
+        if raw_images:
+            headline_only = post_text.splitlines()[0].strip()
+            hero_stamped = post_dir / "img_00_editorial_hero_banner.jpg"
+            stamp_hero_banner_1x1(
+                raw_images[0],
+                hero_stamped,
+                series_badge_ta="குரு குல தேசம் | புராண அறநெறி",
+                title_ta=headline_only,
+                subtitle_ta="புராண வரலாறு | வாழ்வியல் அறம் | வழிபாட்டு மரபு ->",
+            )
+            images = [hero_stamped, *raw_images[1:]]
+        else:
+            images = raw_images
+    except Exception:
+        images = raw_images
     print(f"Ready gflow images ({len(images)}): {[p.name for p in images]}")
 
     url = publish_via_cdp(post_text, images, dry_run=args.dry_run)

@@ -733,7 +733,8 @@ def build_cat1_panchangam_post(date_str: str, story_meta: dict[str, Any] | None 
         nak_line += f"; அதன் பின் {ctx['nak_eve_ta']}"
 
     lines = [
-        f"தமிழ் பஞ்சாங்கம் & மகளிர் வழிபாட்டு வழிகாட்டி | {ctx['greg_date_ta']} ({ctx['m_ta']} {ctx['tamil_day']}, {ctx['wd_ta']})",
+        f"தமிழ் பஞ்சாங்கம் | {ctx['greg_date_ta']} ({ctx['m_ta']} {ctx['tamil_day']}, {ctx['wd_ta']})",
+        "நல்ல நேரம், சுப ஓரைகள், இராகு காலம் மற்றும் மகளிர் வழிபாடு உள்ளே ->",
         "",
         "பஞ்சாங்கக் குறிப்புகள்:",
         "- தமிழ் ஆண்டு: பராபவ ஆண்டு, தட்சிணாயனம்",
@@ -808,7 +809,8 @@ def build_cat2_raasi_jothidam_post(date_str: str) -> str:
     vastu_tip = FIFTY_FOUR_VASTU_JYOTISHA_TIPS_TA[day_idx]
 
     lines = [
-        f"இன்றைய ராசி பலன்கள் & மகளிர் ஜோதிட வழிகாட்டி | {ctx['greg_date_ta']} ({ctx['m_ta']} {ctx['tamil_day']}, {ctx['wd_ta']})",
+        f"இன்றைய ராசி பலன்கள் | {ctx['greg_date_ta']} ({ctx['m_ta']} {ctx['tamil_day']}, {ctx['wd_ta']})",
+        "மேஷம் முதல் மீனம் வரை 12 ராசி பலன்கள் மற்றும் வாஸ்து குறிப்பு உள்ளே ->",
         "",
         (
             f"இன்றைய சந்திர சஞ்சாரம்: {ctx['chandra_rasi_ta']} ராசி - {ctx['nak_ta']} நட்சத்திரம் "

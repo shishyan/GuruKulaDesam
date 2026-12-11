@@ -55,6 +55,12 @@ from aalaya_vishesham_daily_series import (  # noqa: E402
     publish_slot_live,
     schedule_slot_youtube_cloud,
 )
+from community_post_visual_cards import (  # noqa: E402
+    build_mobile_first_header,
+    compact_subject_ta,
+    render_summary_slide_1x1,
+    stamp_hero_banner_1x1,
+)
 from publish_daily_gkd_community_post import strip_decorative_unicode  # noqa: E402
 from tdl_astro_panchangam_builder import get_daily_astro_context  # noqa: E402
 
@@ -183,13 +189,20 @@ def plan_daily_gratitude_posts(
 
 
 def format_nandri_maravom_post(day_entry: dict[str, Any], slot_entry: dict[str, Any]) -> str:
-    """Formats a zero-emoji, zero-CTA literary Tamil 'நன்றி மறவோம்!' post."""
+    """Formats a zero-emoji, zero-CTA, mobile-first literary Tamil 'நன்றி மறவோம்!' post."""
     d = slot_entry["deity"]
     panchangam_line = day_entry["panchangam_line"]
 
+    opening_header = build_mobile_first_header(
+        series_ta="நன்றி மறவோம்!",
+        subject_ta=d["deity_title_ta"],
+        contents_cue_ta="கடன் நிவர்த்தி மூல மந்திரம், அருட்பதிகம் மற்றும் வழிபாடு உள்ளே ->",
+        sub_context_ta=f"இன்றைய பஞ்சாங்க ஆட்சி: {panchangam_line}",
+    )
+
     sections = [
-        f"நன்றி மறவோம்! | {d['deity_title_ta']}",
-        f"இன்றைய பஞ்சாங்க ஆட்சி: {panchangam_line}",
+        opening_header,
+        f"இன்றைய அதிபதி: {d['deity_title_ta']}",
         f"தெய்வீக அருளாட்சியும் நன்றி உணர்வும்:\n{d['divine_governance_ta'].strip()}",
         "தீர்க்கப்படும் நுண்ணிய கடன்களும் தோஷ நிவர்த்தியும்:\n" + "\n".join(d["rina_debt_explained_ta"]),
         f"நன்றி சமர்ப்பண மூல மந்திரம்:\n{d['sacred_mantra_ta'].strip()}",
@@ -261,8 +274,38 @@ def prepare_nandri_slot(day_entry: dict[str, Any], slot_entry: dict[str, Any], s
     txt_path.write_text(post_text + "\n", encoding="utf-8")
 
     raw_imgs = ensure_deity_images_1x1(deity, cache_dir)
+    for old_f in day_slot_dir.glob("img_*.jpg"):
+        old_f.unlink(missing_ok=True)
+
     staged_imgs: list[Path] = []
-    for idx, src in enumerate(raw_imgs, start=1):
+    hero_bg = raw_imgs[0] if raw_imgs else None
+    if hero_bg and hero_bg.exists():
+        slide1 = day_slot_dir / "img_01_hero_banner.jpg"
+        stamp_hero_banner_1x1(
+            hero_bg,
+            slide1,
+            series_badge_ta="நன்றி மறவோம்! | கடன் நிவர்த்தி வழிபாடு",
+            title_ta=compact_subject_ta(deity["deity_title_ta"], 50),
+            subtitle_ta="மூல மந்திரம் | அருட்பதிகம் | எளிய நன்றி வழிபாடு ->",
+        )
+        staged_imgs.append(slide1)
+
+        slide2 = day_slot_dir / "img_02_mantra_pathigam_card.jpg"
+        render_summary_slide_1x1(
+            hero_bg,
+            slide2,
+            series_badge_ta="நன்றி மறவோம்! | அருட்பதிகம் மற்றும் மந்திரம்",
+            title_ta=compact_subject_ta(deity["deity_title_ta"], 54),
+            meta_line_ta=deity["thuthi_source_ta"],
+            sections=[
+                ("நன்றி சமர்ப்பண மூல மந்திரம்:", [deity["sacred_mantra_ta"]]),
+                ("கடன் தீர்க்கும் அருட்பதிகம்:", deity["sacred_thuthi_or_pathigam_ta"].splitlines()),
+                ("இன்றைய எளிய நன்றி வழிபாடு:", deity["gratitude_sadhana_steps_ta"][:2]),
+            ],
+        )
+        staged_imgs.append(slide2)
+
+    for idx, src in enumerate(raw_imgs, start=3):
         dst = day_slot_dir / f"img_{idx:02d}_{src.name}"
         shutil.copy2(src, dst)
         staged_imgs.append(dst)
@@ -359,6 +402,12 @@ def main() -> None:
             pkg = prepare_nandri_slot(day_entry, slot_entry, sync_drive=not args.no_drive_sync)
             pkgs_by_day[ds].append(pkg)
             prev = manifest["days"][ds].get(skey, {})
+            if prev.get("status") not in ("published_live", "scheduled_youtube_cloud"):
+                for rname in ("published_receipt.json", "scheduled_receipt.json"):
+                    rp = pkg["day_slot_dir"] / rname
+                    if rp.exists():
+                        prev = json.loads(rp.read_text(encoding="utf-8"))
+                        break
             manifest["days"][ds][skey] = {
                 **pkg["meta"],
                 "status": prev.get("status", "staged"),
@@ -414,6 +463,10 @@ def main() -> None:
                                             "published_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                                         }
                                     )
+                                    (pkg["day_slot_dir"] / "published_receipt.json").write_text(
+                                        json.dumps(manifest["days"][today_ds][skey], ensure_ascii=False, indent=2),
+                                        encoding="utf-8",
+                                    )
                                     manifest_path.write_text(
                                         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
                                     )
@@ -429,7 +482,17 @@ def main() -> None:
                                     if rec.get("status") in ("published_live", "scheduled_youtube_cloud") and not args.dry_run:
                                         print(f"  [Skip] {f_ds} {skey} already {rec.get('status')}")
                                         continue
-                                    sched_uri = schedule_slot_youtube_cloud(page, pkg, f_dt, dry_run=args.dry_run)
+                                    for attempt in range(2):
+                                        try:
+                                            sched_uri = schedule_slot_youtube_cloud(page, pkg, f_dt, dry_run=args.dry_run)
+                                            break
+                                        except Exception as e:
+                                            if attempt == 0:
+                                                print(f"    [Retry] {f_ds} {skey} after UI stall: {e}")
+                                                page.goto("https://www.youtube.com/@guru-kula-desam/posts", wait_until="domcontentloaded", timeout=45000)
+                                                page.wait_for_timeout(3500)
+                                            else:
+                                                raise
                                     print(
                                         f"  [SCHEDULED ON YOUTUBE CLOUD] {f_ds} @ {pkg['meta']['schedule_time_12h']} IST "
                                         f"({pkg['meta']['deity_title_ta']}) -> {sched_uri}"
@@ -441,6 +504,10 @@ def main() -> None:
                                                 "url": sched_uri,
                                                 "scheduled_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                                             }
+                                        )
+                                        (pkg["day_slot_dir"] / "scheduled_receipt.json").write_text(
+                                            json.dumps(manifest["days"][f_ds][skey], ensure_ascii=False, indent=2),
+                                            encoding="utf-8",
                                         )
                                         manifest_path.write_text(
                                             json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

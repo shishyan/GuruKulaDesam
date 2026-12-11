@@ -47,12 +47,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install rclone & Playwright Chromium Dependencies
+      - name: Install rclone, Tamil Fonts, Pillow & Playwright Chromium Dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq rclone
+          sudo apt-get install -y -qq rclone fonts-noto-core fonts-taml libraqm0
           python -m pip install --upgrade pip
-          pip install -q playwright
+          pip install -q pillow playwright
           playwright install --with-deps chromium
 
       - name: Restore rclone Google Drive Config & Optional Headless YouTube Session
