@@ -1,0 +1,75 @@
+name: Daily Indraya Aalaya Vishesham Community Posts (@guru-kula-desam · Max 2/Day)
+
+on:
+  schedule:
+    # Morning check & rolling 7-day Google Drive / YouTube Cloud top-up at 01:45 UTC (07:15 AM IST)
+    - cron: '45 1 * * *'
+    # Evening check at 11:15 UTC (04:45 PM IST)
+    - cron: '15 11 * * *'
+  workflow_dispatch:
+    inputs:
+      days_ahead:
+        description: 'Number of upcoming days (2 posts/day) to pre-stage on Google Drive'
+        required: false
+        default: '14'
+      max_per_day:
+        description: 'Max posts per day (strictly 1 or 2)'
+        required: false
+        default: '2'
+
+concurrency:
+  group: "gkd-aalaya-vishesham-daily"
+  cancel-in-progress: false
+
+jobs:
+  aalaya-vishesham-daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone, Pillow, Requests & Playwright Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+          python -m pip install --upgrade pip -q
+          python -m pip install -q pillow requests playwright
+          playwright install --with-deps chromium
+
+      - name: Restore rclone Google Drive Config & Optional Headless YouTube Session
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          GKD_YT_STORAGE_STATE_B64: ${{ secrets.GKD_YT_STORAGE_STATE_B64 }}
+        run: |
+          mkdir -p ~/.config/rclone
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$GKD_YT_STORAGE_STATE_B64" ]; then
+            printf "%s" "$GKD_YT_STORAGE_STATE_B64" | base64 -d > /tmp/gkd_storage_state.json
+          fi
+
+      - name: Stage Rolling 'இன்றைய ஆலய விசேஷம்' Posts (<= 2/Day) & Top Up YouTube Cloud Queue
+        run: |
+          STORAGE_ARG=""
+          SCHED_ARGS=""
+          if [ -f /tmp/gkd_storage_state.json ]; then
+            STORAGE_ARG="--storage-state /tmp/gkd_storage_state.json"
+            SCHED_ARGS="--publish-today --today-slots 2 --schedule-future-days 7"
+          fi
+          python tools/aalaya_vishesham_daily_series.py \
+            --days "${{ github.event.inputs.days_ahead || '14' }}" \
+            --max-per-day "${{ github.event.inputs.max_per_day || '2' }}" \
+            --skip-gflow \
+            --cloud-headless \
+            $STORAGE_ARG \
+            $SCHED_ARGS
