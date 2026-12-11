@@ -1,0 +1,114 @@
+name: Monthly YouTube YPP & AI Risk Channel Checkup
+
+on:
+  schedule:
+    # Runs on the 1st of every month at 02:30 UTC (08:00 AM IST)
+    - cron: '30 2 1 * *'
+  workflow_dispatch:
+    inputs:
+      recipient_email:
+        description: 'Recipient email address(es) (comma-separated; defaults to YPP_AUDIT_EMAIL_TO or nagaraj957@gmail.com)'
+        required: false
+        default: ''
+      channels:
+        description: 'Optional comma-separated channel handles/slugs (empty = all 6 official channels)'
+        required: false
+        default: ''
+
+concurrency:
+  group: "monthly-ypp-channel-audit"
+  cancel-in-progress: true
+
+jobs:
+  ypp-monthly-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set Up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Audit Dependencies & rclone
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+          python -m pip install --upgrade pip -q
+          python -m pip install -q yt-dlp google-api-python-client google-auth google-auth-oauthlib
+
+      - name: Restore rclone Google Drive Config & Optional YouTube OAuth Tokens
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GURUKULADESAM_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN }}
+          GURUKULADESAM2_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM2_OAUTH_TOKEN }}
+          TAMILDAILYLIFE_OAUTH_TOKEN: ${{ secrets.TAMILDAILYLIFE_OAUTH_TOKEN }}
+          KARMICGENIE_OAUTH_TOKEN: ${{ secrets.KARMICGENIE_OAUTH_TOKEN }}
+          INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
+        run: |
+          mkdir -p ~/.config/rclone data/credentials
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_472322435541.json
+          fi
+          if [ -n "$GURUKULADESAM_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURUKULADESAM_OAUTH_TOKEN" > data/credentials/token_gurukuladesam.json
+          fi
+          if [ -n "$GURUKULADESAM2_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURUKULADESAM2_OAUTH_TOKEN" > data/credentials/token_gurukuladesam2.json
+          fi
+          if [ -n "$TAMILDAILYLIFE_OAUTH_TOKEN" ]; then
+            printf "%s" "$TAMILDAILYLIFE_OAUTH_TOKEN" > data/credentials/token_tamildailylife.json
+          fi
+          if [ -n "$KARMICGENIE_OAUTH_TOKEN" ]; then
+            printf "%s" "$KARMICGENIE_OAUTH_TOKEN" > data/credentials/token_karmicgenie.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/token_influenzian.json
+          fi
+
+      - name: Run 6-Channel YPP Audit, Archive to Google Drive & Email Recommendations
+        env:
+          YPP_AUDIT_EMAIL_TO: ${{ secrets.YPP_AUDIT_EMAIL_TO }}
+          YPP_AUDIT_EMAIL_FROM: ${{ secrets.YPP_AUDIT_EMAIL_FROM }}
+          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_SMTP_HOST }}
+          YPP_AUDIT_SMTP_PORT: ${{ secrets.YPP_AUDIT_SMTP_PORT }}
+          YPP_AUDIT_SMTP_USER: ${{ secrets.YPP_AUDIT_SMTP_USER }}
+          YPP_AUDIT_SMTP_PASSWORD: ${{ secrets.YPP_AUDIT_SMTP_PASSWORD }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          INPUT_EMAIL: ${{ inputs.recipient_email }}
+          INPUT_CHANNELS: ${{ inputs.channels }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          YM_FOLDER="$(date -u +%Y-%m)"
+          RCLONE_ARG=""
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            RCLONE_ARG="gdrive:GuruKulaDesam/Reports/YPP_Monthly_Audits/${YM_FOLDER}"
+          fi
+          python tools/youtube/ypp_monthly_audit.py \
+            --out-dir /tmp/ypp_monthly_audit \
+            --credentials-dir data/credentials \
+            --channels "$INPUT_CHANNELS" \
+            --email-to "$INPUT_EMAIL" \
+            --rclone-dest "$RCLONE_ARG" \
+            --send-email
+
+      - name: Upload Monthly YPP Scorecard Artifact (HTML + Markdown + JSON)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ypp-monthly-audit-report
+          path: /tmp/ypp_monthly_audit/*
+          retention-days: 90
