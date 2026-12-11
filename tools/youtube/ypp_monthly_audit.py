@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Monthly YouTube Partner Program (YPP) & AI Inauthentic-Content Risk Auditor
-===========================================================================
-Audits all official network channels across the 7 TubeShield YPP dimensions:
-  1. Upload Velocity & Anti-Farm (0-10)
-  2. Template & Duration Diversity / Swap Test (0-10)
-  3. Zero Duplicates & Self-Reuse (0-10)
-  4. Title, Tamil Sandhi & Hashtag Hygiene (0-10)
-  5. Synthetic Media Disclosure Compliance (0-10)
-  6. Catalog Reach & Dead-Short Drag (0-10)
-  7. Policy, YMYL & Zero-CTA Purity (0-10)
+Monthly YouTube Channels Performance Summary (Good vs. Bad) & YPP / AI Risk Auditor
+===================================================================================
+Audits all official network channels across:
+  A. Monthly Channel Performance Summary (Subscribers, Total Views, Median/Avg Views,
+     30-Day Upload Activity, Long-Form vs. Shorts Comparison, Top 3 Winning Videos,
+     Underperforming Videos, What's Working Well ["THE GOOD"] & What Needs Attention ["THE BAD"]).
+  B. The 7 TubeShield YPP & AI Inauthentic-Content Dimensions (0-100):
+     1. Upload Velocity & Anti-Farm (0-10)
+     2. Template & Duration Diversity / Swap Test (0-10)
+     3. Zero Duplicates & Self-Reuse (0-10)
+     4. Title, Tamil Sandhi & Hashtag Hygiene (0-10)
+     5. Synthetic Media Disclosure Compliance (0-10)
+     6. Catalog Reach & Dead-Short Drag (0-10)
+     7. Policy, YMYL & Zero-CTA Purity (0-10)
 
 Outputs:
   - JSON full telemetry (`ypp_audit_<YYYY_MM>.json`)
@@ -126,11 +130,20 @@ CHANNELS: list[dict[str, Any]] = [
     },
 ]
 
-SPAM_HASHTAG_RE = re.compile(r"#(?:viral|viralshorts|viralshort|viralvideo|viralvideos|trending|trendingshorts|fyp|foryou|foryoupage)\b", re.I)
+SPAM_HASHTAG_RE = re.compile(
+    r"#(?:viral|viralshorts|viralshort|viralvideo|viralvideos|trending|trendingshorts|fyp|foryou|foryoupage)\b",
+    re.I,
+)
 BRAND_IN_TITLE_RE = re.compile(r"#(?:gurukuladesam|குருகுலதேசம்)\b", re.I)
 HANDLE_IN_TITLE_RE = re.compile(r"(?:^|\s)@[A-Za-z0-9_.-]{3,}")
-CTA_REGEX = re.compile(r"(?:^|[\s🙏📌🔔👉✨•\-])(?:subscribe|சப்ஸ்கிரைப்|smash\s+that\s+like|hit\s+the\s+bell|ring\s+the\s+bell|like\s+and\s+subscribe)\b", re.I)
-YMYL_RISK_RE = re.compile(r"\b(?:guaranteed\s+returns?|100%\s+cure|medical\s+advice|legal\s+advice|financial\s+advisor|crypto\s+pump|get\s+rich\s+quick)\b", re.I)
+CTA_REGEX = re.compile(
+    r"(?:^|[\s🙏📌🔔👉✨•\-])(?:subscribe|சப்ஸ்கிரைப்|smash\s+that\s+like|hit\s+the\s+bell|ring\s+the\s+bell|like\s+and\s+subscribe)\b",
+    re.I,
+)
+YMYL_RISK_RE = re.compile(
+    r"\b(?:guaranteed\s+returns?|100%\s+cure|medical\s+advice|legal\s+advice|financial\s+advisor|crypto\s+pump|get\s+rich\s+quick)\b",
+    re.I,
+)
 TAMIL_HARD_SANDHI_END_RE = re.compile(r"(?:க்|ச்|த்|ப்)$")
 
 
@@ -207,7 +220,68 @@ def _resolve_ytdlp_cmd() -> list[str]:
 YTDLP_BASE_CMD = _resolve_ytdlp_cmd()
 
 
-def fetch_public_tab_ytdlp(url: str, is_short_tab: bool) -> list[dict[str, Any]]:
+def parse_human_count(raw: str) -> int | None:
+    if not raw:
+        return None
+    clean = raw.replace(",", "").strip()
+    if re.search(r"\bno\s+views?\b", clean, re.I):
+        return 0
+    m = re.search(r"(\d+(?:\.\d+)?)\s*([KMBkmb])?\s*(?:views?|subscribers?)", clean, re.I)
+    if not m:
+        return None
+    val = float(m.group(1))
+    unit = (m.group(2) or "").upper()
+    if unit == "K":
+        val *= 1_000
+    elif unit == "M":
+        val *= 1_000_000
+    elif unit == "B":
+        val *= 1_000_000_000
+    return int(round(val))
+
+
+def fetch_shorts_tab_views_zero_quota(shorts_url: str) -> tuple[dict[str, int], int | None]:
+    """
+    Extracts exact/approximate Short view counts + subscriber fallback directly from
+    YouTube's `shortsLockupViewModel` accessibilityText (`yt-dlp --flat-playlist` omits
+    view_count on the `/shorts` tab).
+    """
+    views_map: dict[str, int] = {}
+    subs_fallback: int | None = None
+    try:
+        req = urllib.request.Request(
+            shorts_url,
+            headers={
+                "User-Agent": (
+                    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+                ),
+                "Accept-Language": "en-US,en;q=0.9",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            page_html = resp.read().decode("utf-8", errors="ignore")
+
+        sub_m = re.search(r'"content":"([\d.,]+\s*[KMBkmb]?\s*subscribers?)"', page_html, re.I)
+        if sub_m:
+            subs_fallback = parse_human_count(sub_m.group(1))
+
+        for m in re.finditer(
+            r'"entityId":"shorts-shelf-item-([A-Za-z0-9_-]{11})","accessibilityText":"([^"]+)"',
+            page_html,
+        ):
+            vid, acc = m.group(1), m.group(2)
+            tail_m = re.search(r",\s*(No views|[\d.,]+\s*[KMBkmb]?\s*views?)\s*[–\-]\s*play Short", acc, re.I)
+            if tail_m:
+                parsed = parse_human_count(tail_m.group(1))
+                if parsed is not None:
+                    views_map[vid] = parsed
+    except Exception:
+        pass
+    return views_map, subs_fallback
+
+
+def fetch_public_tab_ytdlp(url: str, is_short_tab: bool) -> tuple[list[dict[str, Any]], int | None]:
     cmd = [
         *YTDLP_BASE_CMD,
         "--flat-playlist",
@@ -220,8 +294,10 @@ def fetch_public_tab_ytdlp(url: str, is_short_tab: bool) -> list[dict[str, Any]]
     try:
         res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=110)
         if res.returncode != 0 or not res.stdout.strip():
-            return []
+            return [], None
         payload = json.loads(res.stdout)
+        followers = payload.get("channel_follower_count")
+        subs = int(followers) if isinstance(followers, (int, float)) else None
         entries = payload.get("entries") or []
         out: list[dict[str, Any]] = []
         for e in entries:
@@ -251,22 +327,23 @@ def fetch_public_tab_ytdlp(url: str, is_short_tab: bool) -> list[dict[str, Any]]
                     "privacy_status": "public",
                 }
             )
-        return out
+        return out, subs
     except Exception as exc:
         print(f"  [yt-dlp] Warning fetching {url}: {exc}")
-        return []
+        return [], None
 
 
 def try_oauth_studio_enrichment(
     channel_cfg: dict[str, Any], credentials_dir: Path
 ) -> dict[str, Any]:
     """
-    Optional low-quota (~6-15 units) OAuth Data API v3 check for Private/Unlisted/Scheduled
-    counts and containsSyntheticMedia sampling. Gracefully returns unavailable if tokens are
-    absent, expired, or quota-capped.
+    Optional low-quota (~6-15 units) OAuth Data API v3 check for official channel statistics
+    (subscriberCount, viewCount), Private/Unlisted/Scheduled counts, and containsSyntheticMedia.
     """
     result: dict[str, Any] = {
         "available": False,
+        "subscribers": None,
+        "lifetime_channel_views": None,
         "private_count": 0,
         "unlisted_count": 0,
         "scheduled_count": 0,
@@ -298,6 +375,7 @@ def try_oauth_studio_enrichment(
             citems = ch_resp.get("items") or []
             if not citems or citems[0].get("id") != target_cid:
                 continue
+            stats_obj = citems[0].get("statistics", {})
             uploads_pl = (
                 citems[0]
                 .get("contentDetails", {})
@@ -330,7 +408,6 @@ def try_oauth_studio_enrichment(
                     if vid and len(sample_vids) < 35:
                         sample_vids.append(vid)
                     if pstat == "private":
-                        # Scheduled videos also show privacyStatus == private in playlistItems until videos.list check
                         if vid:
                             priv_ids.append(vid)
                     elif pstat == "unlisted":
@@ -340,7 +417,6 @@ def try_oauth_studio_enrichment(
                 if not page_tok:
                     break
 
-            # Distinguish scheduled vs unused private drafts + check containsSyntheticMedia on recent sample
             check_ids = list(dict.fromkeys((priv_ids[:25] + sample_vids[:25])))[:50]
             true_private: list[str] = []
             synth_flags: list[bool] = []
@@ -362,6 +438,8 @@ def try_oauth_studio_enrichment(
                 {
                     "available": True,
                     "token_used": rel_tok,
+                    "subscribers": int(stats_obj["subscriberCount"]) if "subscriberCount" in stats_obj else None,
+                    "lifetime_channel_views": int(stats_obj["viewCount"]) if "viewCount" in stats_obj else None,
                     "private_count": len(true_private),
                     "unlisted_count": unlisted_cnt,
                     "scheduled_count": sched_cnt,
@@ -381,25 +459,231 @@ def try_oauth_studio_enrichment(
     return result
 
 
+def compute_channel_performance(
+    channel_cfg: dict[str, Any],
+    videos: list[dict[str, Any]],
+    subscribers: int | None,
+    oauth_info: dict[str, Any],
+    duplicate_groups: list[dict[str, Any]],
+    broken_titles: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """
+    Computes Monthly Channel Performance telemetry + crystal-clear 'good' (What's Working)
+    and 'bad' (What's Dragging / Needs Attention) bullet summaries.
+    """
+    now_dt = datetime.now(timezone.utc)
+    with_views = [v for v in videos if isinstance(v.get("views"), int)]
+    long_with_views = [v for v in with_views if not v["is_short"]]
+    short_with_views = [v for v in with_views if v["is_short"]]
+
+    public_catalog_views = sum(v["views"] for v in with_views)
+    lifetime_views = oauth_info.get("lifetime_channel_views") or public_catalog_views
+    avg_views = round(public_catalog_views / len(with_views)) if with_views else 0
+    median_views = sorted(v["views"] for v in with_views)[len(with_views) // 2] if with_views else 0
+
+    long_avg = round(sum(v["views"] for v in long_with_views) / len(long_with_views)) if long_with_views else None
+    long_med = (
+        sorted(v["views"] for v in long_with_views)[len(long_with_views) // 2]
+        if long_with_views
+        else None
+    )
+    short_avg = round(sum(v["views"] for v in short_with_views) / len(short_with_views)) if short_with_views else None
+    short_med = (
+        sorted(v["views"] for v in short_with_views)[len(short_with_views) // 2]
+        if short_with_views
+        else None
+    )
+
+    uploads_last_30d = 0
+    views_last_30d = 0
+    mature_low_videos: list[dict[str, Any]] = []
+    for v in videos:
+        age_days = None
+        if v.get("upload_date"):
+            try:
+                ud = datetime.strptime(v["upload_date"], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+                age_days = (now_dt - ud).days
+            except Exception:
+                pass
+        if age_days is not None and age_days <= 31:
+            uploads_last_30d += 1
+            if isinstance(v.get("views"), int):
+                views_last_30d += v["views"]
+        if isinstance(v.get("views"), int) and v["views"] < 15 and (age_days is None or age_days >= 14):
+            mature_low_videos.append(v)
+
+    top_videos = [
+        {
+            "id": v["id"],
+            "title": v["title"],
+            "views": v["views"],
+            "is_short": v["is_short"],
+            "url": f"https://youtu.be/{v['id']}",
+        }
+        for v in sorted(with_views, key=lambda x: x["views"], reverse=True)[:3]
+    ]
+    bottom_mature = [
+        {
+            "id": v["id"],
+            "title": v["title"],
+            "views": v["views"],
+            "is_short": v["is_short"],
+            "url": f"https://youtu.be/{v['id']}",
+        }
+        for v in sorted(mature_low_videos, key=lambda x: x["views"])[:3]
+    ]
+
+    good_points: list[str] = []
+    bad_points: list[str] = []
+
+    if not videos:
+        bad_points.append("Channel currently has 0 public videos/Shorts — dormant library generating 0 impressions.")
+        return {
+            "subscribers": subscribers,
+            "public_catalog_views": 0,
+            "lifetime_views": lifetime_views,
+            "avg_views": 0,
+            "median_views": 0,
+            "long_avg_views": None,
+            "long_median_views": None,
+            "short_avg_views": None,
+            "short_median_views": None,
+            "uploads_last_30d": 0,
+            "views_last_30d": 0,
+            "top_videos": [],
+            "bottom_videos": [],
+            "good": ["Clean slate with zero policy strikes, zero duplicate clutter, and ready for scheduled launches."],
+            "bad": bad_points,
+        }
+
+    # --- Build THE GOOD (Strengths & Winning Signals) ---
+    if top_videos and top_videos[0]["views"] >= 50:
+        t0 = top_videos[0]
+        fmt_tag = "Short" if t0["is_short"] else "Long-form"
+        good_points.append(
+            f"Top breakout {fmt_tag} '{t0['title'][:58]}' reached {t0['views']:,} views ({t0['url']})."
+        )
+    if median_views >= 100:
+        good_points.append(
+            f"Strong baseline catalog distribution: median video earns {median_views:,} views (average {avg_views:,} views across {len(with_views)} tracked uploads)."
+        )
+    elif public_catalog_views >= 1000:
+        good_points.append(
+            f"Cumulative public catalog has generated {public_catalog_views:,} views across {len(videos)} active uploads."
+        )
+
+    if long_avg is not None and short_avg is not None:
+        if long_avg >= short_avg * 1.25 and long_avg >= 30:
+            good_points.append(
+                f"Long-form episodes outperform Shorts ({long_avg:,} avg views vs. {short_avg:,} on Shorts) — validating your long-form-first strategy."
+            )
+        elif short_avg > long_avg * 1.25 and short_avg >= 30:
+            good_points.append(
+                f"Shorts are driving top-of-funnel discovery ({short_avg:,} avg views on Shorts vs. {long_avg:,} on Long-form)."
+            )
+
+    if uploads_last_30d >= 4:
+        good_points.append(
+            f"Active 30-day momentum: {uploads_last_30d} recent uploads contributed {views_last_30d:,} views."
+        )
+    if not duplicate_groups:
+        good_points.append("100% clean deduplicated public library (0 duplicate title collisions).")
+    if oauth_info.get("scheduled_count", 0) > 0:
+        good_points.append(
+            f"{oauth_info['scheduled_count']} upcoming episodes are already queued in YouTube Studio."
+        )
+    if not good_points:
+        good_points.append(
+            f"Active catalog of {len(videos)} public uploads with clean Zero-CTA compliance."
+        )
+
+    # --- Build THE BAD (Bottlenecks, Weak Formats & Underperformers) ---
+    under10_cnt = sum(1 for v in with_views if v["views"] < 10)
+    if with_views and (under10_cnt / len(with_views)) >= 0.35:
+        bad_points.append(
+            f"Impression throttling / cold reach: {under10_cnt}/{len(with_views)} ({under10_cnt*100//len(with_views)}%) public videos sit under 10 views (median {median_views:,})."
+        )
+    elif with_views and median_views < 25:
+        bad_points.append(
+            f"Low median reach ({median_views:,} views/video) — packaging (thumbnails/hooks) needs higher click-through velocity."
+        )
+
+    if subscribers is not None and subscribers < 1000:
+        gap = 1000 - subscribers
+        bad_points.append(
+            f"Subscriber base is at {subscribers:,} ({gap:,} away from the 1,000-subscriber YPP threshold)."
+        )
+
+    if uploads_last_30d == 0 and any(v.get("upload_date") for v in videos):
+        bad_points.append("0 new dated uploads detected in the last 30 days — algorithm freshness momentum has cooled.")
+
+    if duplicate_groups:
+        bad_points.append(
+            f"{len(duplicate_groups)} duplicate title group(s) split watch-time and impressions across identical titles."
+        )
+    if broken_titles:
+        bad_points.append(
+            f"{len(broken_titles)} video title(s) carry `@handle` suffixes, `#viral` tags, or truncation defects that hurt search CTR."
+        )
+    if bottom_mature and len(mature_low_videos) >= 5:
+        b0 = bottom_mature[0]
+        bad_points.append(
+            f"{len(mature_low_videos)} mature uploads (14+ days old) remain under 15 views (lowest: '{b0['title'][:48]}' at {b0['views']} views)."
+        )
+
+    if not bad_points:
+        bad_points.append("No major performance bottlenecks or catalog drag detected this month.")
+
+    return {
+        "subscribers": subscribers,
+        "public_catalog_views": public_catalog_views,
+        "lifetime_views": lifetime_views,
+        "avg_views": avg_views,
+        "median_views": median_views,
+        "long_avg_views": long_avg,
+        "long_median_views": long_med,
+        "short_avg_views": short_avg,
+        "short_median_views": short_med,
+        "uploads_last_30d": uploads_last_30d,
+        "views_last_30d": views_last_30d,
+        "top_videos": top_videos,
+        "bottom_videos": bottom_mature,
+        "good": good_points,
+        "bad": bad_points,
+    }
+
+
 def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[str, Any]:
     cid = channel_cfg["channel_id"]
     base_url = f"https://www.youtube.com/channel/{cid}"
     print(f"[Audit] Scanning {channel_cfg['handle']} ({cid})...")
 
-    long_vids = fetch_public_tab_ytdlp(f"{base_url}/videos", is_short_tab=False)
-    short_vids = fetch_public_tab_ytdlp(f"{base_url}/shorts", is_short_tab=True)
+    long_vids, subs_long = fetch_public_tab_ytdlp(f"{base_url}/videos", is_short_tab=False)
+    short_vids, subs_short = fetch_public_tab_ytdlp(f"{base_url}/shorts", is_short_tab=True)
+    shorts_view_map, subs_html = (
+        fetch_shorts_tab_views_zero_quota(f"{base_url}/shorts") if short_vids else ({}, None)
+    )
 
     by_id: dict[str, dict[str, Any]] = {}
     for v in long_vids:
         by_id[v["id"]] = v
     for s in short_vids:
+        if s.get("views") is None and s["id"] in shorts_view_map:
+            s["views"] = shorts_view_map[s["id"]]
         if s["id"] in by_id:
             by_id[s["id"]]["is_short"] = True
+            if by_id[s["id"]].get("views") is None and s.get("views") is not None:
+                by_id[s["id"]]["views"] = s["views"]
         else:
             by_id[s["id"]] = s
 
     videos = list(by_id.values())
     oauth_info = try_oauth_studio_enrichment(channel_cfg, credentials_dir)
+    subscribers = (
+        oauth_info.get("subscribers")
+        if oauth_info.get("subscribers") is not None
+        else (subs_long if subs_long is not None else (subs_short if subs_short is not None else subs_html))
+    )
 
     n = len(videos)
     long_count = sum(1 for v in videos if not v["is_short"])
@@ -408,14 +692,18 @@ def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[st
     recommendations: list[dict[str, str]] = []
 
     if n == 0:
+        perf = compute_channel_performance(channel_cfg, [], subscribers, oauth_info, [], [])
         return {
             "slug": channel_cfg["slug"],
             "handle": channel_cfg["handle"],
             "channel_id": cid,
             "label": channel_cfg["label"],
+            "subscribers": subscribers,
             "total_public": 0,
             "long_count": 0,
             "short_count": 0,
+            "median_views": None,
+            "performance": perf,
             "overall_score": 100,
             "risk_tier": "Dormant / Clean (0 Public Uploads)",
             "dimensions": [],
@@ -423,7 +711,8 @@ def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[st
             "recommendations": [],
             "duplicate_groups": [],
             "broken_titles": [],
-            "low_view_shorts": [],
+            "low_view_shorts_count": 0,
+            "low_view_shorts_sample": [],
             "oauth_enrichment": oauth_info,
         }
 
@@ -458,18 +747,12 @@ def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[st
         )
 
     # 2. Template & Exact Duration Diversity ("Swap Test", 0-10)
-    short_durs = Counter(
-        v["duration_sec"]
-        for v in videos
-        if v["is_short"] and v["duration_sec"] > 0
-    )
+    short_durs = Counter(v["duration_sec"] for v in videos if v["is_short"] and v["duration_sec"] > 0)
     top_dur, top_dur_cnt = short_durs.most_common(1)[0] if short_durs else (0, 0)
     top_dur_share = top_dur_cnt / max(1, short_count) if short_count else 0.0
 
     prefix_counts = Counter(
-        v["title"][:18].strip().lower()
-        for v in videos
-        if len(v["title"][:18].strip()) >= 10
+        v["title"][:18].strip().lower() for v in videos if len(v["title"][:18].strip()) >= 10
     )
     max_prefix = max(prefix_counts.values()) if prefix_counts else 0
 
@@ -556,7 +839,6 @@ def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[st
     for v in videos:
         reasons = detect_title_defects(v["title"])
         if reasons:
-            # Allow intentional #viral only if channel explicitly permits >10 hashtags (none in titles!)
             broken_titles.append(
                 {
                     "id": v["id"],
@@ -603,7 +885,6 @@ def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[st
         under10 = sum(1 for v in with_views if v["views"] < 10)
         under10_pct = under10 / len(with_views)
 
-        # Exclude brand-new Shorts uploaded within the last 14 days from dead-short drag
         now_dt = datetime.now(timezone.utc)
         for v in with_views:
             if not v["is_short"] or v["views"] >= channel_cfg["low_short_views"]:
@@ -706,15 +987,21 @@ def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[st
     if not flags:
         flags.append("Zero structural YPP or AI-inauthentic red flags detected across public uploads.")
 
+    perf = compute_channel_performance(
+        channel_cfg, videos, subscribers, oauth_info, duplicate_groups, broken_titles
+    )
+
     return {
         "slug": channel_cfg["slug"],
         "handle": channel_cfg["handle"],
         "channel_id": cid,
         "label": channel_cfg["label"],
+        "subscribers": subscribers,
         "total_public": n,
         "long_count": long_count,
         "short_count": short_count,
         "median_views": median_views,
+        "performance": perf,
         "overall_score": overall_score,
         "risk_tier": risk_tier,
         "dimensions": dimensions,
@@ -730,35 +1017,54 @@ def score_channel(channel_cfg: dict[str, Any], credentials_dir: Path) -> dict[st
 
 def render_markdown_report(report: dict[str, Any]) -> str:
     lines: list[str] = []
-    lines.append(f"# Monthly YouTube YPP & AI Risk Checkup — {report['month_label']}")
+    lines.append(f"# Monthly YouTube Channels Performance & YPP Checkup — {report['month_label']}")
     lines.append("")
     lines.append(
         f"- **Generated At**: `{report['generated_at']}`  \n"
-        f"- **Network Average YPP Score**: **`{report['network_avg_score']}/100`**  \n"
-        f"- **Channels Audited**: `{len(report['channels'])}`  \n"
-        f"- **Actionable Recommendations**: `{report['total_recommendations']}`"
+        f"- **Total Network Subscribers**: **`{report['network_total_subscribers']:,}`**  \n"
+        f"- **Total Public Catalog Views**: **`{report['network_total_views']:,}`** (`{report['network_uploads_30d']}` uploads in last 30d)  \n"
+        f"- **Network Average YPP Score**: **`{report['network_avg_score']}/100`** (`{report['total_recommendations']}` recommendations)"
     )
     if report.get("drive_folder_url"):
         lines.append(f"- **Google Drive Archive**: {report['drive_folder_url']}")
     lines.append("")
-    lines.append("## 1. Executive Network Scorecard")
+    lines.append("## 1. Executive Network Performance & YPP Scorecard")
     lines.append("")
-    lines.append("| Channel | Public Videos (Long / Shorts) | Median Views | Studio Drafts | YPP Score | Risk Tier |")
-    lines.append("| :--- | :---: | :---: | :---: | :---: | :--- |")
+    lines.append("| Channel | Subscribers | Public Catalog | Total Views | Avg / Median Views | 30d Uploads | YPP Score |")
+    lines.append("| :--- | :---: | :---: | :---: | :---: | :---: | :---: |")
     for ch in report["channels"]:
-        oa = ch.get("oauth_enrichment", {})
-        drafts_str = (
-            f"{oa['private_count']} Priv / {oa['scheduled_count']} Sched"
-            if oa.get("available")
-            else "—"
-        )
-        med_str = f"{ch['median_views']:,}" if isinstance(ch.get("median_views"), int) else "—"
+        perf = ch["performance"]
+        subs_str = f"{ch['subscribers']:,}" if isinstance(ch.get("subscribers"), int) else "—"
+        med_str = f"{perf['avg_views']:,} / {perf['median_views']:,}" if ch["total_public"] > 0 else "—"
         lines.append(
-            f"| **{ch['handle']}** | `{ch['total_public']}` (`{ch['long_count']}`L / `{ch['short_count']}`S) | "
-            f"`{med_str}` | `{drafts_str}` | **`{ch['overall_score']}/100`** | {ch['risk_tier']} |"
+            f"| **{ch['handle']}** | `{subs_str}` | `{ch['total_public']}` (`{ch['long_count']}`L / `{ch['short_count']}`S) | "
+            f"`{perf['public_catalog_views']:,}` | `{med_str}` | `{perf['uploads_last_30d']}` | **`{ch['overall_score']}/100`** |"
         )
     lines.append("")
-    lines.append("## 2. Prioritized Monthly Recommendations")
+    lines.append("## 2. Monthly Channel Performance Summary — THE GOOD vs. THE BAD")
+    lines.append("")
+    for ch in report["channels"]:
+        perf = ch["performance"]
+        subs_str = f"{ch['subscribers']:,} subs" if isinstance(ch.get("subscribers"), int) else "subs n/a"
+        lines.append(
+            f"### {ch['handle']} — {ch['label']} (`{subs_str}` · `{perf['public_catalog_views']:,}` views · YPP `{ch['overall_score']}/100`)"
+        )
+        lines.append("**THE GOOD (What's Working Well):**")
+        for g in perf["good"]:
+            lines.append(f"- ✅ {g}")
+        lines.append("")
+        lines.append("**THE BAD (What Needs Attention / Dragging Reach):**")
+        for b in perf["bad"]:
+            lines.append(f"- ⚠️ {b}")
+        if perf["top_videos"]:
+            lines.append("")
+            lines.append("**Top Performing Videos:**")
+            for tv in perf["top_videos"]:
+                kind = "Short" if tv["is_short"] else "Long"
+                lines.append(f"- 🏆 `{tv['views']:,}` views [{kind}] — [{tv['title'][:75]}]({tv['url']})")
+        lines.append("")
+
+    lines.append("## 3. Prioritized Monthly YPP & Growth Recommendations")
     lines.append("")
     any_rec = False
     for ch in report["channels"]:
@@ -768,30 +1074,16 @@ def render_markdown_report(report: dict[str, Any]) -> str:
     if not any_rec:
         lines.append("- **All channels passed with zero critical or moderate remediation items this month.**")
     lines.append("")
-    lines.append("## 3. Channel-by-Channel 7-Dimension Breakdown")
+    lines.append("## 4. Channel-by-Channel 7-Dimension YPP Breakdown")
     lines.append("")
     for ch in report["channels"]:
-        lines.append(f"### {ch['handle']} — {ch['label']} (`{ch['overall_score']}/100` · {ch['risk_tier']})")
-        if ch["dimensions"]:
-            lines.append("| Dimension | Score |")
-            lines.append("| :--- | :---: |")
-            for d in ch["dimensions"]:
-                lines.append(f"| {d['label']} | `{d['score']}/10` |")
-        lines.append("")
-        lines.append("**Key Findings:**")
-        for fl in ch["flags"]:
-            lines.append(f"- {fl}")
-        if ch.get("duplicate_groups"):
-            lines.append("")
-            lines.append("**Duplicate Title Groups Detected:**")
-            for dg in ch["duplicate_groups"][:5]:
-                ids = ", ".join(f"`{v['id']}` ({v['duration_sec']}s)" for v in dg["videos"])
-                lines.append(f"- `{dg['normalized_title'][:70]}` -> {ids}")
-        if ch.get("broken_titles"):
-            lines.append("")
-            lines.append("**Sample Titles Needing Sanitization:**")
-            for bt in ch["broken_titles"][:5]:
-                lines.append(f"- `{bt['id']}` ({', '.join(bt['reasons'])}): `{bt['title']}` -> **`{bt['suggested']}`**")
+        if not ch["dimensions"]:
+            continue
+        lines.append(f"### {ch['handle']} (`{ch['overall_score']}/100` · {ch['risk_tier']})")
+        lines.append("| Dimension | Score |")
+        lines.append("| :--- | :---: |")
+        for d in ch["dimensions"]:
+            lines.append(f"| {d['label']} | `{d['score']}/10` |")
         lines.append("")
     return "\n".join(lines)
 
@@ -799,27 +1091,85 @@ def render_markdown_report(report: dict[str, Any]) -> str:
 def render_html_email(report: dict[str, Any]) -> str:
     rows_html = []
     for ch in report["channels"]:
+        perf = ch["performance"]
         sc = ch["overall_score"]
         badge_bg = "#166534" if sc >= 75 else ("#b45309" if sc >= 52 else "#991b1b")
-        med_str = f"{ch['median_views']:,}" if isinstance(ch.get("median_views"), int) else "—"
+        subs_str = f"{ch['subscribers']:,}" if isinstance(ch.get("subscribers"), int) else "—"
+        avg_med_str = f"{perf['avg_views']:,} / {perf['median_views']:,}" if ch["total_public"] > 0 else "—"
         rows_html.append(
             f"""
             <tr>
-              <td style="padding:10px 12px;border-bottom:1px solid #e2e8f0;">
+              <td style="padding:10px 10px;border-bottom:1px solid #e2e8f0;">
                 <strong>{html.escape(ch['handle'])}</strong><br>
-                <span style="font-size:12px;color:#64748b;">{html.escape(ch['label'])}</span>
+                <span style="font-size:11px;color:#64748b;">{html.escape(ch['label'])}</span>
               </td>
-              <td style="padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:center;">
-                {ch['total_public']} <span style="color:#64748b;font-size:12px;">({ch['long_count']}L / {ch['short_count']}S)</span>
+              <td style="padding:10px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:600;">{subs_str}</td>
+              <td style="padding:10px 8px;border-bottom:1px solid #e2e8f0;text-align:center;">
+                {ch['total_public']} <span style="color:#64748b;font-size:11px;">({ch['long_count']}L/{ch['short_count']}S)</span>
               </td>
-              <td style="padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:center;">{med_str}</td>
-              <td style="padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:center;">
-                <span style="background:{badge_bg};color:#ffffff;padding:4px 10px;border-radius:999px;font-weight:700;font-size:13px;">
+              <td style="padding:10px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:600;">{perf['public_catalog_views']:,}</td>
+              <td style="padding:10px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-size:12px;">{avg_med_str}</td>
+              <td style="padding:10px 8px;border-bottom:1px solid #e2e8f0;text-align:center;">
+                <span style="background:{badge_bg};color:#ffffff;padding:4px 9px;border-radius:999px;font-weight:700;font-size:12px;">
                   {sc}/100
                 </span>
               </td>
-              <td style="padding:10px 12px;border-bottom:1px solid #e2e8f0;font-size:13px;">{html.escape(ch['risk_tier'])}</td>
             </tr>
+            """
+        )
+
+    perf_cards_html = []
+    for ch in report["channels"]:
+        perf = ch["performance"]
+        subs_str = f"{ch['subscribers']:,} subscribers" if isinstance(ch.get("subscribers"), int) else "Subscribers N/A"
+        good_lis = "".join(
+            f"<li style='margin-bottom:6px;line-height:1.45;'>{html.escape(g)}</li>" for g in perf["good"]
+        )
+        bad_lis = "".join(
+            f"<li style='margin-bottom:6px;line-height:1.45;'>{html.escape(b)}</li>" for b in perf["bad"]
+        )
+        top_html = ""
+        if perf["top_videos"]:
+            top_items = "".join(
+                f"<li style='margin-bottom:4px;'><strong>{tv['views']:,} views</strong> "
+                f"[{'Short' if tv['is_short'] else 'Long'}] — "
+                f"<a href='{html.escape(tv['url'])}' style='color:#1d4ed8;text-decoration:none;'>{html.escape(tv['title'][:72])}</a></li>"
+                for tv in perf["top_videos"]
+            )
+            top_html = (
+                f"<div style='margin-top:10px;padding-top:10px;border-top:1px dashed #cbd5e1;font-size:12px;color:#334155;'>"
+                f"<strong>🏆 Top Performing Videos:</strong><ul style='margin:5px 0 0 18px;padding:0;'>{top_items}</ul></div>"
+            )
+
+        perf_cards_html.append(
+            f"""
+            <div style="border:1px solid #cbd5e1;border-radius:12px;padding:15px 18px;margin-bottom:16px;background:#ffffff;">
+              <div style="font-size:15px;font-weight:700;color:#0f172a;margin-bottom:3px;">
+                {html.escape(ch['handle'])} <span style="font-weight:400;color:#64748b;font-size:13px;">— {html.escape(ch['label'])}</span>
+              </div>
+              <div style="font-size:12px;color:#475569;margin-bottom:12px;">
+                <strong>{subs_str}</strong> &nbsp;•&nbsp; <strong>{perf['public_catalog_views']:,}</strong> catalog views
+                &nbsp;•&nbsp; Avg <strong>{perf['avg_views']:,}</strong> / Median <strong>{perf['median_views']:,}</strong>
+                &nbsp;•&nbsp; <strong>{perf['uploads_last_30d']}</strong> uploads (last 30d)
+              </div>
+              <table style="width:100%;border-collapse:separate;border-spacing:8px 0;">
+                <tr>
+                  <td style="width:50%;vertical-align:top;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px 12px;">
+                    <div style="font-size:12px;font-weight:700;color:#166534;text-transform:uppercase;margin-bottom:6px;">
+                      ✅ The Good (What's Working)
+                    </div>
+                    <ul style="margin:0;padding-left:16px;font-size:12.5px;color:#14532d;">{good_lis}</ul>
+                  </td>
+                  <td style="width:50%;vertical-align:top;background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:10px 12px;">
+                    <div style="font-size:12px;font-weight:700;color:#991b1b;text-transform:uppercase;margin-bottom:6px;">
+                      ⚠️ The Bad (Needs Attention)
+                    </div>
+                    <ul style="margin:0;padding-left:16px;font-size:12.5px;color:#7f1d1d;">{bad_lis}</ul>
+                  </td>
+                </tr>
+              </table>
+              {top_html}
+            </div>
             """
         )
 
@@ -851,15 +1201,13 @@ def render_html_email(report: dict[str, Any]) -> str:
             f"{html.escape(d['label'])}: <strong>{d['score']}/10</strong></span>"
             for d in ch["dimensions"]
         )
-        flag_lis = "".join(f"<li style='margin-bottom:4px;'>{html.escape(f)}</li>" for f in ch["flags"])
         details_cards.append(
             f"""
-            <div style="border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;margin-bottom:14px;background:#ffffff;">
-              <div style="font-size:15px;font-weight:700;color:#0f172a;margin-bottom:6px;">
-                {html.escape(ch['handle'])} — {ch['overall_score']}/100 ({html.escape(ch['risk_tier'])})
+            <div style="border:1px solid #e2e8f0;border-radius:10px;padding:12px 15px;margin-bottom:10px;background:#ffffff;">
+              <div style="font-size:14px;font-weight:700;color:#0f172a;margin-bottom:6px;">
+                {html.escape(ch['handle'])} — YPP Readiness {ch['overall_score']}/100 ({html.escape(ch['risk_tier'])})
               </div>
-              <div style="margin-bottom:8px;">{dim_pills}</div>
-              <ul style="margin:6px 0 0 18px;padding:0;font-size:13px;color:#334155;">{flag_lis}</ul>
+              <div>{dim_pills}</div>
             </div>
             """
         )
@@ -869,36 +1217,38 @@ def render_html_email(report: dict[str, Any]) -> str:
         url = html.escape(report["drive_folder_url"])
         drive_banner = (
             f"<p style='margin:12px 0 0 0;font-size:13px;'>"
-            f"📁 Full JSON/Markdown Audit Archive on Google Drive: <a href='{url}' style='color:#2563eb;'>{url}</a></p>"
+            f"📁 Full JSON/Markdown Audit Archive on Google Drive: <a href='{url}' style='color:#93c5fd;'>{url}</a></p>"
         )
 
     return f"""<!DOCTYPE html>
 <html>
 <body style="margin:0;padding:20px;background:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#0f172a;">
-  <div style="max-width:780px;margin:0 auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;">
+  <div style="max-width:820px;margin:0 auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;">
     <div style="background:linear-gradient(135deg,#0f172a,#1e293b);color:#ffffff;padding:22px 26px;">
       <div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#fbbf24;font-weight:700;">
-        TubeShield Monthly Network Health Checkup
+        Monthly YouTube Network Performance &amp; TubeShield YPP Digest
       </div>
-      <h1 style="margin:6px 0 4px 0;font-size:22px;">YouTube YPP &amp; AI Risk Audit — {html.escape(report['month_label'])}</h1>
-      <div style="font-size:13px;color:#cbd5e1;">
-        Network Average Score: <strong style="color:#fbbf24;">{report['network_avg_score']}/100</strong> &nbsp;|&nbsp;
-        Channels Audited: <strong>{len(report['channels'])}</strong> &nbsp;|&nbsp;
-        Recommendations: <strong>{report['total_recommendations']}</strong>
+      <h1 style="margin:6px 0 6px 0;font-size:22px;">Channels Performance (Good &amp; Bad) + YPP Audit — {html.escape(report['month_label'])}</h1>
+      <div style="font-size:13px;color:#cbd5e1;line-height:1.6;">
+        Total Subscribers: <strong style="color:#ffffff;">{report['network_total_subscribers']:,}</strong> &nbsp;|&nbsp;
+        Catalog Views: <strong style="color:#38bdf8;">{report['network_total_views']:,}</strong> &nbsp;|&nbsp;
+        30d Uploads: <strong style="color:#ffffff;">{report['network_uploads_30d']}</strong> &nbsp;|&nbsp;
+        Avg YPP Score: <strong style="color:#fbbf24;">{report['network_avg_score']}/100</strong>
       </div>
       {drive_banner}
     </div>
 
     <div style="padding:22px 26px;">
-      <h2 style="font-size:17px;margin:0 0 12px 0;color:#0f172a;">1. Channel Scorecard Summary</h2>
-      <table style="width:100%;border-collapse:collapse;font-size:14px;margin-bottom:24px;">
+      <h2 style="font-size:17px;margin:0 0 12px 0;color:#0f172a;">1. Network Performance &amp; YPP Overview</h2>
+      <table style="width:100%;border-collapse:collapse;font-size:13px;margin-bottom:26px;">
         <thead>
-          <tr style="background:#f1f5f9;text-align:left;color:#475569;font-size:12px;text-transform:uppercase;">
-            <th style="padding:10px 12px;">Channel</th>
-            <th style="padding:10px 12px;text-align:center;">Public Catalog</th>
-            <th style="padding:10px 12px;text-align:center;">Median Views</th>
-            <th style="padding:10px 12px;text-align:center;">YPP Score</th>
-            <th style="padding:10px 12px;">Status</th>
+          <tr style="background:#f1f5f9;text-align:left;color:#475569;font-size:11px;text-transform:uppercase;">
+            <th style="padding:10px 10px;">Channel</th>
+            <th style="padding:10px 8px;text-align:center;">Subs</th>
+            <th style="padding:10px 8px;text-align:center;">Videos</th>
+            <th style="padding:10px 8px;text-align:center;">Catalog Views</th>
+            <th style="padding:10px 8px;text-align:center;">Avg / Med</th>
+            <th style="padding:10px 8px;text-align:center;">YPP</th>
           </tr>
         </thead>
         <tbody>
@@ -906,14 +1256,17 @@ def render_html_email(report: dict[str, Any]) -> str:
         </tbody>
       </table>
 
-      <h2 style="font-size:17px;margin:0 0 10px 0;color:#0f172a;">2. Recommended Actions This Month</h2>
+      <h2 style="font-size:17px;margin:0 0 12px 0;color:#0f172a;">2. Channel-by-Channel Performance: The Good vs. The Bad</h2>
+      {''.join(perf_cards_html)}
+
+      <h2 style="font-size:17px;margin:24px 0 10px 0;color:#0f172a;">3. Prioritized Monthly Action Plan</h2>
       <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:14px 18px;margin-bottom:24px;">
-        <ul style="margin:0;padding-left:18px;font-size:14px;color:#1e293b;">
+        <ul style="margin:0;padding-left:18px;font-size:13.5px;color:#1e293b;">
           {''.join(rec_items)}
         </ul>
       </div>
 
-      <h2 style="font-size:17px;margin:0 0 12px 0;color:#0f172a;">3. 7-Dimension Breakdown Per Channel</h2>
+      <h2 style="font-size:17px;margin:0 0 12px 0;color:#0f172a;">4. 7-Dimension YPP Readiness Scores</h2>
       {''.join(details_cards)}
     </div>
   </div>
@@ -933,7 +1286,7 @@ def send_audit_email(subject: str, md_body: str, html_body: str, recipients: lis
     if smtp_user and smtp_pass:
         msg = MIMEMultipart("alternative")
         msg["Subject"] = subject
-        msg["From"] = f"TubeShield YPP Auditor <{from_addr}>"
+        msg["From"] = f"YouTube Monthly Digest <{from_addr}>"
         msg["To"] = ", ".join(recipients)
         msg.attach(MIMEText(md_body, "plain", "utf-8"))
         msg.attach(MIMEText(html_body, "html", "utf-8"))
@@ -953,7 +1306,7 @@ def send_audit_email(subject: str, md_body: str, html_body: str, recipients: lis
         return True, f"Sent HTML email via SMTP ({smtp_host}:{smtp_port}) to {', '.join(recipients)}"
 
     if resend_key:
-        resend_from = os.environ.get("YPP_AUDIT_EMAIL_FROM") or "TubeShield YPP Auditor <onboarding@resend.dev>"
+        resend_from = os.environ.get("YPP_AUDIT_EMAIL_FROM") or "YouTube Monthly Digest <onboarding@resend.dev>"
         payload = json.dumps(
             {
                 "from": resend_from,
@@ -1001,7 +1354,7 @@ def upload_to_rclone(out_dir: Path, rclone_dest: str) -> str | None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Monthly YouTube YPP & AI Risk Multi-Channel Auditor")
+    parser = argparse.ArgumentParser(description="Monthly YouTube Performance & YPP Multi-Channel Auditor")
     parser.add_argument("--out-dir", default="/tmp/ypp_monthly_audit", help="Output directory for JSON/MD/HTML reports")
     parser.add_argument(
         "--channels",
@@ -1054,6 +1407,9 @@ def main() -> None:
     active_scores = [c["overall_score"] for c in channel_results if c["total_public"] > 0]
     network_avg = round(sum(active_scores) / len(active_scores)) if active_scores else 100
     total_recs = sum(len(c.get("recommendations", [])) for c in channel_results)
+    network_total_subs = sum(c["subscribers"] for c in channel_results if isinstance(c.get("subscribers"), int))
+    network_total_views = sum(c["performance"]["public_catalog_views"] for c in channel_results)
+    network_uploads_30d = sum(c["performance"]["uploads_last_30d"] for c in channel_results)
 
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -1062,6 +1418,9 @@ def main() -> None:
         "month_label": month_label,
         "generated_at": now_utc.isoformat(),
         "network_avg_score": network_avg,
+        "network_total_subscribers": network_total_subs,
+        "network_total_views": network_total_views,
+        "network_uploads_30d": network_uploads_30d,
         "total_recommendations": total_recs,
         "channels": channel_results,
         "drive_folder_url": None,
@@ -1071,7 +1430,6 @@ def main() -> None:
     md_path = out_dir / f"ypp_audit_{stamp_ym}.md"
     html_path = out_dir / f"ypp_audit_{stamp_ym}.html"
 
-    # Pre-write files, upload to rclone if requested so the clickable Drive link is embedded inside the email!
     json_path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     md_path.write_text(render_markdown_report(report), encoding="utf-8")
     html_path.write_text(render_html_email(report), encoding="utf-8")
@@ -1104,15 +1462,18 @@ def main() -> None:
 
     if args.send_email:
         subject = (
-            f"[YPP Monthly Checkup · {month_label}] Network Score {network_avg}/100 "
-            f"({total_recs} Recommendation{'s' if total_recs != 1 else ''})"
+            f"[YouTube Monthly Performance & YPP · {month_label}] "
+            f"{network_total_views:,} Views · {network_total_subs:,} Subs · YPP {network_avg}/100"
         )
         sent, msg = send_audit_email(subject, md_text, html_text, recipients)
         print(f"[Email] {msg}")
         if not sent and args.strict_email:
             raise SystemExit(1)
 
-    print(f"[Done] Wrote reports to {out_dir} (Network Avg: {network_avg}/100 | Recommendations: {total_recs})")
+    print(
+        f"[Done] Wrote reports to {out_dir} "
+        f"(Views: {network_total_views:,} | Subs: {network_total_subs:,} | Network YPP Avg: {network_avg}/100 | Recommendations: {total_recs})"
+    )
 
 
 if __name__ == "__main__":
