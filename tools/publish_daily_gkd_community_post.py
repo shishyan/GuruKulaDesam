@@ -261,7 +261,7 @@ def build_editorial_post_fallback(script_text: str, meta: dict) -> tuple[str, li
     return full_post, prompts
 
 
-def ensure_gflow_images(post_dir: Path, prompts: list[str], date_str: str = "") -> list[Path]:
+def ensure_gflow_images(post_dir: Path, prompts: list[str], date_str: str = "", skip_gflow: bool = False) -> list[Path]:
     """Ensure at least 3 1:1 gflow images exist in post_dir (generating locally via gflow-headless or drawing from the 96-artwork cloud pool)."""
     import shutil
     existing = sorted(post_dir.glob("gflow_0*.jpg")) + sorted(post_dir.glob("gflow_0*.png"))
@@ -269,7 +269,7 @@ def ensure_gflow_images(post_dir: Path, prompts: list[str], date_str: str = "") 
         return existing[:5]
 
     generated = []
-    if shutil.which("gflow-headless"):
+    if not skip_gflow and shutil.which("gflow-headless"):
         env = os.environ.copy()
         env["GFLOW_CLI_LEASE_WAIT_SECONDS"] = "180"
         for idx, prompt in enumerate(prompts, start=1):
@@ -449,7 +449,7 @@ def publish_via_cdp(post_text: str, image_paths: list[Path], dry_run: bool = Fal
             page.close()
 
 
-def prepare_editorial_package(date_str: str) -> dict | None:
+def prepare_editorial_package(date_str: str, skip_gflow: bool = False) -> dict | None:
     day_dir = ASSETS_BASE / date_str
     script_file = day_dir / f"TamilDailyLife_{date_str}_Script.md"
     meta_file = day_dir / "STORY_METADATA.json"
@@ -475,7 +475,7 @@ def prepare_editorial_package(date_str: str) -> dict | None:
     existing_imgs = sorted(post_dir.glob("gflow_0*.jpg")) + sorted(post_dir.glob("gflow_0*.png"))
     if post_file.exists() and post_file.stat().st_size > 100 and os.environ.get("USE_EXISTING_EDITORIAL", "1") != "0":
         post_text = strip_decorative_unicode(post_file.read_text(encoding="utf-8")).strip()
-        prompts = [] if len(existing_imgs) >= 3 else to_editorial_literary_tamil(script_text, meta)[1]
+        prompts = [] if (len(existing_imgs) >= 3 or skip_gflow) else to_editorial_literary_tamil(script_text, meta)[1]
     else:
         post_text, prompts = to_editorial_literary_tamil(script_text, meta)
         post_file.write_text(post_text, encoding="utf-8")
@@ -484,7 +484,7 @@ def prepare_editorial_package(date_str: str) -> dict | None:
     post_text = apply_mobile_teaser_to_editorial_post(post_text)
     post_file.write_text(post_text, encoding="utf-8")
 
-    raw_images = ensure_gflow_images(post_dir, prompts, date_str=date_str)
+    raw_images = ensure_gflow_images(post_dir, prompts, date_str=date_str, skip_gflow=skip_gflow)
     images = raw_images
     try:
         from community_post_visual_cards import stamp_hero_banner_1x1
@@ -531,6 +531,7 @@ def main():
     parser.add_argument("--max-ops", type=int, default=20, help="Max live+scheduled posts per run before yielding")
     parser.add_argument("--cloud-headless", action="store_true")
     parser.add_argument("--storage-state", default="")
+    parser.add_argument("--skip-gflow", action="store_true", help="Use cached/pool 1:1 sacred artworks directly without waiting on gflow")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
@@ -619,7 +620,7 @@ def main():
                         print(f"  [Editorial Skip] {ds} already {manifest['days'].get(ds, {}).get('status')}")
                         continue
 
-                    pkg = prepare_editorial_package(ds)
+                    pkg = prepare_editorial_package(ds, skip_gflow=args.skip_gflow or args.cloud_headless)
                     if not pkg or len(pkg["images"]) < 2:
                         continue
 
