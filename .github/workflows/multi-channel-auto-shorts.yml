@@ -14,7 +14,7 @@ on:
       max_per_channel:
         description: 'Max new companion Shorts to create per channel in this run'
         required: false
-        default: '3'
+        default: '1'
         type: string
       publish_now:
         description: 'Publish immediately as Public instead of scheduling at next slot (true/false)'
@@ -73,26 +73,7 @@ jobs:
           mkdir -p data/credentials/tokens data/credentials/tokens_karmicgenie data/credentials/tokens_gurukuladesam data/credentials/tokens_gurukuladesam2 data/credentials/tokens_influenzian ~/.config/rclone ~/.config/colab-cli
           if [ -n "$YT_STORAGE_STATE_JSON" ]; then
             printf "%s" "$YT_STORAGE_STATE_JSON" > /tmp/yt_storage_state.json
-            python - << 'PYEOF'
-import json
-from pathlib import Path
-raw = Path("/tmp/yt_storage_state.json").read_text(encoding="utf-8").strip()
-if raw.startswith("{"):
-    data = json.loads(raw)
-    lines = ["# Netscape HTTP Cookie File"]
-    for c in data.get("cookies", []):
-        dom = c.get("domain", "")
-        if not dom:
-            continue
-        sub = "TRUE" if dom.startswith(".") else "FALSE"
-        path = c.get("path", "/")
-        sec = "TRUE" if c.get("secure") else "FALSE"
-        exp = max(0, int(float(c.get("expires", 0) or 0)))
-        lines.append(f"{dom}\t{sub}\t{path}\t{sec}\t{exp}\t{c.get('name','')}\t{c.get('value','')}")
-    Path("/tmp/yt_cookies.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
-else:
-    Path("/tmp/yt_cookies.txt").write_text(raw + "\n", encoding="utf-8")
-PYEOF
+            python tools/export_yt_netscape_cookies.py
           fi
           if [ -n "$KARMICGENIE_OAUTH_TOKEN_2" ]; then
             printf "%s" "$KARMICGENIE_OAUTH_TOKEN_2" > data/credentials/token_karmicgenie.json
@@ -141,7 +122,7 @@ PYEOF
           COLAB_CLI_AUTH: adc
         run: |
           CH="${{ github.event.inputs.channel || 'guru-kula-desam,karmicgenie' }}"
-          MAX_PER="${{ github.event.inputs.max_per_channel || '3' }}"
+          MAX_PER="${{ github.event.inputs.max_per_channel || '1' }}"
           PUB_NOW_FLAG=""
           if [ "${{ github.event.inputs.publish_now }}" = "true" ]; then
             PUB_NOW_FLAG="--publish-now"

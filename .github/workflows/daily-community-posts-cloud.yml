@@ -56,16 +56,19 @@ jobs:
             printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
           fi
           if [ -n "$TAMILDAILYLIFE_YT_STORAGE_STATE_B64" ]; then
-            python - <<'PY'
-          import base64, gzip, os
-          raw = base64.b64decode(os.environ["TAMILDAILYLIFE_YT_STORAGE_STATE_B64"].strip())
-          if raw[:2] == b"\x1f\x8b":
-              raw = gzip.decompress(raw)
-          with open("/tmp/tdl_storage_state.json", "wb") as f:
-              f.write(raw)
-          print("Restored /tmp/tdl_storage_state.json:", len(raw), "bytes")
-          PY
+            python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["TAMILDAILYLIFE_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/tdl_storage_state.json","wb").write(raw); print("Restored /tmp/tdl_storage_state.json:", len(raw), "bytes")'
           fi
+
+      - name: Verify @TamilDailyLife YouTube Session Health & Email Alert If Cookie Expires
+        env:
+          YPP_AUDIT_EMAIL_TO: ${{ secrets.YPP_AUDIT_EMAIL_TO }}
+          YPP_AUDIT_EMAIL_FROM: ${{ secrets.YPP_AUDIT_EMAIL_FROM }}
+          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_SMTP_HOST }}
+          YPP_AUDIT_SMTP_PORT: ${{ secrets.YPP_AUDIT_SMTP_PORT }}
+          YPP_AUDIT_SMTP_USER: ${{ secrets.YPP_AUDIT_SMTP_USER }}
+          YPP_AUDIT_SMTP_PASSWORD: ${{ secrets.YPP_AUDIT_SMTP_PASSWORD }}
+        run: |
+          python tools/refresh_yt_community_secrets.py --check-cloud --channel TDL --storage-state /tmp/tdl_storage_state.json || rm -f /tmp/tdl_storage_state.json
 
       - name: Synthesize & Sync 32-Day Rolling Editorial & 3-Category Community Posts to Google Drive
         env:
