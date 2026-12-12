@@ -57,6 +57,10 @@ GDRIVE_QUEUE_REMOTE = os.environ.get("GKD_COMPANION_SHORTS_REMOTE", "gdrive:Guru
 
 IST = timezone(timedelta(hours=5, minutes=30))
 DAILY_SLOTS_IST = [(6, 0), (11, 0), (16, 0), (20, 0)]
+CHANNEL_DAILY_SLOTS_IST = {
+    # Strict anti-flood cadence for flagship @guru-kula-desam: max 1 companion Short/day
+    "guru-kula-desam": [(16, 0)],
+}
 
 CHANNEL_CONFIGS = {
     "guru-kula-desam": {
@@ -267,11 +271,12 @@ def get_channel_clients(channel_key: str) -> list[tuple[str, object, dict]]:
     return clients
 
 
-def compute_next_schedule_slot_utc(occupied_slots_ist: set) -> tuple[str, str]:
+def compute_next_schedule_slot_utc(occupied_slots_ist: set, channel_key: str = "") -> tuple[str, str]:
     now_ist = datetime.now(IST)
-    for day_offset in range(0, 21):
+    slots_for_ch = CHANNEL_DAILY_SLOTS_IST.get(channel_key, DAILY_SLOTS_IST)
+    for day_offset in range(0, 45):
         day = (now_ist + timedelta(days=day_offset)).date()
-        for hr, mn in DAILY_SLOTS_IST:
+        for hr, mn in slots_for_ch:
             slot_ist = datetime(day.year, day.month, day.day, hr, mn, 0, tzinfo=IST)
             if slot_ist <= now_ist + timedelta(minutes=45):
                 continue
@@ -280,7 +285,7 @@ def compute_next_schedule_slot_utc(occupied_slots_ist: set) -> tuple[str, str]:
                 occupied_slots_ist.add(slot_key)
                 slot_utc = slot_ist.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                 return slot_utc, slot_ist.strftime("%Y-%m-%d %I:%M %p IST")
-    fallback_ist = now_ist + timedelta(hours=2)
+    fallback_ist = now_ist + timedelta(hours=24)
     return fallback_ist.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), fallback_ist.strftime("%Y-%m-%d %I:%M %p IST")
 
 
@@ -297,6 +302,95 @@ def clean_display_song_line(full_title: str) -> str:
     if len(line) > 54:
         line = line[:52].rsplit(" ", 1)[0].strip(" -–|•,")
     return line.replace("{", "(").replace("}", ")")
+
+
+def compute_dynamic_window_from_wav(wav_path: str, total_dur: float, vid_id: str = "", is_music: bool = True) -> tuple[float, float]:
+    """
+    Acoustic phrase-boundary Short slicer (27.0s .. 57.5s dynamic duration):
+      1. Skips 0..16.5s intro logo bumper and locates the strongest vocal/speech entry (preceded by a micro-breath).
+      2. Dynamically selects clip duration across 27.0s..57.5s by detecting natural phrase/stanza breath valleys
+         around an organically varied target window so every Short ends cleanly on a completed sentence/stanza
+         and never clusters around a fixed static length.
+    """
+    import hashlib, wave
+    import numpy as np
+
+    min_allowed = 26.5 if is_music else 24.0
+    max_allowed = min(57.5, max(20.0, total_dur - 3.0))
+    if total_dur <= 34.0:
+        cd = round(max(16.0, total_dur - 2.0), 2)
+        return round(max(0.0, (total_dur - cd) / 2.0), 2), cd
+
+    with wave.open(wav_path, "rb") as wf:
+        sr = wf.getframerate()
+        pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+
+    hop = sr // 10  # 0.10s (100ms) high-resolution frames
+    n_hops = len(pcm) // hop
+    if n_hops < 40:
+        return 16.5, round(min(38.0, max_allowed), 2)
+
+    rms = np.array([float(np.sqrt(np.mean(pcm[i * hop : (i + 1) * hop] ** 2) + 1e-9)) for i in range(n_hops)])
+    med_rms = float(np.median(rms)) + 1e-6
+
+    # Derive an organic target center across [30.0s .. 54.0s] using both acoustic pause density and video hash spread
+    pause_ratio = float(np.mean(rms < 0.45 * med_rms))
+    h_val = int(hashlib.sha256((vid_id or f"{total_dur:.2f}").encode("utf-8")).hexdigest()[:8], 16)
+    base_span = 30.0 + (h_val % 240) / 10.0  # 30.0s .. 53.9s spread
+    # Faster/denser songs feel punchier slightly shorter; spacious hymns breathe slightly longer
+    ideal_dur = float(np.clip(base_span + (pause_ratio - 0.18) * 14.0, min_allowed + 2.0, max_allowed - 1.5))
+
+    skip_sec = 16.5 if total_dur >= 65.0 else 3.0
+    min_start_idx = int(skip_sec * 10)
+    search_win_idx = int(min(ideal_dur, 36.0) * 10)
+    max_start_idx = min(n_hops - int(min_allowed * 10) - 5, int(min(total_dur - min_allowed - 2.0, 195.0) * 10))
+    if max_start_idx <= min_start_idx:
+        st_sec = round(max(0.0, min(skip_sec, total_dur - min_allowed - 1.0)), 2)
+        return st_sec, round(min(ideal_dur, total_dur - st_sec - 0.5), 2)
+
+    # 1. Pick best vocal/speech attack start_idx (step by 0.2s = 2 frames)
+    best_st_idx = min_start_idx
+    best_st_score = -1e9
+    for idx in range(min_start_idx, max_start_idx, 2):
+        lead_attack = float(np.mean(rms[idx : idx + 18]))          # first 1.8s immediate vocal presence
+        body_energy = float(np.mean(rms[idx : min(n_hops, idx + search_win_idx)]))
+        pre_dip = float(np.mean(rms[max(0, idx - 3) : idx])) if idx >= 3 else med_rms
+        # Reward clean phrase onset (preceding micro-dip -> strong vocal entry)
+        onset_bonus = max(0.0, lead_attack - 0.85 * pre_dip) * 0.40
+        score = 0.50 * lead_attack + 0.35 * body_energy + onset_bonus
+        if score > best_st_score:
+            best_st_score = score
+            best_st_idx = idx
+
+    start_sec = round(best_st_idx * 0.10, 2)
+
+    # 2. Dynamically locate the cleanest phrase-end breath/cadence valley in [ideal_dur - 7.5s .. ideal_dur + 7.5s]
+    lo_dur = max(min_allowed, ideal_dur - 7.5)
+    hi_dur = min(max_allowed, total_dur - start_sec - 1.0, ideal_dur + 7.5)
+    if hi_dur <= lo_dur + 1.0:
+        return start_sec, round(max(18.0, min(max_allowed, hi_dur)), 2)
+
+    lo_end_idx = min(n_hops - 3, best_st_idx + int(lo_dur * 10))
+    hi_end_idx = min(n_hops - 3, best_st_idx + int(hi_dur * 10))
+    best_end_idx = best_st_idx + int(ideal_dur * 10)
+    best_end_cost = 1e9
+
+    for e_idx in range(lo_end_idx, hi_end_idx + 1):
+        # Valley energy over a 300ms breath window [e_idx - 1 .. e_idx + 2]
+        valley_rms = float(np.mean(rms[max(0, e_idx - 1) : min(n_hops, e_idx + 2)]))
+        # Ensure a real phrase just finished right before the valley (prevents cutting inside long dead silence)
+        prev_phrase_rms = float(np.mean(rms[max(0, e_idx - 14) : max(1, e_idx - 1)]))
+        cand_dur = (e_idx - best_st_idx) * 0.10
+        dist_penalty = abs(cand_dur - ideal_dur) / 10.0 * (0.22 * med_rms)
+        silence_trap_penalty = (0.35 * med_rms) if prev_phrase_rms < 0.30 * med_rms else 0.0
+        cost = valley_rms + dist_penalty + silence_trap_penalty
+        if cost < best_end_cost:
+            best_end_cost = cost
+            best_end_idx = e_idx
+
+    # Add 0.35s gentle resonance tail into the valley
+    clip_dur = round(float(np.clip((best_end_idx - best_st_idx) * 0.10 + 0.35, min_allowed, max_allowed)), 2)
+    return start_sec, clip_dur
 
 
 def try_fetch_from_gdrive_queue(channel_key: str, full_video_id: str, out_short_mp4: Path) -> bool:
@@ -370,11 +464,14 @@ if os.path.exists("/content/rclone.conf"):
     os.makedirs("/root/.config/rclone", exist_ok=True)
     subprocess.run("cp /content/rclone.conf /root/.config/rclone/rclone.conf", shell=True, check=True)
 
-def find_chorus_peak_start(video_path: str, total_dur: float, target_dur: float = 52.0) -> tuple[float, float]:
-    clip_dur = min(target_dur, max(20.0, total_dur - 4.0))
-    if total_dur <= clip_dur + 18.0:
-        st = max(0.0, min(16.0, total_dur - clip_dur - 0.5))
-        return round(st, 2), round(clip_dur, 2)
+def find_dynamic_peak_and_duration(video_path: str, total_dur: float, vid_id: str = "", is_music: bool = True) -> tuple[float, float]:
+    import hashlib
+    min_allowed = 26.5 if is_music else 24.0
+    max_allowed = min(57.5, max(20.0, total_dur - 3.0))
+    if total_dur <= 34.0:
+        cd = round(max(16.0, total_dur - 2.0), 2)
+        return round(max(0.0, (total_dur - cd) / 2.0), 2), cd
+
     wav_tmp = "/content/tmp_rms.wav"
     subprocess.run(
         ["ffmpeg", "-y", "-i", video_path, "-vn", "-ac", "1", "-ar", "16000", wav_tmp],
@@ -384,28 +481,64 @@ def find_chorus_peak_start(video_path: str, total_dur: float, target_dur: float 
         sr = wf.getframerate()
         pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
     os.remove(wav_tmp)
-    hop = sr // 2  # 0.5s hop
-    n_hops = len(pcm) // hop
-    rms = np.array([np.sqrt(np.mean(pcm[i*hop:(i+1)*hop]**2) + 1e-9) for i in range(n_hops)])
-    # Skip 0..16.5s Guru Kula Desam intro logo video bumper; search up to 180s for vocal chorus peak
-    min_idx = int(16.5 * 2)
-    win_hops = int(clip_dur * 2)
-    max_idx = min(n_hops - win_hops, int(min(total_dur - clip_dur - 1.0, 185.0) * 2))
-    if max_idx <= min_idx:
-        return 16.5, round(clip_dur, 2)
-    best_idx = min_idx
-    best_score = -1.0
-    for idx in range(min_idx, max_idx):
-        # Require immediate vocal attack in the first 2.5s + strong sustained chorus energy
-        lead_rms = float(np.mean(rms[idx:idx+5]))
-        body_rms = float(np.mean(rms[idx:idx+win_hops]))
-        score = 0.55 * lead_rms + 0.45 * body_rms
-        if score > best_score:
-            best_score = score
-            best_idx = idx
-    return round(best_idx * 0.5, 2), round(clip_dur, 2)
 
-specs = {json.dumps(batch_specs, ensure_ascii=False)}
+    hop = sr // 10  # 0.10s (100ms) frames
+    n_hops = len(pcm) // hop
+    if n_hops < 40:
+        return 16.5, round(min(38.0, max_allowed), 2)
+
+    rms = np.array([float(np.sqrt(np.mean(pcm[i*hop:(i+1)*hop]**2) + 1e-9)) for i in range(n_hops)])
+    med_rms = float(np.median(rms)) + 1e-6
+    pause_ratio = float(np.mean(rms < 0.45 * med_rms))
+    h_val = int(hashlib.sha256((vid_id or f"{{total_dur:.2f}}").encode("utf-8")).hexdigest()[:8], 16)
+    base_span = 30.0 + (h_val % 240) / 10.0  # 30.0s .. 53.9s organic spread
+    ideal_dur = float(np.clip(base_span + (pause_ratio - 0.18) * 14.0, min_allowed + 2.0, max_allowed - 1.5))
+
+    skip_sec = 16.5 if total_dur >= 65.0 else 3.0
+    min_start_idx = int(skip_sec * 10)
+    search_win_idx = int(min(ideal_dur, 36.0) * 10)
+    max_start_idx = min(n_hops - int(min_allowed * 10) - 5, int(min(total_dur - min_allowed - 2.0, 195.0) * 10))
+    if max_start_idx <= min_start_idx:
+        st_sec = round(max(0.0, min(skip_sec, total_dur - min_allowed - 1.0)), 2)
+        return st_sec, round(min(ideal_dur, total_dur - st_sec - 0.5), 2)
+
+    best_st_idx = min_start_idx
+    best_st_score = -1e9
+    for idx in range(min_start_idx, max_start_idx, 2):
+        lead_attack = float(np.mean(rms[idx:idx+18]))
+        body_energy = float(np.mean(rms[idx:min(n_hops, idx+search_win_idx)]))
+        pre_dip = float(np.mean(rms[max(0, idx-3):idx])) if idx >= 3 else med_rms
+        onset_bonus = max(0.0, lead_attack - 0.85 * pre_dip) * 0.40
+        score = 0.50 * lead_attack + 0.35 * body_energy + onset_bonus
+        if score > best_st_score:
+            best_st_score = score
+            best_st_idx = idx
+
+    start_sec = round(best_st_idx * 0.10, 2)
+    lo_dur = max(min_allowed, ideal_dur - 7.5)
+    hi_dur = min(max_allowed, total_dur - start_sec - 1.0, ideal_dur + 7.5)
+    if hi_dur <= lo_dur + 1.0:
+        return start_sec, round(max(18.0, min(max_allowed, hi_dur)), 2)
+
+    lo_end_idx = min(n_hops - 3, best_st_idx + int(lo_dur * 10))
+    hi_end_idx = min(n_hops - 3, best_st_idx + int(hi_dur * 10))
+    best_end_idx = best_st_idx + int(ideal_dur * 10)
+    best_end_cost = 1e9
+    for e_idx in range(lo_end_idx, hi_end_idx + 1):
+        valley_rms = float(np.mean(rms[max(0, e_idx-1):min(n_hops, e_idx+2)]))
+        prev_phrase_rms = float(np.mean(rms[max(0, e_idx-14):max(1, e_idx-1)]))
+        cand_dur = (e_idx - best_st_idx) * 0.10
+        dist_penalty = abs(cand_dur - ideal_dur) / 10.0 * (0.22 * med_rms)
+        silence_trap_penalty = (0.35 * med_rms) if prev_phrase_rms < 0.30 * med_rms else 0.0
+        cost = valley_rms + dist_penalty + silence_trap_penalty
+        if cost < best_end_cost:
+            best_end_cost = cost
+            best_end_idx = e_idx
+
+    clip_dur = round(float(np.clip((best_end_idx - best_st_idx) * 0.10 + 0.35, min_allowed, max_allowed)), 2)
+    return start_sec, clip_dur
+
+specs = json.loads({json.dumps(json.dumps(batch_specs, ensure_ascii=False))})
 has_diya = os.path.exists("/content/shorts_diyas_48_overlay.png")
 
 for sp in specs:
@@ -436,11 +569,7 @@ for sp in specs:
             print(f"COLAB_DL_ERR {{vid}}: {{dl.stderr[-240:]}}", flush=True)
             continue
 
-    if is_music:
-        ss, cdur = find_chorus_peak_start(src_mp4, dur_total, target_dur=52.0)
-    else:
-        cdur = min(42.0, max(18.0, dur_total - 4.0))
-        ss = 42.0 if dur_total >= 95.0 else max(0.0, (dur_total - cdur) / 2.0)
+    ss, cdur = find_dynamic_peak_and_duration(src_mp4, dur_total, vid_id=vid, is_music=is_music)
 
     ass_path = f"/content/hdr_{{vid}}.ass"
     with open(ass_path, "w", encoding="utf-8") as af:
@@ -534,15 +663,49 @@ def render_cloud_ci_fallback(channel_key: str, sp: dict, out_short_mp4: Path) ->
     vid = sp["full_video_id"]
     dur_total = float(sp["dur_sec"])
     song_line = sp["song_line"]
+    is_music = bool(sp.get("is_music", True))
     temp_src = WORK_DIR / f"ci_src_{vid}.mp4"
-    cdur = min(52.0, max(20.0, dur_total - 4.0))
-    ss = 25.0 if dur_total >= 85.0 else max(0.0, (dur_total - cdur) / 2.0)
+    probe_audio = WORK_DIR / f"ci_probe_{vid}.m4a"
+    probe_wav = WORK_DIR / f"ci_probe_{vid}.wav"
 
     cookie_args = ["--cookies", "/tmp/yt_cookies.txt"] if Path("/tmp/yt_cookies.txt").exists() else []
+    # 1. Fast audio probe over first 255s to pick dynamic vocal onset & phrase-boundary duration (27s..57.5s)
+    probe_end = int(min(dur_total, 260))
+    ss = 25.0 if dur_total >= 85.0 else max(0.0, (dur_total - 38.0) / 2.0)
+    cdur = min(44.0, max(20.0, dur_total - 4.0))
+    dl_aud = subprocess.run(
+        [
+            "yt-dlp", "--no-playlist", "--js-runtimes", "deno", "--js-runtimes", "node", *cookie_args,
+            "--download-sections", f"*0-{probe_end}",
+            "-f", "bestaudio[ext=m4a]/bestaudio/best",
+            "-o", str(probe_audio),
+            f"https://www.youtube.com/watch?v={vid}",
+        ],
+        capture_output=True,
+        text=True,
+    )
+    if dl_aud.returncode == 0 and probe_audio.exists():
+        conv = subprocess.run(
+            ["ffmpeg", "-y", "-i", str(probe_audio), "-vn", "-ac", "1", "-ar", "16000", str(probe_wav)],
+            capture_output=True,
+            text=True,
+        )
+        if conv.returncode == 0 and probe_wav.exists():
+            try:
+                ss, cdur = compute_dynamic_window_from_wav(
+                    str(probe_wav), min(dur_total, float(probe_end)), vid_id=vid, is_music=is_music
+                )
+            except Exception:
+                pass
+    probe_audio.unlink(missing_ok=True)
+    probe_wav.unlink(missing_ok=True)
+
+    sec_start = max(0.0, round(ss - 3.0, 2))
+    lead_pad = round(ss - sec_start, 2)
     dl = subprocess.run(
         [
             "yt-dlp", "--no-playlist", "--js-runtimes", "deno", "--js-runtimes", "node", *cookie_args,
-            "--download-sections", f"*{int(max(0, ss - 3))}-{int(ss + cdur + 5)}",
+            "--download-sections", f"*{int(sec_start)}-{int(ss + cdur + 5)}",
             "-f", "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best",
             "--merge-output-format", "mp4",
             "-o", str(temp_src),
@@ -581,7 +744,7 @@ Dialogue: 0,0:00:00.00,0:05:00.00,SongSub,,0,0,0,,{song_line}
         "[vfg]scale=1080:608:flags=lanczos,pad=1080:616:0:4:#D4AF37@0.55[fg]",
         "[bg][fg]overlay=0:652[comp0]",
     ]
-    inputs = ["-ss", "3.00", "-t", f"{cdur:.2f}", "-i", str(temp_src)]
+    inputs = ["-ss", f"{lead_pad:.2f}", "-t", f"{cdur:.2f}", "-i", str(temp_src)]
     if DIYA_48_OVERLAY.exists():
         inputs += ["-loop", "1", "-i", str(DIYA_48_OVERLAY)]
         fc_parts.append(f"[comp0][1:v]overlay=0:0:shortest=1,ass='{ass_path.as_posix()}',fade=t=in:st=0:d=0.35,fade=t=out:st={fade_st}:d=1.2,format=yuv420p[vout]")
@@ -613,6 +776,27 @@ def assert_zero_cta(title: str, desc: str) -> None:
             raise AssertionError(f"Zero-CTA violation in Companion Short metadata: found {tok!r}")
 
 
+def _clean_short_clause(text: str, max_len: int) -> str:
+    t = re.sub(r"\s+", " ", text.strip()).replace("()", "").strip(" -–—|•,!&")
+    if len(t) > max_len:
+        for sep in (" & ", " • ", ", ", " — "):
+            if sep in t:
+                head = t.split(sep)[0].strip()
+                if 10 <= len(head) <= max_len:
+                    t = head
+                    break
+        if len(t) > max_len:
+            cut = t[:max_len]
+            if " " in cut:
+                cut = cut.rsplit(" ", 1)[0]
+            t = cut
+    if t.count("(") > t.count(")"):
+        t = t.rsplit("(", 1)[0].strip()
+    if t.count("[") > t.count("]"):
+        t = t.rsplit("[", 1)[0].strip()
+    return re.sub(r"\s+", " ", t).strip(" -–—|•,!&")
+
+
 def build_companion_short_metadata(
     channel_key: str, full_vid_id: str, full_title: str, full_tags: list, is_music: bool = True
 ) -> tuple[str, str, list]:
@@ -621,43 +805,45 @@ def build_companion_short_metadata(
     niche = cfg["niche"]
 
     clean_base = re.sub(r"#\S+", "", full_title).strip()
+    clean_base = re.sub(r"@guru-kula-desam", "", clean_base, flags=re.I).strip(" |")
     parts_pipe = [p.strip() for p in clean_base.split("|") if p.strip() and "guru kula desam" not in p.lower()]
     if "—" in clean_base:
         lead = clean_base.split("—")[0].strip()
     elif parts_pipe:
         lead = parts_pipe[0]
     else:
-        lead = clean_base[:48].strip()
+        lead = _clean_short_clause(clean_base, 48)
 
     if niche == "sleep_asmr" or ("sleep" in full_title.lower() or "asmr" in full_title.lower() or "432hz" in full_title.lower()):
-        short_title = f"{lead[:42]} — 60s Deep Sleep & ASMR 432Hz Calm #Shorts"
+        short_title = f"{_clean_short_clause(lead, 42)} — Deep Sleep & ASMR 432Hz Calm #Shorts"
         if len(short_title) > 100:
-            short_title = f"{lead[:32]} — Deep Sleep & ASMR #Shorts"
+            short_title = f"{_clean_short_clause(lead, 32)} — Deep Sleep & ASMR #Shorts"
         desc = f"""{short_title}
 
-Take a 60-second deep breath and let this 432Hz meditative instrumental and organic ASMR nature soundscape quiet your mind and guide you into Deep Sleep.
+Take a deep breath and let this 432Hz meditative instrumental and organic ASMR nature soundscape quiet your mind and guide you into Deep Sleep.
 
 🎧 Full-Length 1080p Deep Sleep & ASMR Soundscape:
 {full_title}
 {full_url}
 
-#Shorts #DeepSleep #ASMR #SleepMusic #ASMRSleep #432Hz #MeditationMusic #InsomniaRelief #Calm"""
+#Shorts #DeepSleep #ASMR #432Hz #MeditationMusic"""
         base_tags = ["shorts", "youtube shorts", "deep sleep", "asmr", "sleep music", "432hz sleep music"]
     elif niche == "sports_gaming":
-        short_title = f"{lead[:62]} — Peak Action Highlight #Shorts"[:100]
+        short_title = f"{_clean_short_clause(lead, 62)} — Peak Action Highlight #Shorts"[:100]
         desc = f"""{short_title}
 
 Full Video:
 {full_title}
 {full_url}
 
-#Shorts #Sports #Highlights #ViralShorts #Trending #Influenzian"""
+#Shorts #Sports #Highlights #Influenzian"""
         base_tags = ["shorts", "youtube shorts", "sports highlights", "influenzian"]
     elif is_music:
-        sub_part = parts_pipe[1] if len(parts_pipe) > 1 else "குரு குல தேசம்"
-        short_title = f"🎵 தெய்வீக இசை — {lead[:44].rstrip('!')} | {sub_part[:24]} #Shorts"
+        sub_part = _clean_short_clause(parts_pipe[1], 24) if len(parts_pipe) > 1 else "குரு குல தேசம்"
+        clean_lead = _clean_short_clause(lead, 44)
+        short_title = f"🎵 தெய்வீக இசை — {clean_lead} | {sub_part} #Shorts"
         if len(short_title) > 98:
-            short_title = f"🎵 தெய்வீக இசை — {lead[:58].rstrip('!')} #Shorts"[:98]
+            short_title = f"🎵 தெய்வீக இசை — {_clean_short_clause(lead, 58)} #Shorts"[:98]
         desc = f"""{short_title}
 
 🎬 முழுப் பாடல் காணொளி (Full 1080p Music Video):
@@ -666,7 +852,7 @@ Full Video:
 
 குரு குல தேசம் (GuruKulaDesam) — தெய்வீகத் தமிழ் இசை, திருமுறை, திருப்புகழ் & திருக்குறள் ஞானத் தொகுப்பு.
 
-#Shorts #குருகுலதேசம் #gurukuladesam #guru-kula-desam #பக்திபாடல்கள் #TamilDevotionalSongs #Thirumurai #Thiruppugazh #Thirukkural #TamilShorts"""
+#Shorts #குருகுலதேசம் #பக்திபாடல்கள் #TamilDevotionalSongs #Thirumurai"""
         base_tags = [
             "குரு குல தேசம்",
             "குருகுலதேசம்",
@@ -684,10 +870,11 @@ Full Video:
     else:
         is_temple = ("தல வரலாறு" in full_title) or ("கோயில்" in full_title) or ("கல்வெட்டு" in full_title)
         prefix_badge = "📖 தல அதிசயம்" if is_temple else "📖 நற்சொல்"
-        tail_place = parts_pipe[1] if len(parts_pipe) > 1 else "GuruKulaDesam"
-        short_title = f"{prefix_badge} — {lead[:46].rstrip('!')}! | {tail_place[:24]} #Shorts"
+        tail_place = _clean_short_clause(parts_pipe[1], 24) if len(parts_pipe) > 1 else "GuruKulaDesam"
+        clean_lead = _clean_short_clause(lead, 46)
+        short_title = f"{prefix_badge} — {clean_lead}! | {tail_place} #Shorts"
         if len(short_title) > 98:
-            short_title = f"{prefix_badge} — {lead[:56].rstrip('!')}! #Shorts"[:98]
+            short_title = f"{prefix_badge} — {_clean_short_clause(lead, 56)}! #Shorts"[:98]
         desc = f"""{short_title}
 
 முழுக் காணொளி (Full 1080p Master Film):
@@ -696,7 +883,7 @@ Full Video:
 
 குரு குல தேசம் (GuruKulaDesam) — தென்னிந்தியத் திருக்கோயில் தல வரலாறு & தெய்வீகத் தமிழ் இசைத் தொகுப்பு.
 
-#Shorts #குருகுலதேசம் #gurukuladesam #guru-kula-desam #தலவரலாறு #தமிழ்நாட்டுக்கோயில்கள் #ஆன்மீகம் #TamilDevotional #TamilShorts"""
+#Shorts #குருகுலதேசம் #தலவரலாறு #தமிழ்நாட்டுக்கோயில்கள் #ஆன்மீகம்"""
         base_tags = [
             "தல வரலாறு",
             "தமிழ்நாட்டுக் கோயில்கள்",
@@ -880,14 +1067,15 @@ def process_channel(
         )
 
         if publish_now:
-            status_body = {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
+            status_body = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
             sched_label = "PUBLIC IMMEDIATELY"
         else:
-            slot_utc, slot_ist_label = compute_next_schedule_slot_utc(occupied_slots_ist)
+            slot_utc, slot_ist_label = compute_next_schedule_slot_utc(occupied_slots_ist, channel_key=channel_key)
             status_body = {
                 "privacyStatus": "private",
                 "publishAt": slot_utc,
                 "selfDeclaredMadeForKids": False,
+                "containsSyntheticMedia": True,
             }
             sched_label = f"SCHEDULED for {slot_ist_label} ({slot_utc})"
 
