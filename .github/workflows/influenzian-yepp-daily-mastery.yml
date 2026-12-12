@@ -1,0 +1,81 @@
+name: Influenzian Daily YPP-Safe Creator Mastery Publisher
+
+on:
+  schedule:
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+    inputs:
+      max_per_day:
+        description: 'Max videos to publish/schedule in this run (strict <=1/day recommended for YPP safety)'
+        required: false
+        default: '1'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish_daily_yepp_mastery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone & Google API dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+          python -m pip install --upgrade pip
+          pip install -q google-api-python-client google-auth-oauthlib google-auth-httplib2
+
+      - name: Restore @influenzian OAuth Token Pool & rclone Remote
+        env:
+          INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
+          INFLUENZIAN_OAUTH_TOKEN_2: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_2 }}
+          INFLUENZIAN_OAUTH_TOKEN_3: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_3 }}
+          INFLUENZIAN_OAUTH_TOKEN_4: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_4 }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p data/credentials/tokens_influenzian ~/.config/rclone
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/token_influenzian.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_2" > data/credentials/tokens_influenzian/token_839236964216.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_3" > data/credentials/tokens_influenzian/token_623794382117.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_4" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_4" > data/credentials/tokens_influenzian/token_801831475660.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+
+      - name: Publish Next Alternating Archetype Episode (Max 1/Day YPP-Safe)
+        run: |
+          MAX_PER="${{ github.event.inputs.max_per_day || '1' }}"
+          python tools/influenzian_yepp_daily_publisher.py --max-per-day "$MAX_PER" || true
+
+      - name: Commit & Push Updated YEPP Mastery Registry
+        run: |
+          git config --global user.name "Influenzian Autonomous Publisher"
+          git config --global user.email "bot@gurukuladesam.org"
+          if [ -f "production/influenzian_yepp_mastery_registry.json" ]; then
+            git add production/influenzian_yepp_mastery_registry.json
+            if [ -n "$(git status --porcelain production/influenzian_yepp_mastery_registry.json)" ]; then
+              git commit -m "chore(influenzian): record daily alternating YEPP mastery video [skip ci]"
+              git pull --rebase --autostash origin HEAD || true
+              git push origin HEAD:master || git push origin HEAD:main || true
+            fi
+          fi
