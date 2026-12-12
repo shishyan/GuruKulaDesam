@@ -481,7 +481,7 @@ def prepare_editorial_package(date_str: str) -> dict | None:
         "date": date_str,
         "post_dir": post_dir,
         "post_text": post_text,
-        "images": [str(p) for p in images],
+        "images": [Path(p) for p in images],
         "headline": post_text.splitlines()[0].strip(),
         "meta": {"date": date_str, "slot_key": "slot0_purana_editorial", "schedule_time_12h": "5:30 AM"},
     }
