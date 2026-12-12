@@ -73,7 +73,18 @@ def stage_one_date(ds: str, gdrive_base: str, dry_run: bool = False) -> dict:
     )
 
     if ed_file.exists() and ed_file.stat().st_size > 120:
-        print(f"[{ds}] @Guru-Kula-Desam editorial post already staged on Drive ({ed_file.stat().st_size} bytes).")
+        cur_txt = ed_file.read_text(encoding="utf-8")
+        new_txt = apply_mobile_teaser_to_editorial_post(strip_decorative_unicode(cur_txt).strip())
+        if new_txt != cur_txt:
+            ed_file.write_text(new_txt, encoding="utf-8")
+            if not dry_run:
+                subprocess.run(
+                    ["rclone", "copyto", str(ed_file), f"{gdrive_base}/{ds}/community_post/editorial_post_{ds}.txt"],
+                    check=False,
+                )
+            print(f"[{ds}] Upgraded staged 'அறிவோம், அறநெறி!' header & synced to Google Drive.")
+        else:
+            print(f"[{ds}] 'அறிவோம், அறநெறி!' post already staged on Drive ({ed_file.stat().st_size} bytes).")
         result["gkd_editorial_staged"] = True
     elif script_file.exists():
         script_text = script_file.read_text(encoding="utf-8")

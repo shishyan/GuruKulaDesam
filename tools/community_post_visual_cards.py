@@ -7,7 +7,7 @@ Solves YouTube's mobile (2-line / ~70-char) & desktop (4-line) caption truncatio
 `1:1` image carousels across ALL Community Post series:
   1. `இந்நாள், நன்னாள்!` (Daily Temple Alankaram, Abhishekam, Ticket & Travel Guides)
   2. `நன்றி மறவோம்!` (Daily Ruling Deity Gratitude, Mantra/Pathigam & Debt-Pacification)
-  3. `@Guru-Kula-Desam` Daily Purana Editorial Blog Posts (`5:30 AM IST`)
+  3. `அறிவோம், அறநெறி!` (@Guru-Kula-Desam Daily Purana & Dharma Editorial Posts @ `5:30 AM IST`)
   4. `@TamilDailyLife` 3-Category Daily Posts (`பஞ்சாங்கம்`, `ராசி பலன்கள்`, `மகளிர் நலம் & சமையல்`)
 
 Guarantees:
@@ -72,7 +72,7 @@ def load_tamil_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont:
 
 
 def compact_subject_ta(raw: str, max_chars: int = 44) -> str:
-    """Shortens long ceremonial prefixes in Line 1 so the core temple/deity name fits cleanly on mobile."""
+    """Shortens long ceremonial prefixes in Line 1 cleanly at word boundaries (NEVER slices a Tamil word mid-syllable!)."""
     s = (raw or "").strip()
     s = s.replace("அருள்மிகு ", "")
     for sep in (" — ", " - "):
@@ -80,9 +80,15 @@ def compact_subject_ta(raw: str, max_chars: int = 44) -> str:
             parts = [p.strip() for p in s.split(sep) if p.strip()]
             s = parts[-1] if len(parts[-1]) >= 14 else " - ".join(parts)
     if len(s) > max_chars:
-        cut = s[:max_chars]
-        sp = cut.rfind(" ")
-        s = (cut[:sp] if sp >= 16 else cut).rstrip(" |,-–—")
+        words = s.split()
+        acc: list[str] = []
+        for w in words:
+            cand = (" ".join([*acc, w])).strip()
+            if len(cand) <= max_chars or not acc:
+                acc.append(w)
+            else:
+                break
+        s = " ".join(acc).rstrip(" |,-–—")
     return s
 
 
@@ -94,13 +100,13 @@ def build_mobile_first_header(
 ) -> str:
     """
     Constructs the above-the-fold opening block with NO blank line between Line 1 and Line 2:
-      Line 1 (Mobile Line 1, <= 34 chars total so it NEVER wraps onto Line 2 on 390px phones!):
+      Line 1 (Mobile Line 1, <= 40 chars total, strictly word-boundary preserved):
         `<Series> | <Compact Subject>`
       Line 2 (Mobile Line 2 right before `...Read more`):
         `<What's Inside Cue> உள்ளே ->`
       Line 3 (Desktop Lines 3–4 preview): `<sub_context_ta>` (optional)
     """
-    max_subj = max(14, 34 - len(series_ta.strip()) - 3)
+    max_subj = max(20, 40 - len(series_ta.strip()) - 3)
     short_subj = compact_subject_ta(subject_ta, max_chars=max_subj)
     line1 = f"{series_ta.strip()} | {short_subj}"
     cue = contents_cue_ta.strip().rstrip(".")

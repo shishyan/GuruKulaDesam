@@ -39,20 +39,43 @@ def strip_decorative_unicode(text: str) -> str:
     return "".join(cleaned)
 
 
+SERIES_NAME_TA = "அறிவோம், அறநெறி!"
+
+
 def apply_mobile_teaser_to_editorial_post(post_text: str) -> str:
-    """Ensures Line 2 immediately previews the Purana story + moral with zero blank line after Line 1."""
+    """Ensures Line 1 is prefixed with `அறிவோம், அறநெறி! | ...` and Line 2 previews the story + moral with zero blank line."""
+    from community_post_visual_cards import build_mobile_first_header
+
     lines = [ln.rstrip() for ln in post_text.strip().splitlines()]
     if not lines:
         return post_text
-    headline = lines[0].strip()
+    raw_headline = lines[0].strip()
+    for old_prefix in ("புராண அறநெறி | ", "அறிவோம், அறநெறி! | "):
+        if raw_headline.startswith(old_prefix):
+            raw_headline = raw_headline[len(old_prefix):].strip()
+    core_subject = raw_headline.split("|")[0].strip() or raw_headline
+    sub_source = raw_headline.split("|")[1].strip() if "|" in raw_headline else ""
+
     rest_idx = 1
     while rest_idx < len(lines) and not lines[rest_idx].strip():
         rest_idx += 1
     if rest_idx < len(lines) and "உள்ளே ->" in lines[rest_idx]:
-        return post_text
+        rest_idx += 1
+        while rest_idx < len(lines) and not lines[rest_idx].strip():
+            rest_idx += 1
+    if rest_idx < len(lines) and sub_source and lines[rest_idx].strip() == f"புராண ஆதாரம்: {sub_source}":
+        rest_idx += 1
+        while rest_idx < len(lines) and not lines[rest_idx].strip():
+            rest_idx += 1
+
     body = "\n".join(lines[rest_idx:]).strip()
-    cue = "புராண வரலாறு, வாழ்வியல் அறம் மற்றும் வழிபாட்டு மரபு உள்ளே ->"
-    return f"{headline}\n{cue}\n\n{body}"
+    header = build_mobile_first_header(
+        series_ta=SERIES_NAME_TA,
+        subject_ta=core_subject,
+        contents_cue_ta="புராண வரலாறு, வாழ்வியல் அறம் மற்றும் வழிபாட்டு மரபு உள்ளே ->",
+        sub_context_ta=f"புராண ஆதாரம்: {sub_source}" if sub_source else "",
+    )
+    return f"{header}\n\n{body}"
 
 
 def to_editorial_literary_tamil(script_text: str, meta: dict) -> tuple[str, list[str]]:
@@ -456,6 +479,8 @@ def prepare_editorial_package(date_str: str) -> dict | None:
     else:
         post_text, prompts = to_editorial_literary_tamil(script_text, meta)
         post_file.write_text(post_text, encoding="utf-8")
+    meta_title = (meta.get("title_ta") or "").strip()
+    raw_headline = meta_title or post_text.splitlines()[0].strip()
     post_text = apply_mobile_teaser_to_editorial_post(post_text)
     post_file.write_text(post_text, encoding="utf-8")
 
@@ -464,13 +489,18 @@ def prepare_editorial_package(date_str: str) -> dict | None:
     try:
         from community_post_visual_cards import stamp_hero_banner_1x1
         if raw_images:
-            headline_only = post_text.splitlines()[0].strip()
+            # Prefer full STORY_METADATA title_ta (if present) so Slide 1 always displays the complete Purana title!
+            clean_full = raw_headline
+            for pfx in ("புராண அறநெறி | ", "அறிவோம், அறநெறி! | "):
+                if clean_full.startswith(pfx):
+                    clean_full = clean_full[len(pfx):].strip()
+            full_subject_for_card = clean_full.split("|", 1)[0].strip() or clean_full
             hero_stamped = post_dir / "img_00_editorial_hero_banner.jpg"
             stamp_hero_banner_1x1(
                 raw_images[0],
                 hero_stamped,
-                series_badge_ta="குரு குல தேசம் | புராண அறநெறி",
-                title_ta=headline_only,
+                series_badge_ta=f"{SERIES_NAME_TA} | குரு குல தேசம்",
+                title_ta=full_subject_for_card,
                 subtitle_ta="புராண வரலாறு | வாழ்வியல் அறம் | வழிபாட்டு மரபு ->",
             )
             images = [hero_stamped, *raw_images[1:]]
@@ -538,8 +568,9 @@ def main():
     manifest = (
         json.loads(EDITORIAL_MANIFEST_PATH.read_text(encoding="utf-8"))
         if EDITORIAL_MANIFEST_PATH.exists()
-        else {"series": "புராண அறநெறி (Daily Editorial)", "channel_id": CHANNEL_ID, "days": {}}
+        else {"series": SERIES_NAME_TA, "channel_id": CHANNEL_ID, "days": {}}
     )
+    manifest["series"] = SERIES_NAME_TA
 
     if args.cloud_headless and (not args.storage_state or not Path(args.storage_state).exists()):
         print("[Editorial Cloud Notice] Running without GKD_YT_STORAGE_STATE_B64; staging packages only.")

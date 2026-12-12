@@ -1,4 +1,4 @@
-name: Daily Innal Nannal, Nandri Maravom & Editorial 31-Day Cloud Scheduler (@guru-kula-desam)
+name: Daily Innal Nannal, Nandri Maravom & Arivom Araneri 31-Day Cloud Scheduler (@guru-kula-desam)
 
 on:
   schedule:
@@ -108,7 +108,7 @@ jobs:
             $STORAGE_ARG \
             $SCHED_ARGS
 
-      - name: Maintain 31-Day Ahead Buffer — Daily Purana Editorial Blog Posts (1/Day @ 5:30 AM IST)
+      - name: Maintain 31-Day Ahead Buffer — 'அறிவோம், அறநெறி!' Daily Purana & Dharma Series (1/Day @ 5:30 AM IST)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
