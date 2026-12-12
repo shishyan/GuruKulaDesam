@@ -1,17 +1,16 @@
-name: Daily Innal Nannal & Nandri Maravom Community Posts (@guru-kula-desam)
+name: Daily Innal Nannal, Nandri Maravom & Editorial 31-Day Cloud Scheduler (@guru-kula-desam)
 
 on:
   schedule:
-    # Dawn run at 00:30 UTC (06:00 AM IST): stages & drips 'நன்றி மறவோம்!' (1/day) + 'இந்நாள், நன்னாள்!' (<= 2/day)
-    - cron: '30 0 * * *'
-    # Afternoon run at 11:15 UTC (04:45 PM IST): tops up evening slot & rolling YouTube Cloud SCHEDULED queue
-    - cron: '15 11 * * *'
+    # Runs 4x/day (06:00, 12:00, 18:00, 00:00 IST) to top up & maintain a full 31-day (1-month)
+    # rolling buffer in YouTube's native Cloud SCHEDULED queue so there is NEVER a gap!
+    - cron: '30 0,6,12,18 * * *'
   workflow_dispatch:
     inputs:
       days_ahead:
-        description: 'Number of upcoming days to pre-stage on Google Drive'
+        description: 'Rolling days ahead to pre-stage & pre-schedule in YouTube Cloud (1 month = 31)'
         required: false
-        default: '14'
+        default: '31'
       innal_max_per_day:
         description: 'Max இந்நாள், நன்னாள்! posts per day (1 or 2)'
         required: false
@@ -20,15 +19,19 @@ on:
         description: 'Max நன்றி மறவோம்! posts per day (1 or 2)'
         required: false
         default: '1'
+      max_ops_per_series:
+        description: 'Max new live/scheduled posts per series per run before saving & yielding'
+        required: false
+        default: '16'
 
 concurrency:
   group: "gkd-aalaya-vishesham-daily"
   cancel-in-progress: false
 
 jobs:
-  daily-sacred-community-series:
+  daily-sacred-community-31day-buffer:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     permissions:
       contents: read
 
@@ -49,7 +52,7 @@ jobs:
           python -m pip install -q pillow requests playwright
           playwright install --with-deps chromium
 
-      - name: Restore rclone Google Drive Config & Optional Headless YouTube Session
+      - name: Restore rclone Google Drive Config & Headless YouTube Session (Raw or Gzip B64)
         env:
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
           GKD_YT_STORAGE_STATE_B64: ${{ secrets.GKD_YT_STORAGE_STATE_B64 }}
@@ -59,36 +62,63 @@ jobs:
             printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
           fi
           if [ -n "$GKD_YT_STORAGE_STATE_B64" ]; then
-            printf "%s" "$GKD_YT_STORAGE_STATE_B64" | base64 -d > /tmp/gkd_storage_state.json
+            python - <<'PY'
+          import base64, gzip, os
+          raw = base64.b64decode(os.environ["GKD_YT_STORAGE_STATE_B64"].strip())
+          if raw[:2] == b"\x1f\x8b":
+              raw = gzip.decompress(raw)
+          with open("/tmp/gkd_storage_state.json", "wb") as f:
+              f.write(raw)
+          print("Restored /tmp/gkd_storage_state.json:", len(raw), "bytes")
+          PY
           fi
 
-      - name: Stage & Schedule 'இந்நாள், நன்னாள்!' Daily Temple Ritual Guides (<= 2/Day)
+      - name: Maintain 31-Day Ahead Buffer — 'இந்நாள், நன்னாள்!' Daily Temple Ritual Guides (<= 2/Day @ 7:30 AM & 5:00 PM IST)
         run: |
+          DAYS="${{ github.event.inputs.days_ahead || '31' }}"
+          MAX_OPS="${{ github.event.inputs.max_ops_per_series || '16' }}"
           STORAGE_ARG=""
           SCHED_ARGS=""
           if [ -f /tmp/gkd_storage_state.json ]; then
             STORAGE_ARG="--storage-state /tmp/gkd_storage_state.json"
-            SCHED_ARGS="--publish-today --today-slots 2 --schedule-future-days 7"
+            SCHED_ARGS="--publish-today --today-slots 2 --schedule-future-days $DAYS --max-ops $MAX_OPS"
           fi
           python tools/aalaya_vishesham_daily_series.py \
-            --days "${{ github.event.inputs.days_ahead || '14' }}" \
+            --days "$((DAYS + 1))" \
             --max-per-day "${{ github.event.inputs.innal_max_per_day || '2' }}" \
             --skip-gflow \
             --cloud-headless \
             $STORAGE_ARG \
             $SCHED_ARGS
 
-      - name: Stage & Schedule 'நன்றி மறவோம்!' Daily Deity Gratitude & Debt-Pacification Series
+      - name: Maintain 31-Day Ahead Buffer — 'நன்றி மறவோம்!' Daily Deity Gratitude & Debt-Pacification Series (1/Day @ 6:15 AM IST)
         run: |
+          DAYS="${{ github.event.inputs.days_ahead || '31' }}"
+          MAX_OPS="${{ github.event.inputs.max_ops_per_series || '16' }}"
           STORAGE_ARG=""
           SCHED_ARGS=""
           if [ -f /tmp/gkd_storage_state.json ]; then
             STORAGE_ARG="--storage-state /tmp/gkd_storage_state.json"
-            SCHED_ARGS="--publish-today --schedule-future-days 7"
+            SCHED_ARGS="--publish-today --schedule-future-days $DAYS --max-ops $MAX_OPS"
           fi
           python tools/nandri_maravom_daily_series.py \
-            --days "${{ github.event.inputs.days_ahead || '14' }}" \
+            --days "$((DAYS + 1))" \
             --max-per-day "${{ github.event.inputs.nandri_max_per_day || '1' }}" \
             --cloud-headless \
             $STORAGE_ARG \
             $SCHED_ARGS
+
+      - name: Maintain 31-Day Ahead Buffer — Daily Purana Editorial Blog Posts (1/Day @ 5:30 AM IST)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          DAYS="${{ github.event.inputs.days_ahead || '31' }}"
+          STORAGE_ARG=""
+          if [ -f /tmp/gkd_storage_state.json ]; then
+            STORAGE_ARG="--storage-state /tmp/gkd_storage_state.json"
+          fi
+          python tools/publish_daily_gkd_community_post.py \
+            --schedule-future-days "$DAYS" \
+            --max-ops 12 \
+            --cloud-headless \
+            $STORAGE_ARG

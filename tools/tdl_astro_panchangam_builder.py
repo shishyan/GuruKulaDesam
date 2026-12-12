@@ -718,6 +718,7 @@ def build_cat1_panchangam_post(date_str: str, story_meta: dict[str, Any] | None 
     Zero emojis/pictographs, < 3,800 Unicode chars, authentic Tamil Panchangam + women's pooja guidance.
     """
     ctx = get_daily_astro_context(date_str)
+    d = ctx["date"]
     if story_meta is None:
         story_meta = load_story_meta(date_str)
 
@@ -732,12 +733,17 @@ def build_cat1_panchangam_post(date_str: str, story_meta: dict[str, Any] | None 
     if ctx["n_eve_idx"] != ctx["n_idx"]:
         nak_line += f"; அதன் பின் {ctx['nak_eve_ta']}"
 
+    # Dynamic Tamil Year (60-year Samvatsara) & Uttarayana / Dakshinayana
+    # Parabhava runs Chithirai 1 (2026-04-14) .. Panguni end (2027-04-13); Pingala begins Chithirai 1 (2027-04-14).
+    tamil_year_ta = "பிங்கள ஆண்டு" if d >= date(2027, 4, 14) else "பராபவ ஆண்டு"
+    ayanam_ta = "உத்தராயணம்" if ctx["m_en"] in ("Thai", "Masi", "Panguni", "Chithirai", "Vaikasi", "Aani") else "தட்சிணாயனம்"
+
     lines = [
         f"தமிழ் பஞ்சாங்கம் | {ctx['greg_date_ta']} ({ctx['m_ta']} {ctx['tamil_day']}, {ctx['wd_ta']})",
         "நல்ல நேரம், சுப ஓரைகள், இராகு காலம் மற்றும் மகளிர் வழிபாடு உள்ளே ->",
         "",
         "பஞ்சாங்கக் குறிப்புகள்:",
-        "- தமிழ் ஆண்டு: பராபவ ஆண்டு, தட்சிணாயனம்",
+        f"- தமிழ் ஆண்டு: {tamil_year_ta}, {ayanam_ta}",
         f"- பக்ஷம் & திதி: {tithi_line}",
         f"- நட்சத்திரம்: {nak_line}",
         f"- யோகம்: {ctx['yogam_ta']}",

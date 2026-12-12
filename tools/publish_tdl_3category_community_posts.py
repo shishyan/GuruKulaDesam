@@ -166,12 +166,13 @@ def get_cached_artwork(src: Path) -> Path:
     return dst if dst.exists() else src
 
 
-def materialize_all_54_days() -> list[dict]:
-    """Generate and persist all 54 days x 3 categories = 162 post text files on disk."""
-    total_days = (END_DATE - START_DATE).days + 1
+def materialize_date_range(start_dt: date = START_DATE, end_dt: date = END_DATE) -> list[dict]:
+    """Generate and persist all days x 3 categories across [start_dt, end_dt] on disk."""
+    total_days = max(1, (end_dt - start_dt).days + 1)
     records = []
-    for idx in range(total_days):
-        dt = START_DATE + timedelta(days=idx)
+    for offset in range(total_days):
+        dt = start_dt + timedelta(days=offset)
+        idx = max(0, (dt - START_DATE).days)
         ds = dt.isoformat()
         day_post_dir = ASSETS_BASE / ds / "tdl_community_posts"
         day_post_dir.mkdir(parents=True, exist_ok=True)
@@ -484,6 +485,134 @@ def publish_one_post_on_page(page, post_text: str, image_path: Path) -> tuple[st
     return None, "Burst cooldown or daily rate limit on create_post"
 
 
+def schedule_one_post_on_page(page, post_text: str, image_path: Path, target_dt: date, time_label_12h: str) -> tuple[str | None, str | None]:
+    """
+    Schedule a future @TamilDailyLife Community Post into YouTube's native first-party `SCHEDULED` queue
+    so @TamilDailyLife stays 31 days ahead with zero gaps even if a future runner run is delayed.
+    """
+    ensure_tamildailylife_account(page)
+    placeholder = page.locator("#placeholder-area, #simplebox-placeholder").first
+    if placeholder.count() > 0 and placeholder.is_visible():
+        placeholder.click(no_wait_after=True)
+        page.wait_for_timeout(1000)
+
+    img_btn = page.locator("button:has-text('Image'):visible, button[aria-label='Add an image']:visible").first
+    if img_btn.count() > 0 and img_btn.is_visible():
+        img_btn.click(no_wait_after=True)
+    else:
+        page.evaluate(
+            """() => {
+                const btns = Array.from(document.querySelectorAll('ytd-backstage-post-dialog-renderer button, button'));
+                const b = btns.find(el => el.offsetParent !== null && ((el.innerText || '').trim() === 'Image' || (el.getAttribute('aria-label') || '').includes('image')));
+                if (b) b.click();
+            }"""
+        )
+    page.wait_for_timeout(1500)
+
+    file_input = page.locator('input[type="file"][multiple]').first
+    file_input.set_input_files([str(image_path.resolve())])
+    page.wait_for_timeout(4500)
+    for _ in range(18):
+        spinners = page.locator("ytd-backstage-image-upload-renderer tp-yt-paper-spinner-lite[active]").count()
+        if spinners == 0:
+            break
+        page.wait_for_timeout(1000)
+
+    editor = page.locator("ytd-backstage-post-dialog-renderer #contenteditable-root").first
+    editor.click(no_wait_after=True)
+    page.wait_for_timeout(300)
+    page.keyboard.press("Control+A")
+    page.keyboard.press("Backspace")
+    page.evaluate(
+        """({text}) => {
+            const el = document.querySelector('ytd-backstage-post-dialog-renderer #contenteditable-root');
+            el.focus();
+            document.execCommand('insertText', false, text);
+        }""",
+        {"text": post_text},
+    )
+    page.wait_for_timeout(1000)
+
+    action_btn = page.locator("ytd-backstage-post-dialog-renderer button[aria-label='Action menu']:visible").last
+    for _ in range(12):
+        if action_btn.is_enabled():
+            break
+        page.wait_for_timeout(800)
+    if not action_btn.is_enabled():
+        return None, "Schedule Action menu chevron remained disabled"
+
+    action_btn.click(no_wait_after=True)
+    page.wait_for_timeout(1200)
+    page.locator(
+        "tp-yt-paper-item:has-text('Schedule post'), ytd-menu-service-item-renderer:has-text('Schedule post')"
+    ).first.click(no_wait_after=True)
+    page.wait_for_timeout(1800)
+
+    date_label = target_dt.strftime("%b %-d, %Y")
+    date_trigger = page.locator("ytd-date-time-picker-renderer #date-picker").first
+    date_trigger.click(no_wait_after=True)
+    page.wait_for_timeout(900)
+    date_input = page.locator("ytd-calendar-date-picker input#textbox:visible").first
+    if date_input.count() > 0:
+        date_input.click(no_wait_after=True)
+        page.keyboard.press("Control+A")
+        page.keyboard.press("Backspace")
+        date_input.fill(date_label)
+        page.keyboard.press("Enter")
+        page.wait_for_timeout(900)
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(500)
+
+    time_trigger = page.locator("ytd-date-time-picker-renderer #time-picker").first
+    time_trigger.click(no_wait_after=True)
+    page.wait_for_timeout(900)
+    clicked_time = page.evaluate(
+        """(want) => {
+            const norm = (s) => (s || '').replace(/[\\s\\u00a0\\u202f]+/g, ' ').trim().toUpperCase();
+            const target = norm(want);
+            const items = Array.from(document.querySelectorAll('#time-listbox tp-yt-paper-item'));
+            const match = items.find(el => norm(el.innerText || el.textContent) === target);
+            if (match) {
+                match.scrollIntoView({block: 'center'});
+                match.click();
+                return norm(match.innerText || match.textContent);
+            }
+            return null;
+        }""",
+        time_label_12h,
+    )
+    if not clicked_time:
+        return None, f"Could not select schedule time '{time_label_12h}' in #time-listbox"
+    page.wait_for_timeout(800)
+
+    picked_date = (date_trigger.inner_text() or "").strip()
+    picked_time = (time_trigger.inner_text() or "").strip()
+    if date_label.lower() not in picked_date.lower():
+        return None, f"Date picker mismatch: wanted '{date_label}', got '{picked_date}'"
+
+    sched_btn = page.locator(
+        "ytd-backstage-post-dialog-renderer #submit-button button:has-text('Schedule'), "
+        "ytd-backstage-post-dialog-renderer button[aria-label='Schedule']:visible"
+    ).last
+    for _ in range(12):
+        if sched_btn.is_enabled():
+            break
+        page.wait_for_timeout(800)
+    if not sched_btn.is_enabled():
+        return None, "Schedule submit button remained disabled"
+
+    sched_btn.click(no_wait_after=True)
+    page.wait_for_timeout(5500)
+
+    toast = page.locator("tp-yt-paper-toast:visible")
+    if toast.count() > 0:
+        t_txt = (toast.first.inner_text() or "").strip()
+        if any(k in t_txt.lower() for k in ("limit", "try again", "too many", "couldn't", "error")):
+            return None, f"RATE_LIMITED: {t_txt}"
+
+    return f"youtube_scheduled://{CHANNEL_ID}/{target_dt.isoformat()}/{picked_time}", None
+
+
 def write_master_manifest(records: list[dict]) -> dict:
     summary = {
         "channel": "@TamilDailyLife",
@@ -519,24 +648,32 @@ def write_master_manifest(records: list[dict]) -> dict:
 
 
 def main():
+    from datetime import datetime, timezone
+    ist_today = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).date()
+    default_end = (ist_today + timedelta(days=31)).isoformat()
+
     ap = argparse.ArgumentParser()
     ap.add_argument("--start-date", default="2026-11-08")
-    ap.add_argument("--end-date", default="2026-12-31")
+    ap.add_argument("--end-date", default="", help="Defaults to today IST + --schedule-future-days (31 days ahead)")
+    ap.add_argument("--schedule-future-days", type=int, default=31, help="Maintain N days ahead in YouTube's native Cloud Scheduler (default: 31)")
     ap.add_argument("--generate-only", action="store_true")
     ap.add_argument("--cloud-headless", action="store_true", help="Run standalone headless Chromium in GitHub Actions")
     ap.add_argument("--storage-state", default="", help="Optional Playwright storage_state JSON path for cloud headless")
-    ap.add_argument("--delay-sec", type=float, default=50.0)
-    ap.add_argument("--max-posts", type=int, default=60, help="Max posts to publish per daily run before yielding")
+    ap.add_argument("--delay-sec", type=float, default=14.0)
+    ap.add_argument("--max-posts", type=int, default=45, help="Max posts to publish/schedule per daily run before yielding")
     args = ap.parse_args()
 
     sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
     sync_cloud_assets_from_gdrive()
-    print("Materializing all 54 days x 3 categories (162 posts) on disk...", flush=True)
-    records = materialize_all_54_days()
+    req_start = date.fromisoformat(args.start_date)
+    req_end = date.fromisoformat(args.end_date) if args.end_date else max(END_DATE, ist_today + timedelta(days=max(1, args.schedule_future_days)))
+    mat_start = min(START_DATE, req_start)
+    print(f"Materializing {mat_start.isoformat()} .. {req_end.isoformat()} x 3 categories on disk...", flush=True)
+    records = materialize_date_range(mat_start, req_end)
     summary = write_master_manifest(records)
     print(
         f"Materialized {summary['total_posts_generated']} posts across {summary['total_days']} days "
-        f"(already live: {summary['total_posts_published_live']}).",
+        f"(already live/scheduled: {summary['total_posts_published_live']}).",
         flush=True,
     )
 
@@ -582,10 +719,19 @@ def main():
         page = ctx.new_page()
         page.set_default_timeout(25000)
         try:
+            cat_sched_times = {
+                "cat1_panchangam": "6:00 AM",
+                "cat2_raasi_palangal": "6:15 AM",
+                "cat3_magalir_illaram": "6:30 AM",
+            }
+            req_start_iso = req_start.isoformat()
+            req_end_iso = req_end.isoformat()
             for rec in records:
                 ds = rec["date"]
-                if ds < args.start_date or ds > args.end_date:
+                if ds < req_start_iso or ds > req_end_iso:
                     continue
+                rec_dt = date.fromisoformat(ds)
+                is_future = rec_dt > ist_today
                 rp = rec["receipt_path"]
                 day_pub = json.loads(rp.read_text(encoding="utf-8")) if rp.exists() else {}
 
@@ -595,23 +741,36 @@ def main():
                     if day_pub.get(ck, {}).get("url"):
                         continue
 
-                    print(f"[{ds} | {ck}] Publishing ({c['image_path'].name}) ...", flush=True)
+                    mode_lbl = f"Scheduling @ {cat_sched_times[ck]} IST" if is_future else "Publishing LIVE"
+                    print(f"[{ds} | {ck}] {mode_lbl} ({c['image_path'].name}) ...", flush=True)
                     url, err = None, None
-                    for attempt in range(5):
+                    for attempt in range(4):
                         try:
                             if not args.cloud_headless:
                                 ensure_cdp_browser()
-                            url, err = publish_one_post_on_page(page, c["text"], c["image_path"])
+                            if is_future:
+                                url, err = schedule_one_post_on_page(
+                                    page, c["text"], c["image_path"], rec_dt, cat_sched_times[ck]
+                                )
+                            else:
+                                url, err = publish_one_post_on_page(page, c["text"], c["image_path"])
                             if url:
                                 break
-                            cooldown = 55 + (35 * attempt)
-                            if attempt < 4:
-                                print(f"  soft-limit/cooldown retry {attempt+1}/4 in {cooldown}s ({err})...", flush=True)
+                            if err and ("RATE_LIMITED" in err or "limit" in err.lower() or "try again" in err.lower()):
+                                break
+                            cooldown = 20 + (20 * attempt)
+                            if attempt < 3:
+                                print(f"  soft-limit/cooldown retry {attempt+1}/3 in {cooldown}s ({err})...", flush=True)
+                                page.goto(POSTS_URL, wait_until="domcontentloaded", timeout=40000)
                                 time.sleep(cooldown)
                         except Exception as exc:
                             err = str(exc)
-                            print(f"  retry {attempt+1}/5 after exception: {err[:160]}", flush=True)
+                            print(f"  retry {attempt+1}/4 after exception: {err[:160]}", flush=True)
                             if args.cloud_headless:
+                                try:
+                                    page.goto(POSTS_URL, wait_until="domcontentloaded", timeout=40000)
+                                except Exception:
+                                    pass
                                 time.sleep(5)
                                 continue
                             try:

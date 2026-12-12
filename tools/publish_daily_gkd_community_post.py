@@ -23,7 +23,10 @@ from playwright.sync_api import sync_playwright
 CHANNEL_ID = "UCPqB1A_WzpLJec6q69BOO3Q"
 POSTS_URL = f"https://www.youtube.com/channel/{CHANNEL_ID}/posts"
 CDP_URL = "http://127.0.0.1:9225"
-ASSETS_BASE = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/tamil-daily-life")
+_LOCAL_DRIVE_ASSETS = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/tamil-daily-life")
+ASSETS_BASE = _LOCAL_DRIVE_ASSETS if _LOCAL_DRIVE_ASSETS.exists() else Path("/tmp/gkd_editorial_cloud_assets/tamil-daily-life")
+EDITORIAL_POOL_DIR = ASSETS_BASE / "gkd_editorial_artworks_pool"
+EDITORIAL_MANIFEST_PATH = ASSETS_BASE / "GKD_DAILY_EDITORIAL_MANIFEST.json"
 
 
 def strip_decorative_unicode(text: str) -> str:
@@ -235,33 +238,61 @@ def build_editorial_post_fallback(script_text: str, meta: dict) -> tuple[str, li
     return full_post, prompts
 
 
-def ensure_gflow_images(post_dir: Path, prompts: list[str]) -> list[Path]:
-    """Ensure at least 3 1:1 gflow images exist in post_dir."""
+def ensure_gflow_images(post_dir: Path, prompts: list[str], date_str: str = "") -> list[Path]:
+    """Ensure at least 3 1:1 gflow images exist in post_dir (generating locally via gflow-headless or drawing from the 96-artwork cloud pool)."""
+    import shutil
     existing = sorted(post_dir.glob("gflow_0*.jpg")) + sorted(post_dir.glob("gflow_0*.png"))
     if len(existing) >= 3:
         return existing[:5]
 
     generated = []
-    env = os.environ.copy()
-    env["GFLOW_CLI_LEASE_WAIT_SECONDS"] = "180"
-    for idx, prompt in enumerate(prompts, start=1):
-        out_file = post_dir / f"gflow_{idx:02d}.jpg"
-        if out_file.exists() and out_file.stat().st_size > 20_000:
-            generated.append(out_file)
-            continue
-        for prof in ["nagaraj957", "nagaraj97"]:
-            cmd = [
-                "gflow-headless", "image", "t2i",
-                "--profile", prof,
-                prompt,
-                "--aspect", "1:1",
-                "--model", "nano-pro",
-                "--out-file", str(out_file),
-            ]
-            res = subprocess.run(cmd, env=env, capture_output=True, text=True)
-            if res.returncode == 0 and out_file.exists() and out_file.stat().st_size > 20_000:
+    if shutil.which("gflow-headless"):
+        env = os.environ.copy()
+        env["GFLOW_CLI_LEASE_WAIT_SECONDS"] = "180"
+        for idx, prompt in enumerate(prompts, start=1):
+            out_file = post_dir / f"gflow_{idx:02d}.jpg"
+            if out_file.exists() and out_file.stat().st_size > 20_000:
                 generated.append(out_file)
-                break
+                continue
+            for prof in ["nagaraj957", "nagaraj97"]:
+                cmd = [
+                    "gflow-headless", "image", "t2i",
+                    "--profile", prof,
+                    prompt,
+                    "--aspect", "1:1",
+                    "--model", "nano-pro",
+                    "--out-file", str(out_file),
+                ]
+                res = subprocess.run(cmd, env=env, capture_output=True, text=True)
+                if res.returncode == 0 and out_file.exists() and out_file.stat().st_size > 20_000:
+                    generated.append(out_file)
+                    break
+
+    if len(generated) >= 3:
+        return generated[:5]
+
+    # Cloud runner fallback: select 3 distinct 1:1 sacred artworks deterministically by date from gkd_editorial_artworks_pool!
+    if not EDITORIAL_POOL_DIR.exists() or len(list(EDITORIAL_POOL_DIR.glob("*.jpg"))) < 3:
+        EDITORIAL_POOL_DIR.mkdir(parents=True, exist_ok=True)
+        subprocess.run(
+            ["rclone", "copy", "gdrive:GuruKulaDesam/Assets/tamil-daily-life/gkd_editorial_artworks_pool/", str(EDITORIAL_POOL_DIR), "--transfers", "8"],
+            check=False,
+        )
+    pool_imgs = sorted(EDITORIAL_POOL_DIR.glob("*.jpg"))
+    if len(pool_imgs) >= 3:
+        day_ord = datetime.date.fromisoformat(date_str).toordinal() if date_str else 1
+        picks = [
+            pool_imgs[(day_ord * 3 + 0) % len(pool_imgs)],
+            pool_imgs[(day_ord * 3 + 19) % len(pool_imgs)],
+            pool_imgs[(day_ord * 3 + 43) % len(pool_imgs)],
+        ]
+        out_list = []
+        for idx, src in enumerate(picks, start=1):
+            dst = post_dir / f"gflow_{idx:02d}.jpg"
+            if not dst.exists() or dst.stat().st_size < 20_000:
+                shutil.copy2(src, dst)
+            out_list.append(dst)
+        return out_list
     return generated
 
 
@@ -395,41 +426,27 @@ def publish_via_cdp(post_text: str, image_paths: list[Path], dry_run: bool = Fal
             page.close()
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--date", default="", help="YYYY-MM-DD (defaults to today IST)")
-    parser.add_argument("--dry-run", action="store_true")
-    args = parser.parse_args()
-
-    if args.date:
-        date_str = args.date
-    else:
-        ist_now = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5, minutes=30)
-        date_str = ist_now.strftime("%Y-%m-%d")
-
+def prepare_editorial_package(date_str: str) -> dict | None:
     day_dir = ASSETS_BASE / date_str
     script_file = day_dir / f"TamilDailyLife_{date_str}_Script.md"
     meta_file = day_dir / "STORY_METADATA.json"
 
     if not script_file.exists():
+        day_dir.mkdir(parents=True, exist_ok=True)
         subprocess.run(
             ["rclone", "copy", f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/{date_str}/", str(day_dir)],
             check=False,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
         )
-
     if not script_file.exists():
-        raise FileNotFoundError(f"Missing daily script: {script_file}")
+        print(f"  [Editorial Skip] Missing daily script for {date_str}: {script_file}")
+        return None
 
     script_text = script_file.read_text(encoding="utf-8")
     meta = json.loads(meta_file.read_text(encoding="utf-8")) if meta_file.exists() else {}
-
     post_dir = day_dir / "community_post"
     post_dir.mkdir(parents=True, exist_ok=True)
-    published_receipt = post_dir / f"published_{date_str}.json"
-    if published_receipt.exists() and not args.dry_run:
-        info = json.loads(published_receipt.read_text(encoding="utf-8"))
-        print(f"Already published for {date_str}: {info.get('url')} — skipping duplicate post.")
-        return
 
     post_file = post_dir / f"editorial_post_{date_str}.txt"
     existing_imgs = sorted(post_dir.glob("gflow_0*.jpg")) + sorted(post_dir.glob("gflow_0*.png"))
@@ -440,11 +457,10 @@ def main():
         post_text, prompts = to_editorial_literary_tamil(script_text, meta)
         post_file.write_text(post_text, encoding="utf-8")
     post_text = apply_mobile_teaser_to_editorial_post(post_text)
-    print("=== EDITORIAL POST TEXT ===")
-    print(post_text)
-    print("===========================")
+    post_file.write_text(post_text, encoding="utf-8")
 
-    raw_images = ensure_gflow_images(post_dir, prompts)
+    raw_images = ensure_gflow_images(post_dir, prompts, date_str=date_str)
+    images = raw_images
     try:
         from community_post_visual_cards import stamp_hero_banner_1x1
         if raw_images:
@@ -458,23 +474,183 @@ def main():
                 subtitle_ta="புராண வரலாறு | வாழ்வியல் அறம் | வழிபாட்டு மரபு ->",
             )
             images = [hero_stamped, *raw_images[1:]]
-        else:
-            images = raw_images
     except Exception:
         images = raw_images
-    print(f"Ready gflow images ({len(images)}): {[p.name for p in images]}")
 
-    url = publish_via_cdp(post_text, images, dry_run=args.dry_run)
-    if not args.dry_run:
-        published_receipt.write_text(
-            json.dumps({"date": date_str, "url": url, "published_at": datetime.datetime.now(datetime.timezone.utc).isoformat()}, indent=2),
-            encoding="utf-8",
-        )
-    subprocess.run(
-        ["rclone", "copy", str(post_dir), f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/{date_str}/community_post/"],
-        check=False,
+    return {
+        "date": date_str,
+        "post_dir": post_dir,
+        "post_text": post_text,
+        "images": [str(p) for p in images],
+        "headline": post_text.splitlines()[0].strip(),
+        "meta": {"date": date_str, "slot_key": "slot0_purana_editorial", "schedule_time_12h": "5:30 AM"},
+    }
+
+
+def main():
+    import shutil
+    from aalaya_vishesham_daily_series import (
+        launch_signed_in_profile2_cdp,
+        publish_slot_live,
+        schedule_slot_youtube_cloud,
     )
-    print(f"Done: {url}")
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--date", default="", help="YYYY-MM-DD (defaults to today IST)")
+    parser.add_argument("--schedule-future-days", type=int, default=0, help="Pre-schedule N upcoming days @ 5:30 AM IST in YouTube Cloud")
+    parser.add_argument("--max-ops", type=int, default=20, help="Max live+scheduled posts per run before yielding")
+    parser.add_argument("--cloud-headless", action="store_true")
+    parser.add_argument("--storage-state", default="")
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+
+    sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
+    if args.date:
+        start_dt = datetime.date.fromisoformat(args.date)
+    else:
+        ist_now = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5, minutes=30)
+        start_dt = ist_now.date()
+
+    ASSETS_BASE.mkdir(parents=True, exist_ok=True)
+    if shutil.which("rclone"):
+        rem_mf = Path("/tmp/_remote_gkd_editorial_manifest.json")
+        rem_mf.unlink(missing_ok=True)
+        subprocess.run(
+            ["rclone", "copyto", "gdrive:GuruKulaDesam/Assets/tamil-daily-life/GKD_DAILY_EDITORIAL_MANIFEST.json", str(rem_mf)],
+            check=False,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        if rem_mf.exists():
+            if not EDITORIAL_MANIFEST_PATH.exists():
+                shutil.copy2(rem_mf, EDITORIAL_MANIFEST_PATH)
+            else:
+                try:
+                    loc = json.loads(EDITORIAL_MANIFEST_PATH.read_text(encoding="utf-8"))
+                    rem = json.loads(rem_mf.read_text(encoding="utf-8"))
+                    for k, v in (rem.get("days") or {}).items():
+                        if v.get("status") in ("published_live", "scheduled_youtube_cloud"):
+                            loc.setdefault("days", {})[k] = v
+                    EDITORIAL_MANIFEST_PATH.write_text(json.dumps(loc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                except Exception:
+                    pass
+
+    manifest = (
+        json.loads(EDITORIAL_MANIFEST_PATH.read_text(encoding="utf-8"))
+        if EDITORIAL_MANIFEST_PATH.exists()
+        else {"series": "புராண அறநெறி (Daily Editorial)", "channel_id": CHANNEL_ID, "days": {}}
+    )
+
+    if args.cloud_headless and (not args.storage_state or not Path(args.storage_state).exists()):
+        print("[Editorial Cloud Notice] Running without GKD_YT_STORAGE_STATE_B64; staging packages only.")
+        for off in range(args.schedule_future_days + 1):
+            ds = (start_dt + datetime.timedelta(days=off)).isoformat()
+            prepare_editorial_package(ds)
+        return
+
+    chrome_proc, cdp_endpoint, tmp_prof_dir = (None, CDP_URL, None)
+    if not args.cloud_headless:
+        chrome_proc, cdp_endpoint, tmp_prof_dir = launch_signed_in_profile2_cdp()
+
+    try:
+        with sync_playwright() as p:
+            if args.cloud_headless:
+                browser = p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
+                ctx = browser.new_context(
+                    storage_state=args.storage_state,
+                    viewport={"width": 1600, "height": 1050},
+                    user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+                )
+            else:
+                browser = p.chromium.connect_over_cdp(cdp_endpoint)
+                ctx = browser.contexts[0]
+            page = ctx.new_page()
+            page.set_default_timeout(35000)
+            ops_done = 0
+            hit_cap = False
+            try:
+                for off in range(args.schedule_future_days + 1):
+                    if hit_cap or (args.max_ops and ops_done >= args.max_ops):
+                        print(f"  [Editorial Yield] Reached {ops_done} ops in this run; next cron pass will top up remaining buffer.")
+                        break
+                    target_dt = start_dt + datetime.timedelta(days=off)
+                    ds = target_dt.isoformat()
+                    rec = manifest.setdefault("days", {}).get(ds, {})
+                    local_pub = ASSETS_BASE / ds / "community_post" / f"published_{ds}.json"
+                    local_sched = ASSETS_BASE / ds / "community_post" / f"scheduled_{ds}.json"
+                    if rec.get("status") in ("published_live", "scheduled_youtube_cloud") or local_pub.exists() or local_sched.exists():
+                        if local_pub.exists() and rec.get("status") != "published_live":
+                            info = json.loads(local_pub.read_text(encoding="utf-8"))
+                            manifest["days"][ds] = {"status": "published_live", "url": info.get("url"), "date": ds}
+                        elif local_sched.exists() and rec.get("status") != "scheduled_youtube_cloud":
+                            info = json.loads(local_sched.read_text(encoding="utf-8"))
+                            manifest["days"][ds] = {"status": "scheduled_youtube_cloud", "url": info.get("url"), "date": ds}
+                        print(f"  [Editorial Skip] {ds} already {manifest['days'].get(ds, {}).get('status')}")
+                        continue
+
+                    pkg = prepare_editorial_package(ds)
+                    if not pkg or len(pkg["images"]) < 2:
+                        continue
+
+                    try:
+                        if off == 0:
+                            uri = publish_slot_live(page, pkg, dry_run=args.dry_run)
+                            st = "published_live"
+                            rc_file = pkg["post_dir"] / f"published_{ds}.json"
+                            print(f"  [EDITORIAL LIVE] {ds} -> {uri}")
+                        else:
+                            uri = schedule_slot_youtube_cloud(page, pkg, target_dt, dry_run=args.dry_run)
+                            st = "scheduled_youtube_cloud"
+                            rc_file = pkg["post_dir"] / f"scheduled_{ds}.json"
+                            print(f"  [EDITORIAL SCHEDULED] {ds} @ 5:30 AM IST ({pkg['headline'][:48]}) -> {uri}")
+                    except Exception as e:
+                        print(f"  [Editorial Yield] Stopping cleanly on {ds} ({e}).")
+                        hit_cap = True
+                        break
+
+                    ops_done += 1
+                    if not args.dry_run:
+                        entry = {
+                            "date": ds,
+                            "headline": pkg["headline"],
+                            "status": st,
+                            "url": uri,
+                            "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                        }
+                        manifest["days"][ds] = entry
+                        rc_file.write_text(json.dumps(entry, ensure_ascii=False, indent=2), encoding="utf-8")
+                        EDITORIAL_MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                        if shutil.which("rclone"):
+                            subprocess.run(
+                                ["rclone", "copy", str(pkg["post_dir"]), f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/{ds}/community_post/"],
+                                check=False,
+                            )
+                        time.sleep(9)
+            finally:
+                try:
+                    page.close()
+                except Exception:
+                    pass
+    finally:
+        if chrome_proc:
+            try:
+                chrome_proc.terminate()
+                chrome_proc.wait(timeout=4)
+            except Exception:
+                try:
+                    chrome_proc.kill()
+                except Exception:
+                    pass
+        if tmp_prof_dir:
+            shutil.rmtree(tmp_prof_dir, ignore_errors=True)
+
+    EDITORIAL_MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if shutil.which("rclone"):
+        subprocess.run(
+            ["rclone", "copyto", str(EDITORIAL_MANIFEST_PATH), "gdrive:GuruKulaDesam/Assets/tamil-daily-life/GKD_DAILY_EDITORIAL_MANIFEST.json"],
+            check=False,
+        )
+    print(f"[Editorial Done] Manifest synced -> {EDITORIAL_MANIFEST_PATH}")
 
 
 if __name__ == "__main__":

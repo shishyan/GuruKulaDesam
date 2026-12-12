@@ -1,30 +1,21 @@
-name: Daily Community Posts & 3-Category Cloud Publisher (@Guru-Kula-Desam & @TamilDailyLife)
+name: Daily Community Posts & 3-Category 31-Day Cloud Scheduler (@Guru-Kula-Desam & @TamilDailyLife)
 
 on:
   schedule:
-    # Runs at 00:00 UTC (05:30 AM IST) and every 6 hours to drip queued 3-category posts without local PC
+    # Runs at 00:00 UTC (05:30 AM IST) and every 6 hours to keep @TamilDailyLife's 3-category posts
+    # and @Guru-Kula-Desam's Drive staging 31 days (1 full month) ahead at all times!
     - cron: '0 */6 * * *'
   workflow_dispatch:
     inputs:
-      start_date:
-        description: 'Optional YYYY-MM-DD start date (defaults to 2026-11-08)'
+      days_ahead:
+        description: 'Rolling days ahead to pre-stage & pre-schedule in YouTube Cloud (1 month = 31)'
         required: false
-        default: '2026-11-08'
-        type: string
-      end_date:
-        description: 'Optional YYYY-MM-DD end date (defaults to 2026-12-31)'
-        required: false
-        default: '2026-12-31'
+        default: '31'
         type: string
       max_posts:
-        description: 'Max 3-category Community Posts to publish in this cloud run'
+        description: 'Max 3-category Community Posts to publish/schedule in this cloud run'
         required: false
-        default: '45'
-        type: string
-      days_ahead:
-        description: 'Number of upcoming days to pre-stage on Google Drive'
-        required: false
-        default: '7'
+        default: '36'
         type: string
 
 permissions:
@@ -35,7 +26,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  stage-and-publish-community-posts:
+  stage-and-schedule-31day-community-posts:
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
@@ -52,30 +43,41 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq rclone fonts-noto-core fonts-taml libraqm0
           python -m pip install --upgrade pip
-          pip install -q pillow playwright
+          pip install -q pillow requests playwright
           playwright install --with-deps chromium
 
-      - name: Restore rclone Google Drive Config & Optional Headless YouTube Session
+      - name: Restore rclone Google Drive Config & Headless YouTube Session (Raw or Gzip B64)
         env:
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
           TAMILDAILYLIFE_YT_STORAGE_STATE_B64: ${{ secrets.TAMILDAILYLIFE_YT_STORAGE_STATE_B64 }}
         run: |
           mkdir -p ~/.config/rclone
           if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
-            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
           fi
           if [ -n "$TAMILDAILYLIFE_YT_STORAGE_STATE_B64" ]; then
-            printf "%s" "$TAMILDAILYLIFE_YT_STORAGE_STATE_B64" | base64 -d > /tmp/tdl_storage_state.json
+            python - <<'PY'
+          import base64, gzip, os
+          raw = base64.b64decode(os.environ["TAMILDAILYLIFE_YT_STORAGE_STATE_B64"].strip())
+          if raw[:2] == b"\x1f\x8b":
+              raw = gzip.decompress(raw)
+          with open("/tmp/tdl_storage_state.json", "wb") as f:
+              f.write(raw)
+          print("Restored /tmp/tdl_storage_state.json:", len(raw), "bytes")
+          PY
           fi
 
-      - name: Synthesize & Sync 7-Day Rolling Editorial & 3-Category Community Posts to Google Drive
+      - name: Synthesize & Sync 32-Day Rolling Editorial & 3-Category Community Posts to Google Drive
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python tools/stage_daily_community_posts_cloud.py --days-ahead "${{ github.event.inputs.days_ahead || '7' }}"
+          DAYS="${{ github.event.inputs.days_ahead || '31' }}"
+          python tools/stage_daily_community_posts_cloud.py --days-ahead "$((DAYS + 1))"
 
-      - name: Run @TamilDailyLife 3-Category Community Post Cloud Publisher & Manifest Sync
+      - name: Maintain 31-Day Ahead Scheduled Queue — @TamilDailyLife 3-Category Community Posts (6:00, 6:15, 6:30 AM IST)
         run: |
+          DAYS="${{ github.event.inputs.days_ahead || '31' }}"
+          TODAY_IST=$(TZ=Asia/Kolkata date +%Y-%m-%d)
           STORAGE_ARG=""
           if [ -f /tmp/tdl_storage_state.json ]; then
             STORAGE_ARG="--storage-state /tmp/tdl_storage_state.json"
@@ -83,7 +85,7 @@ jobs:
           python tools/publish_tdl_3category_community_posts.py \
             --cloud-headless \
             $STORAGE_ARG \
-            --start-date "${{ github.event.inputs.start_date || '2026-11-08' }}" \
-            --end-date "${{ github.event.inputs.end_date || '2026-12-31' }}" \
-            --delay-sec 50.0 \
-            --max-posts "${{ github.event.inputs.max_posts || '45' }}"
+            --start-date "$TODAY_IST" \
+            --schedule-future-days "$DAYS" \
+            --delay-sec 14.0 \
+            --max-posts "${{ github.event.inputs.max_posts || '36' }}"

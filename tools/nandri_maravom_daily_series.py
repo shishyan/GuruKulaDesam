@@ -361,6 +361,7 @@ def main() -> None:
     ap.add_argument("--schedule-future-days", type=int, default=0)
     ap.add_argument("--cloud-headless", action="store_true")
     ap.add_argument("--storage-state", default="")
+    ap.add_argument("--max-ops", type=int, default=30, help="Max live+scheduled posts to submit in one run before saving & yielding")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -373,13 +374,31 @@ def main() -> None:
 
     ASSETS_ROOT.mkdir(parents=True, exist_ok=True)
     manifest_path = ASSETS_ROOT / "NANDRI_MARAVOM_MANIFEST.json"
-    if shutil.which("rclone") and not manifest_path.exists():
+    if shutil.which("rclone"):
+        remote_tmp = Path("/tmp/_remote_nandri_manifest.json")
+        remote_tmp.unlink(missing_ok=True)
         subprocess.run(
-            ["rclone", "copyto", f"{RCLONE_REMOTE_BASE}/NANDRI_MARAVOM_MANIFEST.json", str(manifest_path)],
+            ["rclone", "copyto", f"{RCLONE_REMOTE_BASE}/NANDRI_MARAVOM_MANIFEST.json", str(remote_tmp)],
             check=False,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
+        if remote_tmp.exists():
+            if not manifest_path.exists():
+                shutil.copy2(remote_tmp, manifest_path)
+            else:
+                try:
+                    loc_m = json.loads(manifest_path.read_text(encoding="utf-8"))
+                    rem_m = json.loads(remote_tmp.read_text(encoding="utf-8"))
+                    for r_ds, r_slots in (rem_m.get("days") or {}).items():
+                        loc_m.setdefault("days", {}).setdefault(r_ds, {})
+                        for r_sk, r_rec in (r_slots or {}).items():
+                            l_rec = loc_m["days"][r_ds].get(r_sk, {})
+                            if r_rec.get("status") in ("published_live", "scheduled_youtube_cloud") and l_rec.get("status") not in ("published_live", "scheduled_youtube_cloud"):
+                                loc_m["days"][r_ds][r_sk] = r_rec
+                    manifest_path.write_text(json.dumps(loc_m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                except Exception:
+                    pass
 
     total_days = max(args.days, args.schedule_future_days + 1)
     plan = plan_daily_gratitude_posts(start_dt, total_days, max_per_day=args.max_per_day)
@@ -445,6 +464,8 @@ def main() -> None:
                     )
                     page.set_default_timeout(35000)
                     try:
+                        ops_done = 0
+                        hit_cap = False
                         if args.publish_today:
                             today_ds = start_dt.isoformat()
                             for pkg in pkgs_by_day.get(today_ds, []):
@@ -453,8 +474,16 @@ def main() -> None:
                                 if rec.get("status") in ("published_live", "scheduled_youtube_cloud") and not args.dry_run:
                                     print(f"  [Skip] {today_ds} {skey} already {rec.get('status')}: {rec.get('url')}")
                                     continue
-                                url = publish_slot_live(page, pkg, dry_run=args.dry_run)
+                                try:
+                                    url = publish_slot_live(page, pkg, dry_run=args.dry_run)
+                                except Exception as e:
+                                    if "RATE_LIMITED" in str(e) or "cap" in str(e).lower():
+                                        print(f"  [Yield] Daily cap reached during live publish ({e}); saving progress cleanly.")
+                                        hit_cap = True
+                                        break
+                                    raise
                                 print(f"  [LIVE] {today_ds} {skey} -> {url}")
+                                ops_done += 1
                                 if not args.dry_run:
                                     manifest["days"][today_ds][skey].update(
                                         {
@@ -472,31 +501,46 @@ def main() -> None:
                                     )
                                     time.sleep(12)
 
-                        if args.schedule_future_days > 0:
+                        if args.schedule_future_days > 0 and not hit_cap:
                             for offset in range(1, args.schedule_future_days + 1):
+                                if hit_cap or (args.max_ops and ops_done >= args.max_ops):
+                                    print(f"  [Yield] Reached {ops_done} operations in this run; next cron pass will top up remaining buffer.")
+                                    break
                                 f_dt = start_dt + datetime.timedelta(days=offset)
                                 f_ds = f_dt.isoformat()
                                 for pkg in pkgs_by_day.get(f_ds, []):
+                                    if args.max_ops and ops_done >= args.max_ops:
+                                        break
                                     skey = pkg["meta"]["slot_key"]
                                     rec = manifest["days"].get(f_ds, {}).get(skey, {})
                                     if rec.get("status") in ("published_live", "scheduled_youtube_cloud") and not args.dry_run:
                                         print(f"  [Skip] {f_ds} {skey} already {rec.get('status')}")
                                         continue
+                                    sched_uri = None
                                     for attempt in range(2):
                                         try:
                                             sched_uri = schedule_slot_youtube_cloud(page, pkg, f_dt, dry_run=args.dry_run)
                                             break
                                         except Exception as e:
+                                            if "RATE_LIMITED" in str(e):
+                                                print(f"  [Yield] YouTube 24h scheduling cap reached on {f_ds} {skey} ({e}); saving state cleanly.")
+                                                hit_cap = True
+                                                break
                                             if attempt == 0:
                                                 print(f"    [Retry] {f_ds} {skey} after UI stall: {e}")
                                                 page.goto("https://www.youtube.com/@guru-kula-desam/posts", wait_until="domcontentloaded", timeout=45000)
                                                 page.wait_for_timeout(3500)
                                             else:
-                                                raise
+                                                print(f"  [Yield] Stopping cleanly on {f_ds} {skey} after UI retry ({e}).")
+                                                hit_cap = True
+                                                break
+                                    if hit_cap or not sched_uri:
+                                        break
                                     print(
                                         f"  [SCHEDULED ON YOUTUBE CLOUD] {f_ds} @ {pkg['meta']['schedule_time_12h']} IST "
                                         f"({pkg['meta']['deity_title_ta']}) -> {sched_uri}"
                                     )
+                                    ops_done += 1
                                     if not args.dry_run:
                                         manifest["days"][f_ds][skey].update(
                                             {
