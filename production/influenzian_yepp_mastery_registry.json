@@ -1,0 +1,35 @@
+{
+  "episodes": {
+    "YEPP_EP00_Offline_Studio_Launch": {
+      "youtubeVideoId": "cCzjAdfTp5I",
+      "youtubeUrl": "https://youtu.be/cCzjAdfTp5I",
+      "status": "public",
+      "istDate": "2026-12-13",
+      "publishAtUtc": "",
+      "archetypeId": "universal",
+      "title": "We Built a Free Offline YouTube & YPP 2027 Studio Anyone Can Download (YEPP! Creator OS)"
+    },
+    "YEPP_EP01_OnCamera_Educator": {
+      "youtubeVideoId": "HY02tZNWLIY",
+      "youtubeUrl": "https://youtu.be/HY02tZNWLIY",
+      "status": "scheduled",
+      "istDate": "2026-12-14",
+      "publishAtUtc": "2026-12-14T12:00:00Z",
+      "archetypeId": "on_camera_educator",
+      "title": "On-Camera Educators: 5 Mistakes That Kill Retention & Why Copying Big Gurus Wastes Your Life"
+    },
+    "YEPP_EP02_Video_Podcast": {
+      "youtubeVideoId": "ZhW12MLhwl0",
+      "youtubeUrl": "https://youtu.be/ZhW12MLhwl0",
+      "status": "scheduled",
+      "istDate": "2026-12-15",
+      "publishAtUtc": "2026-12-15T12:00:00Z",
+      "archetypeId": "video_podcast",
+      "title": "Video Podcasts vs YPP Demonetization: Surviving Reused-Content Audits & The 2027 8,000-Hour Gate"
+    },
+    "YEPP_EP03_Vlog_Personal_Brand": {
+      "status": "queued_for_rolling_24h_window"
+    }
+  },
+  "lastDailyLimitHitAt": "2026-12-13T03:01:22.757465+00:00"
+}
