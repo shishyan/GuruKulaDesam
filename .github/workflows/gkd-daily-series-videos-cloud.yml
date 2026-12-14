@@ -1,0 +1,72 @@
+name: GuruKulaDesam Daily Spoken Video Series Cloud Publisher
+
+on:
+  schedule:
+    # Runs daily at 00:15 UTC (05:45 AM IST) & 08:30 UTC (02:00 PM IST after PT quota reset)
+    - cron: '15 0 * * *'
+    - cron: '30 8 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'Target IST date (YYYY-MM-DD); defaults to today IST'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gkd-daily-series-videos-cloud
+  cancel-in-progress: false
+
+jobs:
+  publish-daily-series-from-drive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone, FFmpeg & YouTube Data API Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone ffmpeg
+          python -m pip install --upgrade pip
+          pip install -q pillow google-api-python-client google-auth-oauthlib google-auth-httplib2
+
+      - name: Restore @guru-kula-desam OAuth Tokens & rclone Config
+        env:
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p data/credentials ~/.config/rclone
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_472322435541.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_gkd_942198183044.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" > data/credentials/token_gkd_839236964216.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+
+      - name: Publish Today's Spoken Video Series Episodes from Google Drive (with Random Logo Intro)
+        env:
+          GKD_LOGO_GDRIVE_REMOTE: "gdrive:Logo Videos"
+        run: |
+          TARGET_DATE="${{ github.event.inputs.target_date }}"
+          if [ -z "$TARGET_DATE" ]; then
+            TARGET_DATE="$(TZ=Asia/Kolkata date +%Y-%m-%d)"
+          fi
+          python tools/publish_gkd_daily_series_video.py --from-drive --date "$TARGET_DATE"
