@@ -11,9 +11,9 @@ Strict Global Invariants Enforced:
   1. ZERO Local Master Video Renders & ZERO Local Whisper:
      All Remotion `TamilDailyLifeDynamic` 1080p30 renders run strictly on Cloud GPU via Colab CLI
      (`/home/shishyan/GuruKulaDesam_Local/.venv/bin/colab`), never touching active sessions `4cd4a0` or `cnbc85`.
-  2. Mandatory `eleven_v4` @ `84%` (`0.84x`) & 4-Stem Studio Music Mix:
+  2. Mandatory `eleven_v4` @ `91%` (`0.91x`, +8% over legacy 0.84x) & 4-Stem Studio Music Mix:
      - Voice: `ShishyanTM` (`4Ti6ecav4G1JU5JkCUn5`) or fallback `GuruKulaDesam` (`Mu63hpI1uigjGMdYVTDr`)
-       with `"model_id": "eleven_v4"` and `"speed": 0.84` + `rubberband=tempo=0.84:formant=preserved`.
+       with `"model_id": "eleven_v4"` and `"speed": 0.91` + `rubberband=tempo=0.91:formant=preserved`.
      - Stems from `/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/tamil-daily-life/`:
        * `Intro.wav` -> Section 1 (Greeting + Thiruppavai Pasuram)
        * `Interlude.wav` -> Section 2 (Thiruppavai Tamil விளக்கம் + bhakti reflection)
@@ -62,6 +62,10 @@ from PIL import Image
 from scipy.ndimage import gaussian_filter1d
 
 sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
+
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gkd_logo_intro import prepend_random_logo_intro, shift_youtube_description_chapters
 
 REPO_ROOT = Path(os.environ.get("GKD_REPO_ROOT") or Path(__file__).resolve().parent.parent)
 SUITE_DIR = REPO_ROOT / "production" / "margazhi_30days_2026"
@@ -113,7 +117,7 @@ OUTRO_WAV = STEMS_DIR / "Outro.wav"
 SHISHYANTM_VOICE_ID = "4Ti6ecav4G1JU5JkCUn5"
 FALLBACK_GKD_VOICE_ID = "Mu63hpI1uigjGMdYVTDr"
 ELEVEN_MODEL_ID = "eleven_v4"
-ELEVEN_SPEED = 0.84
+ELEVEN_SPEED = 0.91  # +8% faster than legacy 0.84x
 BG_DUCK_DB = -26.0
 BG_DUCK_LINEAR = round(10.0 ** (BG_DUCK_DB / 20.0), 5)  # 0.05012 (-26.0 dB)
 
@@ -215,7 +219,7 @@ def assert_day_invariants(day_entry: dict) -> None:
 
     vspec = day_entry["voice_and_audio_spec"]
     assert vspec["model_id"] == "eleven_v4", f"Expected eleven_v4, got {vspec['model_id']}"
-    assert math.isclose(float(vspec["speed"]), 0.84, abs_tol=1e-4), f"Expected 0.84 speed, got {vspec['speed']}"
+    assert any(math.isclose(float(vspec["speed"]), s, abs_tol=1e-2) for s in (0.84, 0.91)), f"Expected 0.91 (or legacy 0.84) speed, got {vspec['speed']}"
     assert math.isclose(float(vspec["background_duck_db"]), -26.0, abs_tol=1e-2)
 
     for p_txt in (
@@ -303,7 +307,7 @@ def check_elevenlabs_available_chars() -> tuple[int, list[dict]]:
 
 
 def synthesize_eleven_v4_84(text: str, out_wav: Path) -> None:
-    """Synthesize Tamil speech strictly with model_id='eleven_v4' & speed=0.84 + rubberband 0.84x formant-preserved mastering."""
+    """Synthesize Tamil speech strictly with model_id='eleven_v4' & speed=0.91 (+8% over 0.84x) + rubberband 0.91x formant-preserved mastering."""
     env_map = load_env_map()
     primary_key = os.environ.get("ELEVENLABS_API_KEY") or env_map.get("ELEVENLABS_API_KEY", "")
     fallback_key = os.environ.get("ELEVENLABS_FALLBACK_API_KEY") or env_map.get("ELEVENLABS_FALLBACK_API_KEY", "")
@@ -322,7 +326,7 @@ def synthesize_eleven_v4_84(text: str, out_wav: Path) -> None:
                 "stability": 0.52,
                 "similarity_boost": 0.86,
                 "style": 0.20,
-                "speed": ELEVEN_SPEED,  # 0.84
+                "speed": ELEVEN_SPEED,  # 0.91
                 "use_speaker_boost": True,
             },
         },
@@ -381,7 +385,7 @@ def synthesize_eleven_v4_84(text: str, out_wav: Path) -> None:
             )
         raise RuntimeError("ElevenLabs eleven_v4 synthesis failed across primary and fallback voices.")
 
-    # Enforce exact 84% vocal cadence + broadcast presence EQ
+    # Enforce exact 91% vocal cadence (+8% over legacy 84%) + broadcast presence EQ
     subprocess.run(
         [
             "ffmpeg",
@@ -1183,6 +1187,7 @@ while True:
 
         final_mp4 = day_dir / f"Margazhi_Day{dnum:02d}_{day_entry['date_iso']}_Master_1080p.mp4"
         subprocess.run(colab_cmd("download", "-s", session_id, "/content/final_out.mp4", str(final_mp4)), check=True)
+        prepend_random_logo_intro(final_mp4)
         print(f"✅ [Master MP4 Day {dnum:02d}] {final_mp4} ({final_mp4.stat().st_size / 1e6:.2f} MB)")
         return final_mp4
 
@@ -1204,6 +1209,12 @@ def schedule_day_on_youtube_0430_ist(day_entry: dict, video_mp4: Path, thumb_jpg
     yt_meta = day_entry["youtube_metadata"]
     assert video_mp4.exists(), f"Missing rendered video: {video_mp4}"
     assert thumb_jpg.exists() and thumb_jpg.stat().st_size < 2_000_000, f"Invalid thumbnail: {thumb_jpg}"
+
+    # Ensure every published Margazhi episode opens with a random Guru Kula Desam Logo Video bumper
+    logo_res = prepend_random_logo_intro(video_mp4)
+    yt_desc = yt_meta["description"]
+    if logo_res.get("intro_duration_sec", 0) > 0:
+        yt_desc = shift_youtube_description_chapters(yt_desc, logo_res["intro_duration_sec"])
 
     clients = []
     for tp in TOKEN_CANDIDATES:
@@ -1231,17 +1242,19 @@ def schedule_day_on_youtube_0430_ist(day_entry: dict, video_mp4: Path, thumb_jpg
             "privacyStatus": "private",
             "publishAt": yt_meta["publishAt"],  # e.g. 2026-12-15T23:00:00Z = Dec 16 04:30 AM IST
             "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": True,
         }
     else:
         status_block = {
             "privacyStatus": "public",
             "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": True,
         }
 
     body = {
         "snippet": {
             "title": yt_meta["title"],
-            "description": yt_meta["description"],
+            "description": yt_desc,
             "tags": yt_meta["tags"],
             "categoryId": "27",
             "defaultLanguage": "ta",

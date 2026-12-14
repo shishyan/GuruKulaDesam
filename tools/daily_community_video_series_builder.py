@@ -15,7 +15,7 @@ conversational Tamil V4 20-beat video episode packages (`Intro` + 5 Acts x 4 Bea
 Strict Invariants:
   - Direct Opening (B01): `<தொடர் பெயர்>! தொடரில் இன்று நாம், <தலைப்பு> பார்க்கலாம்.`
   - Zero dragged greetings, zero bookish bullet-gerund prose, zero colons/dashes in speech
-  - Strict ElevenLabs `eleven_v4` @ `84%` (`build_temple_v4_package.py` + SHA-256 TTS cache)
+  - Strict ElevenLabs `eleven_v4` @ `91%` (`+8%` over `84%`, `build_temple_v4_package.py` + SHA-256 TTS cache)
   - Strict Zero-CTA (`assert_zero_cta`) across spoken text, callouts, titles, descriptions
 """
 
