@@ -1,0 +1,110 @@
+name: Influenzian Cartoon Lounge 3D OLED TV Autonomous Cloud Scheduler
+
+on:
+  schedule:
+    # Runs every 4 hours (offset from YEPP Mastery) to schedule staged 16:9 Long-Form (3:30 PM IST)
+    # and 9:16 Vertical Shorts (11:00 AM IST) episodes onto @influenzian with zero local PC dependency.
+    # Yields immediately whenever a local --local-override lease is active on Google Drive!
+    - cron: '35 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      max_uploads:
+        description: 'Max Cartoon Lounge videos (16:9 + 9:16) to schedule into future slots in this run'
+        required: false
+        default: '4'
+        type: string
+      dry_run:
+        description: 'Dry-run queue & slot audit without uploading (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: influenzian-cartoon-lounge-cloud-scheduler
+  cancel-in-progress: false
+
+jobs:
+  schedule_cartoon_lounge_series:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install rclone, FFmpeg, YouTube API Client & Headless Playwright Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone ffmpeg
+          python -m pip install --upgrade pip -q
+          pip install -q \
+            google-api-python-client \
+            google-auth-oauthlib \
+            google-auth-httplib2 \
+            Pillow \
+            playwright
+          playwright install --with-deps chromium
+
+      - name: Restore @influenzian OAuth Pool, Headless Studio Cookie & rclone Drive
+        env:
+          INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
+          INFLUENZIAN_OAUTH_TOKEN_2: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_2 }}
+          INFLUENZIAN_OAUTH_TOKEN_3: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_3 }}
+          INFLUENZIAN_OAUTH_TOKEN_4: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_4 }}
+          INFLUENZIAN_YT_STORAGE_STATE_B64: ${{ secrets.INFLUENZIAN_YT_STORAGE_STATE_B64 }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p data/credentials/tokens_influenzian ~/.config/rclone
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/token_influenzian.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_2" > data/credentials/tokens_influenzian/token_839236964216.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_3" > data/credentials/tokens_influenzian/token_623794382117.json
+          fi
+          if [ -n "$INFLUENZIAN_OAUTH_TOKEN_4" ]; then
+            printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_4" > data/credentials/tokens_influenzian/token_801831475660.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$INFLUENZIAN_YT_STORAGE_STATE_B64" ]; then
+            python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["INFLUENZIAN_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/inf_storage_state.json","wb").write(raw); print("Restored /tmp/inf_storage_state.json:", len(raw), "bytes")'
+          fi
+
+      - name: Run Cartoon Lounge Autonomous Cloud Scheduler (Yields on Active Local Override)
+        run: |
+          MAX_UP="${{ github.event.inputs.max_uploads || '4' }}"
+          EXTRA=""
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            EXTRA="--dry-run"
+          fi
+          python tools/influenzian_cartoon_lounge_cloud_scheduler.py \
+            --max-uploads "$MAX_UP" \
+            --cred-dir data/credentials \
+            --registry production/influenzian_cartoon_lounge_registry.json \
+            --storage-state /tmp/inf_storage_state.json \
+            $EXTRA
+
+      - name: Commit & Push Updated Cartoon Lounge Registry
+        run: |
+          git config user.name "Influenzian Autonomous Cloud Bot"
+          git config user.email "actions@github.com"
+          git add production/influenzian_cartoon_lounge_registry.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git pull --rebase origin master
+            git commit -m "chore(influenzian): update Cartoon Lounge cloud schedule registry [skip ci]"
+            git push origin HEAD:master
+          fi

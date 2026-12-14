@@ -46,6 +46,9 @@ DRIVE_MIRROR = "gdrive:GuruKulaDesam/Influenzian/YEPP_Creator_Mastery_Daily"
 REQUIRED_VOICE_ID = "or59qp1AdLQQiyGE2f0K"
 IST = ZoneInfo("Asia/Kolkata")
 TOOLS_DIR = Path(__file__).resolve().parent
+if str(TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(TOOLS_DIR))
+from gdrive_cloud_lock import acquire_drive_execution_lease, fetch_channel_existing_titles
 
 BANNED_CTA = (
     "subscribe",
@@ -789,9 +792,23 @@ def main() -> None:
     ap.add_argument("--storage-state", default="/tmp/inf_storage_state.json")
     ap.add_argument("--auto-render-3dgs", action="store_true", help="Auto-upgrade legacy slide MP4s via Colab GPU 3DGS")
     ap.add_argument("--require-3dgs", action="store_true", help="Only publish episodes upgraded to >=50MB Nano3 3DGS masters")
+    ap.add_argument("--local-override", action="store_true", help="Acquire Google Drive local-override lease so GitHub Actions yields cleanly")
+    ap.add_argument("--force-override", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
+    with acquire_drive_execution_lease(
+        DRIVE_ROOT,
+        "influenzian-yepp-mastery",
+        local_override=args.local_override,
+        force_override=args.force_override,
+    ) as may_proceed:
+        if not may_proceed:
+            return
+        _run_yepp_publisher(args)
+
+
+def _run_yepp_publisher(args: argparse.Namespace) -> None:
     reg_path = Path(args.registry)
     reg_path.parent.mkdir(parents=True, exist_ok=True)
     reg = json.loads(reg_path.read_text(encoding="utf-8")) if reg_path.exists() else {"episodes": {}}
@@ -838,6 +855,7 @@ def main() -> None:
         if not yt and not st_path.exists():
             print("[YEPP Cloud] Neither valid OAuth token nor INFLUENZIAN_YT_STORAGE_STATE_B64 available; exiting.")
             return
+        existing_titles = fetch_channel_existing_titles(yt) if yt else {}
 
         uploaded_count = 0
         for ep_id in pending[: max(1, args.max_per_day)]:
@@ -888,6 +906,11 @@ def main() -> None:
 
             vid = ""
             final_status = ""
+
+            if title.strip().lower() in existing_titles:
+                vid = existing_titles[title.strip().lower()]
+                final_status = "scheduled"
+                print(f"[YEPP Zero-Duplicate Guard] {ep_id} title already exists on @influenzian ({vid}); reusing instead of re-uploading!")
 
             # Engine 1: YouTube Data API v3 OAuth (if active)
             if yt is not None:
