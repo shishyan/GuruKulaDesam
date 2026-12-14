@@ -280,18 +280,51 @@ def _publish_via_playwright_studio(
             else:
                 print("[TDL Studio Cloud] Video ID pending during initial upload; continuing metadata entry...", flush=True)
 
+            # Dismiss any secondary Studio announcement/promo dialog covering the upload modal
+            dismissed = page.evaluate(
+                """() => {
+                    const closed = [];
+                    const dialogs = document.querySelectorAll('tp-yt-paper-dialog[opened], ytcp-dialog[opened], ytcp-feature-discovery-dialog');
+                    for (const d of dialogs) {
+                        const tag = d.tagName;
+                        if (d.closest('ytcp-uploads-dialog') || tag === 'YTCP-UPLOADS-DIALOG') continue;
+                        if ((d.innerText || '').includes('Upload videos') && d.querySelector('ytcp-video-title')) continue;
+                        const btns = d.querySelectorAll('button, ytcp-button, tp-yt-paper-button');
+                        for (const b of btns) {
+                            const txt = (b.innerText || b.getAttribute('aria-label') || '').trim();
+                            if (/^(Got it|Dismiss|Close|Not now|OK|Skip)$/i.test(txt)) {
+                                b.click();
+                                closed.push(tag + ':' + txt);
+                            }
+                        }
+                    }
+                    return closed;
+                }"""
+            )
+            if dismissed:
+                print(f"[TDL Studio Cloud] Dismissed overlay modals: {dismissed}", flush=True)
+                page.wait_for_timeout(1200)
+
+            def _safe_fill_box(loc, value: str) -> None:
+                loc.scroll_into_view_if_needed()
+                try:
+                    loc.click(force=True, timeout=10000)
+                except Exception:
+                    loc.evaluate("el => el.focus()")
+                page.keyboard.press("Control+A")
+                page.keyboard.press("Backspace")
+                try:
+                    loc.fill(value, force=True, timeout=10000)
+                except Exception:
+                    loc.evaluate("el => { el.focus(); el.textContent = ''; }")
+                    page.keyboard.insert_text(value)
+
             title_box = page.locator("ytcp-video-title #textbox, #title-textarea #textbox").first
-            title_box.click()
-            page.keyboard.press("Control+A")
-            page.keyboard.press("Backspace")
-            title_box.fill(title[:98].strip())
+            _safe_fill_box(title_box, title[:98].strip())
             page.wait_for_timeout(800)
 
             desc_box = page.locator("ytcp-video-description #textbox, #description-textarea #textbox").first
-            desc_box.click()
-            page.keyboard.press("Control+A")
-            page.keyboard.press("Backspace")
-            desc_box.fill(description[:4900])
+            _safe_fill_box(desc_box, description[:4900])
             page.wait_for_timeout(800)
 
             thumb_inputs = page.locator("ytcp-thumbnails-compact-editor-uploader input[type='file'], input#file-loader")
@@ -306,18 +339,16 @@ def _publish_via_playwright_studio(
             not_kids = page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']")
             if not_kids.count() > 0:
                 not_kids.first.scroll_into_view_if_needed()
-                not_kids.first.click()
+                not_kids.first.click(force=True)
             page.wait_for_timeout(1200)
 
             toggle_btn = page.locator("ytcp-button#toggle-button").first
             if toggle_btn.count() > 0 and toggle_btn.is_visible():
-                toggle_btn.click()
+                toggle_btn.click(force=True)
                 page.wait_for_timeout(1000)
             tags_input = page.locator("ytcp-form-input-container#tags-container input#text-input, input[aria-label='Tags']").first
             if tags_input.count() > 0 and tags_input.is_visible():
-                tags_input.scroll_into_view_if_needed()
-                tags_input.click()
-                tags_input.fill(tag_str)
+                _safe_fill_box(tags_input, tag_str)
                 page.keyboard.press("Enter")
                 page.wait_for_timeout(800)
 
@@ -328,7 +359,7 @@ def _publish_via_playwright_studio(
             pub_radio = page.locator("tp-yt-paper-radio-button[name='PUBLIC']")
             if pub_radio.count() > 0:
                 pub_radio.first.scroll_into_view_if_needed()
-                pub_radio.first.click()
+                pub_radio.first.click(force=True)
             else:
                 click_by_text_or_id(page, texts=("Public",))
             page.wait_for_timeout(1500)
