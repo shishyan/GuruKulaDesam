@@ -43,10 +43,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install rclone
+      - name: Install rclone & Python Dependencies
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq rclone
+          python -m pip install --upgrade pip
+          pip install -q pillow requests
 
       - name: Restore rclone Google Drive Config
         env:
