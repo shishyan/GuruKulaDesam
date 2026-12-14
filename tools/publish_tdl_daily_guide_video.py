@@ -24,6 +24,7 @@ import os
 import re
 import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 from typing import Any
 
@@ -144,7 +145,10 @@ def _publish_via_playwright_studio(
                 for i in range(loc.count()):
                     el = loc.nth(i)
                     if el.is_visible():
-                        el.click()
+                        try:
+                            el.click(force=True, timeout=8000)
+                        except Exception:
+                            el.evaluate("node => node.click()")
                         return True
         return bool(page.evaluate(
             """(texts) => {
@@ -192,8 +196,50 @@ def _publish_via_playwright_studio(
 
             skip_link = page.locator("a:has-text('SKIP TO YOUTUBE STUDIO'), button:has-text('SKIP TO YOUTUBE STUDIO')")
             if skip_link.count() > 0 and skip_link.first.is_visible():
-                skip_link.first.click()
+                skip_link.first.click(force=True)
                 page.wait_for_timeout(4500)
+
+            # Collect all pre-existing dashboard Video IDs so we never confuse an existing upload with the new video
+            raw_dashboard_refs = page.evaluate(
+                """() => {
+                    const out = [];
+                    const walk = (root) => {
+                        if (!root) return;
+                        const all = root.querySelectorAll ? root.querySelectorAll('*') : [];
+                        for (const el of all) {
+                            try {
+                                if (el.tagName === 'A' && el.href) out.push(el.href);
+                                const va = el.getAttribute && (el.getAttribute('video-id') || el.getAttribute('data-video-id'));
+                                if (va) out.push('youtu.be/' + va);
+                                if (el.shadowRoot) walk(el.shadowRoot);
+                            } catch (e) {}
+                        }
+                    };
+                    walk(document);
+                    return out;
+                }"""
+            )
+            pre_existing_ids: set[str] = set()
+            for item in (raw_dashboard_refs or []) + [page.url]:
+                for m in re.finditer(r"(?:youtu\.be/|/video/)([A-Za-z0-9_-]{11})", str(item)):
+                    pre_existing_ids.add(m.group(1))
+            if pre_existing_ids:
+                print(f"[TDL Studio Cloud] Excluding {len(pre_existing_ids)} pre-existing dashboard IDs", flush=True)
+
+            network_video_ids: list[str] = []
+
+            def _on_response(resp: Any) -> None:
+                try:
+                    if "youtubei/v1/" in resp.url and ("upload" in resp.url or "video" in resp.url or "creator" in resp.url):
+                        txt = resp.text()
+                        for m in re.finditer(r'"(?:videoId|encryptedVideoId)"\s*:\s*"([A-Za-z0-9_-]{11})"', txt):
+                            vid = m.group(1)
+                            if vid not in pre_existing_ids and vid not in network_video_ids:
+                                network_video_ids.append(vid)
+                except Exception:
+                    pass
+
+            page.on("response", _on_response)
 
             click_by_text_or_id(
                 page,
@@ -201,8 +247,9 @@ def _publish_via_playwright_studio(
                 texts=("Upload videos", "Create", "CREATE"),
             )
             page.wait_for_timeout(2000)
-            click_by_text_or_id(page, selectors=("#text-item-0",), texts=("Upload videos",))
-            page.wait_for_timeout(2500)
+            if page.locator("ytcp-uploads-dialog").count() == 0 or not page.locator("ytcp-uploads-dialog").first.is_visible():
+                click_by_text_or_id(page, selectors=("#text-item-0",), texts=("Upload videos",))
+                page.wait_for_timeout(2500)
 
             cdp = ctx.new_cdp_session(page)
             cdp.send("DOM.enable")
@@ -228,7 +275,7 @@ def _publish_via_playwright_studio(
             assert file_node_id, "Could not locate <input type='file'> in YouTube Studio upload dialog"
             cdp.send("DOM.setFileInputFiles", {"files": [str(video_path.resolve())], "nodeId": file_node_id})
 
-            for _ in range(20):
+            for _ in range(25):
                 page.wait_for_timeout(2000)
                 dlg_txt = page.locator("ytcp-uploads-dialog").inner_text() if page.locator("ytcp-uploads-dialog").count() else ""
                 if "Daily upload limit reached" in dlg_txt:
@@ -239,6 +286,59 @@ def _publish_via_playwright_studio(
             else:
                 raise RuntimeError("Upload Details form did not appear in YouTube Studio")
             page.wait_for_timeout(2000)
+
+            # Shadow-DOM-piercing overlay modal inspector & dismisser
+            overlay_info = page.evaluate(
+                """() => {
+                    const found = [];
+                    const dismissed = [];
+                    const walk = (root, insideUpload) => {
+                        if (!root) return;
+                        const all = root.querySelectorAll ? root.querySelectorAll('*') : [];
+                        for (const el of all) {
+                            const tag = el.tagName || '';
+                            const isUpload = tag === 'YTCP-UPLOADS-DIALOG';
+                            const nowInside = insideUpload || isUpload;
+                            if (!isUpload && !insideUpload && (tag.endsWith('-DIALOG') || tag === 'TP-YT-PAPER-DIALOG')) {
+                                const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : {width: 0, height: 0};
+                                const isOpen = el.hasAttribute('opened') || (rect.width > 40 && rect.height > 40);
+                                if (isOpen && rect.width > 0 && rect.height > 0) {
+                                    const txt = (el.innerText || '').trim().slice(0, 160);
+                                    found.push({tag, txt});
+                                    const clickables = [];
+                                    const collectBtns = (r) => {
+                                        if (!r) return;
+                                        for (const b of (r.querySelectorAll ? r.querySelectorAll('*') : [])) {
+                                            if (['BUTTON', 'YTCP-BUTTON', 'TP-YT-PAPER-BUTTON'].includes(b.tagName)) clickables.push(b);
+                                            if (b.shadowRoot) collectBtns(b.shadowRoot);
+                                        }
+                                    };
+                                    collectBtns(el);
+                                    if (el.shadowRoot) collectBtns(el.shadowRoot);
+                                    for (const b of clickables) {
+                                        const bt = (b.innerText || b.getAttribute('aria-label') || '').trim();
+                                        if (/^(Got it|Dismiss|Close|Not now|OK|Cancel)$/i.test(bt)) {
+                                            b.click();
+                                            dismissed.push(tag + ':' + bt);
+                                            break;
+                                        }
+                                    }
+                                }
+                            }
+                            if (el.shadowRoot) walk(el.shadowRoot, nowInside);
+                        }
+                    };
+                    walk(document, false);
+                    return {found, dismissed};
+                }"""
+            )
+            for dlg in overlay_info.get("found") or []:
+                print(f"[TDL Studio Cloud] Visible non-upload dialog <{dlg.get('tag')}>: {dlg.get('txt')!r}", flush=True)
+                if "Daily upload limit reached" in str(dlg.get("txt", "")):
+                    raise RuntimeError("DAILY_UPLOAD_LIMIT_REACHED on @TamilDailyLife")
+            if overlay_info.get("dismissed"):
+                print(f"[TDL Studio Cloud] Dismissed overlay modals: {overlay_info['dismissed']}", flush=True)
+                page.wait_for_timeout(1200)
 
             def _extract_studio_video_id() -> str | None:
                 found = page.evaluate(
@@ -259,14 +359,24 @@ def _publish_via_playwright_studio(
                                 } catch (e) {}
                             }
                         };
-                        walk(document);
+                        const roots = ['ytcp-uploads-dialog', 'ytcp-video-share-dialog', 'ytcp-uploads-still-processing-dialog'];
+                        for (const sel of roots) {
+                            const r = document.querySelector(sel);
+                            if (r) {
+                                walk(r);
+                                if (r.shadowRoot) walk(r.shadowRoot);
+                            }
+                        }
                         return out;
                     }"""
                 )
-                for item in (found or []) + [page.url]:
-                    m = re.search(r"(?:youtu\.be/|/video/)([A-Za-z0-9_-]{11})", str(item))
-                    if m:
-                        return m.group(1)
+                for item in (found or []):
+                    for m in re.finditer(r"(?:youtu\.be/|/video/)([A-Za-z0-9_-]{11})", str(item)):
+                        vid = m.group(1)
+                        if vid not in pre_existing_ids:
+                            return vid
+                if network_video_ids:
+                    return network_video_ids[0]
                 return None
 
             video_id = None
@@ -276,34 +386,9 @@ def _publish_via_playwright_studio(
                     break
                 page.wait_for_timeout(2000)
             if video_id:
-                print(f"[TDL Studio Cloud] Assigned Video ID: {video_id}", flush=True)
+                print(f"[TDL Studio Cloud] Assigned New Video ID: {video_id}", flush=True)
             else:
-                print("[TDL Studio Cloud] Video ID pending during initial upload; continuing metadata entry...", flush=True)
-
-            # Dismiss any secondary Studio announcement/promo dialog covering the upload modal
-            dismissed = page.evaluate(
-                """() => {
-                    const closed = [];
-                    const dialogs = document.querySelectorAll('tp-yt-paper-dialog[opened], ytcp-dialog[opened], ytcp-feature-discovery-dialog');
-                    for (const d of dialogs) {
-                        const tag = d.tagName;
-                        if (d.closest('ytcp-uploads-dialog') || tag === 'YTCP-UPLOADS-DIALOG') continue;
-                        if ((d.innerText || '').includes('Upload videos') && d.querySelector('ytcp-video-title')) continue;
-                        const btns = d.querySelectorAll('button, ytcp-button, tp-yt-paper-button');
-                        for (const b of btns) {
-                            const txt = (b.innerText || b.getAttribute('aria-label') || '').trim();
-                            if (/^(Got it|Dismiss|Close|Not now|OK|Skip)$/i.test(txt)) {
-                                b.click();
-                                closed.push(tag + ':' + txt);
-                            }
-                        }
-                    }
-                    return closed;
-                }"""
-            )
-            if dismissed:
-                print(f"[TDL Studio Cloud] Dismissed overlay modals: {dismissed}", flush=True)
-                page.wait_for_timeout(1200)
+                print("[TDL Studio Cloud] New Video ID pending during initial upload; continuing metadata entry...", flush=True)
 
             def _safe_fill_box(loc, value: str) -> None:
                 loc.scroll_into_view_if_needed()
@@ -352,8 +437,11 @@ def _publish_via_playwright_studio(
                 page.keyboard.press("Enter")
                 page.wait_for_timeout(800)
 
-            for _ in range(3):
-                click_by_text_or_id(page, selectors=("#next-button",), texts=("Next", "NEXT"))
+            for _ in range(4):
+                pub_radio_check = page.locator("tp-yt-paper-radio-button[name='PUBLIC']")
+                if pub_radio_check.count() > 0 and pub_radio_check.first.is_visible():
+                    break
+                click_by_text_or_id(page, selectors=("ytcp-uploads-dialog #next-button", "#next-button"), texts=("Next", "NEXT"))
                 page.wait_for_timeout(2000)
 
             pub_radio = page.locator("tp-yt-paper-radio-button[name='PUBLIC']")
@@ -368,9 +456,23 @@ def _publish_via_playwright_studio(
                 if not video_id:
                     video_id = _extract_studio_video_id()
                     if video_id:
-                        print(f"[TDL Studio Cloud] Assigned Video ID: {video_id}", flush=True)
+                        print(f"[TDL Studio Cloud] Assigned New Video ID: {video_id}", flush=True)
                 progress_txt = page.evaluate(
-                    "() => { const el = document.querySelector('ytcp-video-upload-progress'); return el ? (el.innerText || '').trim() : ''; }"
+                    """() => {
+                        const findProg = (root) => {
+                            if (!root) return '';
+                            const el = root.querySelector ? root.querySelector('ytcp-video-upload-progress') : null;
+                            if (el) return (el.innerText || '').trim();
+                            for (const node of (root.querySelectorAll ? root.querySelectorAll('*') : [])) {
+                                if (node.shadowRoot) {
+                                    const r = findProg(node.shadowRoot);
+                                    if (r) return r;
+                                }
+                            }
+                            return '';
+                        };
+                        return findProg(document);
+                    }"""
                 )
                 if "Daily upload limit reached" in progress_txt:
                     raise RuntimeError("DAILY_UPLOAD_LIMIT_REACHED on @TamilDailyLife")
@@ -381,17 +483,38 @@ def _publish_via_playwright_studio(
 
             if not video_id:
                 video_id = _extract_studio_video_id()
-            click_by_text_or_id(page, selectors=("#done-button",), texts=("Publish", "PUBLISH", "Save", "SAVE"))
-            page.wait_for_timeout(8000)
+            click_by_text_or_id(page, selectors=("ytcp-uploads-dialog #done-button", "#done-button"), texts=("Publish", "PUBLISH", "Save", "SAVE"))
+            page.wait_for_timeout(4000)
+
+            confirm_btn = page.locator("ytcp-confirmation-dialog #confirm-button")
+            if confirm_btn.count() > 0 and confirm_btn.first.is_visible():
+                try:
+                    confirm_btn.first.click(force=True, timeout=8000)
+                except Exception:
+                    confirm_btn.first.evaluate("node => node.click()")
+            page.wait_for_timeout(6000)
+
             if not video_id:
                 for _ in range(10):
                     video_id = _extract_studio_video_id()
                     if video_id:
                         break
                     page.wait_for_timeout(2000)
-            if not video_id:
+            if not video_id or video_id in pre_existing_ids:
                 dlg_preview = page.locator("ytcp-uploads-dialog").inner_text()[:400] if page.locator("ytcp-uploads-dialog").count() else ""
-                raise AssertionError(f"Could not capture assigned youtu.be Video ID in Studio upload dialog (url={page.url}, dialog={dlg_preview!r})")
+                raise AssertionError(
+                    f"Could not capture new youtu.be Video ID in Studio upload dialog "
+                    f"(video_id={video_id}, net_ids={network_video_ids}, url={page.url}, dialog={dlg_preview!r})"
+                )
+
+            oembed_url = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={video_id}&format=json"
+            try:
+                with urllib.request.urlopen(oembed_url, timeout=12) as resp:
+                    oembed_data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+                    print(f"[TDL Studio Cloud] oEmbed Verified -> title={oembed_data.get('title')!r}", flush=True)
+            except Exception as oe:
+                print(f"[TDL Studio Cloud] oEmbed status check note (may still be processing): {oe}", flush=True)
+
             print(f"[TDL Studio Cloud] PUBLISHED -> https://youtu.be/{video_id}", flush=True)
             return video_id
         finally:
