@@ -3,6 +3,15 @@ name: Deploy Site to GitHub Pages
 on:
   push:
     branches: ["main", "master"]
+    paths-ignore:
+      - 'production/**'
+      - 'tools/**'
+      - 'data/**'
+      - '.github/workflows/influenzian-*'
+      - '.github/workflows/tamildailylife-*'
+      - '.github/workflows/margazhi-*'
+      - '.github/workflows/daily-community-*'
+      - '.github/workflows/monthly-*'
   workflow_dispatch:
 
 permissions:
@@ -38,6 +47,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: 'site'
+          retention-days: 1
       - name: Wait for artifact indexing
         run: sleep 5
       - name: Deploy to GitHub Pages

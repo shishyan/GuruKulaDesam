@@ -1,23 +1,45 @@
-name: Influenzian Daily YPP-Safe Creator Mastery Publisher
+name: Influenzian Autonomous Nano3 3DGS Cloud Renderer & YPP-Safe Publisher
 
 on:
   schedule:
-    - cron: '0 11 * * *'
+    # Runs every 4 hours in GitHub Cloud (zero local workstation dependency!) to:
+    # 1. Auto-upgrade pending queue episodes to Brisk 10-Shot Nano3 -> Apple SHARP 3DGS 1080p30 via Colab GPU (COLAB_ADC_JSON)
+    # 2. Schedule ready 3DGS episodes onto @influenzian (1/day @ 5:30 PM IST) via OAuth + Headless Playwright Studio fallback
+    - cron: '15 */4 * * *'
   workflow_dispatch:
     inputs:
       max_per_day:
-        description: 'Max videos to publish/schedule in this run (strict <=1/day recommended for YPP safety)'
+        description: 'Max episodes to schedule into future daily 5:30 PM IST slots in this run'
         required: false
-        default: '1'
+        default: '2'
+        type: string
+      auto_render_3dgs:
+        description: 'Auto-upgrade legacy slide-deck episodes to Brisk Nano3 3DGS via Colab GPU (true/false)'
+        required: false
+        default: 'true'
+        type: string
+      require_3dgs:
+        description: 'Only publish episodes upgraded to >=50MB Nano3 3DGS masters (true/false)'
+        required: false
+        default: 'true'
+        type: string
+      dry_run:
+        description: 'Dry-run queue & capacity audit without uploading (true/false)'
+        required: false
+        default: 'false'
         type: string
 
 permissions:
   contents: write
 
+concurrency:
+  group: influenzian-nano3-3dgs-cloud-publisher
+  cancel-in-progress: false
+
 jobs:
-  publish_daily_yepp_mastery:
+  render_and_schedule_influenzian_3dgs:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
 
     steps:
       - name: Checkout Repository
@@ -25,27 +47,37 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python 3.11
+      - name: Set up Python 3.12 (required by google-colab-cli >= 0.8.0)
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
-      - name: Install rclone & Google API dependencies
+      - name: Install rclone, FFmpeg, Colab CLI, Google GenAI & Headless Playwright Chromium
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq rclone
+          sudo apt-get install -y -qq rclone ffmpeg
           python -m pip install --upgrade pip
-          pip install -q google-api-python-client google-auth-oauthlib google-auth-httplib2
+          pip install -q \
+            google-colab-cli \
+            google-genai \
+            google-api-python-client \
+            google-auth-oauthlib \
+            google-auth-httplib2 \
+            Pillow \
+            playwright
+          playwright install --with-deps chromium
 
-      - name: Restore @influenzian OAuth Token Pool & rclone Remote
+      - name: Restore @influenzian OAuth Pool, Headless Studio Cookie, rclone Drive & Colab ADC
         env:
           INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
           INFLUENZIAN_OAUTH_TOKEN_2: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_2 }}
           INFLUENZIAN_OAUTH_TOKEN_3: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_3 }}
           INFLUENZIAN_OAUTH_TOKEN_4: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_4 }}
+          INFLUENZIAN_YT_STORAGE_STATE_B64: ${{ secrets.INFLUENZIAN_YT_STORAGE_STATE_B64 }}
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
         run: |
-          mkdir -p data/credentials/tokens_influenzian ~/.config/rclone
+          mkdir -p data/credentials/tokens_influenzian ~/.config/rclone ~/.config/colab-cli
           if [ -n "$INFLUENZIAN_OAUTH_TOKEN" ]; then
             printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/token_influenzian.json
           fi
@@ -59,22 +91,51 @@ jobs:
             printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_4" > data/credentials/tokens_influenzian/token_801831475660.json
           fi
           if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
-            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$INFLUENZIAN_YT_STORAGE_STATE_B64" ]; then
+            python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["INFLUENZIAN_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/inf_storage_state.json","wb").write(raw); print("Restored /tmp/inf_storage_state.json:", len(raw), "bytes")'
+          fi
+          if [ -n "$COLAB_ADC_JSON" ]; then
+            printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
+            chmod 600 ~/.config/colab-cli/adc.json
           fi
 
-      - name: Publish Next Alternating Archetype Episode (Max 1/Day YPP-Safe)
+      - name: Run Autonomous Brisk Nano3 3DGS Cloud Upgrade & Daily 5:30 PM IST YouTube Scheduler
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
+          YPP_AUDIT_EMAIL_TO: ${{ secrets.YPP_AUDIT_EMAIL_TO }}
+          YPP_AUDIT_EMAIL_FROM: ${{ secrets.YPP_AUDIT_EMAIL_FROM }}
+          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_SMTP_HOST }}
+          YPP_AUDIT_SMTP_PORT: ${{ secrets.YPP_AUDIT_SMTP_PORT }}
+          YPP_AUDIT_SMTP_USER: ${{ secrets.YPP_AUDIT_SMTP_USER }}
+          YPP_AUDIT_SMTP_PASSWORD: ${{ secrets.YPP_AUDIT_SMTP_PASSWORD }}
         run: |
-          MAX_PER="${{ github.event.inputs.max_per_day || '1' }}"
-          python tools/influenzian_yepp_daily_publisher.py --max-per-day "$MAX_PER" || true
+          MAX_PER="${{ github.event.inputs.max_per_day || '2' }}"
+          EXTRA_FLAGS=""
+          if [ "${{ github.event.inputs.auto_render_3dgs || 'true' }}" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --auto-render-3dgs"
+          fi
+          if [ "${{ github.event.inputs.require_3dgs || 'true' }}" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --require-3dgs"
+          fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --dry-run"
+          fi
+          python tools/influenzian_yepp_daily_publisher.py \
+            --max-per-day "$MAX_PER" \
+            --storage-state /tmp/inf_storage_state.json \
+            $EXTRA_FLAGS
 
-      - name: Commit & Push Updated YEPP Mastery Registry
+      - name: Commit & Push Updated @influenzian Registry (Zero Artifact Bloat via [skip ci])
         run: |
           git config --global user.name "Influenzian Autonomous Publisher"
           git config --global user.email "bot@gurukuladesam.org"
           if [ -f "production/influenzian_yepp_mastery_registry.json" ]; then
             git add production/influenzian_yepp_mastery_registry.json
             if [ -n "$(git status --porcelain production/influenzian_yepp_mastery_registry.json)" ]; then
-              git commit -m "chore(influenzian): record daily alternating YEPP mastery video [skip ci]"
+              git commit -m "chore(influenzian): sync Nano3 3DGS cloud schedule registry [skip ci]"
               git pull --rebase --autostash origin HEAD || true
               git push origin HEAD:master || git push origin HEAD:main || true
             fi

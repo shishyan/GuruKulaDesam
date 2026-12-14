@@ -38,6 +38,7 @@ KEEP_DOMAINS = ("youtube.com", "google.com", "googleusercontent.com", "gstatic.c
 CHANNEL_URLS = {
     "GKD": ("@guru-kula-desam", "https://www.youtube.com/channel/UCPqB1A_WzpLJec6q69BOO3Q/posts", "GKD_YT_STORAGE_STATE_B64"),
     "TDL": ("@TamilDailyLife", "https://www.youtube.com/channel/UCDdEZ6CPCr6tIzWdDY9mzxg/posts", "TAMILDAILYLIFE_YT_STORAGE_STATE_B64"),
+    "INF": ("@influenzian", "https://studio.youtube.com/channel/UCcJFqC7z0f-ARNcJadKiKpQ", "INFLUENZIAN_YT_STORAGE_STATE_B64"),
 }
 
 
@@ -102,6 +103,17 @@ def check_cloud_session(channel_key: str, storage_state_path: str) -> int:
         page = ctx.new_page()
         page.goto(posts_url, wait_until="domcontentloaded", timeout=45000)
         page.wait_for_timeout(4500)
+        if channel_key == "INF":
+            studio_ok = "UCcJFqC7z0f-ARNcJadKiKpQ" in page.url and page.locator("#create-icon, #upload-icon, ytcp-button#create-icon").count() > 0
+            cur_url = page.url
+            browser.close()
+            if studio_ok:
+                print(f"[Session Check OK] {label} ({secret_name}) is signed into YouTube Studio.", flush=True)
+                return 0
+            reason = f"{label} Studio session check redirected to {cur_url}."
+            print(f"[Session Check EXPIRED] {reason}", flush=True)
+            send_expiry_alert_email(label, secret_name, reason)
+            return 1
         ph = page.locator("#placeholder-area, #simplebox-placeholder").first
         if ph.count() > 0 and ph.is_visible():
             ph.click(no_wait_after=True)
@@ -171,7 +183,7 @@ def refresh_local_secrets(repo: str = "shishyan/GuruKulaDesam") -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-cloud", action="store_true", help="Verify restored session in CI and email alert if expired")
-    ap.add_argument("--channel", choices=["GKD", "TDL"], default="GKD")
+    ap.add_argument("--channel", choices=["GKD", "TDL", "INF"], default="GKD")
     ap.add_argument("--storage-state", default="/tmp/gkd_storage_state.json")
     ap.add_argument("--refresh-local", action="store_true", help="Export fresh cookies headlessly & update GitHub secrets")
     ap.add_argument("--repo", default="shishyan/GuruKulaDesam")
