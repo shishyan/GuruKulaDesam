@@ -228,7 +228,7 @@ def sync_to_gdrive(local_dir: Path, remote_dir: str, excludes: list[str] | None 
     if not shutil.which("rclone"):
         print("[Warn] rclone binary not found; skipping Google Drive sync.", flush=True)
         return
-    cmd = ["rclone", "copy", str(local_dir), remote_dir, "--transfers", "8", "--checkers", "8"]
+    cmd = ["rclone", "copy", str(local_dir), remote_dir, "--transfers", "16", "--checkers", "16", "--fast-list"]
     for ex in excludes or []:
         cmd.extend(["--exclude", ex])
     subprocess.run(cmd, check=True)
