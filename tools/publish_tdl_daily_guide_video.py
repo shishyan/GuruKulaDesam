@@ -240,21 +240,45 @@ def _publish_via_playwright_studio(
                 raise RuntimeError("Upload Details form did not appear in YouTube Studio")
             page.wait_for_timeout(2000)
 
-            video_id = None
-            for _ in range(30):
-                hrefs = page.evaluate(
-                    "() => Array.from(document.querySelectorAll('ytcp-uploads-dialog a, ytcp-video-info a, a.ytcp-video-info')).map(a => a.href).filter(h => h.includes('youtu.be/'))"
+            def _extract_studio_video_id() -> str | None:
+                found = page.evaluate(
+                    """() => {
+                        const out = [];
+                        const walk = (root) => {
+                            if (!root) return;
+                            const all = root.querySelectorAll ? root.querySelectorAll('*') : [];
+                            for (const el of all) {
+                                try {
+                                    if (el.tagName === 'A' && el.href) out.push(el.href);
+                                    const vidAttr = el.getAttribute && (el.getAttribute('video-id') || el.getAttribute('data-video-id'));
+                                    if (vidAttr) out.push('youtu.be/' + vidAttr);
+                                    if ((el.tagName === 'YTCP-VIDEO-INFO' || el.tagName === 'A') && el.innerText && el.innerText.includes('youtu.be/')) {
+                                        out.push(el.innerText);
+                                    }
+                                    if (el.shadowRoot) walk(el.shadowRoot);
+                                } catch (e) {}
+                            }
+                        };
+                        walk(document);
+                        return out;
+                    }"""
                 )
-                for h in hrefs:
-                    m = re.search(r"youtu\.be/([A-Za-z0-9_-]{11})", h)
+                for item in (found or []) + [page.url]:
+                    m = re.search(r"(?:youtu\.be/|/video/)([A-Za-z0-9_-]{11})", str(item))
                     if m:
-                        video_id = m.group(1)
-                        break
+                        return m.group(1)
+                return None
+
+            video_id = None
+            for _ in range(25):
+                video_id = _extract_studio_video_id()
                 if video_id:
                     break
                 page.wait_for_timeout(2000)
-            assert video_id, "Could not capture assigned youtu.be Video ID in Studio upload dialog"
-            print(f"[TDL Studio Cloud] Assigned Video ID: {video_id}", flush=True)
+            if video_id:
+                print(f"[TDL Studio Cloud] Assigned Video ID: {video_id}", flush=True)
+            else:
+                print("[TDL Studio Cloud] Video ID pending during initial upload; continuing metadata entry...", flush=True)
 
             title_box = page.locator("ytcp-video-title #textbox, #title-textarea #textbox").first
             title_box.click()
@@ -310,16 +334,33 @@ def _publish_via_playwright_studio(
             page.wait_for_timeout(1500)
 
             for wait_i in range(120):
+                if not video_id:
+                    video_id = _extract_studio_video_id()
+                    if video_id:
+                        print(f"[TDL Studio Cloud] Assigned Video ID: {video_id}", flush=True)
                 progress_txt = page.evaluate(
                     "() => { const el = document.querySelector('ytcp-video-upload-progress'); return el ? (el.innerText || '').trim() : ''; }"
                 )
+                if "Daily upload limit reached" in progress_txt:
+                    raise RuntimeError("DAILY_UPLOAD_LIMIT_REACHED on @TamilDailyLife")
                 if "Uploading " not in progress_txt or "100%" in progress_txt or "Processing" in progress_txt or "complete" in progress_txt.lower():
                     if "Uploading " not in progress_txt:
                         break
                 page.wait_for_timeout(3000)
 
+            if not video_id:
+                video_id = _extract_studio_video_id()
             click_by_text_or_id(page, selectors=("#done-button",), texts=("Publish", "PUBLISH", "Save", "SAVE"))
             page.wait_for_timeout(8000)
+            if not video_id:
+                for _ in range(10):
+                    video_id = _extract_studio_video_id()
+                    if video_id:
+                        break
+                    page.wait_for_timeout(2000)
+            if not video_id:
+                dlg_preview = page.locator("ytcp-uploads-dialog").inner_text()[:400] if page.locator("ytcp-uploads-dialog").count() else ""
+                raise AssertionError(f"Could not capture assigned youtu.be Video ID in Studio upload dialog (url={page.url}, dialog={dlg_preview!r})")
             print(f"[TDL Studio Cloud] PUBLISHED -> https://youtu.be/{video_id}", flush=True)
             return video_id
         finally:
