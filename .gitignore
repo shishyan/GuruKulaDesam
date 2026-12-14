@@ -27,6 +27,8 @@ Thumbs.db
 .env
 /data/*
 !/data/books/
+!/data/fonts/
+!/data/brand/
 !/data/aalaya_vishesham/
 !/data/nandri_maravom/
 !/data/arivom_araneri/

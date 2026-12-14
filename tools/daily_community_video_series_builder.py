@@ -37,12 +37,16 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parent.parent
 TOOLS_DIR = Path(__file__).resolve().parent
 LOCAL_ROOT = Path("/home/shishyan/GuruKulaDesam_Local")
-V4_BUILDER_PY = LOCAL_ROOT / "build_temple_v4_package.py"
+V4_BUILDER_PY = TOOLS_DIR / "build_temple_v4_package.py" if (TOOLS_DIR / "build_temple_v4_package.py").exists() else (LOCAL_ROOT / "build_temple_v4_package.py")
 VENV_PY = LOCAL_ROOT / ".venv" / "bin" / "python"
 FONT_DONOR_DIR = LOCAL_ROOT / "ep183_chidambaram_thirukkazhippalai"
 ENV_PATH = LOCAL_ROOT / ".env"
 
-GDRIVE_ASSETS_ROOT = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets")
+_DEFAULT_GDRIVE_ROOT = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets")
+GDRIVE_ASSETS_ROOT = Path(
+    os.environ.get("GKD_VIDEO_SERIES_WORK_ROOT")
+    or (str(_DEFAULT_GDRIVE_ROOT) if _DEFAULT_GDRIVE_ROOT.exists() else "/tmp/gkd_video_series_work")
+)
 TDL_ASSETS_BASE = GDRIVE_ASSETS_ROOT / "tamil-daily-life"
 
 NM_SPOKEN_CATALOG = REPO_ROOT / "data" / "nandri_maravom" / "nandri_maravom_spoken_video_catalog.json"
@@ -334,11 +338,15 @@ def assert_zero_cta_and_schema(manifest: dict[str, Any], series_key: str) -> Non
 def _copy_runtime_assets(ep_dir: Path) -> None:
     ep_dir.mkdir(parents=True, exist_ok=True)
     fonts_dst = ep_dir / "fonts"
-    if not fonts_dst.exists() and (FONT_DONOR_DIR / "fonts").exists():
-        shutil.copytree(FONT_DONOR_DIR / "fonts", fonts_dst)
+    repo_fonts = REPO_ROOT / "data" / "fonts"
+    src_fonts = repo_fonts if (repo_fonts / "NotoSansTamil-Black.ttf").exists() else (FONT_DONOR_DIR / "fonts")
+    if not fonts_dst.exists() and src_fonts.exists():
+        shutil.copytree(src_fonts, fonts_dst)
     logo_dst = ep_dir / "GuruKulaDesam.png"
-    if not logo_dst.exists() and (FONT_DONOR_DIR / "GuruKulaDesam.png").exists():
-        shutil.copy2(FONT_DONOR_DIR / "GuruKulaDesam.png", logo_dst)
+    repo_logo = REPO_ROOT / "data" / "brand" / "GuruKulaDesam.png"
+    src_logo = repo_logo if repo_logo.exists() else (FONT_DONOR_DIR / "GuruKulaDesam.png")
+    if not logo_dst.exists() and src_logo.exists():
+        shutil.copy2(src_logo, logo_dst)
 
 
 def _call_gemini_json(prompt: str) -> dict[str, Any] | None:
