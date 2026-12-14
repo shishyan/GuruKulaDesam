@@ -418,6 +418,7 @@ def stage_render(jobs: list[tuple[Path, str, str]], session_id: str, workers: in
     assert_not_protected(session_id)
     try:
         run_local(f"{COLAB_BIN} upload -s {session_id} '{WORKER_SRC}' /content/remote_temple_v4_worker.py", retries=3, timeout_s=90)
+        time.sleep(3)  # Mandatory 3s settle guard after colab upload before colab exec (Rule 1.4.4)
         for ep_dir, out_name, slug in jobs:
             remote_work = f"/content/{slug}_work"
             remote_out = f"/content/{out_name}"
