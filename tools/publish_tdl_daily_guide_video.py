@@ -66,7 +66,10 @@ def _hydrate_tdl_storage_state(storage_state: Path = DEFAULT_STORAGE_STATE) -> P
 
 
 def get_tdl_oauth_clients() -> list[tuple[str, Any]]:
-    candidates = [CREDS_DIR / "token_tamildailylife.json"]
+    candidates = [
+        CREDS_DIR / "token_tamildailylife.json",
+        CREDS_DIR / "token_tamildailylife_2.json",
+    ]
     if (CREDS_DIR / "tokens_tamildailylife").is_dir():
         candidates.extend(sorted((CREDS_DIR / "tokens_tamildailylife").glob("*.json")))
     drive_tok = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials/token_tamildailylife.json")
@@ -251,6 +254,38 @@ def _publish_via_playwright_studio(
                 click_by_text_or_id(page, selectors=("#text-item-0",), texts=("Upload videos",))
                 page.wait_for_timeout(2500)
 
+            def _check_verify_challenge() -> None:
+                hit = page.evaluate(
+                    """() => {
+                        const hits = [];
+                        const walk = (root) => {
+                            if (!root) return;
+                            for (const el of (root.querySelectorAll ? root.querySelectorAll('*') : [])) {
+                                const tag = el.tagName || '';
+                                if (tag.endsWith('-DIALOG') || tag === 'TP-YT-PAPER-DIALOG') {
+                                    const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : {width: 0, height: 0};
+                                    if ((el.hasAttribute('opened') || (rect.width > 40 && rect.height > 40)) && rect.width > 0 && rect.height > 0) {
+                                        const txt = (el.innerText || '').trim();
+                                        if (/verify it.{1,3}s you|confirm it.{1,3}s really you/i.test(txt)) {
+                                            hits.push(txt.slice(0, 200));
+                                        }
+                                    }
+                                }
+                                if (el.shadowRoot) walk(el.shadowRoot);
+                            }
+                        };
+                        walk(document);
+                        return hits;
+                    }"""
+                )
+                if hit:
+                    raise RuntimeError(
+                        "GOOGLE_VERIFY_ITS_YOU_CHALLENGE on cloud runner IP — refresh TAMILDAILYLIFE_OAUTH_TOKEN "
+                        "via tools/refresh_tamildailylife_oauth_secret.py"
+                    )
+
+            _check_verify_challenge()
+
             cdp = ctx.new_cdp_session(page)
             cdp.send("DOM.enable")
             doc = cdp.send("DOM.getDocument", {"depth": -1, "pierce": True})
@@ -305,6 +340,9 @@ def _publish_via_playwright_studio(
                                 if (isOpen && rect.width > 0 && rect.height > 0) {
                                     const txt = (el.innerText || '').trim().slice(0, 160);
                                     found.push({tag, txt});
+                                    if (/verify it.{1,3}s you|confirm it.{1,3}s really you/i.test(txt)) {
+                                        continue;
+                                    }
                                     const clickables = [];
                                     const collectBtns = (r) => {
                                         if (!r) return;
@@ -333,8 +371,14 @@ def _publish_via_playwright_studio(
                 }"""
             )
             for dlg in overlay_info.get("found") or []:
+                dlg_txt_item = str(dlg.get("txt", ""))
                 print(f"[TDL Studio Cloud] Visible non-upload dialog <{dlg.get('tag')}>: {dlg.get('txt')!r}", flush=True)
-                if "Daily upload limit reached" in str(dlg.get("txt", "")):
+                if re.search(r"verify it.{1,3}s you|confirm it.{1,3}s really you", dlg_txt_item, re.I):
+                    raise RuntimeError(
+                        "GOOGLE_VERIFY_ITS_YOU_CHALLENGE on cloud runner IP — refresh TAMILDAILYLIFE_OAUTH_TOKEN "
+                        "via tools/refresh_tamildailylife_oauth_secret.py"
+                    )
+                if "Daily upload limit reached" in dlg_txt_item:
                     raise RuntimeError("DAILY_UPLOAD_LIMIT_REACHED on @TamilDailyLife")
             if overlay_info.get("dismissed"):
                 print(f"[TDL Studio Cloud] Dismissed overlay modals: {overlay_info['dismissed']}", flush=True)

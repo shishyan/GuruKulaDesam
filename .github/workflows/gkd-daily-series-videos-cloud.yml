@@ -86,6 +86,7 @@ jobs:
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
           TAMILDAILYLIFE_OAUTH_TOKEN: ${{ secrets.TAMILDAILYLIFE_OAUTH_TOKEN }}
+          TAMILDAILYLIFE_OAUTH_TOKEN_2: ${{ secrets.TAMILDAILYLIFE_OAUTH_TOKEN_2 }}
           TAMILDAILYLIFE_YT_STORAGE_STATE_B64: ${{ secrets.TAMILDAILYLIFE_YT_STORAGE_STATE_B64 }}
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
           COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
@@ -103,6 +104,9 @@ jobs:
           if [ -n "$TAMILDAILYLIFE_OAUTH_TOKEN" ]; then
             printf "%s" "$TAMILDAILYLIFE_OAUTH_TOKEN" > data/credentials/token_tamildailylife.json
             printf "%s" "$TAMILDAILYLIFE_OAUTH_TOKEN" > data/credentials/tokens_tamildailylife/token_primary.json
+          fi
+          if [ -n "$TAMILDAILYLIFE_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$TAMILDAILYLIFE_OAUTH_TOKEN_2" > data/credentials/token_tamildailylife_2.json
           fi
           if [ -n "$TAMILDAILYLIFE_YT_STORAGE_STATE_B64" ]; then
             python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["TAMILDAILYLIFE_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/tdl_storage_state.json","wb").write(raw); print("Restored /tmp/tdl_storage_state.json:", len(raw), "bytes")'
