@@ -21,7 +21,26 @@ from pathlib import Path
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
-CHANNEL_ID = "UCDdEZ6CPCr6tIzWdDY9mzxg"
+CHANNEL_CONFIGS = {
+    "tamildailylife": {
+        "channel_id": "UCDdEZ6CPCr6tIzWdDY9mzxg",
+        "label": "@TamilDailyLife",
+        "secret_name": "TAMILDAILYLIFE_OAUTH_TOKEN",
+        "filename": "token_tamildailylife.json",
+    },
+    "influenzian": {
+        "channel_id": "UCcJFqC7z0f-ARNcJadKiKpQ",
+        "label": "@influenzian",
+        "secret_name": "INFLUENZIAN_OAUTH_TOKEN",
+        "filename": "token_influenzian.json",
+    },
+    "karmicgenie": {
+        "channel_id": "UCmixCKV4uTv3wIp634IRLXg",
+        "label": "@karmicgenie",
+        "secret_name": "KARMICGENIE_OAUTH_TOKEN",
+        "filename": "token_karmicgenie.json",
+    },
+}
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube",
@@ -30,17 +49,19 @@ SCOPES = [
 DEFAULT_CLIENT_SECRET = Path(
     "/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials/client_secret_472322435541.json"
 )
-DEFAULT_DRIVE_OUT = Path(
-    "/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials/token_tamildailylife.json"
-)
-DEFAULT_REPO_OUT = Path(
-    "/home/shishyan/GitHub/GuruKulaDesam/data/credentials/token_tamildailylife.json"
-)
+DRIVE_CREDS_DIR = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials")
+REPO_CREDS_DIR = Path("/home/shishyan/GitHub/GuruKulaDesam/data/credentials")
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Authorize @TamilDailyLife using a long-lived OAuth client and sync GitHub Secrets."
+        description="Authorize a GuruKulaDesam network YouTube channel using a long-lived OAuth client and sync GitHub Secrets."
+    )
+    parser.add_argument(
+        "--channel",
+        choices=sorted(CHANNEL_CONFIGS.keys()),
+        default="tamildailylife",
+        help="Target channel key (default: tamildailylife)",
     )
     parser.add_argument(
         "--client-secret",
@@ -50,8 +71,8 @@ def main() -> int:
     )
     parser.add_argument(
         "--secret-name",
-        default="TAMILDAILYLIFE_OAUTH_TOKEN",
-        help="GitHub Actions secret name to update (e.g. TAMILDAILYLIFE_OAUTH_TOKEN or TAMILDAILYLIFE_OAUTH_TOKEN_2)",
+        default="",
+        help="GitHub Actions secret name to update (defaults to channel primary secret)",
     )
     parser.add_argument(
         "--repo",
@@ -71,13 +92,18 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    cfg = CHANNEL_CONFIGS[args.channel]
+    target_channel_id = cfg["channel_id"]
+    target_label = cfg["label"]
+    secret_name = args.secret_name.strip() or cfg["secret_name"]
+
     if not args.client_secret.exists():
         print(f"FATAL: Missing client secret JSON: {args.client_secret}", file=sys.stderr)
         return 1
 
     flow = InstalledAppFlow.from_client_secrets_file(str(args.client_secret), SCOPES)
     print(
-        f"[TDL OAuth] Opening browser for YouTube consent — IMPORTANT: choose '@TamilDailyLife' ({CHANNEL_ID}) when prompted...",
+        f"[OAuth] Opening browser for YouTube consent — IMPORTANT: choose '{target_label}' ({target_channel_id}) when prompted...",
         flush=True,
     )
     creds = flow.run_local_server(
@@ -94,21 +120,18 @@ def main() -> int:
         return 1
     ch_id = items[0]["id"]
     ch_title = items[0]["snippet"]["title"]
-    if ch_id != CHANNEL_ID:
+    if ch_id != target_channel_id:
         print(
-            f"FATAL: Wrong channel selected: {ch_title} ({ch_id}). Expected @TamilDailyLife ({CHANNEL_ID}). Aborting without saving.",
+            f"FATAL: Wrong channel selected: {ch_title} ({ch_id}). Expected {target_label} ({target_channel_id}). Aborting without saving.",
             file=sys.stderr,
         )
         return 2
 
     token_json = creds.to_json()
-    is_secondary = args.secret_name.endswith("_2")
-    drive_out = (
-        DEFAULT_DRIVE_OUT.with_name("token_tamildailylife_2.json") if is_secondary else DEFAULT_DRIVE_OUT
-    )
-    repo_out = (
-        DEFAULT_REPO_OUT.with_name("token_tamildailylife_2.json") if is_secondary else DEFAULT_REPO_OUT
-    )
+    base_name = cfg["filename"]
+    out_name = base_name.replace(".json", "_2.json") if secret_name.endswith("_2") else base_name
+    drive_out = DRIVE_CREDS_DIR / out_name
+    repo_out = REPO_CREDS_DIR / out_name
 
     for out_path in (drive_out, repo_out):
         if out_path.parent.exists():
@@ -118,14 +141,14 @@ def main() -> int:
 
     if not args.no_github:
         subprocess.run(
-            ["gh", "secret", "set", args.secret_name, "-R", args.repo],
+            ["gh", "secret", "set", secret_name, "-R", args.repo],
             input=token_json,
             text=True,
             check=True,
         )
-        print(f"[GitHub Secret Updated] {args.secret_name} -> {args.repo}", flush=True)
+        print(f"[GitHub Secret Updated] {secret_name} -> {args.repo}", flush=True)
 
-    print(f"[OK] Authorized @TamilDailyLife: {ch_title} ({ch_id})", flush=True)
+    print(f"[OK] Authorized {target_label}: {ch_title} ({ch_id})", flush=True)
     return 0
 
 

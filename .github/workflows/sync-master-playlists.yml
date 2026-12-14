@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -35,6 +37,8 @@ jobs:
       - name: Restore Flagship & Secondary OAuth Tokens
         env:
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
           GURUKULADESAM_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN }}
           GURUKULADESAM_OAUTH_TOKEN_2: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN_2 }}
           GURUKULADESAM2_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM2_OAUTH_TOKEN }}
@@ -46,6 +50,12 @@ jobs:
           if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
             printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token.json
           fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_gkd_2.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" > data/credentials/token_gkd_3.json
+          fi
           if [ -n "$KARMICGENIE_OAUTH_TOKEN" ]; then
             printf "%s" "$KARMICGENIE_OAUTH_TOKEN" > data/credentials/token_karmicgenie.json
           fi
@@ -53,6 +63,8 @@ jobs:
       - name: Execute Playlist Sync
         env:
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
           GURUKULADESAM_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN }}
           GURUKULADESAM_OAUTH_TOKEN_2: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN_2 }}
           GURUKULADESAM2_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM2_OAUTH_TOKEN }}
@@ -74,6 +86,7 @@ jobs:
             git add production/master_playlist_sync_plan.json
             if [ -n "$(git status --porcelain production/master_playlist_sync_plan.json)" ]; then
               git commit -m "chore(playlists): update master playlist sync plan [skip ci]"
-              git push origin master || git push origin main || true
+              git pull --rebase --autostash origin master || true
+              git push origin HEAD:master || true
             fi
           fi

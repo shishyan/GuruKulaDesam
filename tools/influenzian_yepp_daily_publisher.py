@@ -227,6 +227,12 @@ def next_schedule_slot(order: int, occupied_ist_dates: set[str], publish_immedia
 # Headless Playwright Cloud YouTube Studio Uploader (Zero Local PC Required!)
 # ---------------------------------------------------------------------------
 def _click_by_text_or_id(page, selectors: list[str] | None = None, texts: list[str] | None = None) -> bool:
+    def _resilient_click(target) -> None:
+        try:
+            target.click(force=True, timeout=8000)
+        except Exception:
+            target.evaluate("node => node.click()")
+
     for sel in selectors or []:
         loc = page.locator(sel)
         if loc.count() > 0:
@@ -234,17 +240,17 @@ def _click_by_text_or_id(page, selectors: list[str] | None = None, texts: list[s
                 el = loc.nth(i)
                 if el.is_visible():
                     el.scroll_into_view_if_needed()
-                    el.click()
+                    _resilient_click(el)
                     return True
     for txt in texts or []:
         for role in ("button", "menuitem", "link"):
             loc = page.get_by_role(role, name=txt, exact=True)
             if loc.count() > 0 and loc.first.is_visible():
-                loc.first.click()
+                _resilient_click(loc.first)
                 return True
         loc2 = page.locator(f"ytcp-button:has-text('{txt}'), tp-yt-paper-item:has-text('{txt}')")
         if loc2.count() > 0 and loc2.first.is_visible():
-            loc2.first.click()
+            _resilient_click(loc2.first)
             return True
     return False
 
@@ -284,6 +290,28 @@ def upload_via_playwright_cloud(
         )
         page = ctx.new_page()
         try:
+            def _has_verify_challenge() -> bool:
+                return bool(page.evaluate(
+                    """() => {
+                        const walk = (root) => {
+                            if (!root) return false;
+                            for (const el of (root.querySelectorAll ? root.querySelectorAll('*') : [])) {
+                                const tag = el.tagName || '';
+                                if (tag.endsWith('-DIALOG') || tag === 'TP-YT-PAPER-DIALOG') {
+                                    const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : {width: 0, height: 0};
+                                    if ((el.hasAttribute('opened') || (rect.width > 40 && rect.height > 40)) && rect.width > 0 && rect.height > 0) {
+                                        const txt = (el.innerText || '').trim();
+                                        if (/verify it.{1,3}s you|confirm it.{1,3}s really you/i.test(txt)) return true;
+                                    }
+                                }
+                                if (el.shadowRoot && walk(el.shadowRoot)) return true;
+                            }
+                            return false;
+                        };
+                        return walk(document);
+                    }"""
+                ))
+
             page.goto(STUDIO_URL, wait_until="domcontentloaded", timeout=45000)
             page.wait_for_timeout(5000)
             if "accounts.google.com" in page.url or "ServiceLogin" in page.url:
@@ -292,13 +320,21 @@ def upload_via_playwright_cloud(
 
             skip_link = page.locator("a:has-text('SKIP TO YOUTUBE STUDIO'), button:has-text('SKIP TO YOUTUBE STUDIO')")
             if skip_link.count() > 0 and skip_link.first.is_visible():
-                skip_link.first.click()
+                skip_link.first.click(force=True)
                 page.wait_for_timeout(3000)
+
+            if _has_verify_challenge():
+                print("[YEPP Studio Cloud] Google 'Verify it's you' challenge on cloud runner IP; deferring cleanly until INFLUENZIAN_OAUTH_TOKEN is refreshed", flush=True)
+                return "", "google_verify_challenge"
 
             _click_by_text_or_id(page, selectors=["#upload-icon", "ytcp-button#upload-button", "#create-icon"], texts=["Upload videos", "Create", "CREATE"])
             page.wait_for_timeout(1600)
-            _click_by_text_or_id(page, selectors=["#text-item-0"], texts=["Upload videos"])
-            page.wait_for_timeout(2000)
+            if _has_verify_challenge():
+                print("[YEPP Studio Cloud] Google 'Verify it's you' challenge on cloud runner IP; deferring cleanly until INFLUENZIAN_OAUTH_TOKEN is refreshed", flush=True)
+                return "", "google_verify_challenge"
+            if page.locator("ytcp-uploads-dialog").count() == 0 or not page.locator("ytcp-uploads-dialog").first.is_visible():
+                _click_by_text_or_id(page, selectors=["#text-item-0"], texts=["Upload videos"])
+                page.wait_for_timeout(2000)
 
             cdp = ctx.new_cdp_session(page)
             cdp.send("DOM.enable")
@@ -469,6 +505,9 @@ def upload_via_playwright_cloud(
                 page.wait_for_timeout(1000)
 
             return video_id, ("public" if publish_public_now else "scheduled") if video_id else "error:missing_video_id"
+        except Exception as exc:
+            print(f"[YEPP Studio Cloud Warn] {exc}", flush=True)
+            return "", f"studio_defer:{str(exc)[:120]}"
         finally:
             browser.close()
 

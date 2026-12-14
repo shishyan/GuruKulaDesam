@@ -248,41 +248,43 @@ def get_all_authenticated_services():
     from google.auth.transport.requests import Request
     from googleapiclient.discovery import build
 
-    SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
-
-    token_candidates = [
-        os.environ.get("GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN"),
-        os.environ.get("GURUKULADESAM_OAUTH_TOKEN"),
-        os.environ.get("GURUKULADESAM_OAUTH_TOKEN_2"),
-        os.environ.get("GURUKULADESAM2_OAUTH_TOKEN"),
-        os.environ.get("GURUKULADESAM2_OAUTH_TOKEN_2"),
+    target_channel_id = "UCPqB1A_WzpLJec6q69BOO3Q"  # @guru-kula-desam
+    raw_candidates = [
+        ("env:FLAGSHIP_1", os.environ.get("GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN")),
+        ("env:FLAGSHIP_2", os.environ.get("GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2")),
+        ("env:FLAGSHIP_3", os.environ.get("GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3")),
     ]
+    creds_dir = ROOT / "data" / "credentials"
+    if creds_dir.is_dir():
+        for fp in sorted(creds_dir.glob("token*.json")):
+            try:
+                raw_candidates.append((f"file:{fp.name}", fp.read_text(encoding="utf-8")))
+            except Exception:
+                pass
 
     services = []
-    seen = set()
+    seen_rt = set()
 
-    for tok_str in token_candidates:
-        if not tok_str or tok_str in seen:
+    for label, tok_str in raw_candidates:
+        if not tok_str or not tok_str.strip():
             continue
-        seen.add(tok_str)
         try:
             tok_data = json.loads(tok_str)
-            creds = Credentials.from_authorized_user_info(tok_data, SCOPES)
+            rt = tok_data.get("refresh_token", "")
+            if rt and rt in seen_rt:
+                continue
+            creds = Credentials.from_authorized_user_info(tok_data)
             if creds.expired and creds.refresh_token:
                 creds.refresh(Request())
-            services.append(build("youtube", "v3", credentials=creds))
-        except Exception:
-            pass
-
-    local_token_path = ROOT / "data" / "credentials" / "token.json"
-    if not services and local_token_path.exists():
-        try:
-            creds = Credentials.from_authorized_user_file(str(local_token_path), SCOPES)
-            if creds.expired and creds.refresh_token:
-                creds.refresh(Request())
-            services.append(build("youtube", "v3", credentials=creds))
-        except Exception:
-            pass
+            yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+            ch = yt.channels().list(part="id", mine=True).execute().get("items", [])
+            if ch and ch[0]["id"] == target_channel_id:
+                if rt:
+                    seen_rt.add(rt)
+                services.append(yt)
+                print(f"  [GKD OAuth] Active -> {label}")
+        except Exception as exc:
+            print(f"  [GKD OAuth Skip] {label}: {str(exc)[:100]}")
 
     return services
 
@@ -291,17 +293,20 @@ def execute_live_sync(plan):
     print("🔑 Authenticating with YouTube Data API quota pool...")
     clients = get_all_authenticated_services()
     if not clients:
-        raise ValueError("No authenticated YouTube services available.")
+        print("ℹ️ No active @guru-kula-desam OAuth tokens available right now; keeping sync plan staged cleanly.")
+        return
     print(f"✅ Initialized {len(clients)} authenticated client project(s) in pool!\n")
 
+    max_inserts = int(os.environ.get("GKD_PLAYLIST_MAX_INSERTS", "120"))
     client_idx = 0
     total = len(plan)
+    work_items = plan[:max_inserts] if max_inserts > 0 else plan
     success = 0
     errors = 0
 
-    print(f"Executing insertion of {total} items into master playlists...\n")
+    print(f"Executing insertion of up to {len(work_items)}/{total} items into master playlists (cap={max_inserts}/run)...\n")
 
-    for i, item in enumerate(plan, 1):
+    for i, item in enumerate(work_items, 1):
         vid = item["video_id"]
         pid = item["playlist_id"]
         title = item["title"][:40]
@@ -357,7 +362,6 @@ def sync_karmicgenie_buckets(live: bool = False):
     from google.auth.transport.requests import Request
     from googleapiclient.discovery import build
 
-    SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
     yt = None
     for raw_tok in [
         os.environ.get("KARMICGENIE_OAUTH_TOKEN"),
@@ -366,10 +370,10 @@ def sync_karmicgenie_buckets(live: bool = False):
         if not raw_tok:
             continue
         try:
-            creds = Credentials.from_authorized_user_info(json.loads(raw_tok), SCOPES)
+            creds = Credentials.from_authorized_user_info(json.loads(raw_tok))
             if creds.expired and creds.refresh_token:
                 creds.refresh(Request())
-            cand = build("youtube", "v3", credentials=creds)
+            cand = build("youtube", "v3", credentials=creds, cache_discovery=False)
             ch = cand.channels().list(part="id,contentDetails", mine=True).execute().get("items", [])
             if ch and ch[0]["id"] == "UCmixCKV4uTv3wIp634IRLXg":
                 yt = cand
@@ -380,11 +384,11 @@ def sync_karmicgenie_buckets(live: bool = False):
     local_kg = ROOT / "data" / "credentials" / "token_karmicgenie.json"
     if yt is None and local_kg.exists():
         try:
-            creds = Credentials.from_authorized_user_file(str(local_kg), SCOPES)
+            creds = Credentials.from_authorized_user_file(str(local_kg))
             if creds.expired and creds.refresh_token:
                 creds.refresh(Request())
                 local_kg.write_text(creds.to_json(), encoding="utf-8")
-            cand = build("youtube", "v3", credentials=creds)
+            cand = build("youtube", "v3", credentials=creds, cache_discovery=False)
             ch = cand.channels().list(part="id,contentDetails", mine=True).execute().get("items", [])
             if ch and ch[0]["id"] == "UCmixCKV4uTv3wIp634IRLXg":
                 yt = cand

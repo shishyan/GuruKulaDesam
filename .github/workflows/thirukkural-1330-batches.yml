@@ -32,35 +32,46 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install rclone & Playwright
+      - name: Install rclone, Tamil Fonts, Pillow & Playwright
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq rclone
+          sudo apt-get install -y -qq rclone fonts-noto-core fonts-taml
           python -m pip install --upgrade pip
-          pip install -q playwright
-          playwright install chromium
+          pip install -q playwright Pillow
+          playwright install --with-deps chromium
 
-      - name: Restore rclone Google Drive Config
+      - name: Restore rclone Config & @guru-kula-desam Studio Session
         env:
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          GKD_YT_STORAGE_STATE_B64: ${{ secrets.GKD_YT_STORAGE_STATE_B64 }}
         run: |
           mkdir -p ~/.config/rclone
           if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
             printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
           fi
+          if [ -n "$GKD_YT_STORAGE_STATE_B64" ]; then
+            python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["GKD_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/gkd_storage_state.json","wb").write(raw); print("Restored /tmp/gkd_storage_state.json:", len(raw), "bytes")'
+          fi
 
-      - name: Sync Categorized Thirukkural Posts & Receipts from Google Drive
+      - name: Sync Categorized Thirukkural Posts, Artworks Pool & Receipts from Google Drive
         run: |
           mkdir -p /home/runner/GoogleDrive_GuruKulaDesam/Assets/thirukkural-1330-categorized
           mkdir -p /home/runner/GoogleDrive_GuruKulaDesam/Assets/thirukkural-133-posts
+          mkdir -p /tmp/gkd_editorial_artworks_pool
           rclone copy gdrive:GuruKulaDesam/Assets/thirukkural-1330-categorized /home/runner/GoogleDrive_GuruKulaDesam/Assets/thirukkural-1330-categorized --transfers 8
           rclone copy gdrive:GuruKulaDesam/Assets/thirukkural-133-posts /home/runner/GoogleDrive_GuruKulaDesam/Assets/thirukkural-133-posts --include "*.jpg" --transfers 8
+          rclone copy gdrive:GuruKulaDesam/Assets/tamil-daily-life/gkd_editorial_artworks_pool /tmp/gkd_editorial_artworks_pool --transfers 8 || true
 
-      - name: Publish Next Batch of 5 Thirukkural Adhikaram Posts
-        env:
-          YT_STORAGE_STATE_JSON: ${{ secrets.YT_STORAGE_STATE_JSON }}
+      - name: Publish Next Batch of Thirukkural Adhikaram Posts
         run: |
-          python tools/publish_133_thirukkural_categorized_batches.py --batch-size "${{ github.event.inputs.batch_size || '5' }}"
+          STORAGE_ARG=""
+          if [ -f /tmp/gkd_storage_state.json ]; then
+            STORAGE_ARG="--storage-state /tmp/gkd_storage_state.json"
+          fi
+          python tools/publish_133_thirukkural_categorized_batches.py \
+            --batch-size "${{ github.event.inputs.batch_size || '5' }}" \
+            --cloud-headless \
+            $STORAGE_ARG
 
       - name: Sync Updated Receipts Back to Google Drive
         if: always()

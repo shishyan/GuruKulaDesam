@@ -1,0 +1,121 @@
+name: Karmic Genie 3x-Daily Vedic Stickman Autonomous Scheduler & Cloud Publisher
+
+on:
+  schedule:
+    # Slot 1: 01:30 UTC (07:00 AM IST) — Morning Upanishad
+    - cron: '30 1 * * *'
+    # Slot 2: 08:00 UTC (01:30 PM IST) — Midday Dharma Parable
+    - cron: '0 8 * * *'
+    # Slot 3: 14:30 UTC (08:00 PM IST) — Evening Mind & Karma
+    - cron: '30 14 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Target slot (ALL, MORNING_UPANISHAD, MIDDAY_DHARMA, EVENING_KARMA)'
+        required: false
+        default: 'ALL'
+        type: string
+      max_uploads:
+        description: 'Max future slots to pre-schedule via OAuth publishAt in this run'
+        required: false
+        default: '6'
+        type: string
+      dry_run:
+        description: 'Dry run without uploading to YouTube (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: karmicgenie-vedic-stickman-3x-daily
+  cancel-in-progress: false
+
+jobs:
+  schedule_and_publish_karmicgenie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone & YouTube Data API v3 Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone ffmpeg
+          python -m pip install --upgrade pip
+          pip install -q google-api-python-client google-auth-oauthlib google-auth-httplib2
+
+      - name: Restore @karmicgenie OAuth Token Pool & rclone Drive Remote
+        env:
+          KARMICGENIE_OAUTH_TOKEN: ${{ secrets.KARMICGENIE_OAUTH_TOKEN }}
+          KARMICGENIE_OAUTH_TOKEN_2: ${{ secrets.KARMICGENIE_OAUTH_TOKEN_2 }}
+          KARMICGENIE_OAUTH_TOKEN_3: ${{ secrets.KARMICGENIE_OAUTH_TOKEN_3 }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p data/credentials/tokens_karmicgenie ~/.config/rclone
+          if [ -n "$KARMICGENIE_OAUTH_TOKEN" ]; then
+            printf "%s" "$KARMICGENIE_OAUTH_TOKEN" > data/credentials/token_karmicgenie.json
+            printf "%s" "$KARMICGENIE_OAUTH_TOKEN" > data/credentials/tokens_karmicgenie/token_942198183044.json
+          fi
+          if [ -n "$KARMICGENIE_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$KARMICGENIE_OAUTH_TOKEN_2" > data/credentials/tokens_karmicgenie/token_839236964216.json
+          fi
+          if [ -n "$KARMICGENIE_OAUTH_TOKEN_3" ]; then
+            printf "%s" "$KARMICGENIE_OAUTH_TOKEN_3" > data/credentials/tokens_karmicgenie/token_472322435541.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+
+      - name: Run 3x-Daily @karmicgenie Vedic Stickman Scheduler & Cloud Publisher
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SLOT="${{ github.event.inputs.slot || 'ALL' }}"
+            MAX_UP="${{ github.event.inputs.max_uploads || '6' }}"
+            DRY="${{ github.event.inputs.dry_run || 'false' }}"
+          else
+            MAX_UP="6"
+            DRY="false"
+            case "${{ github.event.schedule }}" in
+              "30 1 * * *")  SLOT="MORNING_UPANISHAD" ;;
+              "0 8 * * *")   SLOT="MIDDAY_DHARMA" ;;
+              "30 14 * * *") SLOT="EVENING_KARMA" ;;
+              *)             SLOT="ALL" ;;
+            esac
+          fi
+          DRY_FLAG=""
+          if [ "$DRY" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          echo "Running @karmicgenie 3x-daily Vedic Stickman publisher for slot=$SLOT (max_uploads=$MAX_UP)..."
+          python tools/karmicgenie_vedic_stickman_cloud_publisher.py \
+            --slot "$SLOT" \
+            --drive-remote "gdrive:KarmicGenie/Vedic_Stickman_90_Month" \
+            --registry "production/karmicgenie_vedic_stickman_90_registry.json" \
+            --max-uploads "$MAX_UP" \
+            $DRY_FLAG || true
+
+      - name: Commit & Push Updated @karmicgenie 90-Episode Schedule Registry
+        run: |
+          git config --global user.name "Karmic Genie Autonomous Publisher"
+          git config --global user.email "bot@gurukuladesam.org"
+          REG="production/karmicgenie_vedic_stickman_90_registry.json"
+          if [ -f "$REG" ]; then
+            git add "$REG"
+            if [ -n "$(git status --porcelain "$REG")" ]; then
+              git commit -m "chore(karmicgenie): update 90-episode Vedic Stickman scheduled registry [skip ci]"
+              git pull --rebase --autostash origin HEAD || true
+              git push origin HEAD:master || git push origin HEAD:main || true
+            fi
+          fi
