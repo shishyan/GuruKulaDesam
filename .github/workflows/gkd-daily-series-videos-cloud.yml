@@ -119,7 +119,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python tools/refill_monthly_video_scripts.py --days 14
+          START_D="$(TZ=Asia/Kolkata date -d '+2 days' +%Y-%m-%d)"
+          python tools/refill_monthly_video_scripts.py --start-date "$START_D" --days 14
 
       - name: Run End-to-End Autonomous Daily Video Pipeline (4 Daily Series)
         env:
