@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2026-12-19_ashwini_dhanvantari_maruthuva_rina",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "அசுவினி & மகம் • தன்வந்திரி & மருத்துவ நன்றி",
+  "temple_name_ta": "நன்றி மறவோம்! • அசுவினி தன்வந்திரிப் பெருமாள் மற்றும் மருத்துவ நன்றி வழிபாடு",
+  "temple_name_en": "Nandri Maravom - ashwini_dhanvantari_maruthuva_rina (2026-12-19)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • அசுவினி & மகம் • தன்வந்திரி & மருத்துவ நன்றி",
+  "intro_blessing_ta": "ஓம் நமோ தன்வந்தரயே நமஹ! மருந்தீசனின் அருளால் நோயற்ற நலவாழ்வு நிறையட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2026-12-19)",
+  "wikimedia_search_queries": [
+    "Dhanvantari Vishnu amrita kalasha temple sculpture South India stone carving"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Dhanvantari & Siddha Herbs Heritage",
+      "act_ta": "தன்வந்திரிப் பெருமாளும் மூலிகை மரபும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அமிர்த கலசம் ஏந்திய தன்வந்திரிப் பெருமாள்!",
+      "callout": "அமிர்த கலசம் ஏந்திய தன்வந்திரிப் பெருமாள்!",
+      "caption": "அமிர்த கலசம் ஏந்திய தன்வந்திரிப் பெருமாள்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Health Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ஆரோக்கிய நன்றிக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆரோக்கியக் கடனும் பிணியும் தீரும் நெறி!",
+      "callout": "ஆரோக்கியக் கடனும் பிணியும் தீரும் நெறி!",
+      "caption": "ஆரோக்கியக் கடனும் பிணியும் தீரும் நெறி!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Thiruvathigai Thevaram",
+      "act_ta": "மூல மந்திரமும் கூற்றாயின வாறு தேவாரமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அப்பர் பிணி நீங்கிய திருவதிகைத் தேவாரம்!",
+      "callout": "அப்பர் பிணி நீங்கிய திருவதிகைத் தேவாரம்!",
+      "caption": "அப்பர் பிணி நீங்கிய திருவதிகைத் தேவாரம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Herbal Care & Helping the Sick",
+      "act_ta": "மூலிகை வளர்ப்பும் நோயுற்றோர் சேவையும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "மூலிகை வளர்ப்போம் நலம் காப்போம்!",
+      "callout": "மூலிகை வளர்ப்போம் நலம் காப்போம்!",
+      "caption": "மூலிகை வளர்ப்போம் நலம் காப்போம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Ashwini & Temple of Health",
+      "act_ta": "அசுவினி நட்சத்திரமும் உடலெனும் ஆலயமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அசுவினி தன்வந்திரி மருத்துவ நன்றி வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், அசுவினி, மகம் அதிபதிகளான தன்வந்திரிப் பெருமாள், அசுவினி தேவர்கள் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, granite sanctum sculpture of four-armed Lord Dhanvantari holding golden pot of amrita nectar and herbs, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Ashwini & Temple of Health",
+      "act_ta": "அசுவினி நட்சத்திரமும் உடலெனும் ஆலயமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று மார்கழி நான்காம் நாள், சனிக்கிழமை. வளர்பிறை தசமி திதியும் ரேவதி நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனித நாளில் நம் உடலையும் உயிரையும் காக்கும் மருந்தீசனுக்கும் மருத்துவ குலத்திற்கும் நன்றி செலுத்துவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, dawn light shining over serene Vaishnava healing shrine surrounded by lush green tulsi and herbs, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Ashwini & Temple of Health",
+      "act_ta": "அசுவினி நட்சத்திரமும் உடலெனும் ஆலயமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நோயற்ற வாழ்வே குறைவற்ற செல்வம்",
+      "spoken_tamil": "நம் உடலைப் பேணும் மருத்துவர்களுக்கும், தானே முளைத்துப் பிணி தீர்க்கும் மூலிகைகளுக்கும் நன்றி பாராட்டுவது அடிப்படை அறமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, fresh green medicinal leaves including tulsi, bilva, and karpooravalli arranged on brass plate, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Ashwini & Temple of Health",
+      "act_ta": "அசுவினி நட்சத்திரமும் உடலெனும் ஆலயமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "உடலெனும் ஆலயத்தைக் காக்கும் பெருமை",
+      "spoken_tamil": "அமிர்த கலசம் தாங்கிய தன்வந்திரியும் அசுவினி குமாரர்களும் நம் உடலை ஒவ்வொரு நொடியும் நோயின்றிப் பேணி வருகிறார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, glowing brass lamps flanking carved stone relief of Lord Dhanvantari with medicinal herbs, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Dhanvantari & Siddha Herbs Heritage",
+      "act_ta": "தன்வந்திரிப் பெருமாளும் மூலிகை மரபும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பாற்கடலில் தோன்றிய அமிர்த கலசம்",
+      "spoken_tamil": "தேவரும் அசுரரும் பாற்கடல் கடைந்தபோது, அகில உலகத்துப் பிணிகளையும் தீர்க்கும் அமிர்த கலசத்தோடு தன்வந்திரி தோன்றினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional stone temple carving depicting divine Dhanvantari rising with golden pot in warm torchlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Dhanvantari & Siddha Herbs Heritage",
+      "act_ta": "தன்வந்திரிப் பெருமாளும் மூலிகை மரபும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வாலாஜாபேட்டை மற்றும் திருவதிகைச் சிறப்பு",
+      "spoken_tamil": "தமிழகத்தில் வாலாஜாபேட்டை தன்வந்திரி பீடமும் திருவதிகை, வைத்தீசுவரன் கோயில்களும் பிணி தீர்க்கும் அருள் தலங்களாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene courtyard of Vaitheeswaran Koil temple tank and carved stone mandapam at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Dhanvantari & Siddha Herbs Heritage",
+      "act_ta": "தன்வந்திரிப் பெருமாளும் மூலிகை மரபும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சித்த மருத்துவத்தின் இயற்கை ஞானம்",
+      "spoken_tamil": "நம் சித்தர்கள் உணவே மருந்து என்ற மெய்ம்மையை உலகிற்குத் தந்து, இயற்கையோடு இணைந்த ஆரோக்கிய வாழ்வை நமக்குக் கற்பித்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional stone mortar and pestle with dried roots, turmeric, and green tulsi in sunlit courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Dhanvantari & Siddha Herbs Heritage",
+      "act_ta": "தன்வந்திரிப் பெருமாளும் மூலிகை மரபும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மருத்துவர்க்கும் இயற்கைக்கும் நன்றி",
+      "spoken_tamil": "நோயுற்ற வேளையில் நம் துயர் துடைத்த மருத்துவர்களையும் செவிலியர்களையும் உயிர் காக்கும் தாவரங்களையும் என்றும் மறவாதிருப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, fresh green herbal garden bathed in soft morning sunlight beside brass water pot, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Health Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ஆரோக்கிய நன்றிக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நலவாழ்வு தரும் ஆரோக்கிய நன்றி",
+      "spoken_tamil": "தன்வந்திரிப் பெருமாளையும் மருந்தீசரையும் நன்றியோடு வழிபடுவதால், நம் வாழ்வில் உள்ள மூன்று முக்கிய கடன்கள் நீங்குகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, tranquil home altar with brass lamp, copper tumbler of herbal water, and white flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Health Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ஆரோக்கிய நன்றிக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் உடல் ஆலயக் கடன்",
+      "spoken_tamil": "முதலாவதாக, இறைவன் தந்த உடல் எனும் ஆலயத்தை முறையற்ற உணவு மற்றும் பழக்கங்களால் வருத்தியதால் சேரும் ஆரோக்கியக் கடன் தீரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, simple sattvic herbal porridge in clay bowl beside fresh gooseberry and tulsi leaf, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Health Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ஆரோக்கிய நன்றிக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் இயற்கை மற்றும் மருத்துவர் கடன்",
+      "spoken_tamil": "இரண்டாவதாக, துயர் தீர்த்த மருத்துவர்களுக்கும் உயிர் காக்கும் மூலிகைகளுக்கும் நன்றி மறந்த இயற்கைக் கடன் முழுமையாய் நீங்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, lush green tulsi plant growing in traditional stone courtyard pot lit by morning sun, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Health Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ஆரோக்கிய நன்றிக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் பொருள் நெருக்கடி நீக்கம்",
+      "spoken_tamil": "மூன்றாவதாக, நாள்பட்ட உடல் உபாதைகள், மனச்சோர்வு மற்றும் மருத்துவச் செலவுகளால் ஏற்படும் பொருள் நெருக்கடிகள் தணியும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene morning rays entering stone temple corridor lined with flickering brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Thiruvathigai Thevaram",
+      "act_ta": "மூல மந்திரமும் கூற்றாயின வாறு தேவாரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தன்வந்திரிப் பெருமாள் மூல மந்திரம்",
+      "spoken_tamil": "இப்போது நலவாழ்வு வேண்டி, ஓம் நமோ பகவதே வாசுதேவாய தன்வந்தரயே அமிர்தகலச ஹஸ்தாய சர்வ ஆமய நாசனாய த்ரைலோக்ய நாதாய ஸ்ரீ மகாவிஷ்ணவே நமஹ என உச்சரிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of brass amrita kalasam pot crowned with coconut and mango leaves beside ghee lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Thiruvathigai Thevaram",
+      "act_ta": "மூல மந்திரமும் கூற்றாயின வாறு தேவாரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அப்பர் அருளிய திருவதிகை வீரட்டானப் பதிகம்",
+      "spoken_tamil": "சூலை நோயிலிருந்து விடுபடத் திருநாவுக்கரசர் பெருமான் நான்காம் திருமுறையில் பாடிய திருவதிகைப் பதிகத்தை இப்போது பார்ப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola stone sculpture inside Thiruvathigai Veerattaneswarar temple bathed in warm lamp glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Thiruvathigai Thevaram",
+      "act_ta": "மூல மந்திரமும் கூற்றாயின வாறு தேவாரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கூற்றாயின வாறு தேவாரப் பாடல்",
+      "spoken_tamil": "கூற்றாயின வாறு விலக்ககிலீர் கொடுமைபல செய்தன நான்அறியேன் ஏற்றாய்அடிக் கேஇர வும்பகலும் பிரியாது வணங்குவன் எப்பொழுதும் தோற்றாதென் வயிற்றின் அகம்படியே குடரோடு துடக்கி முடக்கியிட ஆற்றேன்அடி யேன்அதி கைக்கெடில வீரட்டா னத்துறை அம்மானே.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, majestic Shiva and Dhanvantari shrine illuminated with sacred vibhuti, bilva leaves, and brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Thiruvathigai Thevaram",
+      "act_ta": "மூல மந்திரமும் கூற்றாயின வாறு தேவாரமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஆயுள் ஆரோக்கியம் தரும் தேவாரப் பொருள்",
+      "spoken_tamil": "நோயை விலக்க வேண்டி அப்பர் பெருமான் பாடிய இத்தேவாரத்தை ஓதுவதால் உடற்பிணி சார்ந்த கடன்கள் நீங்கி ஆயுள் பெருகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, soft camphor smoke floating serenely past ancient carved stone pillars in morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Herbal Care & Helping the Sick",
+      "act_ta": "மூலிகை வளர்ப்பும் நோயுற்றோர் சேவையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "துளசி வில்வ தீர்த்த வழிபாடு",
+      "spoken_tamil": "அதிகாலையில் நீராடி நெய் தீபம் ஏற்றி, துளசி அல்லது வில்வ இலை தீர்த்தத்தைப் படைத்து நோயற்ற உடலுக்கு நன்றி கூறுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, copper panchapathram filled with pure water and fresh green tulsi and bilva leaves beside lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Herbal Care & Helping the Sick",
+      "act_ta": "மூலிகை வளர்ப்பும் நோயுற்றோர் சேவையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இல்லத்தில் மூலிகைச் செடி வளர்ப்பு",
+      "spoken_tamil": "வீட்டில் துளசி, வில்வம், கற்பூரவல்லி போன்ற மூலிகைச் செடிகளை நட்டு நீர் ஊற்றிப் பேணி, மிதமான தூய சாத்வீக உணவை உண்ணுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, neat clay pots of tulsi, neem, and herbal plants thriving in bright morning home veranda, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Herbal Care & Helping the Sick",
+      "act_ta": "மூலிகை வளர்ப்பும் நோயுற்றோர் சேவையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நோயுற்ற எளியோர்க்கு மருந்து உதவி",
+      "spoken_tamil": "நோயுற்ற எளியவர்களின் மருந்து அல்லது உணவுத் தேவைக்கு இயன்ற உதவி செய்து, திருநாவுக்கரசர் தேவாரத்தை ஒன்பது முறை ஓதுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, clean brass lamp burning warmly beside palm-leaf Thevaram text and fresh bilva garland, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Herbal Care & Helping the Sick",
+      "act_ta": "மூலிகை வளர்ப்பும் நோயுற்றோர் சேவையும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "நலவாழ்வு பெருகும் இறை ஆசி",
+      "spoken_tamil": "உயிர் காக்கும் மருத்துவர்களையும் மூலிகைத் தாவரங்களையும் நன்றியோடு போற்றுவோம். தன்வந்திரி அருளால் நலவாழ்வு நிறையட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden sunrise over ancient healing temple gopuram surrounded by serene green trees, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

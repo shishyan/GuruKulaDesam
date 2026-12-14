@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-17",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "வாயிலார் நாயனாரின் மௌன பக்தி",
+  "temple_name_ta": "வாயிலார் நாயனாரின் மௌன பக்தி",
+  "temple_name_en": "Arivom Araneri (2027-01-17)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • வாயிலார் நாயனாரின் மௌன பக்தி",
+  "intro_blessing_ta": "மௌனமும் மனத்தூய்மையும் உங்கள் உள்ளத்தில் அமைதி விளக்கேற்றட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "வாயிலார் நாயனாரின் மௌன பக்தி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-17)",
+  "wikimedia_search_queries": [
+    "Kapaleeshwarar Temple Mylapore Chennai"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மயிலாப்பூர் மண்ணும் மௌன நெறியும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கடல் தென்றல் வீசும் திருமயிலையில் வாயிலார் வாழ்ந்த புண்ணிய பூமி",
+      "callout": "கடல் தென்றல் வீசும் திருமயிலையில் வாயிலார் வாழ்ந்த புண்ணிய பூமி",
+      "caption": "கடல் தென்றல் வீசும் திருமயிலையில் வாயிலார் வாழ்ந்த புண்ணிய பூமி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "அகக் கோவில் பூஜையின் அழகு",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஞான விளக்கேற்றி ஆனந்த நீரால் அபிஷேகம் செய்த நாயனார்",
+      "callout": "ஞான விளக்கேற்றி ஆனந்த நீரால் அபிஷேகம் செய்த நாயனார்",
+      "caption": "ஞான விளக்கேற்றி ஆனந்த நீரால் அபிஷேகம் செய்த நாயனார்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "அமைதியின் ஆற்றலும் குடும்ப நலனும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ஆரவாரத்தைக் குறைத்து மனத் தெளிவு தரும் மௌனத்தின் வலிமை",
+      "callout": "ஆரவாரத்தைக் குறைத்து மனத் தெளிவு தரும் மௌனத்தின் வலிமை",
+      "caption": "ஆரவாரத்தைக் குறைத்து மனத் தெளிவு தரும் மௌனத்தின் வலிமை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பத்து நிமிட மௌனமும் கபாலீஸ்வரரும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மயிலாப்பூர் கபாலீஸ்வரர் ஆலயத் திருக்குளக் கரை அமைதி",
+      "callout": "மயிலாப்பூர் கபாலீஸ்வரர் ஆலயத் திருக்குளக் கரை அமைதி",
+      "caption": "மயிலாப்பூர் கபாலீஸ்வரர் ஆலயத் திருக்குளக் கரை அமைதி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வாயிலார் நாயனாரின் மௌன பக்தி!",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், வாயிலார் நாயனாரின் மௌன பக்தி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic towering colorful Dravidian gopuram of Mylapore Kapaleeshwarar Temple reflected in the calm sacred temple tank at golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய திருநாள் பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று தை மூன்றாம் நாள், ஞாயிற்றுக்கிழமை. வளர்பிறை நவமி திதியும் பரணி நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Photorealistic sacred Tamil almanac scroll on a carved wooden stand next to a lit silver oil lamp, fresh hibiscus, and sacred ash in soft morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பூம்பாவையும் புண்ணிய மயிலாப்பூரும்",
+      "spoken_tamil": "பெரியபுராணம் தரும் மன அமைதி வரலாறு வாயிலார் நாயனாருடையது. கடல் அலைகள் தவழும் பழமையான திருமயிலாப்பூரில் இவர் வாழ்ந்து வந்தார்.",
+      "gflow_prompt": "Widescreen photorealistic serene dawn coastline of ancient Mylapore with gentle ocean waves, fishing boats resting on soft sand, and distant temple spires, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வேளாளர் குலத்துத் தூய சிவனடியார்",
+      "spoken_tamil": "வேளாளர் குலத்தில் பிறந்த வாயிலார் உலகப் பொருட்களில் பற்றற்றவர். ஈசனை உள்ளத்தில் நினைப்பதையே வாழ்வின் நோக்கமாகக் கொண்டிருந்தார்.",
+      "gflow_prompt": "Photorealistic serene South Indian devotee in simple white cotton dhoti walking quietly along a tree-lined temple tank promenade in early morning mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சொற்களைக் கடந்த மௌனத் தியானம்",
+      "spoken_tamil": "அதிகப் பேச்சால் மனம் சிதறுவதை வாயிலார் உணர்ந்தார். வெறும் சொற்களை விட அமைதியான மௌனத்தில் சிவனைத் தியானிக்க விரும்பினார்.",
+      "gflow_prompt": "Widescreen photorealistic elder sitting quietly beneath a flowering punnai tree in a temple courtyard, calm gaze fixed inward in deep silence, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புற ஆரவாரத்திலிருந்து விலகிய மனம்",
+      "spoken_tamil": "பலரும் வெளிப்புற ஆரவாரங்களில் மனதைப் பறிகொடுத்த நேரத்தில், வாயிலார் புலன்களை அடக்கி உள்ளே பார்த்தார். மௌனத்தைக் காப்பதே அவர் தவமானது.",
+      "gflow_prompt": "Photorealistic bustling ancient temple market street blurred softly in the background while a single calm stone arch frames a quiet inner courtyard bathed in sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மறவாமை எனும் அடிக்கல் நாட்டல்",
+      "spoken_tamil": "தேவையற்ற சிந்தனைகளை விலக்கி, ஒரு நொடி கூட ஈசனை மறவாமல் இருப்பதே முதல் படி என்றார். அந்த மறவாமை எனும் அடிக்கல்லை உள்ளத்தில் நாட்டினார்.",
+      "gflow_prompt": "Widescreen photorealistic close shot of an ancient sculpted granite pillar inside a dim Dravidian mandapam illuminated by a single warm brass lamp flame, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சொல்லாமல் செய்த தூய அகப் பூஜை",
+      "spoken_tamil": "தன் பக்தியை யாரிடமும் காட்டிக்கொள்ளாமல் நெஞ்சத்தையே கோவிலாக மாற்றிப் பூஜித்தார். அதனால் வாயிலார் என்ற திருப்பெயரால் போற்றப்பட்டார்.",
+      "gflow_prompt": "Photorealistic serene silhouette of a meditating sage inside a quiet stone hall, warm golden sunbeam slanting diagonally across cool granite floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஞான விளக்கும் ஆனந்த அபிஷேகமும்",
+      "spoken_tamil": "உள்ளக் கோவிலில் ஞானம் என்கிற சுடர் விளக்கை ஏற்றி, பொங்கும் ஆனந்த நீராலேயே ஈசனுக்கு அபிஷேகம் செய்தார் எனச் சேக்கிழார் பாடுகிறார்.",
+      "gflow_prompt": "Widescreen photorealistic glowing brass kuthuvilakku oil lamp flame shining clearly against dark granite sanctum stone surrounded by fragrant white jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்பே நிவேதனமாகும் திருவடி நிலை",
+      "spoken_tamil": "வெளியில் பூவோ பழமோ தேடாமல் தூய அன்பையே அமுதாகப் படைத்தார். இடையறாத இந்த மௌன பூஜையில் எல்லாக் குழப்பங்களும் கரைந்தன.",
+      "gflow_prompt": "Photorealistic fresh white lotus and sacred vilva leaves resting gently on polished stone steps beside rippling clear temple pond water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மயிலை ஈசன் அருளிய முக்திப் பேறு",
+      "spoken_tamil": "சொல்லும் ஆடம்பரமும் இல்லாத மௌன வழிபாட்டை மயிலாப்பூர் கபாலீஸ்வரர் ஏற்றார். வாழ்வின் நிறைவில் வாயிலாருக்குத் திருவடி நிழலை அருளினார்.",
+      "gflow_prompt": "Photorealistic sacred inner sanctum atmosphere of an ancient Shiva shrine filled with gentle incense smoke, brass lamps, and transcendent calm radiance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அமைதியே இறைவனின் மொழி",
+      "spoken_tamil": "நீண்ட உரைகள் தேவையில்லை, கலங்காத மௌனமும் தூய உள்ளமும் இருந்தாலே போதும் என்பதை வாயிலார் உலகுக்கு உணர்த்தினார்.",
+      "gflow_prompt": "Photorealistic tranquil evening sky over Mylapore temple tank with glowing oil lamps floating lightly near the stone steps in serene stillness, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மௌனத்தின் மதிப்பு இன்றைய வாழ்வில்",
+      "spoken_tamil": "காலையிலிருந்து இரவு வரை ஓயாத பேச்சும் தொலைபேசி ஒலியும் மனதைச் சோர்வாக்குகின்றன. ஆரவாரத்தைக் குறைத்தால் உள்ளக்குரல் தெளிவாகக் கேட்கும்.",
+      "gflow_prompt": "Widescreen photorealistic calm South Indian home study corner with wooden desk, green potted tulsi visible through window, completely serene and quiet morning ambiance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடும்ப அமைதிக்கும் பணியிடத் தெளிவுக்கும்",
+      "spoken_tamil": "குடும்பத்தில் கருத்து வேறுபாடு வரும்போது கோபமாகப் பேசாமல் சில நிமிடம் மௌனம் காத்துப் பாருங்கள். பல சண்டைகள் அன்பால் தீர்ந்துவிடும்.",
+      "gflow_prompt": "Photorealistic warm Tamil household courtyard where elders and younger family members sit peacefully together in gentle conversation over morning tea, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வெளிப் புகழை விட அகத் தூய்மை",
+      "spoken_tamil": "நாம் செய்யும் நற்செயல்களை எல்லோரிடமும் சொல்லிப் பாராட்டு தேட வேண்டியதில்லை. உள்ளுக்குள் நேர்மையாக வாழும்போது கிடைக்கும் நிம்மதியே வெற்றி.",
+      "gflow_prompt": "Widescreen photorealistic South Indian teacher or artisan quietly arranging brass vessels and palm manuscripts on a clean veranda with serene satisfaction, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மன அழுத்தம் நீங்கும் எளிய வழி",
+      "spoken_tamil": "பணி அழுத்தம் அதிகமாகும் நாட்களில் கண்களை மூடி ஆழமாக மூச்சு விட்டு மௌனமாக இருந்தால், குழப்பமான மனமும் தெளிவான நீராக மாறும்.",
+      "gflow_prompt": "Photorealistic peaceful shaded temple corridor with sunlight patterns falling across smooth stone pillars and gentle breeze rustling neem leaves outside, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்று பத்து நிமிட மௌனப் பயிற்சி",
+      "spoken_tamil": "இன்று வாயிலார் நாயனாரின் நினைவாக ஒரு எளிய பயிற்சி செய்யலாம். வீட்டின் அமைதியான இடத்தில் அமர்ந்து இன்று பத்து நிமிடம் மௌனமாக இருங்கள்.",
+      "gflow_prompt": "Widescreen photorealistic tranquil meditation mat beside a single flickering clay lamp and fresh jasmine blossoms in quiet morning twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மயிலாப்பூர் கபாலீஸ்வரர் திருத்தலம்",
+      "spoken_tamil": "மயிலாப்பூர் கபாலீஸ்வரர் திருக்கோவிலுக்குச் செல்லும்போது அங்கே உள்ள வாயிலார் நாயனார் சந்நிதியிலும் சிறிது நேரம் மௌனமாக அமர்ந்து வணங்குங்கள்.",
+      "gflow_prompt": "Photorealistic shrine niche inside Kapaleeshwarar Temple Mylapore lit warmly by brass oil lamps with fresh garland offerings and peaceful granite walls, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அக ஒளி பரவும் இனிய நாள்",
+      "spoken_tamil": "புற ஆரவாரங்கள் அடங்கும்போது தான் உள்ளிருக்கும் ஞான விளக்கு ஒளிரும். அந்த அமைதியான வெளிச்சம் உங்கள் குடும்ப உறவுகளை மென்மையாக்கட்டும்.",
+      "gflow_prompt": "Widescreen photorealistic row of glowing earthen lamps along a serene South Indian temple tank parapet reflecting golden light on calm dark water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்!",
+      "spoken_tamil": "வாயிலார் நாயனாரின் மௌன பக்தி நமக்கு ஆழ்ந்த மன அமைதியைத் தரட்டும். கபாலீஸ்வரர் அருளால் இல்லத்தில் நலம் பெருகட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Photorealistic golden morning sun rising behind ancient Dravidian temple towers in Mylapore with flock of white birds gliding across a clear peaceful sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

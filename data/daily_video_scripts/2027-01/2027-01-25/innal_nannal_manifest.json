@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-25_thanjavur_peruvudaiyar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "தஞ்சாவூர் பெருவுடையார்",
+  "temple_name_ta": "தஞ்சாவூர் அருள்மிகு பெரியநாயகி உடனுறை பெருவுடையார் திருக்கோயில்",
+  "temple_name_en": "Brihadisvara Temple, Thanjavur",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • தஞ்சாவூர் பெருவுடையார்",
+  "intro_blessing_ta": "தஞ்சைப் பெருவுடையார் திருவருளால் கம்பீரமும் நலமும் வாழ்வில் நிலைக்கட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "தஞ்சாவூர் பெருவுடையார் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-25)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+  "wikimedia_search_queries": [
+    "Brihadisvara Temple Thanjavur Sri Vimana Nandi mandapam"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பேருருவ சிவலிங்க மகா அபிஷேகமும் பிரதோஷ மகா நந்தியும்!",
+      "callout": "பேருருவ சிவலிங்க மகா அபிஷேகமும் பிரதோஷ மகா நந்தியும்!",
+      "caption": "பேருருவ சிவலிங்க மகா அபிஷேகமும் பிரதோஷ மகா நந்தியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தஞ்சைப் பெரிய கோயில் நடை திறப்பு & பூஜை நேரங்கள்!",
+      "callout": "தஞ்சைப் பெரிய கோயில் நடை திறப்பு & பூஜை நேரங்கள்!",
+      "caption": "தஞ்சைப் பெரிய கோயில் நடை திறப்பு & பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கட்டணமில்லா தரிசனம், உடை மரபு & பயண வழிகாட்டி!",
+      "callout": "கட்டணமில்லா தரிசனம், உடை மரபு & பயண வழிகாட்டி!",
+      "caption": "கட்டணமில்லா தரிசனம், உடை மரபு & பயண வழிகாட்டி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "கங்கைகொண்ட சோழபுரம் & திருவையாறு துணைத் திருத்தலங்கள்!",
+      "callout": "கங்கைகொண்ட சோழபுரம் & திருவையாறு துணைத் திருத்தலங்கள்!",
+      "caption": "கங்கைகொண்ட சோழபுரம் & திருவையாறு துணைத் திருத்தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தஞ்சாவூர் • யுனெஸ்கோ உலகப் பாரம்பரியப் பெருவுடையார்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், தஞ்சாவூர் அருள்மிகு பெரியநாயகி உடனுறை பெருவுடையார் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, monumental granite Sri Vimana tower and monolithic Nandi mandapam of Thanjavur Brihadisvara Temple bathed in warm golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பிரதோஷம், சதயம் & ஐப்பசி பௌர்ணமி வழிபாட்டுச் சிறப்பு!",
+      "spoken_tamil": "இன்று தை பதினொன்றுஆம் நாள், திங்கட்கிழமை. தேய்பிறை சங்கடஹர சதுர்த்தி திதியும் பூரம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். பிரதோஷம், திங்கட்கிழமை, சதயம் மற்றும் ஐப்பசி பௌர்ணமி நாட்களில் தஞ்சைப் பெருவுடையாரை நினைப்பதே மனஉறுதியும் மங்களமும் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm amber sunlight casting long shadows across vast carved granite courtyard of Brihadisvara Temple with glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "முதலாம் இராஜராஜ சோழனின் கி.பி. ஆயிரத்துப் பத்துக் கற்கோயில்!",
+      "spoken_tamil": "முதலாம் இராஜராஜ சோழன் கி.பி. ஆயிரத்துப் பத்தில் கருங்கல்லால் எழுப்பிய இராஜராஜேசுவரம், இருநூற்றுப் பதினாறு அடி தட்சிண மேரு விமானம் கொண்டது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, lofty tiered carved granite Vimana spire rising dramatically against clear morning sky with intricate Chola stone sculptures, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சோழர் சுவரோவியங்கள், திருவிசைப்பா & நிர்வாகக் கல்வெட்டுகள்!",
+      "spoken_tamil": "சோழர் சுவரோவியங்கள், கருவூர்த் தேவரின் திருவிசைப்பா மற்றும் ஆலய நிர்வாகத்தைத் துல்லியமாகப் பதிந்த கல்வெட்டுகள் இத்தலப் பெருமையாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient deeply incised Tamil Chola inscriptions on golden-brown granite temple basement walls in crisp morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பதின்மூன்றரை அடி சிவலிங்கத்திற்கு உயர்மட்ட மகா அபிஷேகம்!",
+      "spoken_tamil": "பதின்மூன்றரை அடி உயரமும் ஐம்பத்து நான்கு அடி சுற்றளவும் கொண்ட பெருவுடையாருக்கு உயர்மட்ட மேடையிலிருந்து பால், தயிர், இளநீர் அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gigantic sacred black granite Shiva Lingam inside dark stone garbhagriha bathed in milk and garlands under warm oil lamp glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரதோஷ மாலை நான்கு முப்பது மகா நந்தி பேரபிஷேகம்!",
+      "spoken_tamil": "பிரதோஷம் மாலை நான்கு முப்பதுக்கு ஒரே கல்லிலான மகா நந்திக்கு மஞ்சள், பால், தேன் பேரபிஷேகமும் வெட்டிவேர் அருகம்புல் மாலையும் சாத்துகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, colossal monolithic stone Nandi bull decorated with thick garlands of marigold, jasmine, vetiver roots, and green grass, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஐப்பசி பௌர்ணமி அன்னாபிஷேகம் & சதயத் திருமுறை!",
+      "spoken_tamil": "ஐப்பசி பௌர்ணமியில் மூலவர் முழுவதும் வடித்த தூய அன்னத்தால் மூடும் அன்னாபிஷேகமும், ஐப்பசி சதயத்தில் திருமுறை விண்ணப்பமும் நிகழ்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred Shiva Lingam covered exquisitely in pure white steamed rice offerings decorated with bilva leaves and glowing lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பெரியநாயகி, வாராகி & மயில் வாகன சுப்பிரமணியர் வழிபாடு!",
+      "spoken_tamil": "பெரியநாயகி அம்மன், வாராகி அம்மன், மயில் வாகன சுப்பிரமணியருக்கு வெள்ளி மற்றும் பஞ்சமி நாட்களில் சிறப்பு மலர் அலங்கார தீபாராதனை நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornately carved sub-shrine inside Thanjavur courtyard adorned with bright yellow turmeric garlands and rows of brass deepams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் பன்னிரண்டு முப்பது • மாலை நான்கு முதல் எட்டு முப்பது!",
+      "spoken_tamil": "ஆலய நடை காலை ஆறு மணியிலிருந்து நண்பகல் பன்னிரண்டு முப்பது வரையிலும், மாலை நான்கு முதல் இரவு எட்டு முப்பது வரையிலும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand Keralantakan and Rajarajan entrance gateways opening into vast sunlit stone courtyard of Brihadisvara temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "காலை எட்டு முப்பது சந்தி அபிஷேகம் & உச்சிக்காலம்!",
+      "spoken_tamil": "காலை எட்டு முப்பது முதல் ஒன்பது பதினைந்து வரை சந்தி அபிஷேகம் தீபாராதனையும், நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்காலமும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, glowing traditional brass oil lamps and floral offerings resting on granite sanctum steps in calm morning sunshine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு முப்பது பிரதோஷம் & ஆறு மணி சாயரட்சை!",
+      "spoken_tamil": "பிரதோஷ நாட்களில் மாலை நான்கு முப்பதுக்கு நந்தி மகா அபிஷேகமும், நாள்தோறும் மாலை ஆறு மணிக்குச் சாயரட்சை பூஜையும் நடத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden afternoon sun illuminating red sandstone pillars of Nandi pavilion as twilight lamp lighting begins, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு எட்டு மணி அர்த்தஜாமப் பூஜை நிறைவு!",
+      "spoken_tamil": "இரவு எட்டு மணிக்கு அர்த்தஜாம பூஜை நிறைவுற்றுத் தஞ்சைப் பெருவுடையார் கோயில் நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, dramatic illuminated silhouette of soaring 216-foot Sri Vimana against serene deep blue dusk sky and glowing courtyard lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அனைவருக்கும் கட்டணமில்லாப் பொது தரிசனம்!",
+      "spoken_tamil": "தொல்லியல் துறை பராமரிப்பு, அரண்மனை தேவஸ்தானம் மற்றும் அறநிலையத் துறை வழிபாட்டு நிர்வாகத்தில் அனைவருக்கும் கட்டணமில்லாப் பொது தரிசனம் உண்டு.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, clean broad granite walkway of Brihadisvara courtyard framed by sculpted perimeter cloister pillars in morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தேவஸ்தான உபயம், காலணிப் பாதுகாப்பு & பாரம்பரிய உடை!",
+      "spoken_tamil": "உள்பிரகார அலுவலகத்தில் அர்ச்சனை உபயம் பதிவு செய்யலாம், கேரளாந்தகன் வாயிலுக்கு வெளியே காலணிகளை விட்டுப் பாரம்பரிய உடையுடன் தரிசிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, massive carved granite dvarapalaka guardian statues flanking entrance steps of ancient Chola sanctum hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தஞ்சாவூர் இரயில் & பேருந்து நிலைய அருகாமையில்!",
+      "spoken_tamil": "தஞ்சாவூர் சந்திப்பு இரயில் நிலையம் ஒன்றரை கிலோமீட்டரிலும், பழைய பேருந்து நிலையம் ஒரு, புதிய பேருந்து நிலையம் ஐந்து கிலோமீட்டரிலும் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful morning avenue in Thanjavur lined with heritage trees leading directly to the granite moat and temple fortress walls, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருச்சிராப்பள்ளி விமான நிலைய தேசிய நெடுஞ்சாலை!",
+      "spoken_tamil": "தஞ்சாவூரிலிருந்து நகரப் பேருந்துகள் தொடர்ச்சியாக உள்ளன, திருச்சிராப்பள்ளி விமான நிலையம் ஐம்பத்தெட்டு கிலோமீட்டரில் தேசிய நெடுஞ்சாலையில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic Cauvery delta road bordered by green paddy fields and swaying coconut palms under clear golden morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கங்கைகொண்ட சோழபுரம் பிரகதீசுவரர் திருக்கோயில்!",
+      "spoken_tamil": "எழுபது கிலோமீட்டரில் உள்ள கங்கைகொண்ட சோழபுரத்தில் பிரதோஷம், பௌர்ணமியில் சந்திரகாந்தக் கல் பீட லிங்கத்திற்குச் சிறப்பு அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, graceful curved granite Vimana tower of Gangaikonda Cholapuram temple rising amidst peaceful green gardens in sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவையாறு அறம்வளர்த்த நாயகி உடனுறை ஐயாறப்பர்!",
+      "spoken_tamil": "பதின்மூன்று கிலோமீட்டரில் உள்ள திருவையாறு ஐயாறப்பர் கோயிலில் பிரதோஷம், ஆதிரையில் அப்பருக்குத் திருக்கயிலை தரிசனம் அருளிய சந்நிதியில் வழிபாடு நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil stone temple gopuram of Thiruvaiyaru Aiyarappar temple near Cauvery river banks bathed in warm afternoon light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கருங்கல் தள வெப்பமும் காலை அல்லது மாலை தரிசனமும்!",
+      "spoken_tamil": "பரந்த கருங்கல் தளம் பகலில் வெப்பமாக இருக்கும் என்பதால் காலை ஆறு முதல் ஒன்பது மணிக்குள்ளோ அல்லது மாலை ஐந்து மணிக்குப் பிறகோ தரிசிப்பது இனிமையானது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm morning shadows stretching softly across sunlit granite courtyard stones of Thanjavur Peruvudaiyar temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தஞ்சைப் பெருவுடையார் அருளால் நலம் பெருகட்டும்!",
+      "spoken_tamil": "இராஜராஜன் போற்றிய தஞ்சைப் பெருவுடையாரும் பெரியநாயகி அம்மனும் உங்கள் வாழ்வில் பேரருளும் நிறைவும் வழங்கட்டும், தென்னாடுடைய சிவனே போற்றி.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, majestic golden sunset glow wrapping the Brihadisvara Sri Vimana spire and serene courtyard lamps in timeless devotion, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

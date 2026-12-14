@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-21_sirkazhi_sattainathar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சீர்காழி சட்டைநாதர்",
+  "temple_name_ta": "சீர்காழி அருள்மிகு சட்டைநாதசுவாமி திருக்கோயில்",
+  "temple_name_en": "Sattainathar Temple, Sirkazhi",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • சீர்காழி சட்டைநாதர்",
+  "intro_blessing_ta": "திருச்சிற்றம்பலம்! தோணியப்பரும் திருநிலைநாயகியும் ஞானத்தையும் நலத்தையும் அருளட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "சீர்காழி சட்டைநாதர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-21)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Sattainathar_Temple,_Sirkazhi",
+  "wikimedia_search_queries": [
+    "Sattainathar Temple Sirkazhi Mayiladuthurai gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மூன்று நிலை அபிஷேகமும் சட்டைநாதர் புனுகுச் சட்டமும்!",
+      "callout": "மூன்று நிலை அபிஷேகமும் சட்டைநாதர் புனுகுச் சட்டமும்!",
+      "caption": "மூன்று நிலை அபிஷேகமும் சட்டைநாதர் புனுகுச் சட்டமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "சீர்காழி ஆலயப் பூஜை & வெள்ளி இரவு நேரங்கள்!",
+      "callout": "சீர்காழி ஆலயப் பூஜை & வெள்ளி இரவு நேரங்கள்!",
+      "caption": "சீர்காழி ஆலயப் பூஜை & வெள்ளி இரவு நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சீர்காழி தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "callout": "சீர்காழி தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "caption": "சீர்காழி தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "வைத்தீஸ்வரன் கோவில் & திருவெண்காடு துணைத் தலங்கள்!",
+      "callout": "வைத்தீஸ்வரன் கோவில் & திருவெண்காடு துணைத் தலங்கள்!",
+      "caption": "வைத்தீஸ்வரன் கோவில் & திருவெண்காடு துணைத் தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சீர்காழி • மூன்று நிலைகளில் ஈசன் அருளும் தோணிபுரம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், சீர்காழி அருள்மிகு சட்டைநாதசுவாமி திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand carved eastern gopuram of Sirkazhi Sattainathar temple bathed in warm early sunrise rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வெள்ளிக்கிழமை, திருவாதிரை & ஞானப்பால் விழாப் பெருமை!",
+      "spoken_tamil": "இன்று தை ஏழாம் நாள், வியாழக்கிழமை. வளர்பிறை சதுர்த்தசி திதியும் திருவாதிரை நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். வெள்ளிக்கிழமை, சித்திரை திருவாதிரை, பிரதோஷம் மற்றும் பௌர்ணமி நாட்களில் சீர்காழித் தோணியப்பரைத் தியானிப்பது கல்வியும் ஞானமும் வளர்க்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred stepped Brahma Theertham temple tank in Sirkazhi mirroring soft pink dawn clouds and drifting flower petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சம்பந்தர் ஞானப்பால் உண்டு தேவாரம் பாடிய தலம்!",
+      "spoken_tamil": "மூன்று வயதுத் திருஞானசம்பந்தருக்கு உமையம்மை பிரம்ம தீர்த்தக் கரையில் ஞானப்பால் ஊட்டி, தோடுடைய செவியன் பதிகம் பாட அருளிய புண்ணிய பூமியாகும் இது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, revered bronze shrine of young child saint Thirugnanasambandar holding golden cymbal beside sacred tank illuminated by warm lamp glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பிரம்மபுரீசுவரர், தோணியப்பர், சட்டைநாதர் மூன்று நிலை!",
+      "spoken_tamil": "பிரளயத்தில் தோணி போல் மிதந்ததால் தோணிபுரம் என அழைக்கப்படும் இக்கோயிலில் கீழ்த்தளம், முதல் தளம், உச்சித் தளம் என மூன்று நிலைகளில் இறைவன் அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, multi-tiered stone architectural elevation inside Sirkazhi sanctum rising steeply toward upper shrines in golden sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பிரம்மபுரீசுவரர் & திருநிலைநாயகி ஆறுகால அபிஷேகம்!",
+      "spoken_tamil": "கீழ்த்தளத்துப் பிரம்மபுரீசுவரர் லிங்கத்திற்கும் திருநிலைநாயகி அம்மனுக்கும் நாள்தோறும் ஆறு காலங்களிலும் பால், தயிர், தேன், இளநீர் மற்றும் சந்தன அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, Brahmapuriswarar Shiva Lingam bathed in glowing sandalwood paste and fragrant bilva wreaths inside stone garbhagriha, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முதல் தளத்தில் உமாமகேசுவரர் தோணியப்பர் தரிசனம்!",
+      "spoken_tamil": "முதல் தளத்தில் தோணி வடிவத் தளத்தில் எழுந்தருளியுள்ள தோணியப்பர் உமாமகேசுவரருக்குப் பட்டு வஸ்திரம், மலர் மாலை சாத்தி மகா தீபாராதனை காட்டப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, elevated boat-shaped Uma Maheshwarar shrine draped in scarlet silk and thick jasmine garlands illuminated by brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வெள்ளிக்கிழமை இரவு சட்டைநாதர் புனுகுச் சட்டம்!",
+      "spoken_tamil": "உச்சித் தளத்துச் சட்டைநாதருக்கு ஒவ்வொரு வெள்ளிக்கிழமை இரவும் புனுகு, ஜவ்வாது, சந்தனம் சாத்தி, மிளகு வடை மற்றும் பாயச நைவேத்தியத்துடன் சிறப்பு வழிபாடு நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, intimate upper sanctum of Sattainathar glistening with fragrant sandalwood and civet oil anointing beside pepper vada platters in camphor light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சித்திரை திருவாதிரை திருமுலைப்பால் பெருவிழா!",
+      "spoken_tamil": "சித்திரைத் திருவிழாவின் இரண்டாம் நாளான திருவாதிரையில் பிரம்ம தீர்த்தக் கரையில் சம்பந்தருக்குத் தங்கக் கிண்ணத்தில் ஞானப்பால் ஊட்டும் திருமுலைப்பால் உற்சவம் சிறப்பாக நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ceremonial golden bowl of milk placed amid lotus petals on decorated silver pedestal beside Brahma Theertham steps during festival morning, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் பன்னிரண்டு முப்பது • மாலை நான்கு முதல் ஒன்பது!",
+      "spoken_tamil": "கோயில் நடை காலை ஆறு முதல் நண்பகல் பன்னிரண்டு முப்பது வரையிலும், மாலை நான்கு முதல் இரவு ஒன்பது வரையிலும், வெள்ளிக்கிழமைகளில் இரவு பதினொரு மணி வரையிலும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, broad sunlit inner stone courtyard of Sirkazhi temple showing clean granite steps rising toward the tiered sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "காலை ஆறு பதினைந்து திருப்பள்ளி & உச்சிக்கால பூஜை!",
+      "spoken_tamil": "காலை ஆறு பதினைந்துக்குத் திருப்பள்ளி எழுச்சியும், எட்டு முப்பதுக்குக் காலசந்தி அபிஷேகமும், நண்பகல் பதினொன்று முப்பதுக்கு உச்சிக்கால பூஜையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional brass kalasam pots and silver bowls holding milk, honey, and sandalwood paste arranged along polished stone floor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சை & அர்த்தஜாமப் பூஜை!",
+      "spoken_tamil": "மாலை ஐந்து முப்பது மணிக்குச் சாயரட்சை பூஜையும், இரவு எட்டு முப்பது மணிக்கு அர்த்தஜாமப் பூஜையும் ஆலயத்தில் பக்தியுடன் நடத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, deep amber evening twilight illuminating Sirkazhi gopuram and stone colonnades lined with lit brass kuthuvilakku lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வெள்ளி இரவு ஒன்பது முப்பது புனுகுச் சட்டம்!",
+      "spoken_tamil": "வெள்ளிக்கிழமைகளில் இரவு ஒன்பது முப்பது முதல் பத்து முப்பது மணி வரை சட்டைநாதருக்குச் சிறப்புப் புனுகுச் சட்டம் சாத்தி வழிபாடு நடைபெறும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, late night stone stairway ascending to Sattainathar upper shrine glowing mysteriously with warm oil wicks and camphor mist, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மூன்று நிலைகளிலும் கட்டணமில்லாப் பொது தரிசனம்!",
+      "spoken_tamil": "பக்தர்கள் அனைவரும் கட்டணமின்றிப் பொது வரிசையில் சென்று கீழ்த்தளம், முதல் தளம் மற்றும் உச்சித் தளத்தில் உள்ள சந்நிதிகளைத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene carved granite gallery surrounding Brahma Theertham tank with ceremonial brass railings guiding visitors peacefully, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "புனுகுச் சட்ட உபயம் & பாரம்பரிய உடை மரபு!",
+      "spoken_tamil": "வெள்ளிக்கிழமை புனுகுச் சட்ட உபயச் சீட்டுகளை இருபத்தைந்து முதல் நூறு ரூபாய்க்குள் பெறலாம், வேட்டி, புடவை அணிந்து அமைதியாக தரிசிப்பது சிறந்தது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornate wooden temple counter verandah hung with marigold garlands and brass lamps inside Sirkazhi courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "சீர்காழி இரயில் & பேருந்து நிலையத் தொடர்பு!",
+      "spoken_tamil": "சீர்காழி இரயில் நிலையம் ஒன்றரை கிலோமீட்டரிலும், பேருந்து நிலையம் ஒரு கிலோமீட்டரிலும் உள்ளன, சிதம்பரம், மயிலாடுதுறையிலிருந்து தொடர் பேருந்துகள் செல்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, morning town avenue in Sirkazhi bordered by coconut palms leading straight toward the temple eastern gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "புதுச்சேரி & திருச்சி விமான நிலைய வழிகள்!",
+      "spoken_tamil": "விமானம் வழியாக வருவோருக்குப் புதுச்சேரி விமான நிலையம் எண்பத்தெட்டு கிலோமீட்டரிலும், திருச்சிராப்பள்ளி நூற்று ஐம்பத்தைந்து கிலோமீட்டரிலும் அமைந்துள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, bright coastal plains of Mayiladuthurai framed by lush paddy fields and palm groves beneath clear morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வைத்தீஸ்வரன் கோவில் அருள்மிகு வைத்தியநாதசுவாமி ஆலயம்!",
+      "spoken_tamil": "ஏழு கிலோமீட்டரில் உள்ள வைத்தீஸ்வரன் கோயிலில் செவ்வாய்க்கிழமைகளில் வைத்தியநாதசுவாமிக்கும் தையல்நாயகிக்கும் சிறப்பு மருத்துவ அருள் வழிபாடு நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, towering Dravidian gopurams and Siddhamirtham sacred tank of Vaitheeswaran Koil glowing in warm afternoon sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவெண்காடு அருள்மிகு சுவேதாரண்யேசுவரர் திருக்கோயில்!",
+      "spoken_tamil": "பன்னிரண்டு கிலோமீட்டரில் உள்ள ஆதி சிதம்பரமான திருவெண்காட்டில் மாலை ஐந்து மணிக்கு அகோரமூர்த்திக்கும் புதன் பகவானுக்கும் சிறப்பு தீபாராதனை நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient granite temple complex of Thiruvenkadu Swetharanyeswarar surrounded by three sacred tanks in golden afternoon glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஞானப்பால் கரை தரிசனமும் வெள்ளி இரவு வழிபாடும்!",
+      "spoken_tamil": "காலை எட்டு முதல் பத்து மணிக்குள் அல்லது வெள்ளிக்கிழமை இரவு சென்றால் மூன்று நிலைச் சந்நிதிகளையும் சட்டைநாதரின் புனுகுச் சட்டத்தையும் ஒருசேரத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, calm golden sunlight skimming across Brahma Theertham water steps where sambandar shrine stands quietly, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தோடுடைய செவியன் போற்றும் சீர்காழி அருள்!",
+      "spoken_tamil": "தோணியப்பரும் திருநிலைநாயகியும் சட்டைநாதரும் உங்கள் குடும்பத்தில் ஞானமும் நலமும் அருளட்டும், தென்னாடுடைய சிவனே போற்றி, திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene twilight sky above Sirkazhi gopurams and glowing Brahma Theertham tank lit by floating oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-11",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "குகனின் எல்லையற்ற சகோதர பாசம்",
+  "temple_name_ta": "குகனின் சகோதர பாசம்",
+  "temple_name_en": "Arivom Araneri (2027-02-11)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • குகனின் எல்லையற்ற சகோதர பாசம்",
+  "intro_blessing_ta": "ஏற்றத்தாழ்வற்ற தூய அன்பும் சகோதரத்துவமும் நம் இல்லங்களிலும் சமூகத்திலும் செழிக்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "குகனின் எல்லையற்ற சகோதர பாசம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-11)",
+  "wikimedia_search_queries": [
+    "Srirangapatna Ranganathaswamy Temple Karnataka"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கங்கைக் கரையில் குகனின் வரவேற்பு",
+      "callout": "கங்கைக் கரையில் குகனின் வரவேற்பு",
+      "caption": "கங்கைக் கரையில் குகனின் வரவேற்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "அன்பினில் ஐவரானோம்",
+      "callout": "அன்பினில் ஐவரானோம்",
+      "caption": "அன்பினில் ஐவரானோம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அந்தஸ்து பார்க்காத மனிதநேயம்",
+      "callout": "அந்தஸ்து பார்க்காத மனிதநேயம்",
+      "caption": "அந்தஸ்து பார்க்காத மனிதநேயம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சமத்துவமும் அன்பான பழக்கமும்",
+      "callout": "சமத்துவமும் அன்பான பழக்கமும்",
+      "caption": "சமத்துவமும் அன்பான பழக்கமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறிவோம் அறநெறி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், குகனின் சகோதர பாசம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene wide Ganga riverbank at dawn with wooden boats moored beside ancient stone ghat and glowing lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை இருபத்தி எட்டாம் நாள், வியாழக்கிழமை. வளர்பிறை பஞ்சமி திதியும் ரேவதி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred tulsi leaves in copper bowl, sandalwood paste, and glowing brass deepam inside traditional South Indian pooja room, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கம்பராமாயணப் பெருமை",
+      "spoken_tamil": "வால்மீகி ராமாயணத்திலும் கம்பராமாயணத்திலும் மனதை உருக்கும் மிக உயர்ந்த அத்தியாயம், வேடன் குகனுக்கும் ஸ்ரீராமனுக்கும் இடையிலான அன்புப் பிணைப்பு.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional Tamil palm-leaf scripture resting on wooden bookstand beside glowing oil lamp in temple mandapam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வனவாசப் பயணம்",
+      "spoken_tamil": "அயோத்தியின் மணிமுடியைத் துறந்து சீதையுடனும் லட்சுமணனுடனும் கானகம் புறப்பட்ட ஸ்ரீராமன், சிருங்கிபேரபுரம் என்ற கங்கைக் கரை ஊரை வந்தடைந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden evening light over tranquil forest riverbank where three noble travellers pause gracefully near tall trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கங்கைக் கரைத் தலைவன் குகன்",
+      "spoken_tamil": "அந்தப் பகுதியின் ஓடக்காரர்களுக்கும் வேடர்களுக்கும் தலைவனாக இருந்த குகன், ராமன் வந்த செய்தியைக் கேட்டதும் தூய பக்தியோடு ஓடோடி வந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic noble sturdy boatman chief in simple woven attire carrying woven baskets of forest honey and fruits toward river shore, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்போடு தந்த உணவு",
+      "spoken_tamil": "அரச குலத்தவர்க்கு என்ன அளிப்பது எனப் பதறிய குகன், தன் உள்ளங்கையில் இருந்த தூய தேனையும் கனிகளையும், உள்ளத்தில் இருந்த அன்பையும் சேர்த்துப் பணிவோடு படைத்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm humble offering of glistening wild honey in lotus-leaf cup beside ripe forest fruits in gentle twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இரவு முழுவதும் காவல்",
+      "spoken_tamil": "அந்த இரவு ராமனும் சீதையும் தர்பைப் புல் படுக்கையில் உறங்கியபோது, நண்பன் குகனும் தம்பி லட்சுமணனும் இமைக்காமல் விழித்திருந்து காவல் காத்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful starlit riverbank campfire glow with two loyal figures standing silent watch under ancient banyan canopy, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கங்கை கடந்த அன்புப் படகு",
+      "spoken_tamil": "மறுநாள் காலை தன் படகில் ராமன், சீதை, லட்சுமணனை அன்போடு ஏற்றி, கங்கை நதியின் அக்கரைக்குப் பாதுகாப்பாகக் கொண்டு சேர்த்தான் குகன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic handcrafted wooden riverboat gliding smoothly across golden morning waters of sacred Ganga amidst rising mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உடன்பிறப்பாய் அரவணைத்த ராமன்",
+      "spoken_tamil": "பிரியாவிடை பெறும்போது குகன் கதறி அழுதான். அப்போது கருணையே வடிவான ஸ்ரீராமன் குகனைத் தன் மார்போடு இறுக்கமாக அணைத்துக் கொண்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant compassionate hero embracing humble boatman chief tenderly on golden sunlit river shore, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஐவரானோம் என்ற திருவாக்கு",
+      "spoken_tamil": "இதுவரை நாங்கள் நால்வர் மட்டுமே சகோதரர்கள். இன்று முதல் உன்னோடு சேர்த்து நாங்கள் ஐவரானோம் என ராமன் குகனைத் தன் ஐந்தாவது தம்பியாக ஏற்றுக் கொண்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden aura illuminating four noble silhouettes welcoming fifth companion by peaceful river shore, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பரதனிடம் குகனின் பெருமை",
+      "spoken_tamil": "பின்னாளில் பரதன் படைகளுடன் வந்தபோது, ஆயிரம் ராமர்களுக்கு இணையான அன்புடையவன் குகன் என லட்சுமணனும் பரதனும் குகனை வணங்கினார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic emotional meeting on sandy riverbanks where royal brothers honor humble Guhan with folded hands at dusk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சாதி குலம் கடந்து நின்ற அன்பு",
+      "spoken_tamil": "பிறப்போ, செல்வமோ, தொழிலோ மனிதனைப் பிரிப்பதில்லை. சுத்தமான அன்பும் நன்றி உணர்வுமே ஒருவனைத் தெய்வத்திற்குச் சமமாக்கும் என்பதைக் குகன் நிரூபித்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant sunrise reflecting golden warmth evenly across every wave of sacred river without distinction, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நம்மைப் பிரிக்கும் செயற்கை எல்லைகள்",
+      "spoken_tamil": "இன்றைய சமூகத்தில் பணம், பதவி, படிப்பு, மொழி எனப் பல அளவுகோல்களை வைத்து நாம் மனிதர்களை எடைபோட்டுத் தூரம் நிறுத்தி விடுகிறோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic bustling South Indian town street at morning where diverse people pass by in hurried isolation, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்பின் கண்ணாடி",
+      "spoken_tamil": "வீட்டில் வேலை செய்பவர்கள், காவலாளி, தூய்மைப் பணியாளர், கடைக்காரர் என எல்லோரிடமும் மரியாதையோடு பேசும்போதுதான் நம் ஆன்மீகம் உயிர்பெறுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm South Indian home gate where homeowner smiles respectfully and offers morning coffee tumbler to elderly watchman, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நட்பின் இலக்கணம்",
+      "spoken_tamil": "பணம் இருக்கும்போது கூடும் கூட்டத்தை விட, நமக்கு இக்கட்டான நிலை வரும்போது நம் கரம் பிடித்து வழிநடத்தும் குகனைப் போன்ற ஒரு நண்பனே வாழ்வின் பெருஞ்செல்வம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic two lifelong friends walking peacefully along green paddy bunds at golden sunset in Tamil village, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அனைவரும் நம் உடன்பிறப்புகள்",
+      "spoken_tamil": "எந்த எதிர்பார்ப்பும் இல்லாமல் பிறருக்குத் துணை நிற்கும் குணத்தை வளர்த்தால், நாம் செல்லும் இடமெல்லாம் சகோதர பாசம் மலரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene temple courtyard meal hall where devotees serve warm annadanam food equally to everyone seated together, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சமத்துவப் பார்வை",
+      "spoken_tamil": "இன்று நீங்கள் சந்திக்கும் அத்தனை மனிதர்களிடமும் எந்தப் பாகுபாடும் பார்க்காமல் சமமான மரியாதையோடும் அன்பான புன்னகையோடும் பழகிப் பாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic bright South Indian tea stall morning scene filled with warm neighborly smiles and gentle camaraderie, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்ரீரங்கப்பட்டினம் அயோத்தி தரிசனம்",
+      "spoken_tamil": "ஸ்ரீரங்கப்பட்டினம் மற்றும் புண்ணிய அயோத்தித் திருத்தலங்களைத் தரிசிக்கும்போது, குகனைத் தம்பியாக ஏற்ற ஸ்ரீராமனின் கருணையை மனதில் தியானித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic Srirangapatna Ranganathaswamy temple stone towers standing serene beside sparkling Kaveri waters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மனதை இணைக்கும் பாலம்",
+      "spoken_tamil": "மனிதர்களைப் பிரிக்கும் சுவர்களைக் களைந்து, அன்பால் உள்ளங்களை இணைக்கும் பாலமாக நம் ஒவ்வொரு சொல்லும் செயலும் அமையட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful stone bridge crossing sunlit calm river surrounded by flowering riverside trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "ஸ்ரீராமச்சந்திர மூர்த்தியின் அருளால் நம் அனைவரிடமும் குகனைப் போன்ற கபடமற்ற அன்பும் சகோதரத்துவமும் நிலைத்திருக்கட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant brass deepam glowing warmly alongside lotus blossoms and sacred tulsi garland in tranquil evening light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

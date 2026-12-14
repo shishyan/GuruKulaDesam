@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-02",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சுந்தரமூர்த்தி நாயனாரின் நட்பு",
+  "temple_name_ta": "சுந்தரமூர்த்தி நாயனாரின் நட்பு",
+  "temple_name_en": "Arivom Araneri (2027-01-02)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • சுந்தரமூர்த்தி நாயனாரின் நட்பு",
+  "intro_blessing_ta": "இறைவனைத் தோழனாகப் போற்றும் இனிய பக்தி",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "சுந்தரமூர்த்தி நாயனாரின் நட்பு • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-02)",
+  "wikimedia_search_queries": [
+    "Thiruvennainallur Kripapureeswarar Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நாவலூர் நம்பியாரூரரின் திருமணக் காட்சி",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மணமேடையில் தோன்றிய அதிசய முதியவர்",
+      "callout": "மணமேடையில் தோன்றிய அதிசய முதியவர்",
+      "caption": "மணமேடையில் தோன்றிய அதிசய முதியவர்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருவெண்ணெய்நல்லூர் முதியவர் வழக்கு",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தடுத்து ஆட்கொண்ட கருணை",
+      "callout": "தடுத்து ஆட்கொண்ட கருணை",
+      "caption": "தடுத்து ஆட்கொண்ட கருணை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பித்தா பிறைசூடி எனும் தோழமைப் பதிகம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தம்பிரான் தோழன் எனும் பெருமை",
+      "callout": "தம்பிரான் தோழன் எனும் பெருமை",
+      "caption": "தம்பிரான் தோழன் எனும் பெருமை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இறைத் தோழமையும் நட்பின் அறமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "வாழ்வின் சுமை குறைக்கும் நட்பு",
+      "callout": "வாழ்வின் சுமை குறைக்கும் நட்பு",
+      "caption": "வாழ்வின் சுமை குறைக்கும் நட்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நாவலூர் நம்பியாரூரரின் திருமணக் காட்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சுந்தரரின் தெய்வீகத் தோழமை",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், சுந்தரமூர்த்தி நாயனாரின் நட்பு என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Warm sunrise illuminating ancient sandstone gopuram of Thiruvennainallur Kripapureeswarar temple with lush green coconut trees around, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நாவலூர் நம்பியாரூரரின் திருமணக் காட்சி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி பதினெட்டுஆம் நாள், சனிக்கிழமை. தேய்பிறை தசமி திதியும் சுவாதி நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Traditional South Indian wedding marigold festoons, coconut, and brass oil lamp arranged peacefully in sunlit temple corridor, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நாவலூர் நம்பியாரூரரின் திருமணக் காட்சி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தம்பிரான் தோழன் சுந்தரர்",
+      "spoken_tamil": "பக்தி நெறியில் இறைவனைத் தாயாகவும், தந்தையாகவும், குழந்தையாகவும் பார்த்த அடியார்கள் மத்தியில், இறைவனையே தன் ஆத்ம நண்பனாகக் கொண்டவர் சுந்தரமூர்த்தி நாயனார்.",
+      "gflow_prompt": "Ancient granite pillared mandapam in Tamil Nadu bathed in golden dawn rays with scattered jasmine flowers on stone floor, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நாவலூர் நம்பியாரூரரின் திருமணக் காட்சி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நாவலூரில் மலர்ந்த இளமை",
+      "spoken_tamil": "திருநாவலூரில் சடையனாருக்கும் இசைஞானியாருக்கும் மகனாகப் பிறந்த நம்பியாரூரர், நரசிங்க முனையரையரால் அன்போடு வளர்க்கப்பட்டுத் திருமணப் பருவத்தை அடைந்தார்.",
+      "gflow_prompt": "Traditional South Indian courtyard home decorated with fresh banana trees and colorful mango leaf garlands in morning sunlight, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருவெண்ணெய்நல்லூர் முதியவர் வழக்கு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மணமேடையில் வந்த முதியவர்",
+      "spoken_tamil": "புத்தூரில் திருமண மேடை கோலாகலமாக அலங்கரிக்கப்பட்டிருந்த வேளையில், கைத்தடி ஊன்றிய முதிய அந்தணர் ஒருவர் கூட்டத்தை விலக்கிக்கொண்டு உள்ளே வந்தார்.",
+      "gflow_prompt": "Traditional Tamil wedding mandapam filled with silk-clad guests and floral arches as wise elderly sage in simple white dhoti enters calmly, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருவெண்ணெய்நல்லூர் முதியவர் வழக்கு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஓலைச்சுவடி காட்டிய வழக்கு",
+      "spoken_tamil": "இந்த மணமகனும் இவன் முன்னோர்களும் என் அடிமைகள் என ஓலைச்சுவடியைக் காட்டி, ஊர் சபையில் அந்த முதியவர் வழக்கைத் தொடுத்ததும் அனைவரும் திகைத்துப் போனார்கள்.",
+      "gflow_prompt": "Aged palm-leaf legal scroll held gently in weathered elderly hands amidst attentive village elders inside sunlit stone sabha hall, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருவெண்ணெய்நல்லூர் முதியவர் வழக்கு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவெண்ணெய்நல்லூர் ஊர்ச்சபை",
+      "spoken_tamil": "கோபம் கொண்ட சுந்தரர் அந்த ஓலையைப் பிடுங்கிக் கிழித்து, பித்தனா நீர் எனச் சொல்ல, முதியவர் அஞ்சாமல் திருவெண்ணெய்நல்லூர் ஊர்ச்சபைக்கு வா என அழைத்துச் சென்றார்.",
+      "gflow_prompt": "Ancient carved stone village assembly hall with high granite columns and sunlit courtyard filled with curious onlookers, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருவெண்ணெய்நல்லூர் முதியவர் வழக்கு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவருள் ஆட்கொண்ட தருணம்",
+      "spoken_tamil": "சபையில் மூல ஓலைச்சுவடியைக் காட்டி, இதோ இந்தத் திருவெண்ணெய்நல்லூர் கோவில்தான் என் இருப்பிடம் எனக் கூறி முதியவர் கோவிலுக்குள் நுழைந்து மறைந்து போனார்.",
+      "gflow_prompt": "Glowing temple inner corridor illuminated by warm hanging oil lamps as mysterious mist clears around ancient carved stone doorway, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "பித்தா பிறைசூடி எனும் தோழமைப் பதிகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பித்தா எனத் தொடங்கிய அழைப்பு",
+      "spoken_tamil": "வந்தவர் சாட்சாத் சிவபெருமானே என்பதை உணர்ந்த சுந்தரர் மெய்சிலிர்த்து, என் நண்பனே, என்னைப் போலவே பித்தனே என உருகியபோது இறைவன் அசரீரியாகப் பாடச் சொன்னார்.",
+      "gflow_prompt": "Young Tamil saint standing barefoot with folded hands and joyous tears inside radiant granite sanctum illuminated by golden morning light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "பித்தா பிறைசூடி எனும் தோழமைப் பதிகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பித்தா பிறைசூடி அருளிய பாடல்",
+      "spoken_tamil": "அன்று தான் வசை பாடிய பித்தன் என்ற சொல்லையே முதல் வார்த்தையாகக் கொண்டு, பித்தா பிறைசூடி பெருமானே அருளாளா என உலகம் போற்றும் தேவாரத்தைப் பாடினார்.",
+      "gflow_prompt": "Sacred palm-leaf Thevaram hymn resting beside glowing silver lamp and fresh vilvam leaves on dark carved granite pedestal, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "பித்தா பிறைசூடி எனும் தோழமைப் பதிகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உடனிருந்து உதவிய இறை நட்பு",
+      "spoken_tamil": "சுந்தரரின் கபடமற்ற பேச்சால் மகிழ்ந்த சிவன், அவரைத் தன் தோழனாக ஏற்றுக்கொண்டு, வாழ்வின் எல்லாச் சூழலிலும் உடன் நின்று உதவினார்.",
+      "gflow_prompt": "Serene golden sunrise streaming over Cauvery delta riverbanks and distant temple spires bathed in warm peaceful light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "பித்தா பிறைசூடி எனும் தோழமைப் பதிகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உரிமையோடு பேசும் தோழமை",
+      "spoken_tamil": "பயம் கொண்டு ஒதுங்கி நிற்கும் பக்தியை விட, உரிமையோடும் நேசத்தோடும் இறைவனிடம் மனம் விட்டுப் பேசும் தோழமையே சுந்தரர் காட்டிய இனிய பாதை.",
+      "gflow_prompt": "Two friends walking joyfully along tree-shaded temple lake embankment at sunset sharing warm conversation, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "இறைத் தோழமையும் நட்பின் அறமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மனம் திறக்கும் பிரார்த்தனை",
+      "spoken_tamil": "நம் அன்றாட வாழ்க்கையிலும், இறைவனைப் பார்த்து அச்சப்படாமல் நம் சுக துக்கங்களை ஒரு நெருங்கிய நண்பரிடம் சொல்வது போல மனம் விட்டுப் பகிரலாம்.",
+      "gflow_prompt": "Thoughtful man sitting quietly on wooden step beside courtyard lotus pond in evening twilight, calm relaxed expression, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "இறைத் தோழமையும் நட்பின் அறமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நல்ல நட்பால் குறையும் சுமை",
+      "spoken_tamil": "கஷ்டங்கள் வரும்போது தனியாகச் சுமந்து தவிப்பதை விட, நம்பிக்கையான நல்ல நண்பர்களிடம் மனம் விட்டுப் பேசினால் பாதிப் பாரம் அப்போதே குறைந்துவிடும்.",
+      "gflow_prompt": "Two South Indian colleagues sitting together at sunlit tea stall bench having sincere supportive conversation, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "இறைத் தோழமையும் நட்பின் அறமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குடும்பத்தில் தோழமை உணர்வு",
+      "spoken_tamil": "குடும்பத்திற்குள்ளும் கணவன் மனைவி, பெற்றோர் பிள்ளைகள் ஆகியோர் அதிகாரமாகப் பேசாமல் தோழமையோடு பழகினால் வீடு எப்போதும் ஆனந்தமாக இருக்கும்.",
+      "gflow_prompt": "Father and teenage daughter laughing warmly while planting flowering shrubs together in sunlit backyard garden, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "இறைத் தோழமையும் நட்பின் அறமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நல்வழி காட்டும் உண்மையான நட்பு",
+      "spoken_tamil": "நட்பில் வெறும் மகிழ்ச்சியான நேரங்களில் மட்டும் கூட இல்லாமல், நண்பன் தடம் மாறும்போது அன்போடு தடுத்து நிறுத்தி நல்வழி காட்டுவதே உண்மையான நட்பு.",
+      "gflow_prompt": "Wise elder friend placing reassuring hand on younger companion shoulder beneath ancient banyan tree shade, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நண்பருக்கு நன்றியும் திருவெண்ணெய்நல்லூர் தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நண்பருக்கு நன்றி சொல்லும் நாள்",
+      "spoken_tamil": "இன்றைய எளிய பயிற்சியாக, நீண்ட நாட்களாகப் பேசாமல் இருக்கும் ஒரு நல்ல நண்பருக்கு இன்று அழைத்து நலம் விசாரித்து மனமார்ந்த நன்றி சொல்லுங்கள்.",
+      "gflow_prompt": "Smiling woman relaxing in cozy sunlit living room holding phone warmly while talking happily with old friend, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நண்பருக்கு நன்றியும் திருவெண்ணெய்நல்லூர் தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இறைத் தோழமையோடு அன்றாடப் பணி",
+      "spoken_tamil": "பிரார்த்தனை செய்யும்போது கூட, இறைவனைத் தோழனாக எண்ணி இன்றைய நாள் நன்றாக அமையத் துணை இரு நண்பா என அன்போடு கூறிப் பாருங்கள்.",
+      "gflow_prompt": "Morning sunrays falling across neat wooden study table with small brass lamp and blooming white jasmine cup, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நண்பருக்கு நன்றியும் திருவெண்ணெய்நல்லூர் தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவெண்ணெய்நல்லூர் தரிசனம்",
+      "spoken_tamil": "விழுப்புரம் மாவட்டம் திருவெண்ணெய்நல்லூர் அருள்மிகு கிருபாபுரீஸ்வரர் திருக்கோவிலுக்குச் சென்று, வழக்குத் தீர்த்த அருட்நாதனைத் தரிசித்து வருவது பெருமகிழ்ச்சி தரும்.",
+      "gflow_prompt": "Traditional wide view of Thiruvennainallur Kripapureeswarar temple courtyard, stone flagpole, and glowing evening lamps, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நண்பருக்கு நன்றியும் திருவெண்ணெய்நல்லூர் தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "உண்மையான நட்பும் இறைத் தோழமையும் நம் வாழ்வின் எல்லாப் பாரங்களையும் சுலபமாக்கட்டும் என்கிற இனிய எண்ணத்தோடு விடைபெறுவோம், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Tranquil twilight glow over ancient Tamil temple tank reflecting glowing brass lamps and serene evening sky, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

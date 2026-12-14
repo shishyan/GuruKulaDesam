@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-09_thiruvonam_oppiliappan_vishnu",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவோணம் & ரோகிணி • ஒப்பிலியப்பன் & கண்ணன்",
+  "temple_name_ta": "நன்றி மறவோம்! • திருவோணம் ஒப்பிலியப்பன் மற்றும் கண்ணபிரான் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - thiruvonam_oppiliappan_vishnu (2027-01-09)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • திருவோணம் & ரோகிணி • ஒப்பிலியப்பன் & கண்ணன்",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய! உப்பில்லா அமுதும் ஏற்கும் ஒப்பிலியப்பன் திருவருள் நிறையட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-09)",
+  "wikimedia_search_queries": [
+    "Vishnu Srinivasa Perumal Chola bronze granite temple sculpture Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Oppiliappan & Markandeya Heritage",
+      "act_ta": "மார்க்கண்டேயரும் உப்பில்லாப் பிரசாத மரபும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "எளியோரின் உப்பில்லா அமுதும் ஏற்ற பெருமாள்!",
+      "callout": "எளியோரின் உப்பில்லா அமுதும் ஏற்ற பெருமாள்!",
+      "caption": "எளியோரின் உப்பில்லா அமுதும் ஏற்ற பெருமாள்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குடும்ப மற்றும் நன்றிக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "நன்மொழிக் கடனும் உணவுக் கடனும் தீரும்!",
+      "callout": "நன்மொழிக் கடனும் உணவுக் கடனும் தீரும்!",
+      "caption": "நன்மொழிக் கடனும் உணவுக் கடனும் தீரும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Andal Thiruppavai",
+      "act_ta": "மூல மந்திரமும் ஆண்டாள் திருப்பாவைப் பாசுரமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ஆண்டாள் பாடிய மாயவன் திருப்பாவை!",
+      "callout": "ஆண்டாள் பாடிய மாயவன் திருப்பாவை!",
+      "caption": "ஆண்டாள் பாடிய மாயவன் திருப்பாவை!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Grateful Eating & Respecting Elders",
+      "act_ta": "குறை கூறா உணவும் பெரியோர் சொல் கேட்டலும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "குறை கூறாமல் நன்றியோடு உண்ணும் தவம்!",
+      "callout": "குறை கூறாமல் நன்றியோடு உண்ணும் தவம்!",
+      "caption": "குறை கூறாமல் நன்றியோடு உண்ணும் தவம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Thiruvonam Listening & Family Grace",
+      "act_ta": "திருவோண நட்சத்திரமும் செவி நன்றியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவோணம் ஒப்பிலியப்பன் கண்ணன் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், திருவோணம் மற்றும் ரோகிணி அதிபதிகளான ஒப்பிலியப்பன், கண்ணபிரான் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Divya Desam temple sanctum of Lord Oppiliappan Vishnu with Bhoomadevi adorned in pure gold and tulsi, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Thiruvonam Listening & Family Grace",
+      "act_ta": "திருவோண நட்சத்திரமும் செவி நன்றியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஐந்துஆம் நாள், சனிக்கிழமை. வளர்பிறை துவிதியை திதியும் உத்திராடம் நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனிதப் பொழுதில் நன்மொழியையும் இல்லற அன்பையும் பேணும் பெருமாளை நன்றியோடு வணங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden morning sunlight falling on Vaishnava temple vimana and carved stone pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Thiruvonam Listening & Family Grace",
+      "act_ta": "திருவோண நட்சத்திரமும் செவி நன்றியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "செவியால் கேட்கும் ஞானமும் தாய்ப்பாசமும்",
+      "spoken_tamil": "திருவோணம் சான்றோரின் அறமொழிகளைப் பணிவோடு கேட்கும் ஞானத்தையும், ரோகிணி தாய்ப்பாச குடும்பப் பேணுதலையும் குறிக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene stone Krishna playing flute inside an ornate South Indian temple mandapam with brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Thiruvonam Listening & Family Grace",
+      "act_ta": "திருவோண நட்சத்திரமும் செவி நன்றியும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "நன்மொழிக்கும் உணவிற்கும் நன்றி",
+      "spoken_tamil": "உப்பில்லாத் திருவமுதையும் ஏற்கும் ஒப்பிலியப்பரையும் கண்ணனையும் நினைப்பதால் செவிக்கும் உணவிற்கும் நன்றி பிறக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of sacred tulsi garland and glowing nilavilakku lamps in serene Vaishnava shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Oppiliappan & Markandeya Heritage",
+      "act_ta": "மார்க்கண்டேயரும் உப்பில்லாப் பிரசாத மரபும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மார்க்கண்டேய முனிவரின் தவமும் வரமும்",
+      "spoken_tamil": "திருவிண்ணகர் எனப்படும் ஒப்பிலியப்பன் கோயிலில், மார்க்கண்டேய முனிவர் பூமிதேவியை மகளாகப் பெற்று வளர்த்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, lush green tulsi grove beside an ancient Kaveri delta temple tank in Kumbakonam dawn light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Oppiliappan & Markandeya Heritage",
+      "act_ta": "மார்க்கண்டேயரும் உப்பில்லாப் பிரசாத மரபும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதியவர் வேடத்தில் வந்த திருமால்",
+      "spoken_tamil": "பூமிதேவியை மணக்கத் திருமால் முதியவர் வேடத்தில் வர, என் மகள் உப்பு இடக் கூட அறியாத சிறுமியே என முனிவர் தயங்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, carved granite temple pillar scene of traditional South Indian wedding mandapam with oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Oppiliappan & Markandeya Heritage",
+      "act_ta": "மார்க்கண்டேயரும் உப்பில்லாப் பிரசாத மரபும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உப்பில்லா அமுதை ஏற்ற ஒப்பிலியப்பன்",
+      "spoken_tamil": "உப்பில்லாது சமைத்தாலும் என் அன்பிற்கு அதுவே அமுது எனக் கூறிப் பெருமாள் ஏற்றுக் கொண்டதால் ஒப்பிலியப்பன் எனப் பெயர் பெற்றார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional brass vessels filled with pure saltless sweet pongal offering and fresh tulsi leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Oppiliappan & Markandeya Heritage",
+      "act_ta": "மார்க்கண்டேயரும் உப்பில்லாப் பிரசாத மரபும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "யமுனைத் துறைவன் கண்ணனின் எளிமை",
+      "spoken_tamil": "ஆயர்குலத்தில் வளர்ந்த கண்ணனும் கோபியர்களின் எளிய வெண்ணெயையும் அவலையும் அன்போடு ஏற்றுப் பக்திக்குப் பெருமை சேர்த்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, radiant bronze Balakrishna holding butter in traditional Tamil shrine lit by warm ghee lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குடும்ப மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இல்லறப் பசியை ஆற்றும் நன்றி",
+      "spoken_tamil": "திருவோணம் மற்றும் ரோகிணி அருளால் பெருமாளை வணங்கும்போது, நம்மைச் சூழ்ந்த மூன்று முக்கிய நன்றிக் கடன்கள் மெல்ல விலகுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, warm oil lamps glowing symmetrically inside an ancient carved wooden and stone home altar, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குடும்ப மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் நன்மொழிக் கடன்",
+      "spoken_tamil": "முதலாவதாக, பெரியோர்கள் மற்றும் சான்றோர்கள் கூறிய அறவுரைகளைக் கேட்டும் வாழ்வில் போற்றத் தவறிய நன்மொழிக் கடன் நிவர்த்தியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful traditional South Indian veranda where elders bless family beside palm-leaf books, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குடும்ப மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் குடும்ப அன்புக் கடன்",
+      "spoken_tamil": "இரண்டாவதாக, இல்லறத்தில் கணவன் மனைவி மற்றும் பெற்றோரிடையே அன்பும் பொறுமையும் குறைந்ததால் ஏற்பட்ட குடும்பக் கடன் நீங்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, blooming red lotus and jasmine garland arranged reverently in brass bowl with warm light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குடும்ப மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் உணவு அவமதிப்பு நீக்கம்",
+      "spoken_tamil": "மூன்றாவதாக, கிடைத்த உணவில் சுவை குறை கூறி அன்னத்தை அவமதித்ததால் உண்டான உணவுக் கடன் தணிந்து நிறைவான மனம் வாய்க்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, simple wholesome South Indian meal on fresh green banana leaf with brass glass of pure water, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Andal Thiruppavai",
+      "act_ta": "மூல மந்திரமும் ஆண்டாள் திருப்பாவைப் பாசுரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவோண நாராயண மூல மந்திரம்",
+      "spoken_tamil": "இப்போது மனமுருகி, ஓம் நமோ நாராயணாய. ஓம் நமோ பகவதே வாசுதேவாய என்ற மந்திரத்தை அமைதியாக உச்சரித்து வணங்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene sanctuary image of Sankha and Chakra in brass beside flickering ghee deepam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Andal Thiruppavai",
+      "act_ta": "மூல மந்திரமும் ஆண்டாள் திருப்பாவைப் பாசுரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆண்டாள் அருளிய திருப்பாவை ஐந்தாம் பாசுரம்",
+      "spoken_tamil": "திருப்பாவை அருளிய ஆண்டாள் தம் ஐந்தாம் பாசுரத்தில் கண்ணபிரானை உருக்கத்தோடு போற்றிப் பாடியுள்ளார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, Chola bronze sculpture of Goddess Andal wearing flower crown inside Srivilliputhur-style stone hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Andal Thiruppavai",
+      "act_ta": "மூல மந்திரமும் ஆண்டாள் திருப்பாவைப் பாசுரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மாயனை மன்னு திருப்பாவைப் பாடல்",
+      "spoken_tamil": "மாயனை மன்னு வடமதுரை மைந்தனைத் தூய பெருநீர் யமுனைத் துறைவனை ஆயர் குலத்தினில் தோன்றும் அணிவிளக்கைத் தாயைக் குடல்விளக்கம் செய்த தாமோதரனைத்",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, radiant sanctum of Lord Krishna and Perumal adorned with multi-colored silk and lotus garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Andal Thiruppavai",
+      "act_ta": "மூல மந்திரமும் ஆண்டாள் திருப்பாவைப் பாசுரமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தீயினில் தூசுபோல் மறையும் பிழைகள்",
+      "spoken_tamil": "தூய மலர் தூவி மாயவனைப் பாடுவதால், அறிந்தும் அறியாமலும் செய்த பிழைகளும் குடும்பக் கடன்களும் தீயினில் தூசுபோல் மறையும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden morning sunlight piercing through temple pillar arches over sacred tulsi altar, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Grateful Eating & Respecting Elders",
+      "act_ta": "குறை கூறா உணவும் பெரியோர் சொல் கேட்டலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரம்ம முகூர்த்த துளசி வழிபாடு",
+      "spoken_tamil": "அதிகாலை பிரம்ம முகூர்த்தத்தில் துளசி தீர்த்தமோ தூய மலரோ சமர்ப்பித்து நெய் விளக்கேற்றிப் பெருமாளின் திருவடிகளை வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, single gleaming brass vilakku beside fresh green tulsi leaves in copper bowl at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Grateful Eating & Respecting Elders",
+      "act_ta": "குறை கூறா உணவும் பெரியோர் சொல் கேட்டலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குறை கூறாமல் உணவைப் போற்றுவோம்",
+      "spoken_tamil": "இன்று ஒரு வேளையேனும் உணவில் குறை கூறாமல், உப்பு காரம் எதுவாக இருப்பினும் இறைவன் தந்த பிரசாதமாக நன்றியுடன் உண்ணுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, humble serene home dining leaf with warm rice, dal, and ghee illuminated by soft morning window light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Grateful Eating & Respecting Elders",
+      "act_ta": "குறை கூறா உணவும் பெரியோர் சொல் கேட்டலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பெரியோர் சொல் கேட்டுப் பாராயணம்",
+      "spoken_tamil": "குடும்பப் பெரியவர்களின் சொற்களைப் பொறுமையுடன் செவிமடுத்துக் கேட்டு, திருப்பாவைப் பாசுரத்தை ஒன்பது முறை மனமொன்றிப் பாடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Tamil palm-leaf Tiruppavai book resting beside brass lamp and fresh sandalwood paste, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Grateful Eating & Respecting Elders",
+      "act_ta": "குறை கூறா உணவும் பெரியோர் சொல் கேட்டலும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "நிறைந்த உள்ளம் தரும் பெருமாள் ஆசி",
+      "spoken_tamil": "உணவளித்த கைகளையும் நல்வழி காட்டிய பெரியோர்களையும் மறவாதிருப்போம். ஒப்பிலியப்பன் அருளால் இல்லத்தில் நிறைவு பெருகட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene golden sunrise reflecting off temple kalasam tower under tranquil morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

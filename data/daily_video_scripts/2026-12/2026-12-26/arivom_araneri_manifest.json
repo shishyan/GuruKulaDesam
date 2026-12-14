@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-26",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "வங்கக் கடல் கடைந்த சாற்றுமுறை",
+  "temple_name_ta": "திருப்பாவை – வங்கக் கடல் கடைந்த (சாற்றுமுறை)",
+  "temple_name_en": "Arivom Araneri (2026-12-26)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • வங்கக் கடல் கடைந்த சாற்றுமுறை",
+  "intro_blessing_ta": "எங்கும் திருவருள் பெற்று இன்புறுவர் எம்பாவாய்",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "வங்கக் கடல் கடைந்த சாற்றுமுறை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-26)",
+  "wikimedia_search_queries": [
+    "Srivilliputhur Andal Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மார்கழி நிறைவும் திருப்பாவைச் சூழலும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மார்கழி விடியலின் பக்திப் பயணம்",
+      "callout": "மார்கழி விடியலின் பக்திப் பயணம்",
+      "caption": "மார்கழி விடியலின் பக்திப் பயணம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "வங்கக் கடல் கடைந்த மாதவன் பெருமை",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆயர் சிறுமியரின் கூட்டு வழிபாடு",
+      "callout": "ஆயர் சிறுமியரின் கூட்டு வழிபாடு",
+      "caption": "ஆயர் சிறுமியரின் கூட்டு வழிபாடு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உலக நலன் வேண்டும் சாற்றுமுறை அருள்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கோதை தமிழ் தந்த உலக ஆசி",
+      "callout": "கோதை தமிழ் தந்த உலக ஆசி",
+      "caption": "கோதை தமிழ் தந்த உலக ஆசி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "வாழ்வியல் ஒழுங்கும் பொதுநல மனமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அன்றாட வாழ்வில் திருப்பாவை அறம்",
+      "callout": "அன்றாட வாழ்வில் திருப்பாவை அறம்",
+      "caption": "அன்றாட வாழ்வில் திருப்பாவை அறம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "மார்கழி நிறைவும் திருப்பாவைச் சூழலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருப்பாவை சாற்றுமுறை",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருப்பாவை, வங்கக் கடல் கடைந்த சாற்றுமுறை என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Dawn exterior wide shot of Srivilliputhur Andal temple gopuram glowing in warm golden sunrise mist, devotees walking quietly with brass lamps along stone pathway, photorealistic South Indian temple architecture, cinematic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "மார்கழி நிறைவும் திருப்பாவைச் சூழலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி பதினொன்றுஆம் நாள், சனிக்கிழமை. தேய்பிறை திருதியை திதியும் பூசம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Traditional Tamil brass oil lamp lit beside fresh jasmine garland and tulasi leaves on polished teakwood pedestal in morning sunlight, serene sacred atmosphere, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "மார்கழி நிறைவும் திருப்பாவைச் சூழலும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "முப்பதாம் நாள் மகுடம்",
+      "spoken_tamil": "பாவை நோன்பின் முப்பதாவது நாளான இன்று, மார்கழி மாதத்தின் தெய்வீக மகுடமாகத் திகழும் வங்கக் கடல் கடைந்த என்கிற சாற்றுமுறைப் பாசுரத்தை நாம் சிந்திக்கிறோம்.",
+      "gflow_prompt": "Early morning courtyard of traditional Tamil agraharam house with intricate white rice-flour kolam on dark wet stone threshold and warm oil lamp glow, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "மார்கழி நிறைவும் திருப்பாவைச் சூழலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கோதையின் பாவை நோன்பு",
+      "spoken_tamil": "ஸ்ரீவில்லிபுத்தூரில் வாழ்ந்த பெரியாழ்வாரின் திருமகளான ஆண்டாள் நாச்சியார், தன் தோழியரோடு முப்பது நாளும் வைகறையில் எழுந்து கண்ணனைப் பாடிப் போற்றிய புனித மரபு இது.",
+      "gflow_prompt": "Young Tamil women devotee group in traditional colorful silk pavadai carrying flower baskets and brass kalash through temple corridor at dawn, warm golden rays, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "வங்கக் கடல் கடைந்த மாதவன் பெருமை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பாற்கடல் கடைந்த மாதவன்",
+      "spoken_tamil": "பாசுரத்தின் தொடக்கத்திலேயே, திருப்பாற்கடல் கடைந்து தேவர்களுக்கு அமுதம் அளித்த மாதவனும் கேசவனுமான எம்பெருமானின் கருணையை ஆண்டாள் அழகாக நினைவுகூர்கிறாள்.",
+      "gflow_prompt": "Sacred stone carving of Lord Vishnu reclining on Adishesha amidst stylized ocean waves inside ancient granite mandapam, warm oil lamp reflections, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "வங்கக் கடல் கடைந்த மாதவன் பெருமை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திங்கள் திருமுகத்துச் சேயிழையார்",
+      "spoken_tamil": "திங்களொளி போல் முகம் கொண்ட ஆயர் சிறுமியர் அனைவரும் ஒன்றிணைந்து, கைகளில் புனிதப் பறையை ஏந்தி கண்ணனின் திருவடி சேர வந்ததாகப் பாடுகிறார்கள்.",
+      "gflow_prompt": "Close medium shot of South Indian temple brass ritual drum and fresh lotus flowers arranged neatly on woven reed mat before sanctum pillars, soft morning light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "வங்கக் கடல் கடைந்த மாதவன் பெருமை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தன்னலமற்ற பிரார்த்தனை",
+      "spoken_tamil": "நாம் சாதாரணமாக இறைவனிடம் பொருள், பதவி எனப் பல வரங்களைக் கேட்போம், ஆனால் ஆண்டாளோ எந்தப் பேராசையும் இன்றித் தூய அன்பையும் தொண்டையுமே வேண்டுகிறாள்.",
+      "gflow_prompt": "Hands folded in humble namaskaram holding fresh tulasi and red hibiscus petals before glowing sanctum lamps, serene devotional emotion, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "வங்கக் கடல் கடைந்த மாதவன் பெருமை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பறை கொண்டு இன்புறும் நிலை",
+      "spoken_tamil": "கண்ணனுக்கு அழகிய அணிகலன்கள் பூட்டி, நாங்கள் அனைவரும் அவனோடு இணைந்து நற்செயல்களில் ஈடுபட வேண்டும் என்கிற ஆழமான வேண்டுதலை இந்தப் பாசுரம் முன்வைக்கிறது.",
+      "gflow_prompt": "Ancient bronze lamp stand flickering brightly inside granite temple hall with fragrant camphor smoke rising gently toward carved ceiling, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உலக நலன் வேண்டும் சாற்றுமுறை அருள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சங்கத் தமிழ் மாலை முப்பது",
+      "spoken_tamil": "இந்த முப்பது பாசுரங்களையும், பட்டர்பிரான் கோதை அருளிய சங்கத் தமிழ் மாலை முப்பதும் என ஆண்டாள் பெருமையோடு தமிழ் மொழிக்கும் சமர்ப்பிக்கிறாள்.",
+      "gflow_prompt": "Palm leaf manuscript tied with sacred turmeric thread resting beside silver bowl of sandalwood paste and jasmine buds on carved wooden table, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உலக நலன் வேண்டும் சாற்றுமுறை அருள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "எங்கும் திருவருள் பெறும் ஆசி",
+      "spoken_tamil": "உச்சகட்டமாக, இந்தப் பாடல்களைத் தவறாமல் உள்ளன்போடு பாடுபவர்கள் எங்கும் திருவருள் பெற்று இன்புறுவார்கள் என்ற மாபெரும் உலகப் பொதுநல ஆசியை வழங்குகிறாள்.",
+      "gflow_prompt": "Radiant golden sunbeams pouring through grand carved temple gopuram archway illuminating smiling families walking together in peace, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உலக நலன் வேண்டும் சாற்றுமுறை அருள்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "செங்கண் திருமுகத்து அருள்",
+      "spoken_tamil": "நான்கு முகங்களும் கொண்ட திருமாலின் செங்கண் அருளால், மழையும் வளமும் பெருகும், பசி பிணி நீங்கி எட்டுத் திசையும் நன்மை சூழும் எனப் பாசுரம் நிறைவடைகிறது.",
+      "gflow_prompt": "Lush green Cauvery delta paddy fields glistening with morning dew beside distant temple tower under soft golden sky, tranquil landscape, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உலக நலன் வேண்டும் சாற்றுமுறை அருள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உலக நலன் காக்கும் கருணை",
+      "spoken_tamil": "தனக்காக மட்டுமன்றி, இந்த உலகமே மகிழ்ச்சியோடு வாழ வேண்டும் என வேண்டிய கோதையின் கருணையே திருப்பாவை சாற்றுமுறையின் உயிர்நாடியாக விளங்குகிறது.",
+      "gflow_prompt": "Sacred temple tank water reflecting sunrise clouds and ancient stepped ghat bathed in warm amber light, serene South Indian atmosphere, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் ஒழுங்கும் பொதுநல மனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தொடர் முயற்சியின் வலிமை",
+      "spoken_tamil": "இன்றைய குடும்ப வாழ்விலும் பணியிடத்திலும், முப்பது நாட்கள் தொடர்ந்து ஒரு நல்ல பழக்கத்தைக் கடைப்பிடிப்பதே பெரும் மன வலிமையையும் ஒழுங்கையும் தரும்.",
+      "gflow_prompt": "Warm Tamil family breakfast scene on verandah with elders and children conversing happily in soft morning sun, traditional brass vessels, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் ஒழுங்கும் பொதுநல மனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கூடி இருந்து குளிரும் பண்பு",
+      "spoken_tamil": "வீட்டில் சின்னச் சின்ன மனஸ்தாபங்கள் வந்தாலும், எல்லோரும் ஒன்றாகச் சேர்ந்து இறைவனை நினைத்துப் பேசும்போது குடும்ப ஒற்றுமை தானாகவே மலரும்.",
+      "gflow_prompt": "Grandmother lighting traditional brass kuthuvilakku in home pooja room while younger family members watch respectfully, warm golden ambiance, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் ஒழுங்கும் பொதுநல மனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பணியில் நேர்மையும் பொதுநலமும்",
+      "spoken_tamil": "பணியிடத்தில் நாம் செய்யும் வேலையைக் கடமையாகக் கருதி முழு ஈடுபாட்டோடு செய்தால், அதனால் நம் குடும்பமும் சமூகமும் சேர்ந்து பயன்பெறும்.",
+      "gflow_prompt": "Skilled South Indian silk weaver working calmly on wooden handloom bathed in soft natural window light, intricate golden zari threads, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் ஒழுங்கும் பொதுநல மனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நிறைவான மனநிலை",
+      "spoken_tamil": "எப்போதும் என் தேவை என்ன என்று மட்டுமே சிந்திக்காமல், என்னால் மற்றவர்களுக்கு என்ன நன்மை செய்ய முடியும் என நினைக்கும்போது மனதில் நிறைவு பிறக்கும்.",
+      "gflow_prompt": "Devotee offering sweet rice pongal prasadam in dried banana leaf bowls to smiling neighbors outside village shrine, warm sunlight, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாட நன்றியும் திருக்கோவில் தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை நல்வாழ்த்துப் பயிற்சி",
+      "spoken_tamil": "இன்றைய எளிய பயிற்சியாக, காலையில் எழுந்ததும் இன்றைய நாள் அனைவருக்கும் இனிதாக அமைய வேண்டும் என மனதார வாழ்த்தித் தொடங்குங்கள்.",
+      "gflow_prompt": "Freshly drawn lotus rangoli at doorstep with glowing earthen diya and morning mist rising over peaceful Tamil street, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாட நன்றியும் திருக்கோவில் தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்புச் சொல்லால் மலரும் நாள்",
+      "spoken_tamil": "அருகில் இருப்பவர்களுக்கும், நண்பர்களுக்கும், பெரியவர்களுக்கும் இன்று ஒரு இனிமையான வாழ்த்துச் சொல்லிப் பாருங்கள், அந்த மகிழ்ச்சி உங்களிடம் திரும்பி வரும்.",
+      "gflow_prompt": "Two elderly South Indian friends greeting each other warmly with folded hands beside ancient banyan tree and stone mandapam, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாட நன்றியும் திருக்கோவில் தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஸ்ரீரங்கம் ஸ்ரீவில்லிபுத்தூர் தரிசனம்",
+      "spoken_tamil": "வாய்ப்பு கிடைக்கும்போது ஸ்ரீரங்கம் திருத்தலத்திலோ அல்லது ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் திருக்கோவிலிலோ சென்று, சாற்றுமுறைப் பாசுரங்களை நினைத்துத் தரிசனம் செய்யலாம்.",
+      "gflow_prompt": "Grand illuminated view of Srirangam Ranganathaswamy temple multi-tiered colorful gopurams glowing against deep twilight sky, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாட நன்றியும் திருக்கோவில் தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "எங்கும் திருவருள் பெற்று அனைவரும் இன்புற்று வாழ்வோம் என்கிற ஆண்டாளின் இனிய ஆசியோடு இன்றைய நாள் அமைதியாக மலரட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Serene sanctuary oil lamps reflecting on dark granite temple floor with scattered jasmine petals and peaceful golden light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

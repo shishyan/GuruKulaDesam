@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-02-02_thiruvellarai_pundarikakshan",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவெள்ளறை புண்டரீகாட்சப் பெருமாள்",
+  "temple_name_ta": "திருவெள்ளறை அருள்மிகு புண்டரீகாட்சப் பெருமாள் திருக்கோயில்",
+  "temple_name_en": "Sri Pundarikakshan Perumal Temple, Thiruvellarai, Tiruchirappalli",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருவெள்ளறை புண்டரீகாட்சப் பெருமாள்",
+  "intro_blessing_ta": "ஆதி வெள்ளறைப் பெருமாள் திருவடிகளே சரணம்! ஓம் நமோ நாராயணாய!",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருவெள்ளறை புண்டரீகாட்சப் பெருமாள் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-02-02)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Pundarikakshan_Perumal_Temple",
+  "wikimedia_search_queries": [
+    "Pundarikakshan Perumal Temple Thiruvellarai Swastika Well Gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரமும் தாயார் மரபும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "செண்பகவல்லித் தாயார் முன்னுரிமையும் பங்கயக் கண்ணன் திருமஞ்சனமும்!",
+      "callout": "செண்பகவல்லித் தாயார் முன்னுரிமையும் பங்கயக் கண்ணன் திருமஞ்சனமும்!",
+      "caption": "செண்பகவல்லித் தாயார் முன்னுரிமையும் பங்கயக் கண்ணன் திருமஞ்சனமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தரிசன நேரமும் பூஜைகளும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆதி வெள்ளறை புண்டரீகாட்சப் பெருமாள் கோயில் தரிசன நேரங்கள்!",
+      "callout": "ஆதி வெள்ளறை புண்டரீகாட்சப் பெருமாள் கோயில் தரிசன நேரங்கள்!",
+      "caption": "ஆதி வெள்ளறை புண்டரீகாட்சப் பெருமாள் கோயில் தரிசன நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பயண வழிகாட்டியும் விதிகளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ஸ்வஸ்திக் கிணறு மற்றும் திருவெள்ளறை பயண வழிகாட்டி!",
+      "callout": "ஸ்வஸ்திக் கிணறு மற்றும் திருவெள்ளறை பயண வழிகாட்டி!",
+      "caption": "ஸ்வஸ்திக் கிணறு மற்றும் திருவெள்ளறை பயண வழிகாட்டி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இணைத் திருத்தலங்களும் நிறைவும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "உத்தமர்கோவில் மும்மூர்த்தியும் கோவிலடி அப்பக்குடத்தானும்!",
+      "callout": "உத்தமர்கோவில் மும்மூர்த்தியும் கோவிலடி அப்பக்குடத்தானும்!",
+      "caption": "உத்தமர்கோவில் மும்மூர்த்தியும் கோவிலடி அப்பக்குடத்தானும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவெள்ளறை புண்டரீகாட்சப் பெருமாள் வழிகாட்டி!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருவெள்ளறை அருள்மிகு புண்டரீகாட்சப் பெருமாள் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, white granite hillock temple of Thiruvellarai Pundarikakshan Perumal glowing in warm dawn sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கத் திருநாள் சிறப்பு!",
+      "spoken_tamil": "இன்று தை பத்தொன்பதுஆம் நாள், செவ்வாய்க்கிழமை. தேய்பிறை ஏகாதசி திதியும் கேட்டை நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புண்ணிய நாளில், திருவரங்கத்திற்கும் முற்பட்ட ஆதி வெள்ளறை எனப் போற்றப்படும் திருவெள்ளறை திவ்விய தேசத்தை நாம் தரிசிக்க இருக்கிறோம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, ancient stone steps ascending the white rock hillock of Thiruvellarai framed by green palms and morning mist, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பெரியாழ்வார், திருமங்கையாழ்வார் பாடிய வெண்பாறைத் தலம்!",
+      "spoken_tamil": "பெரியாழ்வார் மற்றும் திருமங்கையாழ்வார் பாசுரங்களால் மங்களாசாசனம் செய்யப்பட்ட இத்தலம், வெண்ணிறப் பாறைக் குன்றின் மீது அமைந்த பழமையான திவ்விய தேசமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, sunlit Pallava rock-cut mandapam and sculpted granite pillars atop the Thiruvellarai hillock, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தந்திவர்ம பல்லவர் அமைத்த ஸ்வஸ்திக் பெருங்கிணறு!",
+      "spoken_tamil": "கிபி எண்ணூறாம் ஆண்டில் பல்லவ மன்னன் தந்திவர்மனால் அமைக்கப்பட்ட ஸ்வஸ்திக் வடிவ மாற்பிடுகு பெருங்கிணறும், குடைவரைச் சந்நிதிகளும், இராமானுஜர் மரபும் இத்தலத்தின் தொன்மைச் சான்றுகளாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, geometric stepped heritage Swastika water tank Marpidugu Perunkinaru built of dressed granite at Thiruvellarai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பதினெட்டுப் படியும் நாழிகை வாசல் கருவறையும்!",
+      "spoken_tamil": "பதினெட்டுப் படிகள், உத்திராயண தட்சிணாயன வாசல்கள், நான்கு நாழிகை வாசல்கள் கடந்து செல்லும் கருவறையில் செந்தாமரைக் கண்ணனாம் புண்டரீகாட்சன் சூரிய சந்திரர், பூமிதேவி, மார்க்கண்டேயர் சமேதராக அருள்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, sacred Vaishnava sanctum through carved stone zodiacal doorways glowing with golden oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "செண்பகவல்லித் தாயாருக்குப் பிரதான உரிமை!",
+      "spoken_tamil": "இத்தலத்தில் தாயாருக்குப் பிரதான உரிமை வழங்கப்பட்டுள்ளதால், செண்பகவல்லி எனும் பங்கயச்செல்வித் தாயார் முதலில் வீதியுலா வந்த பின்னரே பெருமாள் எழுந்தருளும் தனித்துவமான மரபு போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, ornate sanctum of Goddess Shenbagavalli Thayar adorned in crimson silk saree, gold jewels, and yellow champaka flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "செண்பக மணம் கமழும் சிறப்புத் திருமஞ்சனம்!",
+      "spoken_tamil": "ஏகாதசி, சனிக்கிழமை மற்றும் வெள்ளிக்கிழமைகளில் பெருமாளுக்கும் பங்கயச்செல்வித் தாயாருக்கும் திவ்விய தீர்த்தங்கள், பால், தேன், இளநீர் மற்றும் செண்பக மலர் மணம் கமழும் சந்தனக் கலவையால் திருமஞ்சனம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, brass abhishekam pots filled with sacred sandalwood paste and fragrant champaka petals inside ancient granite hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பங்குனி பிரம்மோற்சவத் தங்கக் கவச சேவை!",
+      "spoken_tamil": "பங்குனி பிரம்மோற்சவம் மற்றும் மார்கழி ஏகாதசி நாட்களில் தங்கக் கவசம், பட்டுப் பீதாம்பரம் மற்றும் செந்தாமரை மாலைகளுடன் பெருமாள் காட்சியளிக்கும் அலங்காரம் கண்களுக்குப் பெருவிருந்தாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, standing Vishnu deity adorned with red lotus garlands, golden kavacham, and glowing brass kuthuvilakku lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை ஆறு முப்பதுக்கு விஸ்வரூப தரிசனம்!",
+      "spoken_tamil": "இத்திருக்கோயிலில் காலை ஆறு முப்பது மணிக்கு நடை திறக்கப்பட்டு விஸ்வரூப தரிசனமும் காலைத் திருவாராதனமும் பக்திப் பரவசத்துடன் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, warm early morning rays illuminating the hilltop granite walls and brass lamps of Thiruvellarai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நண்பகல் பன்னிரண்டு முப்பது வரை தரிசனம்!",
+      "spoken_tamil": "காலை ஏழு முப்பது மணியிலிருந்து நண்பகல் பன்னிரண்டு முப்பது மணி வரை புண்டரீகாட்சன், பங்கயச்செல்வித் தாயார் மற்றும் குடைவரை சந்நிதி தரிசனம் நடைபெற்று மதியம் ஒரு மணிக்கு நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tranquil sunlit stone courtyard and Pallava cave shrine doorway at Thiruvellarai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு மணிக்கு நடை திறப்பும் சாயரட்சையும்!",
+      "spoken_tamil": "மாலை நான்கு மணிக்கு மீண்டும் நடை திறக்கப்பட்டு, மாலை ஆறு மணியளவில் சாயரட்சை தீபாராதனை பாரம்பரிய முறைப்படி நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, evening oil lamps flickering along the ancient stone gateways and mandapam of Thiruvellarai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு எட்டு மணிக்கு அர்த்தஜாமத் திருக்காப்பு!",
+      "spoken_tamil": "இரவு எட்டு மணி வரை பக்தர்கள் அமைதியுடன் தரிசனம் செய்து மகிழலாம். தொடர்ந்து அர்த்தஜாம நிவேதனத்துடன் திருக்காப்பு இடப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, deep dusk sky arching peacefully above the illuminated hilltop tower of Thiruvellarai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கட்டணமற்ற தரிசனமும் திருவரங்கம் வழிகாட்டுதலும்!",
+      "spoken_tamil": "இலவசப் பொது தரிசன வசதியுடன், அர்ச்சனை மற்றும் துளசி குங்குமப் பிரசாதச் சீட்டுகள் அடிவார அலுவலகத்தில் கிடைக்கின்றன. திருவரங்கம் கோயிலின் உபகோயிலான இதன் உபயங்களை அறநிலையத் துறை இணையதளத்தில் அறியலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, fresh sacred tulasi leaves and vermilion kumkum offered on brass trays inside a quiet stone mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்வஸ்திக் கிணறு தூய்மையும் பாரம்பரிய உடையும்!",
+      "spoken_tamil": "வெண்பாறைப் படிகளில் ஏறிச் சந்நிதியை அடைய வேண்டியிருப்பதாலும், பல்லவர் கால ஸ்வஸ்திக் கிணறு தொல்லியல் சிறப்பு வாய்ந்தது என்பதாலும் பாரம்பரிய உடையுடன் தூய்மையைப் பேணித் தரிசிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, pilgrims in traditional attire admiring the geometric Pallava stepped stone tank with reverence, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவரங்கம் மற்றும் திருச்சி இரயில் நிலையங்கள்!",
+      "spoken_tamil": "திருவரங்கம் இரயில் நிலையம் பதினான்கு கிலோமீட்டர் தொலைவிலும், திருச்சிராப்பள்ளி சந்திப்பு இரயில் நிலையம் இருபத்து நான்கு கிலோமீட்டர் தொலைவிலும் அமைந்துள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian heritage view, scenic countryside road winding through green fields toward the white granite hillock of Thiruvellarai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சத்திரம் பேருந்து மற்றும் திருச்சி விமான வழி!",
+      "spoken_tamil": "திருச்சி சத்திரம் பேருந்து நிலையத்திலிருந்து மண்ணச்சநல்லூர் வழியாகத் துறையூர் செல்லும் பேருந்துகளில் நாற்பது நிமிடத்தில் அடையலாம். திருச்சி விமான நிலையம் முப்பது கிலோமீட்டர் தொலைவில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, palm-fringed rural road in Tiruchirappalli district glowing under clear morning sunshine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மும்மூர்த்திகள் அருளும் உத்தமர்கோவில் திவ்விய தேசம்!",
+      "spoken_tamil": "திருவெள்ளறை செல்லும் வழியில் சிவன், பிரம்மா, விஷ்ணு என மும்மூர்த்திகளும் தனித்தனி சந்நிதிகளில் அருளும் உத்தமர்கோவில் திவ்விய தேசத்தில் சனிக்கிழமை மற்றும் ஏகாதசியில் சிறப்புத் திருமஞ்சனம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, historic Uthamar Koil temple gopuram and stone prakaram bathed in golden morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்ச அரங்கமான கோவிலடி அப்பக்குடத்தான்!",
+      "spoken_tamil": "காவிரிக் கரையில் பஞ்ச அரங்கத் தலங்களுள் ஒன்றான திருப்பேர்நகர் கோவிலடி அப்பக்குடத்தான் கோயிலில் ஏகாதசி மற்றும் சனிக்கிழமை மாலையில் சிறப்பு அபிஷேகமும் அப்பம் நைவேத்தியமும் நிகழ்த்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, riverside Chola temple at Koviladi with traditional brass plate of sweet appam offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆதி வெள்ளறைப் புண்ணிய யாத்திரை!",
+      "spoken_tamil": "திருவெள்ளறை, உத்தமர்கோவில் மற்றும் கோவிலடி ஆகிய தலங்களை ஒரே நாளில் தரிசிப்பது திருச்சி வட்டார வைணவ யாத்திரைக்குப் பெரும் நிறைவைத் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, warm golden oil lamps illuminating ancient Pallava rock inscriptions along granite walls, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புண்டரீகாட்சப் பெருமாள் திருவடிகளே சரணம்!",
+      "spoken_tamil": "ஆதி வெள்ளறையில் அருளும் செந்தாமரைக் கண்ணன் புண்டரீகாட்சப் பெருமாளும் செண்பகவல்லித் தாயாரும் நம் வாழ்வில் நலமும் வளமும் பொழிய அருளட்டும். ஓம் நமோ நாராயணாய!",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, serene starry night above the white granite hillock temple of Thiruvellarai, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

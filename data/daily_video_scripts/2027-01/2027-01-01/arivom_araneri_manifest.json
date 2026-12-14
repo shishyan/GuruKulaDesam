@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-01",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "கண்ணப்ப நாயனாரின் ஈடில்லா அன்பு",
+  "temple_name_ta": "கண்ணப்ப நாயனாரின் அன்பு",
+  "temple_name_en": "Arivom Araneri (2027-01-01)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • கண்ணப்ப நாயனாரின் ஈடில்லா அன்பு",
+  "intro_blessing_ta": "ஆடம்பரம் கடந்த உள்ளன்பே உயர்ந்த வழிபாடு",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "கண்ணப்ப நாயனாரின் ஈடில்லா அன்பு • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-01)",
+  "wikimedia_search_queries": [
+    "Srikalahasti Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "காளத்தி மலையும் திண்ணனின் எளிய வாழ்வும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பொன்முகலி ஆற்றங்கரையில் திண்ணன்",
+      "callout": "பொன்முகலி ஆற்றங்கரையில் திண்ணன்",
+      "caption": "பொன்முகலி ஆற்றங்கரையில் திண்ணன்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "வாய் நீரும் பூவும் படைத்த காட்டு வழிபாடு",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "அன்புக்கு ஆகம விதிகள் தடையல்ல",
+      "callout": "அன்புக்கு ஆகம விதிகள் தடையல்ல",
+      "caption": "அன்புக்கு ஆகம விதிகள் தடையல்ல",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "கண் தந்து கண்ணப்பரான திருவருள்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "நில்லாய் என் அப்பனே என்கிற ஓலம்",
+      "callout": "நில்லாய் என் அப்பனே என்கிற ஓலம்",
+      "caption": "நில்லாய் என் அப்பனே என்கிற ஓலம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "உள்ளன்பின் மேன்மையும் குடும்பப் பாசமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "எதிர்பார்ப்பில்லாத தூய அன்பு",
+      "callout": "எதிர்பார்ப்பில்லாத தூய அன்பு",
+      "caption": "எதிர்பார்ப்பில்லாத தூய அன்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "காளத்தி மலையும் திண்ணனின் எளிய வாழ்வும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கண்ணப்ப நாயனார் அன்பு",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், கண்ணப்ப நாயனாரின் அன்பு என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Dawn mist rising over forested Srikalahasti hill shrine and temple gopuram beside calm Swarnamukhi river, serene South Indian nature, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "காளத்தி மலையும் திண்ணனின் எளிய வாழ்வும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி பதினேழுஆம் நாள், வெள்ளிக்கிழமை. தேய்பிறை நவமி திதியும் சித்திரை நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Wild forest flowers, fresh green leaves, and sacred river water in clay pot arranged beside simple glowing stone lamp in dawn light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "காளத்தி மலையும் திண்ணனின் எளிய வாழ்வும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பக்தியின் சிகரம் திண்ணன்",
+      "spoken_tamil": "சேக்கிழார் பெருமான் அருளிய பெரியபுராணத்தில், பக்தியின் உச்சமாகவும் உள்ளன்பின் சிகரமாகவும் போற்றப்படுபவர் வேடர் குலத்தில் உதித்த திண்ணப்பர் என்கிற கண்ணப்ப நாயனார்.",
+      "gflow_prompt": "Lush green rocky hillside forest at sunrise with winding stone path ascending toward ancient stone shrine, soft golden rays, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "காளத்தி மலையும் திண்ணனின் எளிய வாழ்வும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கள்ளம் கபடமற்ற காட்டு இளைஞன்",
+      "spoken_tamil": "உடுப்பூர் வேடர் தலைவன் நாகனுக்கும் தத்தைக்கும் மகனாகப் பிறந்த திண்ணன், வேட்டையையும் காட்டு வாழ்வையும் மட்டுமே அறிந்த எளிய மனதுடைய இளைஞராக வளர்ந்தார்.",
+      "gflow_prompt": "Young sturdy South Indian forest hunter standing attentively beside shady ancient tree holding wooden bow, calm earnest gaze, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "வாய் நீரும் பூவும் படைத்த காட்டு வழிபாடு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காளத்தி நாதனைக் கண்ட தருணம்",
+      "spoken_tamil": "ஒரு நாள் வேட்டையாடிப் பொன்முகலி ஆற்றைக் கடந்து காளத்தி மலை மீது ஏறிய திண்ணன், அங்கே தனிமையில் வீற்றிருந்த சிவலிங்கத்தைக் கண்டதும் தன் வசமிழந்தார்.",
+      "gflow_prompt": "Ancient granite Shiva lingam resting peacefully beneath lush forest canopy on quiet mountain hilltop bathed in golden sunbeams, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "வாய் நீரும் பூவும் படைத்த காட்டு வழிபாடு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வாய் நீரால் செய்த அபிஷேகம்",
+      "spoken_tamil": "மந்திரமும் ஆகமமும் அறியாத திண்ணன், இந்த ஐயன் தனியே பசியோடு இருக்கிறாரே என உருகிக் காட்டில் சுனை நீரைத் தன் வாயில் நிரப்பி வந்து அபிஷேகம் செய்தார்.",
+      "gflow_prompt": "Clear mountain spring water cascading over dark mossy granite rocks amidst green forest ferns in crisp morning light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "வாய் நீரும் பூவும் படைத்த காட்டு வழிபாடு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அன்பால் படைத்த எளிய நைவேத்தியம்",
+      "spoken_tamil": "தலையில் சூடியிருந்த காட்டுப் பூக்களை எடுத்து இறைவனின் திருமுடியில் சாத்தி, வேட்டையாடிய இறைச்சியைச் சுவைத்துப் பார்த்துப் பக்குவமாகப் படைத்து வழிபட்டார்.",
+      "gflow_prompt": "Warm evening campfire embers softly illuminating forest clearing with woven leaf basket of wild forest blooms nearby, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "வாய் நீரும் பூவும் படைத்த காட்டு வழிபாடு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சிவகோசரியாரின் வியப்பும் சோதனையும்",
+      "spoken_tamil": "தினமும் காலையில் வந்த ஆகம அந்தணர் சிவகோசரியார், எவனோ அசுத்தம் செய்கிறானே என வருந்தி இறைவனிடம் முறையிட, சிவன் திண்ணனின் அன்பைக் காட்டத் திருவுளம் கொண்டார்.",
+      "gflow_prompt": "Elderly traditional temple priest with sacred ash stripes looking perplexed inside misty hilltop shrine in early morning stillness, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கண் தந்து கண்ணப்பரான திருவருள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கண்ணில் வழிந்த செங்குருதி",
+      "spoken_tamil": "அடுத்த நாள் திண்ணன் வந்தபோது, காளத்தி நாதரின் வலது கண்ணிலிருந்து ரத்தம் வழிவதைக் கண்டு பதறிப்போனார், பச்சிலை மருந்து வைத்தும் ரத்தம் நிற்கவில்லை.",
+      "gflow_prompt": "Dramatic shadowed close-up of ancient sacred stone shrine illuminated by single flickering earthen lamp in tense quietness, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கண் தந்து கண்ணப்பரான திருவருள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தன் கண்ணையே அப்பிய தியாகம்",
+      "spoken_tamil": "கண்ணுக்குக் கண்ணே மருந்து என நினைத்த திண்ணன், சற்றும் தயங்காமல் தன் கூரிய அம்பால் தன் வலது கண்ணைத் தோண்டி எடுத்து இறைவனின் கண்ணில் அப்பினார்.",
+      "gflow_prompt": "Close view of carved wooden arrow resting respectfully on dark stone altar beside fragrant red flowers and warm lamp light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கண் தந்து கண்ணப்பரான திருவருள்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இரண்டாம் கண்ணையும் தரும் உறுதி",
+      "spoken_tamil": "முதல் கண்ணில் ரத்தம் நின்றுவிட, இப்போது இறைவனின் இடது கண்ணிலும் ரத்தம் கசிந்ததும், தன் இடது கண்ணையும் எடுக்கப் பாதத்தை அடையாளமாக வைத்து அம்பை எடுத்தார்.",
+      "gflow_prompt": "Deep golden light beaming through ancient granite temple doorway highlighting unwavering devotion and serene forest silence, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கண் தந்து கண்ணப்பரான திருவருள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நில்லு கண்ணப்பா எனத் தடுத்த அருள்",
+      "spoken_tamil": "நில்லு கண்ணப்பா எனச் சிவபெருமானே நேரில் கரம் நீட்டித் தடுத்து, திண்ணனுக்குப் பார்வையும் முக்தியும் தந்து கண்ணப்ப நாயனார் என உலகம் போற்ற அருளினார்.",
+      "gflow_prompt": "Radiant divine golden sunbeams bursting through mist over Srikalahasti mountain shrine, uplifting sacred splendor, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "உள்ளன்பின் மேன்மையும் குடும்பப் பாசமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆடம்பரம் கடந்த உள்ளன்பு",
+      "spoken_tamil": "ஆடம்பர அலங்காரங்களை விடவும், வெளிச் சடங்குகளை விடவும், சுயநலமில்லாத உள்ளன்பே இறைவனுக்கு மிகவும் பிரியமானது என இவ்வரலாறு உணர்த்துகிறது.",
+      "gflow_prompt": "Simple earthen clay diya glowing brightly beside single lotus flower on clean stone step, quiet humility and beauty, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "உள்ளன்பின் மேன்மையும் குடும்பப் பாசமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடும்பத்தில் எதிர்பார்ப்பற்ற அன்பு",
+      "spoken_tamil": "நம் குடும்பத்திலும் கூட, பெரிய பரிசுப் பொருட்களை விடப் பெற்றோரிடமும் வாழ்க்கைத் துணையிடமும் காட்டும் அன்பான அக்கறையும் நேரமுமே உயர்ந்ததாகும்.",
+      "gflow_prompt": "Loving Tamil husband bringing warm cup of herbal tea to tired wife on sunlit verandah, sincere caring smile, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "உள்ளன்பின் மேன்மையும் குடும்பப் பாசமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தோற்றம் கடந்த மனித நேயம்",
+      "spoken_tamil": "பிறருடைய வெளிப்புறத் தோற்றத்தையோ படிப்பையோ பார்த்து அவர்களை எடைபோடாமல், அவர்களின் உள்ளத்தில் இருக்கும் நல்லெண்ணத்தை மதித்துப் பழக வேண்டும்.",
+      "gflow_prompt": "Warmly smiling village elder and city traveler conversing respectfully on shaded stone bench beside temple pond, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "உள்ளன்பின் மேன்மையும் குடும்பப் பாசமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உற்ற நேரத்தில் நிற்கும் உறவு",
+      "spoken_tamil": "நாம் நேசிக்கும் ஒருவருக்குத் துன்பம் வரும்போது, தயங்கி நின்று யோசிக்காமல் நம்மால் முடிந்த உதவியை உடனே செய்யத் துணிவதே உண்மையான உறவின் அடையாளம்.",
+      "gflow_prompt": "Two supportive friends walking shoulder to shoulder along peaceful sunlit rural path carrying groceries for elderly neighbor, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய அன்பும் காளஹஸ்தி தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "எதிர்பார்ப்பற்ற அன்புப் பயிற்சி",
+      "spoken_tamil": "இன்றைய எளிய பயிற்சியாக, எவ்வித எதிர்பார்ப்பும் இல்லாமல் உங்கள் குடும்பத்தில் உள்ள ஒருவருக்கு அன்பான சிறு உதவி அல்லது அக்கறை காட்டுங்கள்.",
+      "gflow_prompt": "Young son gently adjusting warm shawl over his smiling grandfather shoulders in peaceful morning home courtyard, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய அன்பும் காளஹஸ்தி தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "எளிய அன்பே சிறந்த மந்திரம்",
+      "spoken_tamil": "இறைவனை வழிபடும்போது எனக்குப் பெரிய மந்திரம் தெரியவில்லையே எனத் தயங்காமல், குழந்தையைப் போல மனம் திறந்து அன்போடு பேசினாலே போதும்.",
+      "gflow_prompt": "Devotee kneeling quietly in simple cotton attire before softly lit home altar with closed eyes and gentle smile, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய அன்பும் காளஹஸ்தி தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஸ்ரீகாளஹஸ்தி திருக்கோவில் தரிசனம்",
+      "spoken_tamil": "வாய்ப்பு கிடைக்கும்போது ஆந்திரப் பிரதேசத்தில் உள்ள ஸ்ரீகாளஹஸ்தி திருக்கோவிலுக்குச் சென்று, வாயு லிங்கத்தையும் மலை மீதுள்ள கண்ணப்பர் சந்நிதியையும் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Grand illuminated view of Srikalahasti Raja Gopuram rising majestically behind serene Swarnamukhi riverbank at golden twilight, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய அன்பும் காளஹஸ்தி தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "கள்ளமில்லாத அன்பும் கனிவான உள்ளமும் இருந்தால் இறைவனே நம்மைத் தேடி வருவார் என்கிற பேரமைதியோடு வாழ்வோம், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Peaceful hilltop granite stone shrine silhouetted against warm orange sunset sky with soft glowing lamps, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

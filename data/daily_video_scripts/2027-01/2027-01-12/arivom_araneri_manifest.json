@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-12",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "மெய்ப்பொருள் நாயனாரின் மன்னிப்பு",
+  "temple_name_ta": "மெய்ப்பொருள் நாயனாரின் மன்னிப்பு",
+  "temple_name_en": "Arivom Araneri (2027-01-12)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • மெய்ப்பொருள் நாயனாரின் மன்னிப்பு",
+  "intro_blessing_ta": "திருக்கோவிலூர் வீரட்டானேசுவரர் திருவடி போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "மெய்ப்பொருள் நாயனாரின் மன்னிப்பு • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-12)",
+  "wikimedia_search_queries": [
+    "Thirukovilur Veerattaneswarar Temple Thenpennai"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருக்கோவிலூர் மன்னர் மெய்ப்பொருள் நாயனார்",
+      "callout": "திருக்கோவிலூர் மன்னர் மெய்ப்பொருள் நாயனார்",
+      "caption": "திருக்கோவிலூர் மன்னர் மெய்ப்பொருள் நாயனார்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "வஞ்சக வேடமும் துரோகக் கத்தியும்",
+      "callout": "வஞ்சக வேடமும் துரோகக் கத்தியும்",
+      "caption": "வஞ்சக வேடமும் துரோகக் கத்தியும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "எல்லையில்லா மன்னிப்பும் நமது ஆள் என்ற குரலும்",
+      "callout": "எல்லையில்லா மன்னிப்பும் நமது ஆள் என்ற குரலும்",
+      "caption": "எல்லையில்லா மன்னிப்பும் நமது ஆள் என்ற குரலும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "கோபத்தைக் கடக்கும் பெருந்தன்மை",
+      "callout": "கோபத்தைக் கடக்கும் பெருந்தன்மை",
+      "caption": "கோபத்தைக் கடக்கும் பெருந்தன்மை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மெய்ப்பொருள் நாயனாரின் மன்னிப்பு",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், மெய்ப்பொருள் நாயனாரின் மன்னிப்பு என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden morning sunlight illuminating the ancient stone gopuram of Thirukovilur Veerattaneswarar Temple beside Thenpennai river, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி எட்டாம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை சதுர்த்தி திதியும் சதயம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil South Indian stone temple mandapam with sacred ash vibhuti tray and brass lamps at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருக்கோவிலூர் குறுநில மன்னர் சிறப்பு",
+      "spoken_tamil": "வீரட்டானேசுவரர் திருவடி போற்றி! சேதி நாட்டின் திருக்கோவிலூரை நீதி தவறாமல் அரசாண்ட குறுநில மன்னர் மெய்ப்பொருள் நாயனார் ஆவார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic ancient Chola-era palace entrance carved in granite with royal brass lamps glowing warmly, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவேடமே மெய்ப்பொருள் என்ற கொள்கை",
+      "spoken_tamil": "திருநீறும் உருத்திராட்சமும் அணிந்த சிவனடியார்களைக் கண்டால் சிவபெருமானாகவே கருதித் தரையில் விழுந்து வணங்கும் கொள்கை கொண்டவர் மெய்ப்பொருளார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic humble South Indian king wearing simple silk and sacred ash kneeling respectfully before visiting Shaivite saints, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பகைவன் முத்தநாதனின் வஞ்சகத் திட்டம்",
+      "spoken_tamil": "போர்க்களத்தில் மெய்ப்பொருளாரை நேருக்கு நேர் வெல்ல முடியாத பகைவனான முத்தநாதன், பொறாமை கொண்டு தந்திரமாக அவரை வீழ்த்தத் திட்டமிட்டான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic shadowy midnight courtyard outside palace stone walls with dramatic torchlight flickering against granite pillars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிவனடியார் வேடத்தில் மறைத்த வாள்",
+      "spoken_tamil": "மன்னரின் அடியார் பக்தியை அறிந்த முத்தநாதன், சிவனடியார் வேடம் பூண்டு ஓலைச்சுவடிக் கற்றைக்குள் கூரிய வாளை மறைத்து அரண்மனைக்குள் நுழைந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient palm-leaf scripture bundle tied with thick dark cord resting on a carved stone step under dim amber light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உபதேசம் கேட்கப் பணிந்த மன்னன்",
+      "spoken_tamil": "காவலன் தத்தன் தடுத்தும் அடியாரை உள்ளே அழைத்த மன்னர், தனி அறையில் ஆகம உபதேசம் கேட்கப் பணிந்து சாஷ்டாங்கமாக விழுந்து வணங்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene inner royal chamber bathed in soft oil lamp light with traditional woven floor mats and carved pillars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மார்பில் பாய்ந்த துரோக வாள்",
+      "spoken_tamil": "நூல் உபதேசிக்கிறேன் என நடித்த முத்தநாதன், வணங்கி எழுந்த மெய்ப்பொருளாரின் மார்பில் மறைத்து வைத்திருந்த கூரிய வாளால் கொடிய குத்து விட்டான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dramatic emotional moment of silent shock inside an ancient stone chamber as an oil lamp flickers wildly, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தத்தா நமது ஆள் என்ற கருணைக் குரல்",
+      "spoken_tamil": "ஓடிவந்த மெய்க்காப்பாளன் தத்தன் வஞ்சகனை வெட்டப் பாய்ந்தபோது, ரத்த வெள்ளத்தில் சரிந்த மன்னர் தத்தா நமது ஆள் வெட்டாதே எனத் தடுத்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic heroic South Indian royal guard pausing mid-motion with wide eyes as a noble wounded king raises a calm forgiving hand, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பாதுகாப்பாக எல்லை தாண்டி அனுப்பிய பண்பு",
+      "spoken_tamil": "அவர் அடியார் வேடத்தில் இருக்கிறார், எந்த ஆபத்தும் வராமல் ஊர் எல்லை வரை பாதுகாப்பாக அனுப்பி விட்டு வா என உயிர் போகும் வேளையிலும் ஆணையிட்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic solemn stone palace gateway at dawn as royal guards escort a trembling figure safely out toward distant hills, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மெய்ப்பொருள் தரிசனம் பெற்ற இறுதி கணம்",
+      "spoken_tamil": "அடியார் பத்திரமாகச் சென்றுவிட்டார் எனத் தத்தன் கூறிய பிறகே நிம்மதியடைந்த மெய்ப்பொருள் நாயனாருக்குச் சிவபெருமான் காட்சி தந்து ஆட்கொண்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic divine golden radiance descending into a tranquil temple chamber bringing deep peace to a serene noble face, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இன்னா செய்தாரையும் காத்த பெருந்தன்மை",
+      "spoken_tamil": "உயிரைக் குடித்த துரோகியையும் திருவேடத்திற்காக மன்னித்துப் பாதுகாத்த மெய்ப்பொருள் நாயனாரின் கருணை உலக வரலாற்றில் ஈடு இணையற்றது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm river Thenpennai flowing gently beneath ancient stone mandapam steps in warm morning sunshine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கோபத்தையும் பழிவாங்கும் எண்ணத்தையும் வெல்வது",
+      "spoken_tamil": "இக்கதை தரும் உயர்ந்த பாடம் இதுதான். நம்மை யாராவது புண்படுத்தினால் உடனே பதிலுக்குக் கோபப்படாமல் அமைதி காப்பதே உண்மையான மன வலிமை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene white lotus flower blooming cleanly in still morning temple pond water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உறவுகளில் மன்னிக்கும் பழக்கம்",
+      "spoken_tamil": "குடும்பத்திற்குள் சின்ன மனஸ்தாபம் வரும்போது, பழைய தவறுகளையே சுமந்து கொண்டிருக்காமல் மன்னித்து விட்டால் மட்டுமே வீட்டில் நிம்மதி நீடித்திருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm South Indian courtyard where family members sit together peacefully sharing morning filter coffee in brass tumblers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வேடத்தை அல்ல குணத்தை மதிக்கும் பண்பு",
+      "spoken_tamil": "மெய்ப்பொருளார் கடைசி மூச்சு வரை கொள்கையில் உறுதியாக நின்றது போல, நெருக்கடியான நேரத்திலும் நமது நேர்மையையும் அறத்தையும் விடக் கூடாது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm modern South Indian wooden work desk with neatly stacked documents and a small brass pooja ghanta, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பகைமை நம் மனதையே அரிக்கும்",
+      "spoken_tamil": "பிறர் மீது நாம் வளர்க்கும் கோபமும் பழிவாங்கும் எண்ணமும் அவர்களை விட நம்முடைய அமைதியையும் ஆரோக்கியத்தையுமே முதலில் கெடுக்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful forest canopy in early morning with gentle golden light beams clearing away lingering mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய மன்னிப்புப் பயிற்சி",
+      "spoken_tamil": "இன்று நாம் எடுக்க வேண்டிய உயர்ந்த பயிற்சி இதுதான். யார் மீதாவது நீண்ட நாட்களாக உள்ள கோபத்தையோ மனக்கசப்பையோ இன்று மன்னித்து விடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic person placing a hand calmly over heart in front of a warm glowing home pooja brass lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்பு வார்த்தை பேசும் நல்ல பழக்கம்",
+      "spoken_tamil": "மன்னித்ததோடு இன்று ஒரு நல்ல வார்த்தை பேசி முறிந்த உறவைப் புதுப்பித்துப் பாருங்கள், உங்கள் மனம் எவ்வளவு லேசாகிறது என்பதை உணர்வீர்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional South Indian brass lamp plate with fresh rose petals and fragrant sandalwood incense, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருக்கோவிலூர் வீரட்டானேஸ்வரர் கோவில்",
+      "spoken_tamil": "தென்பெண்ணை ஆற்றங்கரையில் உள்ள திருக்கோவிலூர் வீரட்டானேஸ்வரர் கோவிலுக்குச் சென்று, மெய்ப்பொருள் நாயனாரையும் பெருமானையும் வழிபட்டு வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic view of Thirukovilur Veerattaneswarar Temple ancient gopuram reflecting golden twilight sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "ஆபத்து நேரத்திலும் பழிவாங்காமல் அறத்தைக் காக்கும் மன்னிக்கும் மனமே நம்மைத் தெய்வப் பண்பிற்கு உயர்த்தும். அனைவரும் அமைதியோடு வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil sacred stone lamp pillar glowing softly beside a still South Indian river at dusk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

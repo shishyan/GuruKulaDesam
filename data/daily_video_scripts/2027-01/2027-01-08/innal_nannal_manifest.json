@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-08_thirukkarugavur_garbharakshambigai",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருக்கருகாவூர் கர்ப்பரட்சாம்பிகை திருக்கோயில்",
+  "temple_name_ta": "திருக்கருகாவூர் அருள்மிகு கர்ப்பரட்சாம்பிகை உடனுறை முல்லைவனநாதர் திருக்கோயில்",
+  "temple_name_en": "Garbharakshambigai Mullai Vananathar Temple, Thirukkarugavur",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருக்கருகாவூர் கர்ப்பரட்சாம்பிகை திருக்கோயில்",
+  "intro_blessing_ta": "ஓம் ஸ்ரீ கர்ப்பரட்சாம்பிகை தாயே சரணம்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருக்கருகாவூர் கர்ப்பரட்சாம்பிகை திருக்கோயில் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-08)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Garbharakshambigai_Temple",
+  "wikimedia_search_queries": [
+    "Garbharakshambigai Temple Thirukkarugavur gopuram Mullai Vananathar"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "புனுகுச் சட்ட நாதரும் நெய் பிரசாத அம்பிகையும்",
+      "callout": "புனுகுச் சட்ட நாதரும் நெய் பிரசாத அம்பிகையும்",
+      "caption": "புனுகுச் சட்ட நாதரும் நெய் பிரசாத அம்பிகையும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருக்கருகாவூர் ஆலய பூஜை நேரங்கள்",
+      "callout": "திருக்கருகாவூர் ஆலய பூஜை நேரங்கள்",
+      "caption": "திருக்கருகாவூர் ஆலய பூஜை நேரங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "நெய் பிரசாத முறையும் பயண வழிகாட்டியும்",
+      "callout": "நெய் பிரசாத முறையும் பயண வழிகாட்டியும்",
+      "caption": "நெய் பிரசாத முறையும் பயண வழிகாட்டியும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மலைக்கோட்டை தாயுமானசுவாமி மற்றும் திருவையாறு தலங்கள்",
+      "callout": "மலைக்கோட்டை தாயுமானசுவாமி மற்றும் திருவையாறு தலங்கள்",
+      "caption": "மலைக்கோட்டை தாயுமானசுவாமி மற்றும் திருவையாறு தலங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருக்கருகாவூர் கர்ப்பரட்சாம்பிகை திருக்கோயில்",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருக்கருகாவூர் அருள்மிகு கர்ப்பரட்சாம்பிகை உடனுறை முல்லைவனநாதர் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola granite gopuram of Thirukkarugavur temple surrounded by fragrant jasmine creepers and green Vettaru riverbanks at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாளும் தாயன்பு வழிபாடும்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி நான்குஆம் நாள், வெள்ளிக்கிழமை. வளர்பிறை பிரதமை திதியும் பூராடம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நன்னாளில், சுயம்பு முல்லைவனநாதர் புனுகுச் சட்ட வழிபாட்டையும் கர்ப்பரட்சாம்பிகை நெய் பிரசாதச் சிறப்பையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic brass vessel filled with pure golden cow ghee placed respectfully beside fresh white mullai jasmine garlands and glowing oil lamps on a stone threshold, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "தேவாரப் பாடல் பெற்ற வெட்டாற்றங்கரைத் தலம்",
+      "spoken_tamil": "வெட்டாற்றங்கரையில் அமைந்துள்ள திருக்கருகாவூர், சம்பந்தர் அப்பர் தேவாரமும் முதலாம் பராந்தகச் சோழன் கல்வெட்டும் கொண்ட காவிரித் தென்கரைத் தலமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient Parantaka Chola granite mandapam with carved stone pillars and serene morning sunbeams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "புற்று மண் லிங்கமும் கருக் காத்த அன்னையும்",
+      "spoken_tamil": "முல்லைக் கொடி படர்ந்த புற்று மண் லிங்கத்திற்குப் புனுகு மட்டும் சாத்தப்படுகிறது. வேதிகையின் கருவைக் காத்த கர்ப்பரட்சாம்பிகை மகப்பேறு அருளும் தாயாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene inner sanctum corridor softly illuminated by oil lamps with delicate white jasmine creepers motif carved in granite, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முல்லைவனநாதருக்குப் புனுகுச் சட்ட வழிபாடு",
+      "spoken_tamil": "சுயம்புப் புற்று மண் முல்லைவனநாதருக்கு நீர் அபிஷேகமின்றி, வளர்பிறை மற்றும் திங்கட்கிழமைகளில் தூய புனுகு சாத்தி வில்வ மாலை, வெண்பட்டு அணிவிக்கப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred swayambhu earth-mound Shiva Lingam gently adorned in pristine white silk cloth, fresh green bilva leaves, and glowing brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஏழடி உயர கர்ப்பரட்சாம்பிகை அலங்காரம்",
+      "spoken_tamil": "ஏழடி உயர கர்ப்பரட்சாம்பிகைக்குப் பால், இளநீர், தேன், மஞ்சள், சந்தன அபிஷேகமும் தங்கக் கவசம், செவ்வரளி மல்லிகை மலர் அலங்காரமும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tall graceful Goddess Garbharakshambigai with left hand resting on hip and right in abhaya mudra, draped in golden-yellow silk, gold kavacham, and fragrant mullai jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "திருவடிப் படி மெழுகலும் நெய் பிரசாதமும்",
+      "spoken_tamil": "மக்கட்பேறு வேண்டுவோர் அம்பிகையின் திருவடிப் படியைப் பசு நெய்யால் மெழுகிக் கோலமிட்டு, மந்திரிக்கப்பட்ட நெய் பிரசாதத்தைப் பெற்றுச் செல்கின்றனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean stone temple doorway threshold adorned with traditional white rice-flour kolam and shimmering brass ghee bowl lit by soft lamp glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "சுகப்பிரசவ விளக்கெண்ணெய் மற்றும் குங்குமப் பிரசாதம்",
+      "spoken_tamil": "சுகப்பிரசவம் வேண்டிப் பிரார்த்திக்கும் தாய்மார்களுக்கு அம்பிகை சந்நிதியில் பூஜிக்கப்பட்ட விளக்கெண்ணெய் பிரசாதமும் குங்குமமும் வழங்கப்படுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic brass ritual tray holding consecrated oil vessel, sacred crimson kumkum, and yellow turmeric wrapped neatly with fresh jasmine flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை மற்றும் மாலை நடை திறப்பு நேரம்",
+      "spoken_tamil": "காலை ஐந்து முப்பது மணி முதல் நண்பகல் பன்னிரண்டு முப்பது மணி வரையும், மாலை நான்கு மணி முதல் இரவு எட்டு முப்பது வரையும் நடை திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm early morning light shining onto Chola stone gopuram and flowering jasmine garden beside temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உஷத்காலம் மற்றும் நெய் பிரசாத பூஜை நேரம்",
+      "spoken_tamil": "ஆறு மணிக்கு உஷத்காலம், எட்டு முப்பதுக்குக் காலசந்தி, பதினொரு முப்பது முதல் பன்னிரண்டு பதினைந்து வரை உச்சிக்கால நெய் பிரசாத பூஜை நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm midday camphor lamp light inside granite sanctum illuminating floral garlands and brass vessels, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சை மற்றும் இரண்டாம் காலம்",
+      "spoken_tamil": "மாலை ஐந்து முப்பது மணிக்குச் சாயரட்சை சிறப்பு அலங்காரம் மற்றும் தீபாராதனையும், இரவு ஏழு மணிக்கு இரண்டாம் கால பூஜையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene twilight glow along carved stone pillars with tall brass kuthuvilakku lamps flickering gently, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அர்த்தஜாம பூஜையும் இரவு நடை சாத்தலும்",
+      "spoken_tamil": "இரவு எட்டு மணி முதல் எட்டு முப்பது மணி வரை அர்த்தஜாம பூஜை நிறைவுற்றுத் திருக்கோயில் நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic quiet night view of Thirukkarugavur temple courtyard bathed in soft golden oil lamp radiance, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரசாதச் சீட்டு மற்றும் தங்கத் தொட்டில் பதிவு",
+      "spoken_tamil": "பொது தரிசனம் இலவசம். நெய், விளக்கெண்ணெய் பிரசாதம், புனுகுச் சட்டம், தங்கத் தொட்டில் நேர்த்திக்கடனை அலுவலகக் கவுண்டரில் பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil temple mandapam with polished granite pathways and traditional brass lamp stands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பசு நெய் வழிபாடும் அமைதியான நெறியும்",
+      "spoken_tamil": "படி மெழுகும் தூய பசு நெய்யை ஆலய விதிப்படி பெற்று, பாரம்பரிய உடையணிந்து அமைதியாக வழிபடுவது திருக்கோயில் மரபாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful South Indian devotees in traditional attire quietly offering prayers near carved granite columns, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "பாபநாசம் இரயில் மற்றும் பேருந்து வழிகள்",
+      "spoken_tamil": "பாபநாசம் நிலையம் ஆறு, கும்பகோணம் மற்றும் தஞ்சாவூர் தலா இருபது கிலோமீட்டரில் உள்ளன. சாலியமங்கலம் வழியே கோயில் வாசல் வரை பேருந்துகள் வருகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic verdant Cauvery delta paddy fields and serene country road leading to Thirukkarugavur temple tower, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருச்சி விமான நிலையத்திலிருந்து பயணம்",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையத்திலிருந்து தஞ்சாவூர் வழியாக எழுபத்தைந்து கிலோமீட்டர் தொலைவில் ஒன்றரை மணி நேரத்தில் ஆலயத்தை அடையலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm golden hour view of rural Thanjavur temple gopuram surrounded by lush coconut palms, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருச்சி மலைக்கோட்டை தாயுமானசுவாமி கோயில்",
+      "spoken_tamil": "சுகப்பிரசவம் அருளிய திருச்சி மலைக்கோட்டை தாயுமானசுவாமி கோயிலிலும் வாழைத்தார் நேர்த்திக்கடனும் வெள்ளி அம்பிகை அபிஷேகமும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic historic Rockfort mid-hill granite mandapam glowing with warm lamps and floral offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருவையாறு தர்மசம்வர்த்தினி ஐயாறப்பர் கோயில்",
+      "spoken_tamil": "காவிரிக்கரை திருவையாறு ஐயாறப்பர் கோயிலில் வெள்ளி, பௌர்ணமியில் அறம் வளர்த்த நாயகிக்குச் சந்தனக் காப்பு மற்றும் சிறப்பு அலங்காரம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic gopuram and stone prakarams of Thiruvaiyaru temple beside the peaceful Kaveri river at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "தாய்மைப் பேற்றைக் காக்கும் கருணைத் தாய்",
+      "spoken_tamil": "நம்பிக்கையோடு திருவடியைச் சரணடையும் ஒவ்வொரு குடும்பத்தையும் கர்ப்பரட்சாம்பிகை தாயைப் போல அரவணைத்துக் காத்தருள்கிறாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene close view of glowing oil lamps, fragrant white mullai jasmine blossoms, and golden temple bell, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கர்ப்பரட்சாம்பிகையின் நிறைவான அருளாசி",
+      "spoken_tamil": "முல்லைவனநாதர் மற்றும் கர்ப்பரட்சாம்பிகை அருளால் இல்லங்களில் மழலைச் செல்வமும் நலமும் மகிழ்ச்சியும் பெருகட்டும். ஓம் ஸ்ரீ கர்ப்பரட்சாம்பிகை தாயே சரணம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm golden kuthuvilakku lamp flame illuminating fresh jasmine and sacred kumkum offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-14",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சிறிய அணிலின் பெரிய பக்தி",
+  "temple_name_ta": "அணில் செய்த உதவி",
+  "temple_name_en": "Arivom Araneri (2027-02-14)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • சிறிய அணிலின் பெரிய பக்தி",
+  "intro_blessing_ta": "சிறிதோ பெரிதோ நம் சக்திக்கு ஏற்பச் செய்யும் தூய சேவை எல்லாம் இறைவனின் அருளைப் பெறட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "சிறிய அணிலின் பெரிய பக்தி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-14)",
+  "wikimedia_search_queries": [
+    "Rameswaram Ramanathaswamy Temple Corridor"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ராமேஸ்வரம் கடற்கரையில் திருப்பணி",
+      "callout": "ராமேஸ்வரம் கடற்கரையில் திருப்பணி",
+      "caption": "ராமேஸ்வரம் கடற்கரையில் திருப்பணி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "அணிலின் முதுகில் விழுந்த திருக்கரம்",
+      "callout": "அணிலின் முதுகில் விழுந்த திருக்கரம்",
+      "caption": "அணிலின் முதுகில் விழுந்த திருக்கரம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சிறிய உதவியின் பெரிய மதிப்பு",
+      "callout": "சிறிய உதவியின் பெரிய மதிப்பு",
+      "caption": "சிறிய உதவியின் பெரிய மதிப்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அன்றாட வாழ்வில் எளிய தொண்டு",
+      "callout": "அன்றாட வாழ்வில் எளிய தொண்டு",
+      "caption": "அன்றாட வாழ்வில் எளிய தொண்டு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறிவோம் அறநெறி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், அணில் செய்த உதவி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic turquoise sea meeting sandy Rameswaram shoreline at golden dawn with majestic Ramanathaswamy temple towers in distance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று மாசி இரண்டாம் நாள், ஞாயிற்றுக்கிழமை. வளர்பிறை அஷ்டமி திதியும் கார்த்திகை நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred seashell, fresh jasmine garland, vibhuti, and brass morning lamp on granite temple step, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ராமசேது திருப்பணி",
+      "spoken_tamil": "ராமாயணத்தில் கடல் மீது திருப்பாலம் கட்டிய நிகழ்வில், மலைகளை விடப் பெரிதாகப் போற்றப்படுவது ஒரு சின்னஞ்சிறு அணிலின் தூய பக்தி.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil blue ocean horizon along Dhanushkodi sandbar glittering softly in early morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வானரப் படையின் பெரும் உழைப்பு",
+      "spoken_tamil": "இலங்கைக்குச் செல்ல நளன் தலைமையில் வானர வீரர்கள் பெரிய பெரிய மலைகளையும் பாறைகளையும் தூக்கி வந்து கடலில் பாலம் அமைத்துக் கொண்டிருந்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sunlit coastal shore where mighty golden-furred vanaras carefully place massive granite boulders into clear turquoise ocean waters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிறு அணிலின் பெரிய ஆசை",
+      "spoken_tamil": "அங்கே மரத்தில் இருந்த ஒரு சின்ன அணிலுக்கும், ஸ்ரீராமனின் இந்தப் புனிதப் பணியில் தன்னால் முடிந்த ஏதாவது ஒரு உதவியைச் செய்ய வேண்டும் என ஆசை பிறந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic adorable tiny Indian palm squirrel perched on coastal palm trunk watching sunlit sea bridge with bright curious eyes, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மணல் சுமந்த தூய சேவை",
+      "spoken_tamil": "கடற்கரை ஈர மணலில் உருண்டு தன் சிறிய உடலில் ஒட்டிய மணலோடு பாலத்தின் மீது ஓடி, கற்களுக்கு இடையே இருந்த சிறிய இடைவெளிகளில் அந்த மணலை உதறியது அணில்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic close-up photorealistic view of cute little squirrel gently shaking fine golden sand grains between giant coastal stones, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வானரங்களின் கேலிச் சிரிப்பு",
+      "spoken_tamil": "மலைகளைத் தூக்கும் எங்களுக்கு நடுவில் இந்தத் துளி மணல் என்ன செய்யப் போகிறது எனச் சில வானரங்கள் சிரித்து, அணிலை ஓரமாகத் தள்ளிவிட்டன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic towering muscular vanara glancing down amusedly while tiny squirrel retreats shyly onto smooth seaside boulder, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஸ்ரீராமனின் கருணைப் பார்வை",
+      "spoken_tamil": "தூரத்திலிருந்து இதை அனைத்தையும் பார்த்துக் கொண்டிருந்த ஸ்ரீராமன், புன்னகையோடு நடந்து வந்து அந்தச் சின்ன அணிலைத் தன் திருக்கரங்களில் அள்ளி எடுத்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene Sri Rama kneeling gracefully on sunlit seashore gently lifting tiny golden squirrel in compassionate hands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பயன்பட்ட மணல் துகள்கள்",
+      "spoken_tamil": "வீரர்களே, நீங்கள் வைத்த பெரும் பாறைகளுக்கு இடையே இருந்த சின்ன விரிசல்களை இந்த அணில் கொண்டு வந்த மணல்தானே இறுக்கமாக இணைத்தது என ராமன் உணர்த்தினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic macro view of fine coastal sand filling natural crevices between colossal boulders glistening in gentle waves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மூன்று கோடுகள் பெற்ற முத்திரை",
+      "spoken_tamil": "தூய அன்பால் மகிழ்ந்த ராமன் தன் மூன்று விரல்களால் அணிலின் முதுகை வருடிக் கொடுக்க, இன்றும் அணில்களின் முதுகில் அந்த மூன்று கோடுகள் அருள் அடையாளமாகத் திகழ்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic luminous close-up of tiny palm squirrel resting peacefully in warm sunlit palm showing three distinct golden-brown stripes along back, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வலிமை அல்ல உள்ளமே அளவு",
+      "spoken_tamil": "எவ்வளவு பெரிய செயலைச் செய்கிறோம் என்பதை விட, எவ்வளவு நேசத்தோடு செய்கிறோம் என்பதே இறைவன் பார்வையில் மிக உயர்ந்ததாக மதிக்கப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden sunrise reflection across calm Rameswaram sea water stretching toward endless horizon, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சிறு துளி பெருவெள்ளம்",
+      "spoken_tamil": "பெரிய கற்கள் இல்லாவிட்டால் பாலம் இல்லை. ஆனால் சின்ன மணலும் கலவையும் இல்லாவிட்டால் அந்தப் பாலத்தில் உறுதி இல்லை என்பதே இயற்கையின் நியதி.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene coastal stone steps leading to calm sparkling bay framed by swaying palm silhouettes, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நம்மிடம் இருக்கும் தயக்கம்",
+      "spoken_tamil": "நம் அன்றாட வாழ்விலும் நாம் பல நேரங்களில், என்னிடம் பெரிய பணம் இல்லையே, என்னால் என்ன பெரிய உதவி செய்ய முடியும் எனத் தயங்கி நின்று விடுகிறோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian college student sitting on wooden bench looking thoughtfully at community charity box, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிறு செயலின் பெரிய தாக்கம்",
+      "spoken_tamil": "பசியோடு இருப்பவருக்குக் கொடுக்கும் ஒரு வாழைப்பழம், வழி தவறியவருக்குக் காட்டும் சரியான திசை, சோகமாக இருப்பவரிடம் பேசும் இரண்டு ஆறுதல் வார்த்தை கூடப் பெரிய உதவிதான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm Tamil neighborhood scene where young person kindly helps elderly neighbor carry grocery cloth bag, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குழந்தைகளுக்குக் கற்றுத் தரும் பாடம்",
+      "spoken_tamil": "பெரிய காரியங்களை மட்டுமே பாராட்டாமல், வீட்டில் குழந்தைகள் செய்யும் சின்ன உதவிகளையும் மதித்துப் பாராட்டினால் அவர்களிடம் சேவை மனப்பான்மை வளரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic joyful South Indian living room where father praises young daughter for neatly arranging family books, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மற்றவர் உழைப்பை மதியுங்கள்",
+      "spoken_tamil": "ஒரு நிறுவனம் அல்லது குடும்பம் சிறப்பாக இயங்க உயர் அதிகாரிகள் மட்டுமல்ல, ஒவ்வொரு சின்னப் பணியைச் செய்பவரின் பங்களிப்பும் அணிலின் மணல் போல அவசியமானது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic harmonious South Indian temple festival preparation where elders and youths weave flower garlands together joyfully, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய அணில் சேவை",
+      "spoken_tamil": "உதவி சிறிதோ பெரிதோ தயங்காதீர்கள். இன்று உங்கள் சக்திக்கு ஏற்ப உங்களால் முடிந்த ஒரு சின்ன நல்ல உதவியை யாருக்காவது மகிழ்ச்சியோடு செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean brass bowl of water placed out in shady courtyard balcony for thirsty birds in warm sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ராமேஸ்வரம் தரிசனம்",
+      "spoken_tamil": "ராமேஸ்வரம் ராமநாதசுவாமி திருக்கோவிலுக்கும் தனுஷ்கோடி கடற்கரைக்கும் செல்லும்போது, அணிலுக்கு அருளிய ஸ்ரீராமனின் அன்பை மனதில் எண்ணி வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic iconic pillared corridor of Rameswaram Ramanathaswamy temple bathed in warm golden morning light shafts, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "எளிய பணியே உயர்ந்த வழிபாடு",
+      "spoken_tamil": "நாம் செய்யும் ஒவ்வொரு சின்ன நற்செயலும் இறைவன் நம் உள்ளத்தை வருடிக் கொடுக்கும் ஆசீர்வாதமாக மாறும் என்பதை உணர்ந்து வாழ்வோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful ocean waves lapping softly on golden sands under serene clear blue morning sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "ராமநாதசுவாமியும் ஸ்ரீராமரும் உங்கள் எளிய சேவைகளை ஏற்று இல்லத்தில் அளவற்ற மகிழ்ச்சியைத் தரட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic glowing sacred brass deepam surrounded by coastal seashells and fresh jasmine blossoms at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

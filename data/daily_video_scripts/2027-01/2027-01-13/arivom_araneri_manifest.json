@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-13",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "அமர்நீதி நாயனாரின் கோவணம்",
+  "temple_name_ta": "அமர்நீதி நாயனாரின் கோவணம்",
+  "temple_name_en": "Arivom Araneri (2027-01-13)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • அமர்நீதி நாயனாரின் கோவணம்",
+  "intro_blessing_ta": "திருநல்லூர் கல்யாணசுந்தரப் பெருமான் திருவடி போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "அமர்நீதி நாயனாரின் கோவணம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-13)",
+  "wikimedia_search_queries": [
+    "Nallur Kalyanasundareswarar Temple Thanjavur"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பழையாறை அமர்நீதியாரின் அடியார் தொண்டு",
+      "callout": "பழையாறை அமர்நீதியாரின் அடியார் தொண்டு",
+      "caption": "பழையாறை அமர்நீதியாரின் அடியார் தொண்டு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "நம்பிக்கையாய் ஒப்படைத்த கோவணமும் சோதனையும்",
+      "callout": "நம்பிக்கையாய் ஒப்படைத்த கோவணமும் சோதனையும்",
+      "caption": "நம்பிக்கையாய் ஒப்படைத்த கோவணமும் சோதனையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தராசில் ஏறிய குடும்பமும் முக்திப் பேறும்",
+      "callout": "தராசில் ஏறிய குடும்பமும் முக்திப் பேறும்",
+      "caption": "தராசில் ஏறிய குடும்பமும் முக்திப் பேறும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நம்பிக்கை நாணயமும் பிறர் பொருள் பாதுகாப்பும்",
+      "callout": "நம்பிக்கை நாணயமும் பிறர் பொருள் பாதுகாப்பும்",
+      "caption": "நம்பிக்கை நாணயமும் பிறர் பொருள் பாதுகாப்பும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அமர்நீதி நாயனாரின் கோவணம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், அமர்நீதி நாயனாரின் கோவணம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm morning sunlight shining across the historic Chola gopuram of Nallur Kalyanasundareswarar Temple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஒன்பதுஆம் நாள், புதன்கிழமை. வளர்பிறை பஞ்சமி திதியும் பூரட்டாதி நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene South Indian temple entrance with carved stone steps and glowing brass lamps in soft dawn mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பழையாறை வணிகரின் சிவபக்தி",
+      "spoken_tamil": "திருநல்லூர் பெருமான் திருவடி போற்றி! பழையாறையில் பொன், மணி, பட்டாடைகள் வாணிகம் செய்த அமர்நீதி நாயனார், செல்வத்தைச் சிவத்தொண்டிற்கே செலவிட்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient Chola textile and gem merchant pavilion filled with rolled silk garments and gleaming brass weighing scales, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருநல்லூர் திருவிழா மடம்",
+      "spoken_tamil": "திருநல்லூர் திருவிழாவில் அடியார்களுக்கு அன்னதானமும் கோவணமும் வழங்கி வந்த அவரது நேர்மையை உலகுக்குக் காட்டச் சிவன் திருவுளம் கொண்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic festive South Indian temple pilgrim rest house with stone pillars, banana leaves, and warm charity service, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மழையிலிருந்து காக்கக் கொடுத்த கோவணம்",
+      "spoken_tamil": "பிரம்மச்சாரி அந்தணர் வடிவில் வந்த சிவன், தமது ஈரமான கோவணம் ஒன்றை அமர்நீதியாரிடம் கொடுத்து மழையில் நனையாமல் பத்திரமாக வைக்கச் சொன்னார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic young radiant Vedic scholar handing a folded white cotton cloth carefully to a humble merchant inside a temple mandapam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாயமாக மறைந்த நம்பிக்கை அடைக்கலம்",
+      "spoken_tamil": "அந்த எளிய கோவணத்தை ஒரு தனிப் பெட்டியில் அமர்நீதியார் பாதுகாத்து வைத்தார். ஆனால் இறைவன் திருவிளையாடலால் அந்தக் கோவணம் மாயமாக மறைந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic antique carved wooden treasure chest open inside a dimly lit room revealing empty velvet interior in gentle lamp glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சாதாரண ஆடைக்குப் பதில் பொன் ஏற்க மறுப்பு",
+      "spoken_tamil": "நீராடித் திரும்பிய அந்தணர் கோவணத்தைக் கேட்டார். கோவணம் காணாமல் பதறிய அமர்நீதியார், அதற்குப் பதிலாகப் பட்டாடையும் பொன்னும் கொடுக்க முன்வந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic distressed merchant offering folded golden silk and gleaming coins humbly while a serene scholar shakes his head gently, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கோவணத்தின் எடைக்குச் சமமான சவால்",
+      "spoken_tamil": "பிறர் நம்பித் தந்ததைத் தொலைத்த பழி நீங்க, என்னிடம் உள்ள மற்றொரு கோவணத்தின் எடைக்குச் சமமாக வேறு கோவணம் கொடுங்கள் எனத் தராசு வரவழைத்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic large traditional brass balance scale suspended from a carved wooden beam inside a sunlit South Indian pillared hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "செல்வம் அனைத்தும் வைத்தும் அசையாத் தராசு",
+      "spoken_tamil": "ஒரு தட்டில் கோவணம் வைக்கப்பட்டது. மறுதட்டில் ஆயிரக்கணக்கான ஆடைகளையும் பொன் நகைகளையும் சொத்துக்களையும் வைத்தும் தராசு சிறிதும் அசையவில்லை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden jewelry, silk bundles, and brass vessels piled high on one pan of a large scale while the other pan holds a single white cloth, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மனைவி மகனுடன் தராசில் ஏறிய தியாகம்",
+      "spoken_tamil": "பொருள் தோற்றதால் அமர்நீதியார் மனைவி மகனோடு சிவநாமம் ஓதித் தராசுத் தட்டில் ஏறி நின்ற மறுநொடி, இரு தட்டுகளும் சம எடைக்கு வந்தன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene family standing together peacefully with folded hands on a large wooden balance platform bathed in radiant golden glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தராசே விமானமாக மாறிய அற்புதம்",
+      "spoken_tamil": "நேர்மையை உயிரினும் மேலாக மதித்த அமர்நீதியார் குடும்பத்திற்குத் திருநல்லூர் கல்யாணசுந்தரர் காட்சி தந்து, தராசையே விமானமாக்கி முக்தி அருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic divine light streaming down from golden clouds onto Nallur temple vimana with celestial temple ghantas and flower showers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சிறிய பொருளுக்கும் உரிய பெரிய பொறுப்பு",
+      "spoken_tamil": "நம்பி ஒப்படைக்கப்பட்ட பொருளின் விலையை விட அந்த நம்பிக்கையே பெரிது என்பதை அமர்நீதியாரின் தியாகம் நமக்கு உணர்த்துகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful ancient stone sanctum corridor of Nallur temple lit by warm rows of brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நாணயமே வணிகத்தின் உயிர்நாடி",
+      "spoken_tamil": "இக்கதை சொல்லும் முக்கியப் பாடம் இதுதான். சின்ன விஷயமோ பெரிய விஷயமோ, பிறர் நம் மீது வைக்கும் நம்பிக்கையைக் காப்பதே மனிதனின் மதிப்பு.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic spotless traditional wooden shop counter with a balanced brass scale and fresh marigold flowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவல் பொருளைப் பாதுகாக்கும் பண்பு",
+      "spoken_tamil": "நண்பர்களிடமோ உறவினர்களிடமோ புத்தகமோ பொருளோ இரவல் வாங்கினால், அதை நம் சொந்தப் பொருளை விடக் கவனமாகப் பாதுகாத்துத் திரும்பத் தர வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean wooden desk where a neatly wrapped book and small brass box wait to be returned respectfully, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அலுவலகப் பொறுப்பில் நேர்மை",
+      "spoken_tamil": "பணியிடத்தில் நிறுவனத்தின் நேரத்தையும் பொருட்களையும் அடைக்கலமாக எண்ணி வீணாக்காமல் நேர்மையாகக் கையாள்வது உயர்ந்த தர்மமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful modern office workspace organized cleanly with natural morning sunlight through wooden blinds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "எடை போட முடியாத உண்மையான அன்பு",
+      "spoken_tamil": "உலகத்துப் பொன்னும் பொருளும் ஒருபோதும் உண்மையான பக்திக்கும் நேர்மைக்கும் ஈடாகாது என்பதையே அமர்நீதியாரின் தராசு பறைசாற்றுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm lotus pond outside a village temple reflecting crystal clear morning skies, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய நம்பிக்கை காக்கும் செயல்",
+      "spoken_tamil": "இன்று நாம் செய்ய வேண்டிய எளிய நல்ல செயல் இதுதான். பிறரிடம் வாங்கி இன்னும் திருப்பிக் கொடுக்காத ஒரு பொருளை நன்றியோடு திருப்பிக் கொடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm handshake as one neighbor politely returns a neatly kept book and woven basket to another at a sunny porch, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தராசு போலச் சமநிலை மனம்",
+      "spoken_tamil": "வாழ்வில் இன்பம் வந்தாலும் துன்பம் வந்தாலும் அந்தத் தராசு போல மனம் சாயாமல் சமநிலையோடு இருக்க இறைவனிடம் பிரார்த்திப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic single steady brass oil flame burning upright without flicker inside a peaceful temple alcove, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நல்லூர் கல்யாணசுந்தரேஸ்வரர் திருக்கோவில்",
+      "spoken_tamil": "பாபநாசம் அருகிலுள்ள நல்லூர் கல்யாணசுந்தரேஸ்வரர் திருக்கோவிலுக்குச் சென்று, அமர்நீதி நாயனார் சந்நிதியையும் பெருமானையும் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene view of Nallur Kalyanasundareswarar Temple stone tower surrounded by lush Cauvery delta greenery, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "பிறர் நம்பி ஒப்படைத்த பொருளையும் பொறுப்பையும் உயிரினும் மேலாகக் காப்பவர்களுக்கு இறையருள் என்றும் நிறைந்திருக்கும். அனைவரும் நலமுடன் வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene twilight temple gopuram silhouette above glowing golden oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

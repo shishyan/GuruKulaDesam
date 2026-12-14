@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-21",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "வைகுண்ட ஏகாதசி சொர்க்கவாசல்",
+  "temple_name_ta": "வைகுண்ட ஏகாதசி – சொர்க்கவாசல் திறப்பு",
+  "temple_name_en": "Arivom Araneri (2026-12-21)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • வைகுண்ட ஏகாதசி சொர்க்கவாசல்",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "வைகுண்ட ஏகாதசி சொர்க்கவாசல் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-21)",
+  "wikimedia_search_queries": [
+    "Srirangam Ranganathaswamy Temple Rajagopuram Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "பத்ம புராண வரலாறு",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "முரன் வதமும் ஏகாதசி தேவியின் தோற்றமும்!",
+      "callout": "முரன் வதமும் ஏகாதசி தேவியின் தோற்றமும்!",
+      "caption": "முரன் வதமும் ஏகாதசி தேவியின் தோற்றமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "ஸ்ரீரங்கம் பரமபத வாசல்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "நம்மாழ்வாருக்கு முக்தி தந்த சொர்க்கவாசல்!",
+      "callout": "நம்மாழ்வாருக்கு முக்தி தந்த சொர்க்கவாசல்!",
+      "caption": "நம்மாழ்வாருக்கு முக்தி தந்த சொர்க்கவாசல்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "விரதமும் மனக்கட்டுப்பாடும் தரும் உயர்வு!",
+      "callout": "விரதமும் மனக்கட்டுப்பாடும் தரும் உயர்வு!",
+      "caption": "விரதமும் மனக்கட்டுப்பாடும் தரும் உயர்வு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஸ்ரீரங்கம் ரங்கநாதர் ஆலயப் பெருமை!",
+      "callout": "ஸ்ரீரங்கம் ரங்கநாதர் ஆலயப் பெருமை!",
+      "caption": "ஸ்ரீரங்கம் ரங்கநாதர் ஆலயப் பெருமை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வைகுண்ட ஏகாதசி சொர்க்கவாசல்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், வைகுண்ட ஏகாதசி, சொர்க்கவாசல் திறப்பு என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, grand historic Srirangam temple stone archway illuminated by golden festival lamps and floral garlands at early dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புனித ஏகாதசி திதி",
+      "spoken_tamil": "இன்று மார்கழி ஆறாம் நாள், திங்கட்கிழமை. வளர்பிறை துவாதசி திதியும் பரணி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, radiant brass oil lamps and fresh green tulsi garlands adorning an ancient Vaishnava temple threshold in morning mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "ஏகாதசி சிறப்பு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மார்கழி வளர்பிறை",
+      "spoken_tamil": "ஆண்டு முழுவதும் வரும் ஏகாதசி திதிகளில், மார்கழி மாத வளர்பிறையில் வரும் வைகுண்ட ஏகாதசி முக்கோடி ஏகாதசி என்றும் மிக உயர்ந்த முக்தி நாளாகவும் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, towering colorful Srirangam Rajagopuram rising into soft golden sunrise sky surrounded by sacred Kaveri greenery, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "பத்ம புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தேவர்களின் துயரம்",
+      "spoken_tamil": "பத்ம புராணத்தில் கூறப்பட்டுள்ள வரலாற்றின்படி, முரன் என்ற கொடிய அசுரன் தேவர்களையும் முனிவர்களையும் துன்புறுத்தி வந்ததால், அனைவரும் மகாவிஷ்ணுவிடம் தஞ்சம் புகுந்தனர்.",
+      "gflow_prompt": "Widescreen cinema still, dramatic dawn clouds over ancient South Indian rocky mountain shrine lit by sacred golden rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "ஏகாதசி சக்தி அவதாரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "யோக நித்திரை ரகசியம்",
+      "spoken_tamil": "மகாவிஷ்ணு முரனுடன் போர் புரிந்து சற்று இளைப்பாறப் பத்ரிகாசிரமக் குகையில் யோக நித்திரையில் ஆழ்ந்தபோது, தந்திரமாகத் தாக்க வந்த முரனைப் பெருமாளின் உடலிலிருந்து தோன்றிய பெண் சக்தி அழித்தாள்.",
+      "gflow_prompt": "Widescreen cinema still, serene stone cave shrine glowing softly with golden divine light and sacred brass lamps amid peaceful mountain foliage, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "இறைவனின் வரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஏகாதசி திருநாமம்",
+      "spoken_tamil": "அந்தச் சக்தி ஏகாதசி திதியில் தோன்றியதால் அவளுக்கு ஏகாதசி எனப் பெயரிட்ட பெருமாள், இந்நாளில் விரதம் இருந்து வழிபடுவோருக்கு வைகுண்டப் பதவி கிடைக்கும் என அருள் செய்தார்.",
+      "gflow_prompt": "Widescreen cinema still, luminous brass conch and golden discus motifs glowing softly in warm temple sanctum incense mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "நம்மாழ்வார் மோட்சம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவாய்மொழிப் பெருமை",
+      "spoken_tamil": "தென்னிந்திய வைணவ மரபில், தமிழ் வேதமான திருவாய்மொழியை அருளிய நம்மாழ்வாருக்கு ஸ்ரீரங்கத்தில் பரமபத வாசலைத் திறந்து பெருமாள் முக்தி அளித்த திருநாளாகவும் இது கொண்டாடப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, ancient carved granite mandapam corridor in Srirangam decorated with white jasmine strings and brass hanging lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சொர்க்கவாசல் தரிசனம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ரங்கநாதர் உலா",
+      "spoken_tamil": "அதிகாலையில் ரத்தின அங்கி அணிந்து வரும் நம்பெருமாள், வடக்குப் புறமுள்ள பரமபத வாசலைக் கடந்து ஆயிரங்கால் மண்டபத்தில் எழுந்தருளும்போது லட்சக்கணக்கான பக்தர்கள் பரவசம் அடைகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, majestic illuminated temple pillared hall draped in silk curtains and fragrant marigold festoons at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "வாசலின் உட்பொருள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அக வாசல் திறப்பு",
+      "spoken_tamil": "வெளியில் இருக்கும் கற்களால் ஆன சொர்க்கவாசலைக் கடப்பது ஒரு அடையாளம் மட்டுமே, நம் உள்ளத்தில் இருக்கும் அறியாமைக் கதவைத் திறந்து இறைவனை வரவேற்பதே உண்மையான சொர்க்கவாசல் திறப்பாகும்.",
+      "gflow_prompt": "Widescreen cinema still, radiant sunrise beams streaming cleanly through an open antique temple wooden gateway into golden interior light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "முரன் என்ற குணம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அசுர எண்ணங்களை வெல்லல்",
+      "spoken_tamil": "புராணத்தில் வரும் முரன் என்பது மனித மனத்தில் தோன்றும் பேராசை, சினம், பொறாமை ஆகிய தீய குணங்களே. அவற்றைத் தூய விவேக சக்தியால் வெல்வதே ஏகாதசி விரதத்தின் மையம்.",
+      "gflow_prompt": "Widescreen cinema still, steady golden ghee flame illuminating an ornate brass lamp against a serene dark granite backdrop, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "பகல்பத்து இராப்பத்து",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தமிழ் மறையின் சிறப்பு",
+      "spoken_tamil": "பகல்பத்து இராப்பத்துத் திருவிழாவில் ஆழ்வார்களின் தமிழ் பாசுரங்களுக்கு இறைவனே செவிமடுத்து மகிழ்கிறான் என்பது, பக்தியின் மொழிக்கு எப்போதும் உயர்வு உண்டு என்பதைக் காட்டுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, sacred palm-leaf Thiruvaymozhi scripts wrapped in red silk beside fresh tulsi leaves and sandalwood paste, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கண்விழிப்புத் தத்துவம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தூய விழிப்புணர்வு",
+      "spoken_tamil": "ஏகாதசி இரவில் தூங்காமல் இறை நாமத்தை உச்சரிப்பது, உடல் சுகங்களைத் தாண்டி ஆன்மிக விழிப்புணர்வோடு வாழப் பழகும் சிறந்த பயிற்சியாகும்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil midnight temple courtyard illuminated by gentle flickering oil lamps and silver moonlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "விரதமும் மனத் தூய்மையும்",
+      "spoken_tamil": "விரதமும் கட்டுப்பாடும் மனதைத் தூய்மைப்படுத்தி உயர்ந்த நிலையைத் தரும். உண்ணாவிரதம் என்பது வயிற்றுக்கு ஓய்வு கொடுப்பது மட்டுமன்றிப் புலன்களுக்கும் அமைதியான பயிற்சி தருகிறது.",
+      "gflow_prompt": "Widescreen cinema still, clean sunlit traditional veranda with a copper water pot, fresh tulsi pot, and peaceful morning shadow lines, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "உணவும் எண்ணமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "எளிய உணவுப் பழக்கம்",
+      "spoken_tamil": "மாதத்திற்கு இரு முறையாவது எளிய உணவு உண்டு வயிற்றுக்கு ஓய்வு தரும்போது உடல் நலமும் சீராகிறது, கோபமும் சோம்பலும் குறைந்து சிந்தனை கூர்மையடைகிறது.",
+      "gflow_prompt": "Widescreen cinema still, fresh ripe seasonal fruits and holy tulsi water in a gleaming bronze bowl beside a subtle ghee lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "டிஜிட்டல் விரதம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மனதைக் காக்கும் கட்டுப்பாடு",
+      "spoken_tamil": "இன்றைய காலகட்டத்தில் உணவோடு சேர்த்து தேவையற்ற செய்திகளையும் கைபேசிப் பயன்பாட்டையும் குறைத்துப் பேசாமல் அமைதியாக இருப்பதும் மிகச் சிறந்த மனக் கட்டுப்பாடாகும்.",
+      "gflow_prompt": "Widescreen cinema still, calm open veranda overlooking a quiet garden with wind chimes and sunlit granite bench, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "நேர்மைக் கதவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நல்ல எண்ணங்கள்",
+      "spoken_tamil": "யார் மீதும் வெறுப்புப் பாராட்டாமல், நமது கடமைகளை நேர்மையோடும் பொறுமையோடும் செய்து வந்தால் நம் வீட்டிற்குள்ளேயே நிம்மதியான சொர்க்கம் உருவாகிவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, golden afternoon sunbeams illuminating a traditional wooden home threshold adorned with fresh mango leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இனிமையான சிந்தனை",
+      "spoken_tamil": "இன்று இயன்ற அளவு எளிய உணவும் தூய சிந்தனையுமாக இருந்து, கடுமையான சொற்கள் எதுவும் பேசாமல் இனிமையான மனநிலையோடு நாளைக் கழியுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene close view of glowing brass lamp flame beside lotus buds and tulsi garland in peaceful home altar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்ரீரங்கம் ரங்கநாதர் கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது ஸ்ரீரங்கம் ரங்கநாத சுவாமி திருக்கோவிலுக்குச் சென்று காவேரி நதிக் கரையில் நின்று நம்பெருமாளை மனதாரத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, panoramic sunset view of Srirangam island temple towers gleaming above tranquil Kaveri river waters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துளசி தீர்த்த தியானம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நாராயண நாமம்",
+      "spoken_tamil": "இரவு படுக்கைக்குச் செல்லும் முன் நாராயண நாமத்தைச் சில நிமிடங்கள் மனதில் சொல்லி, அன்றைய நாள் முழுவதும் கிடைத்த அருளுக்காக நன்றி செலுத்தித் தூங்குங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil temple pushkarini at night reflecting soft lantern glows under clear starry sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "ஸ்ரீரங்க நாதனின் பேரருள் உங்கள் குடும்பத்தின் தடைகளை நீக்கி, ஞானமும் நலமும் நிம்மதியும் தரட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen cinema still, warm sacred golden glow filling an ancient Vaishnava granite sanctum framed by lotus garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

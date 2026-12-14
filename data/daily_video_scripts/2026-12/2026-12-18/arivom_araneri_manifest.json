@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-18",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சூடிக்கொடுத்த சுடர்க்கொடி ஆண்டாள்",
+  "temple_name_ta": "ஆண்டாள் – சூடிக்கொடுத்த சுடர்க்கொடி",
+  "temple_name_en": "Arivom Araneri (2026-12-18)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • சூடிக்கொடுத்த சுடர்க்கொடி ஆண்டாள்",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "சூடிக்கொடுத்த சுடர்க்கொடி ஆண்டாள் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-18)",
+  "wikimedia_search_queries": [
+    "Andal Temple Srivilliputhur South India architecture"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "குருபரம்பரை வரலாறு",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "துளசி வனத்தில் கண்டெடுத்த கோதை நாச்சியார்!",
+      "callout": "துளசி வனத்தில் கண்டெடுத்த கோதை நாச்சியார்!",
+      "caption": "துளசி வனத்தில் கண்டெடுத்த கோதை நாச்சியார்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "சூடிக்கொடுத்த மாலை",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பெரியாழ்வார் வியந்த பெருமாளின் திருவுள்ளம்!",
+      "callout": "பெரியாழ்வார் வியந்த பெருமாளின் திருவுள்ளம்!",
+      "caption": "பெரியாழ்வார் வியந்த பெருமாளின் திருவுள்ளம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சடங்குகளை விட உயர்ந்த உள்ளன்புப் பாடம்!",
+      "callout": "சடங்குகளை விட உயர்ந்த உள்ளன்புப் பாடம்!",
+      "caption": "சடங்குகளை விட உயர்ந்த உள்ளன்புப் பாடம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஸ்ரீவில்லிபுத்தூர் கோதைத் தரிசனம்!",
+      "callout": "ஸ்ரீவில்லிபுத்தூர் கோதைத் தரிசனம்!",
+      "caption": "ஸ்ரீவில்லிபுத்தூர் கோதைத் தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சூடிக்கொடுத்த சுடர்க்கொடி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், ஆண்டாள், சூடிக்கொடுத்த சுடர்க்கொடி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, classic Srivilliputhur South Indian temple courtyard with blooming tulsi garden and warm dawn rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பக்தித் திருநாள்",
+      "spoken_tamil": "இன்று மார்கழி மூன்றாம் நாள், வெள்ளிக்கிழமை. வளர்பிறை நவமி திதியும் உத்திரட்டாதி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, fresh garland of red hibiscus, white jasmine, and fragrant tulsi resting in a woven bamboo basket beside brass lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "துளசி வனப் பொக்கிஷம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பெரியாழ்வார் நந்தவனம்",
+      "spoken_tamil": "ஸ்ரீவில்லிபுத்தூரில் வடபத்ரசாயிப் பெருமாளுக்கு மலர் தொண்டு செய்து வந்த பெரியாழ்வார், ஒரு ஆடிப்பூர நன்னாளில் தன் துளசி வனத்தில் தெய்வக் குழந்தையாகக் கோதையைக் கண்டெடுத்தார்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful emerald green tulsi grove glowing in morning sunlight inside an ancient South Indian temple precinct, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "கண்ணன் கதைகளில் வளர்ப்பு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பால்யப் பருவ பக்தி",
+      "spoken_tamil": "தந்தை சொல்லும் கண்ணன் கதைகளையும் பல்லாண்டுப் பாடல்களையும் கேட்டு வளர்ந்த கோதைக்கு, இளமையிலேயே எம்பெருமான் மீதான அன்பு உயிரோடு இரண்டறக் கலந்துவிட்டது.",
+      "gflow_prompt": "Widescreen cinema still, traditional South Indian house veranda with carved wooden swing, brass lamps, and fresh flowers in soft morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "மலர் மாலைத் தொண்டு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நாள்தோறும் பூமாலை",
+      "spoken_tamil": "பெரியாழ்வார் நாள்தோறும் மிகுந்த ஆசாரத்தோடு புதிய மலர்களைப் பறித்து அழகான மாலையாகத் தொடுத்துப் பூக்கூடையில் வைத்துவிட்டு ஆலய வழிபாட்டுக்குத் தயாராவது வழக்கம்.",
+      "gflow_prompt": "Widescreen cinema still, intricate fragrant garland of crimson lotus, tulsi, and golden marigolds coiled neatly on a clean brass plate, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "கோதையின் அன்புச் செயல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கண்ணாடியில் அழகு",
+      "spoken_tamil": "தந்தை இல்லாத நேரத்தில் கோதை அந்த மாலையைத் தன் கழுத்தில் சூட்டி, கிணற்று நீரிலும் கண்ணாடியிலும் அழகு பார்த்து, என் கண்ணனுக்கு நான் பொருத்தமாக இருக்கிறேனா என மகிழ்ந்து பின் மீண்டும் கூடையில் வைத்துவிடுவாள்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil stone well reflecting morning sky and hanging flower vines in a classic South Indian heritage courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "தந்தையின் அதிர்ச்சி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கூந்தல் இழை கண்டறிதல்",
+      "spoken_tamil": "ஒரு நாள் மாலையில் நீண்ட தலைமுடி இழை சிக்கியிருப்பதைக் கண்ட பெரியாழ்வார், மகள் செய்ததை அறிந்து பதறிப்போனார். இறைவனுக்குச் சூடாத புதிய மாலையை மீண்டும் தொடுத்து எடுத்துச் சென்றார்.",
+      "gflow_prompt": "Widescreen cinema still, quiet twilight stone mandapam where a traditional priest stands thoughtfully holding a freshly woven flower garland beside brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "கனவில் இறைவன் குரல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சூடிக்கொடுத்த மாலை விருப்பம்",
+      "spoken_tamil": "அன்று இரவு பெருமாள் பெரியாழ்வாரின் கனவில் தோன்றி, கோதை சூடிக்கொடுத்த மாலையின் மணமே எனக்கு மிகவும் உகந்தது, அவள் சூடிய மாலையையே தினமும் கொண்டுவா என அன்போடு கேட்டார்.",
+      "gflow_prompt": "Widescreen cinema still, radiant golden dreamlike light illuminating a peaceful reclining Lord Vishnu sanctum draped in fragrant flower garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "ஆண்டாள் திருப்பெயர்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இறைவனை ஆண்டவள்",
+      "spoken_tamil": "பக்தனின் அன்பிற்குப் பரமனே கட்டுப்பட்டுப் போனதால் கோதைக்கு ஆண்டாள் என்ற திருப்பெயர் உண்டானது. அன்றுமுதல் அவள் சூடிக்கொடுத்த சுடர்க்கொடியாக உலகம் முழுதும் போற்றப்பட்டாள்.",
+      "gflow_prompt": "Widescreen cinema still, glorious golden temple chariot lamps and flower archways celebrating sacred Tamil devotion in warm morning glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "ஸ்ரீரங்க நாதர் திருமணம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அரங்கனோடு இணைதல்",
+      "spoken_tamil": "தன் அன்பின் உச்சமாக திருப்பாவையும் நாச்சியார் திருமொழியும் பாடிய ஆண்டாள், ஸ்ரீரங்கம் திருக்கோவிலில் ரங்கநாதப் பெருமாளின் திருவடியோடு ஒளியாகக் கலந்தாள் எனக் குருபரம்பரை கூறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, majestic Srirangam multi-tiered gopurams glowing against golden dawn clouds beside serene Kaveri river reflections, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "பக்தியின் ஆழம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உரிமை கலந்த அன்பு",
+      "spoken_tamil": "பயத்தோடு விலகி நின்று வணங்குவதை விட, ஆண்டாள் போல இறைவனிடம் உரிமையோடும் பாசத்தோடும் அன்பு பாராட்டுவதே மனித உள்ளத்தைத் தெய்வத்தோடு நெருக்கமாக்குகிறது.",
+      "gflow_prompt": "Widescreen cinema still, traditional South Indian brass parrot motif oil lamp burning brightly beside fresh rose petals and sandalwood, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தமிழ் இலக்கிய மணிமகுடம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கோதைத் தமிழ் மணம்",
+      "spoken_tamil": "ஆண்டாள் பாடிய பாடல்கள் வெறும் பக்திப் பாடல்கள் மட்டுமல்ல, சங்கத் தமிழ் இலக்கிய நயமும் ஆழமான வேதாந்தத் தத்துவமும் நிறைந்த உயர்ந்த பொக்கிஷமாக இன்றும் விளங்குகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, preserved palm-leaf Tamil classics tied with saffron silk thread resting on a carved wooden table in warm light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உள்ளன்பே முதன்மை",
+      "spoken_tamil": "இறைவனிடம் முழுமையான அன்பு வைத்தால் அவரே நம்மைத் தேடி வருவார். வெளியுலக சடங்குகளை விட உள்ளத்தில் இருக்கும் தூய நேசமே எந்த உறவிலும் மிக உயர்ந்த மதிப்பைப் பெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian household altar with blooming jasmine, brass lamp flame, and warm family courtyard ambiance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "பெற்றோரின் புரிதல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குழந்தைகளின் மனநிலை",
+      "spoken_tamil": "பெரியாழ்வார் முதலில் கோபப்பட்டாலும் இறைவன் உணர்த்தியதும் மகளைப் புரிந்துகொண்டார். அதுபோலப் பெற்றோரும் குழந்தைகளின் ஆர்வத்தையும் தூய உணர்வுகளையும் நிதானமாகப் புரிந்துகொள்ள வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, warm sunlit traditional home garden with fragrant flower bushes and gentle morning light filtering through neem leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அர்ப்பணிப்புணர்வு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மனமாரச் செய்யும் செயல்",
+      "spoken_tamil": "நாம் வீட்டில் சமைக்கும் உணவோ, அலுவலகத்தில் செய்யும் பணியோ, அதில் நம் முழு அன்பையும் அர்ப்பணிப்பையும் கலந்து செய்தால் சாதாரண செயலும் தெய்வத் தொண்டாக மாறிவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, shining brass kitchen vessel with freshly steamed sweet offerings and banana leaves in gentle dawn sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மனம் திறந்த பேச்சு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தயக்கமற்ற பிரார்த்தனை",
+      "spoken_tamil": "மனதில் உள்ள துக்கங்களையும் ஆசைகளையும் மறைத்து வைத்துத் தவிப்பதை விட, ஒரு குழந்தையைப் போல இறைவனிடம் மனம் திறந்து பேசும்போது நெஞ்சில் பெரிய ஆறுதல் பிறக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful evening temple corridor lit by warm brass wall lamps with subtle sandalwood incense haze, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அன்போடு பிரார்த்தனை",
+      "spoken_tamil": "இன்று ஒரு மலரையோ துளசி இலையையோ மனதார இறைவனுக்குச் சமர்ப்பித்து, எந்தப் பெரிய எதிர்பார்ப்புமின்றி முழுமையான அன்போடு சிறிது நேரம் பிரார்த்தனை செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, close aesthetic frame of fresh green tulsi leaves and pink lotus resting gently beside a glowing ghee lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் திருக்கோவிலுக்குச் சென்று வடபத்ரசாயிப் பெருமாளையும் சூடிக்கொடுத்த சுடர்க்கொடியையும் மனநிறைவோடு தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, grand twilight exterior of Srivilliputhur temple tower illuminated by warm golden spotlights and clear evening sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "குடும்ப நன்றி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வீட்டில் மகிழ்ச்சி",
+      "spoken_tamil": "இன்று உங்கள் வீட்டில் உள்ளவர்களிடமும் அன்பாகப் பேசி, அவர்களின் சிறு உழைப்பைக் கூட மனதாரப் பாராட்டுங்கள், அன்பே இறைவன் வாழும் கோயிலாக வீட்டை மாற்றும்.",
+      "gflow_prompt": "Widescreen cinema still, warm serene Tamil home courtyard at dusk with brass hanging lamp gently illuminating floral decorations, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "ஆண்டாள் நாச்சியாரின் கருணையும் சுடர்க்கொடி அருளும் உங்கள் வாழ்வில் அன்பையும் மகிழ்ச்சியையும் நிறைக்கட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen cinema still, soft golden sanctum illumination glowing over delicate floral garlands and sacred brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

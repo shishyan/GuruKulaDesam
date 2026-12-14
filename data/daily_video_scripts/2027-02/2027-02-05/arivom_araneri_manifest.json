@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-05",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "காளிய நர்த்தனம்",
+  "temple_name_ta": "காளிய நர்த்தனம்",
+  "temple_name_en": "Arivom Araneri (2027-02-05)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • காளிய நர்த்தனம்",
+  "intro_blessing_ta": "யமுனை நதியைத் தூய்மைப்படுத்தியது போல, நம் உள்ளத்தில் உள்ள அச்சத்தையும் கலக்கத்தையும் நீக்கும் கண்ணனின் அருள் என்றும் உங்களோடு இருக்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "காளிய நர்த்தனம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-05)",
+  "wikimedia_search_queries": [
+    "Vrindavan Kaliyadaha Yamuna Ghat Uttar Pradesh"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "யமுனையின் துயரம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "விஷத்தால் இருண்ட யமுனை மடு!",
+      "callout": "விஷத்தால் இருண்ட யமுனை மடு!",
+      "caption": "விஷத்தால் இருண்ட யமுனை மடு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "காளிய நர்த்தனம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பாம்பின் தலைமீது கண்ணனின் திவ்ய நடனம்!",
+      "callout": "பாம்பின் தலைமீது கண்ணனின் திவ்ய நடனம்!",
+      "caption": "பாம்பின் தலைமீது கண்ணனின் திவ்ய நடனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மன மாசு நீக்கும் தூய விழிப்புணர்வு!",
+      "callout": "மன மாசு நீக்கும் தூய விழிப்புணர்வு!",
+      "caption": "மன மாசு நீக்கும் தூய விழிப்புணர்வு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "பிருந்தாவனம் யமுனைக்கரை திவ்ய தரிசனம்!",
+      "callout": "பிருந்தாவனம் யமுனைக்கரை திவ்ய தரிசனம்!",
+      "caption": "பிருந்தாவனம் யமுனைக்கரை திவ்ய தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காளிய நர்த்தனம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், காளிய நர்த்தனம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, serene wide Yamuna riverfront ghats of Vrindavan lined with ancient carved sandstone pavilions under soft golden dawn light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை இருபத்தி இரண்டுஆம் நாள், வெள்ளிக்கிழமை. தேய்பிறை மாத சிவராத்திரி சதுர்த்தசி திதியும் உத்திராடம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, ornate brass oil lamp lit beside a bamboo flute, peacock feather, and fresh tulsi garland on granite temple slab, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "விஷம் கலந்த மடு",
+      "spoken_tamil": "பிருந்தாவனத்தில் ஓடும் தெளிந்த யமுனை நதியின் ஒரு பகுதியில், காளியன் என்ற கொடிய விஷப் பாம்பு தங்கி நதியையே நஞ்சாக்கியது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, dark brooding river whirlpool beneath overhanging ancient kadamba tree branches in deep twilight forest shadow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாடிய இயற்கை",
+      "spoken_tamil": "அந்த விஷக் காற்றால் கரையோர மரங்கள் கருகின, பறவைகள் விலகின. தாகம் தணிக்கச் சென்ற கன்றுகளும் தோழர்களும் துயரமுற்றார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, misty quiet riverbank with gnarled tree roots along dark still water under pale overcast morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "துணிவும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கடம்ப மரப் பாய்ச்சல்",
+      "spoken_tamil": "மக்களையும் பசுக்களையும் காக்கத் திருவுள்ளம் கொண்ட சிறுவன் கண்ணன், உயர்ந்த கடம்ப மரத்தில் ஏறி அஞ்சாமல் யமுனை மடுவில் குதித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, vibrant flowering kadamba tree branch stretching gracefully over shimmering dark river waters pierced by golden sunbeam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "துணிவும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நாகத்தின் சீற்றம்",
+      "spoken_tamil": "தண்ணீர் கலங்கியதும் சினத்துடன் மேலே வந்த காளியன், தன் வலிமையான உடலால் கண்ணனைச் சுற்றி வளைத்து அழுத்தத் தொடங்கியது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, dramatic foaming river waves churning rapidly under dramatic golden-edged storm clouds at the riverbank, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "துணிவும் கருணையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கரையில் பரிதவிப்பு",
+      "spoken_tamil": "கரையில் நின்ற யசோதையும் ஆயர்பாடி மக்களும் கண்ணீரோடு தவிக்க, பலராமர் புன்னகையுடன் கண்ணனின் மகிமையை உணர்த்தித் தேற்றினார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, sacred earthen lamps lit gently along sandstone river steps in quiet prayerful dusk reflection, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "துணிவும் கருணையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "விடுபட்ட வேகம்",
+      "spoken_tamil": "கணப் பொழுதில் தம் திருமேனியைப் பெரிதாக்கிய கண்ணன், காளியனின் பிடியிலிருந்து விடுபட்டு அதன் பல தலைகளின் மீது தாவி ஏறினார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, radiant golden light beam shining directly onto calm center of swirling dark river eddies dispersing shadows, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "அகந்தை அடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திவ்ய நர்த்தனம்",
+      "spoken_tamil": "தெய்வீக சலங்கை ஒலிக்க, காளியனின் படமெடுத்த தலைகள் மீது கண்ணன் அற்புதமான காளிய நர்த்தனம் ஆடத் தொடங்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, pair of glowing traditional golden temple anklets resting on shimmering lotus ripples illuminated by heavenly warm radiance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "அகந்தை அடக்கம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கரைந்த அகந்தை",
+      "spoken_tamil": "கண்ணனின் ஒவ்வொரு மென்மையான பாத அழுத்தத்திலும் காளியனின் ஆணவமும் நஞ்சும் வற்றிப் போய், அதன் தலைகள் பணிந்து தாழ்ந்தன.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, churning river waters gradually settling into serene golden-lit ripples surrounded by blooming white lotuses, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "அகந்தை அடக்கம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நாகபத்தினிகளின் பிரார்த்தனை",
+      "spoken_tamil": "காளியனின் மனைவிகள் மனம் உருகி மன்னிப்பு வேண்ட, காளியனும் அகந்தை நீங்கிச் சரணடைந்தான், கருணைக்கடல் கண்ணன் அவனுக்கு உயிர்ப்பிச்சை அளித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, peaceful river shore at twilight with floating earthen leaf lamps drifting gently downstream in golden glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "அகந்தை அடக்கம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தூய யமுனை",
+      "spoken_tamil": "காளியன் நதியை விட்டுக் கடலுக்குச் செல்ல, யமுனை நதி மீண்டும் பளிங்கு போலத் தூய்மையாகி இனிய நீரோடு பாய்ந்து மகிழ்ந்தது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, crystal-clear blue-green Yamuna waters sparkling cleanly beneath blooming kadamba blossoms and warm sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மன மாசு எனும் நஞ்சு",
+      "spoken_tamil": "வெளியே இருந்த காளியனைப் போல, நம் மனதில் உள்ள கோபம், பொறாமை, ஆணவம் ஆகியவையே வாழ்க்கை எனும் நதியை நஞ்சாக்கும் விஷ எண்ணங்கள் ஆகும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, tranquil dark stone meditation pool reflecting soft golden oil lamp flame cleanly without distortion, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அழிப்பதல்ல, திருத்துவது",
+      "spoken_tamil": "கண்ணன் காளியனைக் கொல்லாமல் அதன் அகந்தையை மட்டும் அடக்கித் திருத்தினார். அது போல நம் குணத்தைச் சீராக்கினால் வாழ்க்கையே அழகாகும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, serene South Indian temple garden pathway lined with flowering jasmine bushes and warm early morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இன்றைய நற்செயல்",
+      "spoken_tamil": "நம் மனதில் உள்ள விஷ எண்ணங்களை அடக்கினால் வாழ்க்கை தூய்மையாகும். இன்று எதிர்மறை எண்ணங்களைத் தவிர்த்து அமைதியோடு இருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, clean peaceful traditional puja space with lit brass lamp, fresh lotus, and soothing morning sunlight through wooden lattice, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இனிய சொல்",
+      "spoken_tamil": "மனம் தூய்மையாகும்போது நம் வாயிலிருந்து வரும் ஒவ்வொரு வார்த்தையும் மற்றவர்களுக்கு இனிமையையும் தெளிவையும் மட்டுமே தரும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, morning dewdrops sparkling on bright green tulsi leaves beside a warm glowing bronze diya, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிருந்தாவனம் திருத்தலம்",
+      "spoken_tamil": "கண்ணனின் இந்த அற்புதத் திருவிளையாடல் நிகழ்ந்த புண்ணிய பூமியாக பிருந்தாவனம், உத்தரப் பிரதேசம் யமுனைக்கரையில் காளியதஹ என்ற இடத்தில் திகழ்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, authentic sacred sandstone temple ghats and kadamba trees of Vrindavan overlooking calm Yamuna waters at golden hour, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காளியதஹ தரிசனம்",
+      "spoken_tamil": "பிருந்தாவனத்தின் புனித யமுனைக்கரையில் நின்று கண்ணனின் திருப்பாதங்களைத் தியானித்தால், உள்ளத்தில் உள்ள கலக்கமும் பயமும் விலகி மனத்தூய்மை கிட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, warm saffron evening prayer reflection of sandstone temple spires dancing on tranquil Yamuna waters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தூய உள்ளம்",
+      "spoken_tamil": "யமுனையைத் தூய்மைப்படுத்திய கண்ணனின் திருவடிகள் நம் சிந்தனையையும் தூய்மையாக்கி, இல்லத்தில் என்றும் மகிழ்ச்சியைப் பெருக்கட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, serene golden temple sanctum archway framed by fragrant flower garlands and glowing brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "உள்ளத்தில் தூய்மையும் வாழ்வில் நலமும் என்றும் உங்களோடு நிலைத்திருக்கட்டும். வாழ்க வளமுடன், ஜெய் ஸ்ரீ கிருஷ்ணா.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, radiant golden sunrise rising softly over peaceful Vrindavan riverfront adorned with floating flower petals, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

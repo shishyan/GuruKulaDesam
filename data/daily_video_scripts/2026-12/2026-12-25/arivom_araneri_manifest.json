@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-25",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சிற்றம் சிறுகாலே திருப்பாவை",
+  "temple_name_ta": "திருப்பாவை – சிற்றம் சிறுகாலே",
+  "temple_name_en": "Arivom Araneri (2026-12-25)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • சிற்றம் சிறுகாலே திருப்பாவை",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "சிற்றம் சிறுகாலே திருப்பாவை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-25)",
+  "wikimedia_search_queries": [
+    "Srivilliputhur Andal Temple Sanctum Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "பாசுர சிகரம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருப்பாவையின் உயிர்நாடியான இருபத்தொன்பதாவது பாடல்!",
+      "callout": "திருப்பாவையின் உயிர்நாடியான இருபத்தொன்பதாவது பாடல்!",
+      "caption": "திருப்பாவையின் உயிர்நாடியான இருபத்தொன்பதாவது பாடல்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "என்றும் உன்னோடு",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஏழ் ஏழ் பிறவிக்கும் இறையருள் வேண்டும் வரம்!",
+      "callout": "ஏழ் ஏழ் பிறவிக்கும் இறையருள் வேண்டும் வரம்!",
+      "caption": "ஏழ் ஏழ் பிறவிக்கும் இறையருள் வேண்டும் வரம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பொருளாசை தாண்டிய மனநிறைவு வாழ்க்கை!",
+      "callout": "பொருளாசை தாண்டிய மனநிறைவு வாழ்க்கை!",
+      "caption": "பொருளாசை தாண்டிய மனநிறைவு வாழ்க்கை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் பெருமை!",
+      "callout": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் பெருமை!",
+      "caption": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் பெருமை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிற்றம் சிறுகாலே திருப்பாவை",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருப்பாவை, சிற்றம் சிறுகாலே என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, serene Srivilliputhur temple sanctum doorway glowing softly in golden early morning mist before sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்கழிப் பக்திச் சிகரம்",
+      "spoken_tamil": "இன்று மார்கழி பத்தாம் நாள், வெள்ளிக்கிழமை. தேய்பிறை துவிதியை திதியும் புனர்பூசம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, delicate brass deepam flame reflecting gently upon fresh jasmine garland and lotus petals on granite floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "பாசுரங்களின் மணிமகுடம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இருபத்தொன்பதாவது பாசுரம்",
+      "spoken_tamil": "திருப்பாவையின் முப்பது பாசுரங்களிலும் அதன் சாரமாகவும் மணிமகுடமாகவும் போற்றப்படுவது சிற்றம் சிறுகாலே எனத் தொடங்கும் இருபத்தொன்பதாவது பாசுரமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, ancient South Indian temple library niche holding sacred bound palm-leaf manuscripts bathed in soft dawn rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அதிகாலைச் சேவை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உன் பொற்றாமரை அடியே",
+      "spoken_tamil": "மிகச்சிறிய அதிகாலைப் பொழுதில் வந்து உன்னை வணங்கி உன் பொற்றாமரைத் திருவடிகளைப் பாடுவதன் உண்மையான காரணம் என்ன என்பதை ஆண்டாள் இங்கே கண்ணனிடம் மனம் திறந்து கூறுகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, carved golden lotus motif pedestal illuminated gently inside an ancient granite Vaishnava shrine at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "கண்ணனின் பணிவு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கன்று மேய்த்த கருணை",
+      "spoken_tamil": "கன்று மேய்த்துக் கண் விழித்து உண்ணும் இடையர் குலத்திலே பிறந்தவனே, எங்கள் சிறிய வழிபாட்டைக்கூடப் பெரிதாக ஏற்று அருள் செய்பவனே என ஆண்டாள் அன்போடு அழைக்கிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful pastoral green meadow beside a quiet South Indian river bathed in soft amber sunrise haze, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "தாற்காலிக வரம் அல்ல",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இற்றைப் பறை அன்று",
+      "spoken_tamil": "நாங்கள் இன்றைக்கு ஒரு நாளைய பரிசையோ, அழிந்து போகும் உலகப் பொருட்களையோ மட்டும் பெற்றுக்கொண்டு போவதற்காக இங்கே வரவில்லை கோவிந்தா என உறுதியாகச் சொல்கிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, luminous brass oil lamp burning brightly beside tranquil water bowl filled with white lotus petals, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "என்றும் உன்னோடு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஏழ் ஏழ் பிறவிக்கும்",
+      "spoken_tamil": "என்றைக்கும், ஏழேழ் பிறவி எடுத்தாலும் நாங்கள் உன்னோடு பிரிவின்றி இணைந்தே இருக்க வேண்டும், உனக்கே அன்போடு தொண்டு செய்ய வேண்டும் என்பதே அவள் கேட்கும் உயர்ந்த வரமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, twin golden lamps illuminating a serene stone sanctum garlanded with red lotus and emerald tulsi leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "காமங்கள் மாற்றுதல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆசைகளை மாற்றியருள்",
+      "spoken_tamil": "அதோடு நிற்காமல், எங்கள் மனதில் எழும் மற்ற தேவையற்ற சலனங்களையும் ஆசைகளையும் அழித்து, அனைத்தையும் உன் மீதான தூய அன்பாக மாற்றிவிடு எனப் பிரார்த்திக்கிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, gentle golden morning sunrays dissolving swirling mist over a tranquil South Indian temple tank, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "சரணாகதி தத்துவம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உறவின் உச்சம்",
+      "spoken_tamil": "உற்றோமே ஆவோம் என்ற இரண்டு சொற்களிலேயே இறைவனுக்கும் உயிர்களுக்கும் உள்ள பிரிக்க முடியாத ரத்த உறவையும் சரணாகதித் தத்துவத்தையும் ஆண்டாள் சுருக்கமாக உணர்த்திவிடுகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful ancient stone temple corridor lined with carved pillars bathed in calm warm golden sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "ஆழ்வார் பார்வை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆசைகளை அறுக்காமல் மாற்றல்",
+      "spoken_tamil": "மனித மனத்தின் ஆசைகளை வலுக்கட்டாயமாக ஒடுக்கினால் மனம் தவிக்கும், ஆனால் அவற்றை நல்ல திசையில் திருப்பி இறைவனிடம் இணைத்தால் வாழ்க்கை இனிமையாகும் என்ற உளவியல் உண்மை இதில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, sparkling calm stream flowing steadily through lush flowering temple gardens under clear morning sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தொண்டின் இனிமை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஆட்செய்யும் மகிழ்ச்சி",
+      "spoken_tamil": "கடமையையும் தொண்டையும் சுமையாக நினைக்காமல், அன்பிற்குரியவருக்குச் செய்யும் மகிழ்ச்சியான சேவையாக மாற்றும்போது மனிதன் சோர்வடையாமல் உற்சாகமாக இருக்கிறான்.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian temple veranda with freshly woven flower garlands hanging cleanly in soft morning rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நோன்பின் சிகரம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பரிபூரண நிறைவு",
+      "spoken_tamil": "திருப்பாவையின் முதல் இருபத்தெட்டுப் பாடல்களில் நடந்த பயணத்தின் முழுப் பலனையும், சிற்றம் சிறுகாலே என்ற இந்தப் பாசுரம் மனித குலத்திற்கு அள்ளிக் கொடுக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, radiant golden sunlight beaming through ornate temple tower arches onto blooming sacred lotuses, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நல்ல குணம் வேண்டுவோம்",
+      "spoken_tamil": "பொருளை விட இறையருளையும் நல்ல குணத்தையும் வேண்டுவதே சிறந்தது. பணமும் பொருளும் தேவைக்கேற்ப வரும், ஆனால் அமைதியான குணமும் அன்பும் இருந்தால் மட்டுமே அவற்றை அனுபவிக்க முடியும்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful South Indian home veranda with brass lamp glowing beside calm lotus bowl and clean wooden swing, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "பேராசை தவிர்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மனநிறைவே செல்வம்",
+      "spoken_tamil": "ஒன்றைப் பெற்றதும் அடுத்ததைத் தேடி ஓடும் பேராசை மனதில் இருக்கும்வரை எவ்வளவு கிடைத்தாலும் திருப்தி வராது. இருப்பதைக் கொண்டு நிறைவோடு வாழப் பழக வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, calm traditional household altar with brass oil lamp, sandalwood box, and fresh white jasmine blossoms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "உறவுகளில் அர்ப்பணிப்பு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உற்றோமே ஆவோம்",
+      "spoken_tamil": "நம் பெற்றோர், வாழ்க்கைத்துணை, குழந்தைகள் ஆகியோரிடம் ஆதாயம் எதிர்பார்த்துப் பழகாமல், உற்றவர்களாகவே இருந்து அன்போடு உதவுவதே இல்லறத்தைக் கோயிலாக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, warm sunlit traditional family courtyard with blooming pomegranate tree and fresh white morning kolam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "சிந்தனை மாற்றம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தீய ஆசை நீக்கம்",
+      "spoken_tamil": "கோபம், பொறாமை போன்ற எதிர்மறை எண்ணங்கள் மனதில் எழும்போதெல்லாம், அவற்றை இறைவன் பாதத்தில் ஒப்படைத்துவிட்டு நல்ல சிந்தனைகளைப் பற்றிக்கொள்ளப் பழகுவோம்.",
+      "gflow_prompt": "Widescreen cinema still, steady bright flame of brass oil lamp reflecting calmly on polished bronze ghanta in evening stillness, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மனநிறைவோடு வாழ்வு",
+      "spoken_tamil": "இன்று ஒரு மணி நேரமாவது எந்தக் குறையும் சொல்லாமல், மனநிறைவோடும் புன்னகையோடும் அனைவரிடமும் பழகிப் பாருங்கள், உங்கள் மனம் லேசாவதை உணர்வீர்கள்.",
+      "gflow_prompt": "Widescreen cinema still, sunlit traditional Tamil veranda with gentle breeze swaying jasmine creepers and glowing silver oil lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் திருக்கோவிலுக்குச் சென்று சிற்றம் சிறுகாலே பாசுரத்தை மனதில் நினைத்துப் பெருமாளையும் தாயாரையும் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, majestic evening view of Srivilliputhur Andal temple gopuram lit warmly against deep indigo twilight sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "இரவுப் பிரார்த்தனை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நல்ல குணம் தரும் அமைதி",
+      "spoken_tamil": "இரவு உறங்கும் முன் இறைவா எனக்குப் பொருளை விட உயர்ந்த குணத்தையும் எல்லோரையும் நேசிக்கும் உள்ளத்தையும் தந்தருள் எனப் பிரார்த்தித்து நிம்மதியாகத் தூங்குங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene night reflection of glowing temple tower lamps across peaceful sacred pond under starlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "ஆண்டாளின் திருவருளும் கண்ணனின் நீங்காத துணையும் உங்கள் வாழ்வில் மனநிறைவையும் அமைதியையும் பொழியட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen cinema still, warm golden light illuminating sacred tulsi garlands, blooming pink lotuses, and steady brass lamps in sanctum, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-05_pradosham_trayodashi_nandikeswarar",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திரயோதசி பிரதோஷம் • நந்திகேசுவரர் & நீலகண்டர்",
+  "temple_name_ta": "நன்றி மறவோம்! • பிரதோஷ நந்திகேசுவரர் மற்றும் நீலகண்டப் பெருமான் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - pradosham_trayodashi_nandikeswarar (2027-01-05)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • திரயோதசி பிரதோஷம் • நந்திகேசுவரர் & நீலகண்டர்",
+  "intro_blessing_ta": "ஓம் நமசிவாய! அறத்தின் வடிவான நந்திகேசுவரரும் நீலகண்டப் பெருமானும் அருளட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-05)",
+  "wikimedia_search_queries": [
+    "Nandi bull Shiva temple granite sculpture Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Halahala Poison & Nandi Darshan",
+      "act_ta": "ஆலகால நஞ்சும் நந்தி தேவர் அருளும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பாற்கடல் நஞ்சுண்ட நீலகண்டக் கருணை!",
+      "callout": "பாற்கடல் நஞ்சுண்ட நீலகண்டக் கருணை!",
+      "caption": "பாற்கடல் நஞ்சுண்ட நீலகண்டக் கருணை!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "தணியும் மூன்று வாக்கு மற்றும் மனக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "கடுஞ்சொல் கடனும் மன வெப்பமும் தணியும்!",
+      "callout": "கடுஞ்சொல் கடனும் மன வெப்பமும் தணியும்!",
+      "caption": "கடுஞ்சொல் கடனும் மன வெப்பமும் தணியும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Appar Thevaram",
+      "act_ta": "மூல மந்திரமும் அப்பர் பெருமான் தேவாரமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மாசில் வீணையும் அப்பர் தேவாரமும்!",
+      "callout": "மாசில் வீணையும் அப்பர் தேவாரமும்!",
+      "caption": "மாசில் வீணையும் அப்பர் தேவாரமும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Twilight Worship & Cow Gratitude",
+      "act_ta": "மாலைப் பிரதோஷமும் கோமாதா போற்றுதலும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "பிரதோஷ மாலையில் எளிய இல்ல வழிபாடு!",
+      "callout": "பிரதோஷ மாலையில் எளிய இல்ல வழிபாடு!",
+      "caption": "பிரதோஷ மாலையில் எளிய இல்ல வழிபாடு!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Pradosham & Selfless Compassion",
+      "act_ta": "பிரதோஷ வேளையும் தியாக மூர்த்தியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரதோஷ நந்திகேசுவரர் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், திரயோதசி பிரதோஷ அதிபதிகளான நந்திகேசுவரர், நீலகண்டப் பெருமான் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, twilight view of a grand Chola Shiva temple mandapam with polished black granite Nandi statue lit by brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Pradosham & Selfless Compassion",
+      "act_ta": "பிரதோஷ வேளையும் தியாக மூர்த்தியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஒன்றுஆம் நாள், செவ்வாய்க்கிழமை. தேய்பிறை திரயோதசி திதியும் கேட்டை நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனிதப் பொழுதில் அகில உயிர்களையும் காத்த ஈசனுக்கும் நந்திக்கும் நன்றி செலுத்துவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, soft amber sunset light falling on carved granite temple pillars and stone Nandi courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Pradosham & Selfless Compassion",
+      "act_ta": "பிரதோஷ வேளையும் தியாக மூர்த்தியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உலக உயிர்களைக் காத்த பெருந்தியாகம்",
+      "spoken_tamil": "பாற்கடலில் எழுந்த ஆலகால நஞ்சைத் தன் திருக்கண்டத்தில் தாங்கி, உயிர்களை அழிவிலிருந்து காத்தருளியவர் நீலகண்டப் பெருமான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene stone Shiva Lingam inside an ancient sanctum adorned with fresh bilva leaves and glowing camphor flame, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Pradosham & Selfless Compassion",
+      "act_ta": "பிரதோஷ வேளையும் தியாக மூர்த்தியும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மாலைச் சந்தியில் நன்றி செலுத்தும் பேறு",
+      "spoken_tamil": "பிரபஞ்ச இயக்கத்திற்குத் துணைநிற்கும் தியாக மூர்த்திக்கும் நந்திக்கும் மாலையில் நன்றி சொல்வது கர்ம தோஷம் நீக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of Nandi decorated with white jasmine flowers, sandalwood paste, and fresh green arugampul grass, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Halahala Poison & Nandi Darshan",
+      "act_ta": "ஆலகால நஞ்சும் நந்தி தேவர் அருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பாற்கடல் கடைந்த புராண வரலாறு",
+      "spoken_tamil": "அமிர்தம் வேண்டித் தேவரும் அசுரரும் பாற்கடல் கடைந்தபோது, முதலில் பொங்கிய கொடிய நஞ்சைக் கண்டு உலகமே நடுங்கியது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, dramatic dark carved temple relief depicting churning ocean waves bathed in warm torchlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Halahala Poison & Nandi Darshan",
+      "act_ta": "ஆலகால நஞ்சும் நந்தி தேவர் அருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஈசனின் கருணையும் பிரதோஷ நேரமும்",
+      "spoken_tamil": "அனைவரையும் காக்க எம்பெருமான் அந்நஞ்சை உண்டு திரயோதசி மாலையில் நந்தியின் கொம்புகளுக்கு இடையே ஆனந்தத் தாண்டவம் ஆடினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola stone sculpture of dancing Shiva illuminated by warm flickering brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Halahala Poison & Nandi Darshan",
+      "act_ta": "ஆலகால நஞ்சும் நந்தி தேவர் அருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நந்தியின் காதில் சொல்லும் மரபு",
+      "spoken_tamil": "தர்ம தேவதையின் வடிவமான நந்தியம்பெருமானின் கொம்புகளுக்கு இடையே தரிசித்தால், ஈசனின் அருள் தடையில்லாமல் நம்மை வந்தடையும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, devotional angle looking past Nandi's sacred horns toward the warmly glowing inner Shiva Lingam sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Halahala Poison & Nandi Darshan",
+      "act_ta": "ஆலகால நஞ்சும் நந்தி தேவர் அருளும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தூய சிந்தனையும் அமைதியும்",
+      "spoken_tamil": "தன்னலம் கருதாமல் பிறர் துன்பம் துடைத்த அந்தப் பெருங்கருணையை நினைப்பதே பிரதோஷ நாளின் மிக உயர்ந்த ஆன்மிகப் பாடமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, calm temple tank reflecting evening lamps and stone gopuram under deep twilight blue sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "தணியும் மூன்று வாக்கு மற்றும் மனக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வாழ்க்கைக் கசப்பை மாற்றும் பிரதோஷம்",
+      "spoken_tamil": "திரயோதசி பிரதோஷ வேளையில் மனமுருகி வழிபடுவதால், நம் வாழ்வில் சேர்ந்த மூன்று முக்கிய நன்றிக் கடன்கள் மெல்லத் தணிகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, row of clay lamps burning steadily along carved stone temple corridor during dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "தணியும் மூன்று வாக்கு மற்றும் மனக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் வாக்குக் கர்ம வினை",
+      "spoken_tamil": "முதலாவதாக, கோபத்தாலும் கடுஞ்சொல்லாலும் பிறர் மனம் நோகப் பேசிய வாக்குக் கடனும் செய்ந்நன்றி மறந்த தோஷமும் தணியும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene traditional rudraksha mala resting on sacred bilva leaves beside a glowing brass lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "தணியும் மூன்று வாக்கு மற்றும் மனக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் தேவ தர்மக் கடன்",
+      "spoken_tamil": "இரண்டாவதாக, அனைத்து உயிர்களையும் காக்கும் சிவபெருமானுக்கும் தர்ம வடிவான நந்திக்கும் உரிய தேவ கடன் முழுமையாய் நீங்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sacred granite Nandi bathed in turmeric water and adorned with vibrant red hibiscus blooms, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "தணியும் மூன்று வாக்கு மற்றும் மனக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் குடும்ப நல்லிணக்கம்",
+      "spoken_tamil": "மூன்றாவதாக, குடும்பத்தில் நிலவும் கசப்புணர்வுகளும் மன அழுத்தமும் நீங்கி, ஈசனின் திருவடி நிழலின் குளிர்ச்சி வீட்டில் நிறையும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful South Indian home courtyard bathed in twilight oil lamp glow with traditional kolam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Appar Thevaram",
+      "act_ta": "மூல மந்திரமும் அப்பர் பெருமான் தேவாரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நந்திகேசுவரர் மூல மந்திரம்",
+      "spoken_tamil": "இப்போது அமைதியாக அமர்ந்து, ஓம் நமசிவாய. ஓம் தத்புருஷாய வித்மஹே நந்திகேசுவராய தீமஹி தந்நோ வ்ருஷப ப்ரசோதயாத் என்ற மந்திரத்தை உச்சரிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, glowing brass panchdhatu Nandi idol on wooden altar with incense smoke curling gently upward, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Appar Thevaram",
+      "act_ta": "மூல மந்திரமும் அப்பர் பெருமான் தேவாரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருநாவுக்கரசர் அருளிய தனித் திருக்குறுந்தொகை",
+      "spoken_tamil": "அப்பர் என்று போற்றப்படும் திருநாவுக்கரசர் பெருமான் ஐந்தாம் திருமுறையில் இனிய தனித் திருக்குறுந்தொகையைப் பாடியுள்ளார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola bronze image of Saint Appar with uzhavarappadai tool inside a stone temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Appar Thevaram",
+      "act_ta": "மூல மந்திரமும் அப்பர் பெருமான் தேவாரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மாசில் வீணையும் தேவாரப் பாடல்",
+      "spoken_tamil": "மாசில் வீணையும் மாலை மதியமும் வீசு தென்றலும் வீங்கிள வேனிலும் மூசு வண்டறை பொய்கையும் போன்றதே ஈசன் எந்தை இணையடி நீழலே.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, full moon shining softly over a lotus pond beside an ancient stone Shiva temple tower at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Appar Thevaram",
+      "act_ta": "மூல மந்திரமும் அப்பர் பெருமான் தேவாரமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "குளிர்ச்சி தரும் தேவாரப் பொருள்",
+      "spoken_tamil": "குற்றமற்ற வீணை இசை போலவும் மாலை நிலவு தென்றல் போலவும் மனத்திற்கு அமைதி தருவது ஈசனின் திருவடி நிழல் என அப்பர் போற்றுகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional wooden Saraswati veena resting gracefully beside glowing brass oil lamps in temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Twilight Worship & Cow Gratitude",
+      "act_ta": "மாலைப் பிரதோஷமும் கோமாதா போற்றுதலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு முப்பது முதல் வழிபாடு",
+      "spoken_tamil": "திரயோதசி மாலை நான்கு முப்பது முதல் ஆறு மணிக்குள் தீபமேற்றி, வில்வமும் அருகம்புல்லும் சாத்தி நந்தியை வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, brass oil lamp lit with bilva leaves and fresh green grass arranged on brass plate at twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Twilight Worship & Cow Gratitude",
+      "act_ta": "மாலைப் பிரதோஷமும் கோமாதா போற்றுதலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இனிய சொல்லால் வாக்குத் தூய்மை",
+      "spoken_tamil": "மாசில் வீணையும் தேவாரத்தை ஒன்பது முறை பாடி, அன்று முழுவதும் கடுஞ்சொல் தவிர்த்து இனிமையாகப் பேசி வாக்கைப் புனிதப்படுத்துங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, tranquil home shrine with glowing flame, sandalwood bowl, and calm evening ambiance, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Twilight Worship & Cow Gratitude",
+      "act_ta": "மாலைப் பிரதோஷமும் கோமாதா போற்றுதலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கோமாதாவுக்கு அளிக்கும் எளிய உணவு",
+      "spoken_tamil": "தர்மத்தின் வடிவான பசு மாட்டிற்கு வாழைப்பழமோ பசுந்தீவனமோ அளித்து, எல்லா உயிர்களும் நலமுடன் வாழப் பிரார்த்தியுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, gentle native white cow eating fresh green banana and grass near an ancient village stone temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Twilight Worship & Cow Gratitude",
+      "act_ta": "மாலைப் பிரதோஷமும் கோமாதா போற்றுதலும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருவடி நிழல் தரும் பேரமைதி",
+      "spoken_tamil": "நம்மைத் தாங்கும் பெரியோருக்கும் இயற்கைக்கும் நன்றி மறவாதிருப்போம். நீலகண்டப் பெருமான் அருளால் உள்ளத்தில் அமைதி பெருகட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene twilight temple gopuram silhouette against indigo sky with warm glowing courtyard lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

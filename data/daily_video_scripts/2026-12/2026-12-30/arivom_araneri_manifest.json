@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-30",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஆண்டின் நிறைவும் நன்றி உணர்வும்",
+  "temple_name_ta": "நன்றி செலுத்தும் நாள் – ஆண்டின் நிறைவு",
+  "temple_name_en": "Arivom Araneri (2026-12-30)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • ஆண்டின் நிறைவும் நன்றி உணர்வும்",
+  "intro_blessing_ta": "நன்றி மறவாமை வாழ்வின் பேரறம்",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "ஆண்டின் நிறைவும் நன்றி உணர்வும் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-30)",
+  "wikimedia_search_queries": [
+    "Tamil Nadu Village Temple Lamps"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "ஆண்டின் நிறைவும் நன்றி மரபும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கடந்து வந்த பாதையின் நினைவுகள்",
+      "callout": "கடந்து வந்த பாதையின் நினைவுகள்",
+      "caption": "கடந்து வந்த பாதையின் நினைவுகள்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "வள்ளுவம் காட்டும் செய்ந்நன்றி அறம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "செய்ந்நன்றி கொன்றார்க்கில்லை உய்வு",
+      "callout": "செய்ந்நன்றி கொன்றார்க்கில்லை உய்வு",
+      "caption": "செய்ந்நன்றி கொன்றார்க்கில்லை உய்வு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "இயற்கைக்கும் தெய்வத்திற்கும் நன்றி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கண்ணுக்குத் தெரியாத உழைப்பின் கரங்கள்",
+      "callout": "கண்ணுக்குத் தெரியாத உழைப்பின் கரங்கள்",
+      "caption": "கண்ணுக்குத் தெரியாத உழைப்பின் கரங்கள்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பத்திலும் சமூகத்திலும் நன்றியுணர்வு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மனநிறைவு தரும் நன்றிப் பண்பு",
+      "callout": "மனநிறைவு தரும் நன்றிப் பண்பு",
+      "caption": "மனநிறைவு தரும் நன்றிப் பண்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "ஆண்டின் நிறைவும் நன்றி மரபும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நன்றி செலுத்தும் புனித நாள்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், நன்றி செலுத்தும் நாள், ஆண்டின் நிறைவு என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Warm golden twilight over traditional Tamil village shrine surrounded by lush green banyan tree and glowing earthen lamps, serene atmosphere, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "ஆண்டின் நிறைவும் நன்றி மரபும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி பதினைந்துஆம் நாள், புதன்கிழமை. தேய்பிறை சப்தமி திதியும் உத்திரம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Traditional brass plate holding fresh coconut, betel leaves, turmeric root, and flowers beside warm oil lamp on wooden mat, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "ஆண்டின் நிறைவும் நன்றி மரபும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஆண்டின் நிறைவு சிந்தனை",
+      "spoken_tamil": "ஒரு ஆண்டின் நிறைவு நாள் என்பது வெறும் நாட்காட்டி மாறும் தருணம் மட்டுமல்ல, நாம் கடந்து வந்த பாதையை நன்றியோடு திரும்பிப் பார்க்கும் புனித வேளை ஆகும்.",
+      "gflow_prompt": "Quiet sunset light filtering through ancient stone colonnade of South Indian village temple onto serene stone courtyard, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "ஆண்டின் நிறைவும் நன்றி மரபும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தமிழ் மரபின் நன்றி வேர்",
+      "spoken_tamil": "பழந்தமிழ் மரபில், நமக்குக் கிடைத்த எல்லா நன்மைகளுக்கும் முதலில் இறைவனுக்கும், இயற்கைக்கும், முன்னோர்களுக்கும் நன்றி சொல்வதே தலையாய அறமாகப் போற்றப்பட்டது.",
+      "gflow_prompt": "Traditional clay pots brimming with harvested golden paddy grain beside glowing oil lamps on clean cow-dung washed courtyard, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "வள்ளுவம் காட்டும் செய்ந்நன்றி அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வள்ளுவர் காட்டிய செய்ந்நன்றி",
+      "spoken_tamil": "எந்த ஒரு தீய செயலையும் செய்தவர்க்குக் கூட மன்னிப்பு உண்டு, ஆனால் ஒருவர் செய்த நன்றியை மறந்தவர்களுக்கு மீட்சியே இல்லை எனத் திருவள்ளுவர் உறுதியாகக் கூறுகிறார்.",
+      "gflow_prompt": "Ancient palm-leaf Thirukkural manuscript resting beside wooden stylus and glowing brass oil lamp on warm teak desk, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "வள்ளுவம் காட்டும் செய்ந்நன்றி அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காத்து நின்ற தெய்வத் துணை",
+      "spoken_tamil": "இந்த ஆண்டு முழுவதும் நாம் எதிர்கொண்ட சவால்களில், நம்மைக் கைவிடாமல் காத்து வழிநடத்திய தெய்வத்தின் அருளை முதலில் நினைத்து வணங்க வேண்டும்.",
+      "gflow_prompt": "Devotee standing with folded hands and quiet gratitude before illuminated village temple sanctum doorway in soft dusk light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "வள்ளுவம் காட்டும் செய்ந்நன்றி அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இயற்கைக்கு வணக்கம்",
+      "spoken_tamil": "நாம் சுவாசிக்கும் காற்றையும், பருகும் நீரையும், உணவு தரும் மண்ணையும் சூரியனையும் நன்றியோடு நினைப்பதே இயற்கை வழிபாட்டின் சாரமாகும்.",
+      "gflow_prompt": "Tamil farmer standing amidst vibrant green paddy fields at sunrise raising hands respectfully toward golden morning sun, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "வள்ளுவம் காட்டும் செய்ந்நன்றி அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பெற்றோர் மற்றும் குரு வணக்கம்",
+      "spoken_tamil": "நாம் ஆளாகி நிற்பதற்குத் தங்கள் இளமையையும் உழைப்பையும் தியாகம் செய்த பெற்றோருக்கும், அறிவு தந்த ஆசிரியர்களுக்கும் என்றும் நன்றி சொல்ல வேண்டும்.",
+      "gflow_prompt": "Adult Tamil son and daughter touching feet of smiling elderly parents in warm sunlit traditional home hall, heartfelt emotion, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "இயற்கைக்கும் தெய்வத்திற்கும் நன்றி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உற்ற நேரத்தில் கிடைத்த உதவி",
+      "spoken_tamil": "சில நேரங்களில் நாம் கஷ்டப்பட்டபோது, யாரோ ஒருவர் நேரத்தில் வந்து சொன்ன ஆறுதலோ அல்லது செய்த உதவியோ நம் வாழ்வையே காப்பாற்றி இருக்கும்.",
+      "gflow_prompt": "Warm moment of neighbor offering helping hand with basket of fresh vegetables across sunlit village lane, genuine kindness, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "இயற்கைக்கும் தெய்வத்திற்கும் நன்றி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உள்ளம் ஒளிரும் நன்றிச் சொல்",
+      "spoken_tamil": "நன்றி என்பது மனதுக்குள் மட்டும் நினைத்துக் கொள்வதல்ல, அதை அன்பான வார்த்தைகளால் வெளிப்படுத்தும்போதுதான் இரு மனங்களும் ஒளிர்ந்து மகிழ்கின்றன.",
+      "gflow_prompt": "Warm evening gathering of extended Tamil family sitting around woven mats sharing sweets and joyful conversation under warm lantern glow, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "இயற்கைக்கும் தெய்வத்திற்கும் நன்றி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அனுபவப் பாடங்களுக்கும் நன்றி",
+      "spoken_tamil": "வாழ்வில் நடந்த கசப்பான அனுபவங்களைக் கூட நமக்குப் பாடமாக அமைந்த நிகழ்வுகளாகப் பார்த்து நன்றி சொன்னால், மனதில் உள்ள பாரம் எல்லாம் பறந்துவிடும்.",
+      "gflow_prompt": "Calm tranquil river flowing gently past ancient stone bathing ghat under golden afternoon sky with drifting clouds, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "இயற்கைக்கும் தெய்வத்திற்கும் நன்றி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நிறைவிலிருந்து பிறக்கும் வளர்ச்சி",
+      "spoken_tamil": "இல்லாததை நினைத்து வருந்துவதை விட, இன்று நம்மிடம் உள்ள ஆரோக்கியம், குடும்பம், நட்பு ஆகியவற்றை எண்ணி நன்றி சொல்வதே அடுத்த ஆண்டின் வளர்ச்சிக்குத் திறவுகோல் ஆகும்.",
+      "gflow_prompt": "Fresh lotus flower blooming cleanly over peaceful temple pond reflecting soft morning blue sky, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பத்திலும் சமூகத்திலும் நன்றியுணர்வு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குடும்ப உழைப்பைப் பாராட்டுவோம்",
+      "spoken_tamil": "வீட்டில் சமைக்கும் தாய் அல்லது துணையின் உழைப்பைச் சாதாரணமாகக் கடந்து செல்லாமல், இன்று சாப்பாடு மிகவும் நன்றாக உள்ளது என ஒரு வார்த்தை சொல்லிப் பாருங்கள்.",
+      "gflow_prompt": "Warm Tamil home dining space with banana leaf meal served lovingly while family members smile appreciatively, natural light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பத்திலும் சமூகத்திலும் நன்றியுணர்வு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பணியிட நன்றியுணர்வு",
+      "spoken_tamil": "பணியிடத்தில் நம்மோடு சேர்ந்து உழைத்த சக ஊழியர்களுக்கும், அலுவலகத்தைத் தூய்மையாக வைத்திருக்கும் பணியாளர்களுக்கும் மனம் திறந்து நன்றி கூறுவது உயர்ந்த பண்பாகும்.",
+      "gflow_prompt": "Friendly South Indian office colleagues shaking hands warmly beside sunlit glass corridor at end of workday, respectful camaraderie, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பத்திலும் சமூகத்திலும் நன்றியுணர்வு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அன்றாட உதவியாளர்களுக்கு மதிப்பு",
+      "spoken_tamil": "அதிகாலைப் பால் கொண்டு வருபவர் முதல், போக்குவரத்தைச் சீர் செய்பவர் வரை நம்மைச் சுற்றியுள்ள எண்ணற்ற மனிதர்களின் உழைப்பே நம் அன்றாட வாழ்வை நகர்த்துகிறது.",
+      "gflow_prompt": "Early morning street milk vendor handing brass milk vessel politely to smiling homeowner in gentle dawn mist, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பத்திலும் சமூகத்திலும் நன்றியுணர்வு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "குழந்தைகளுக்கு நன்றிப் பாடம்",
+      "spoken_tamil": "குழந்தைகளுக்கும் சிறுவயதிலிருந்தே எதையும் உரிமையாக எடுத்துக்கொள்ளாமல், ஒவ்வொரு சிறிய உதவிக்கும் நன்றி சொல்லும் பழக்கத்தைக் கற்றுக்கொடுக்க வேண்டும்.",
+      "gflow_prompt": "Young schoolgirl smiling warmly while handing small flower bouquet to her proud grandmother on sunlit porch, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "குலதெய்வ வழிபாடும் நிறைவு வாழ்த்தும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஐவருக்கு நன்றி சொல்லும் பயிற்சி",
+      "spoken_tamil": "இன்றைய எளிய பயிற்சியாக, இந்த ஆண்டு முழுவதும் உங்களுக்கு நேரடியாகவோ மறைமுகமாகவோ உதவிய ஐந்து பேருக்குத் தொலைபேசியிலோ நேரிலோ நன்றி சொல்லுங்கள்.",
+      "gflow_prompt": "Calm Tamil man sitting on shaded verandah speaking warmly on phone with grateful smile, morning garden visible behind, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "குலதெய்வ வழிபாடும் நிறைவு வாழ்த்தும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நிறைவான மௌன பிரார்த்தனை",
+      "spoken_tamil": "இரவு உறங்கும் முன்பு, இந்த ஆண்டு நம்மைக் காத்த எல்லா நன்மைகளையும் நினைத்து இரண்டு நிமிடங்கள் மௌனமாக நன்றி செலுத்தி மனதை லேசாக்கிக்கொள்ளுங்கள்.",
+      "gflow_prompt": "Single brass oil lamp glowing peacefully inside quiet home altar room with sandalwood incense curl rising gently, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "குலதெய்வ வழிபாடும் நிறைவு வாழ்த்தும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குலதெய்வம் மற்றும் கோவில் வணக்கம்",
+      "spoken_tamil": "முடிந்தால் உங்கள் ஊர் குலதெய்வக் கோவிலுக்கோ அல்லது வீட்டிற்கு அருகிலுள்ள திருக்கோவிலுக்கோ சென்று அகல் விளக்கேற்றி நன்றி வணக்கம் செலுத்தி வாருங்கள்.",
+      "gflow_prompt": "Devotees lighting rows of earthen clay lamps along sacred ancient village guardian shrine courtyard under dusk sky, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "குலதெய்வ வழிபாடும் நிறைவு வாழ்த்தும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "நன்றி மறவாத தூய உள்ளத்தோடு இந்த ஆண்டை இனிதே நிறைவு செய்வோம், புத்தாண்டு இன்னும் பல நன்மைகளைக் கொண்டு வரட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Serene constellation of warm glowing earthen lamps reflected in calm temple pond as peaceful night falls, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

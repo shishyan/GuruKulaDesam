@@ -1,0 +1,285 @@
+{
+  "episode_id": "TDL_GUIDE_2026-12-31",
+  "series_key": "tdl_daily_guide",
+  "series_name_ta": "இன்றைய வாழ்வியல் வழிகாட்டி!",
+  "target_channel_id": "UCDdEZ6CPCr6tIzWdDY9mzxg",
+  "channel": "@TamilDailyLife",
+  "temple_place_ta": "மார்கழி வியாழக்கிழமை",
+  "temple_name_ta": "இன்றைய வாழ்வியல் வழிகாட்டி (2026-12-31)",
+  "temple_name_en": "Tamil Daily Life Guide (2026-12-31)",
+  "notch_pill_title_ta": "வாழ்வியல் வழிகாட்டி • மார்கழி 16",
+  "intro_blessing_ta": "வாழ்க வளமுடன் • சிவாய நம!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "தமிழர் பண்பாடு • வாழ்வியல் நெறி",
+  "district": "Panchangam, 12 Rasi & Illaram (2026-12-31)",
+  "wikimedia_search_queries": [
+    "Brihadisvara temple brass lamp kolam South India"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B08"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "ராசி பலன்கள்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பன்னிரு ராசி பலன்களும் சந்திர சஞ்சாரமும்!",
+      "callout": "பன்னிரு ராசி பலன்களும் சந்திர சஞ்சாரமும்!",
+      "caption": "பன்னிரு ராசி பலன்களும் சந்திர சஞ்சாரமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "சமையலறைக் கலை",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "வாஸ்து குறிப்பும் சமையலறைச் சூட்சுமங்களும்!",
+      "callout": "வாஸ்து குறிப்பும் சமையலறைச் சூட்சுமங்களும்!",
+      "caption": "வாஸ்து குறிப்பும் சமையலறைச் சூட்சுமங்களும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மகளிர் நலம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "இயற்கை ஆரோக்கியமும் குடும்ப சேமிப்பும்!",
+      "callout": "இயற்கை ஆரோக்கியமும் குடும்ப சேமிப்பும்!",
+      "caption": "இயற்கை ஆரோக்கியமும் குடும்ப சேமிப்பும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இல்லற வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சுப நேரமும் இல்லற நன்றியும்!",
+      "callout": "சுப நேரமும் இல்லற நன்றியும்!",
+      "caption": "சுப நேரமும் இல்லற நன்றியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "தமிழ் பஞ்சாங்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பஞ்சாங்கம் & வழிபாடு",
+      "spoken_tamil": "இன்றைய வாழ்வியல் வழிகாட்டி! தொடரில் இன்று நாம், மார்கழி மாதப் பஞ்சாங்கம், பன்னிரு ராசி பலன்கள் மற்றும் இல்லற சமையல் குறிப்புகளைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian brass kuththu vilakku oil lamp lit beside traditional palm-leaf almanac and jasmine flowers at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "தமிழ் பஞ்சாங்கம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்கழி • வியாழக்கிழமை",
+      "spoken_tamil": "இன்று மார்கழி பதினாறுஆம் நாள், வியாழக்கிழமை. தேய்பிறை தேய்பிறை அஷ்டமி திதியும் ஹஸ்தம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இன்று தெற்கு திசையில் சூலம் இருப்பதால் தைலம் அல்லது நல்லெண்ணெய் பரிகாரம் செய்து பயணத்தைத் தொடங்குங்கள். கும்பம் ராசி நேயர்கள் இன்று சற்று நிதானம் காக்கவும்.",
+      "gflow_prompt": "Widescreen cinema still, ancient Chola temple entrance at sunrise with fresh white kolam and brass lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "மகளிர் பூஜை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிறப்பு தீப வழிபாடு",
+      "spoken_tamil": "தேய்பிறை அஷ்டமி காலபைரவர் வழிபாடு, ஆண்டின் நிறைவு நாளான இன்று இராகு கால வேளையில் மதியம் ஒன்று, முப்பது, மூன்று, பூஜ்ஜியம் பூஜையறையில் மிளகு முடிச்சு இட்ட நல்லெண்ணெய் அகல் தீபம் அல்லது நெய் தீபம் ஏற்றி காலபைரவரையும் விநாயகரையும் பிரார்த்தியுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian household pooja room with glowing silver and brass ghee lamps before Shiva and Devi, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "மகளிர் பூஜை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கோலம் & நெய்வேத்தியம்",
+      "spoken_tamil": "மலர் மற்றும் பாதுகாக்கும் கோலம், நிலைவாசலில் மஞ்சள் நீர் தெளித்து அரிசி மாக்கோலமிட்டு, செவ்வரளி மற்றும் வில்வ தளங்களால் இறைவனை அலங்கரியுங்கள். மேலும் நெய்வேத்தியம் மற்றும் மங்கள ஆடை, மிளகு வடை அல்லது வெல்லம் கலந்த அவல் நெய்வேத்தியம் படைத்து, மகளிர் மங்களகரமான பொன் மஞ்சள் அல்லது மாம்பழ வண்ணப் புடவை அணிந்து வழிபடுவது வீண் விரயங்களைத் தடுத்துச் சேமிப்பைக் காக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, fresh rice flour lotus kolam at traditional wooden threshold adorned with white jasmine and sandalwood, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "ராசி பலன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மேஷம் முதல் மிதுனம்",
+      "spoken_tamil": "மேஷம், ஆறாம் இடச் சந்திரனால் பழைய கடன் சுமை குறையும், துர்க்கை வழிபாடு, நிறம் மயில் நீலம். ரிஷபம், பூர்வ புண்ணியச் சந்திரனால் பிள்ளைகள் வழியில் பெருமையும் நற்செய்தியும் சேரும், விநாயகர் வழிபாடு, நிறம் இளமஞ்சள். மிதுனம், சுக ஸ்தானச் சந்திரனால் இல்லப் பராமரிப்பில் மனநிறைவும் தாயார் நலனும் மேம்படும், அம்பிகை தீபம், நிறம் தாமரை ரோஸ்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful golden cosmic mandala of stars glowing softly above a sacred South Indian stone gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "ராசி பலன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கடகம் முதல் கன்னி",
+      "spoken_tamil": "கடகம், தைரிய ஸ்தான சஞ்சாரத்தால் எடுத்த காரியங்களில் வெற்றி கிட்டும், முருகன் வழிபாடு, நிறம் கிளிப்பச்சை. சிம்மம், தன ஸ்தானச் சந்திரனால் இனிய சொல்லால் குடும்ப ஒற்றுமை நிறையும், மகாலட்சுமி தியானம், நிறம் வெண்ணெய் நிறம். கன்னி, ராசிச் சந்திரனால் முகப் பொலிவும் தன்னம்பிக்கையும் கூடும், குலதெய்வ வழிபாடு, நிறம் குங்குமச் சிவப்பு.",
+      "gflow_prompt": "Widescreen cinema still, glowing crescent moon reflected upon calm lotus pond waters at ancient temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "ராசி பலன்கள்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "துலாம் முதல் தனுசு",
+      "spoken_tamil": "துலாம், விரய ஸ்தானச் சந்திரனால் சுபச் செலவுகளும் விருந்தினர் உபசரிப்பும் அமையும், ஆஞ்சநேயர் தியானம், நிறம் பொன் மஞ்சள். விருச்சிகம், லாப ஸ்தானச் சந்திரனால் எதிர்பார்த்த தன வரவும் சேமிப்பும் தடையின்றிக் கிட்டும், லட்சுமி நெய் தீபம், நிறம் தூய வெண்மை. தனுசு, கர்ம ஸ்தானச் சந்திரனால் இல்லத்திலும் பணியிடத்திலும் தனி மதிப்பும் பணி உயர்வும் உண்டாகும், பெருமாள் வழிபாடு, நிறம் மரகதப் பச்சை.",
+      "gflow_prompt": "Widescreen cinema still, warm saffron sunlight illuminating sacred bronze deepam stands in a temple pillared corridor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "ராசி பலன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மகரம் முதல் மீனம்",
+      "spoken_tamil": "மகரம், பாக்கிய ஸ்தானச் சந்திரனால் பெரியோர் நல்லாசியும் பிரார்த்தனை நிறைவேற்றமும் கிட்டும், குரு தியானம், நிறம் இளஞ்சிவப்பு. கும்பம், இன்று சந்திராஷ்டமம் என்பதால் நிதானம் தேவை, சிவ நாம ஜபம். மீனம், களத்திர ஸ்தானச் சந்திரனால் தம்பதியர் ஒற்றுமையும் அன்பும் கூடும், சிவசக்தி வழிபாடு, நிறம் செம்பவளம்.",
+      "gflow_prompt": "Widescreen cinema still, golden temple kalasha glistening against tranquil dawn clouds in South India, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "வாஸ்து குறிப்பு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தீப வாஸ்து பலன்",
+      "spoken_tamil": "புதிய தொடக்கத்திற்கான இல்லத் தூய்மை, பழைய கசப்பான நினைவுகளை விடுத்து, வீட்டின் நிலைவாசல் முதல் பூஜையறை வரை மஞ்சள் நீர் தெளித்து, நெய் தீபம் ஏற்றி இனிய புன்னகையோடு நாளைத் தொடங்குவது சகல சௌபாக்கியங்களையும் ஈர்க்கும்.",
+      "gflow_prompt": "Widescreen cinema still, brass kamatchi lamp burning brightly facing east inside a clean warm South Indian wooden shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "சமையலறைக் கலை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சமையல் குறிப்பு ஒன்று",
+      "spoken_tamil": "புத்தாண்டை மங்கலமாக வரவேற்கும் வகையில், நாளைக் காலைச் சமையலுக்குப் பாசிப்பருப்பு பாயசம் அல்லது கேசரி செய்யத் தேவையான முந்திரி, திராட்சை, ஏலக்காயை இன்றே தயாராக எடுத்து வைக்கவும்.",
+      "gflow_prompt": "Widescreen cinema still, authentic South Indian brass and earthen cookware kitchen in warm morning sunlight with spices and fresh curry leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "சமையலறைக் கலை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சமையல் குறிப்பு இரண்டு",
+      "spoken_tamil": "இனிப்புப் பலகாரங்கள் செய்யும்போது வெள்ளைச் சர்க்கரைக்குப் பதிலாக வெல்லம் அல்லது கருப்பட்டி பயன்படுத்தினால், இனிப்புச் சுவை திகட்டாமல் இருப்பதுடன் இரும்புச்சத்தும் குடும்பத்திற்குக் கிடைக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, traditional South Indian kitchen stone mortar, grated coconut, and stainless vessels neatly arranged, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "சமையலறைக் கலை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சமையல் குறிப்பு மூன்று",
+      "spoken_tamil": "இரவு சமையல் முடிந்ததும் சமையலறைப் பாத்திரம் கழுவும் தொட்டியைச் சிங்க் சுத்தப்படுத்தி, அடுப்பில் கோலமிட்டு ஒரு கிண்ணத்தில் தண்ணீர் நிரப்பி மூடி வைப்பது பாரம்பரிய ஐதீகமும் சுகாதாரமும் ஆகும்.",
+      "gflow_prompt": "Widescreen cinema still, colorful fresh green vegetables and copper water vessel on a clean South Indian granite counter, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மகளிர் நலம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இயற்கை ஆரோக்கியம்",
+      "spoken_tamil": "புதிய ஆண்டிற்கான ஆரோக்கிய உறுதிமொழியாக, தினமும் காலையில் வெறும் வயிற்றில் இரண்டு டம்ளர் வெதுவெதுப்பான நீர் அருந்துவதையும் இரவு பத்து மணிக்குள் உறங்கச் செல்வதையும் வழக்கமாக்கிக் கொள்ளுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, warm steaming earthen cup of spiced herbal decoction resting on a teak wood tray beside tulsi leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மகளிர் நலம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இயற்கைப் பராமரிப்பு",
+      "spoken_tamil": "இரசாயன அழகு சாதனங்களைக் குறைத்து, வாரம் ஒருமுறை நல்லெண்ணெய்க் குளியலும் பாசிப்பயறு நலங்கு மாவும் பயன்படுத்தும் தமிழ் மரபுப் பராமரிப்பைத் தொடர்ந்து பின்பற்றுவோம்.",
+      "gflow_prompt": "Widescreen cinema still, traditional brass bowl containing dried orange peel powder, turmeric, and jasmine petals in morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்ப நலம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிறுசேமிப்புப் பழக்கம்",
+      "spoken_tamil": "புதிய ஆண்டிற்கான குடும்ப வரவு செலவுத் திட்டத்தில் மாதந்தோறும் சிறுசேமிப்பு, அவசரகால நிதி மற்றும் ஆரோக்கிய உணவு ஆகிய மூன்றிற்கும் முன்னுரிமை அளித்துப் புதிய கணக்குப் புத்தகத்தைத் தொடங்குங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, classic brass hundi savings pot beside fresh marigold garlands in a sunlit South Indian living space, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்ப நலம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "குடும்ப ஒற்றுமை",
+      "spoken_tamil": "கடந்த ஆண்டின் சிறு வருத்தங்களை மறந்து, புதிய ஆண்டில் கோபத்தைக் குறைத்து அன்பையும் பொறுமையையும் வளர்ப்போம் எனக் குடும்பத்தினர் அனைவரும் இணைந்து இறைவன் முன் உறுதி ஏற்போம்.",
+      "gflow_prompt": "Widescreen cinema still, serene sunlit traditional courtyard veranda with warm brass lamps and fresh flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நல்ல நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சுப ஓரை & வண்ணம்",
+      "spoken_tamil": "இன்றைய நாளில் மங்களகரமான பொன் மஞ்சள் அல்லது மாம்பழ வண்ணப் புடவை அணிவது மங்களகரமானதாகும். சுப ஓரை நேரங்களில் முக்கியப் பணிகளைத் தொடங்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, pure white and sandal silk drape resting respectfully beside brass thambulam plate and flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "தினசரிப் பண்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மனம் திறந்த நன்றி",
+      "spoken_tamil": "இன்று வீட்டில் உள்ள பெரியவர்களின் நலனை விசாரித்து, சமைக்கும் உணவை முதலில் இறைவனுக்கு நன்றியுடன் படைத்துப் பரிமாறுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, steaming sweet milk payasam in a gleaming silver bowl before flickering temple oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அருகிலுள்ள விநாயகர் திருக்கோவில்",
+      "spoken_tamil": "நேரம் கிடைக்கும்போது குடும்பத்தோடு அருகிலுள்ள விநாயகர் திருக்கோவில் அல்லது உங்கள் ஊரில் உள்ள திருக்கோயிலுக்குச் சென்று அமைதியாக வழிபட்டு வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful Chola stone temple praharam glowing softly in golden dusk illumination, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "மலரும் புத்தாண்டில் உங்கள் இல்லத்தில் ஆரோக்கியம், செல்வம், அன்பு மற்றும் மனநிம்மதி என்றென்றும் நிறைந்திருக்கட்டும். நல்லதே நினைப்போம், நல்லதே நடக்கும். வாழ்க வளமுடன், சிவாய நம.",
+      "gflow_prompt": "Widescreen cinema still, warm serene row of brass oil lamps glowing softly in evening temple peace, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

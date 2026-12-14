@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-23",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "நக்கீரரின் நெற்றிக்கண் வாதம்",
+  "temple_name_ta": "நக்கீரரின் நெற்றிக்கண் வாதம்",
+  "temple_name_en": "Arivom Araneri (2027-01-23)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • நக்கீரரின் நெற்றிக்கண் வாதம்",
+  "intro_blessing_ta": "எந்தச் சூழலிலும் உண்மையின் பக்கம் நிற்கும் துணிவும் நிதானமும் பெருகட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "நக்கீரரின் நெற்றிக்கண் வாதம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-23)",
+  "wikimedia_search_queries": [
+    "Thirupparankundram Murugan Temple Madurai"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "தமிழ்ச் சங்கப் புலவர் நக்கீரர்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சத்தியத்திற்கும் இலக்கண நேர்மைக்கும் அஞ்சாத புலவர் பெருமான்",
+      "callout": "சத்தியத்திற்கும் இலக்கண நேர்மைக்கும் அஞ்சாத புலவர் பெருமான்",
+      "caption": "சத்தியத்திற்கும் இலக்கண நேர்மைக்கும் அஞ்சாத புலவர் பெருமான்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நெற்றிக்கண் திறப்பினும் குற்றம் குற்றமே",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "இறைவனிடமே துணிந்து உண்மையைப் பேசிய வரலாற்று வாதம்",
+      "callout": "இறைவனிடமே துணிந்து உண்மையைப் பேசிய வரலாற்று வாதம்",
+      "caption": "இறைவனிடமே துணிந்து உண்மையைப் பேசிய வரலாற்று வாதம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வில் உண்மையின் வலிமை",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அச்சமின்றி நியாயத்தின் பக்கம் நிற்கும் பண்பு",
+      "callout": "அச்சமின்றி நியாயத்தின் பக்கம் நிற்கும் பண்பு",
+      "caption": "அச்சமின்றி நியாயத்தின் பக்கம் நிற்கும் பண்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "திருப்பரங்குன்றம் தரிசனமும் சத்தியமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "முருகப்பெருமான் காட்சி தந்து நக்கீரரைக் காத்த திருப்பரங்குன்றம்",
+      "callout": "முருகப்பெருமான் காட்சி தந்து நக்கீரரைக் காத்த திருப்பரங்குன்றம்",
+      "caption": "முருகப்பெருமான் காட்சி தந்து நக்கீரரைக் காத்த திருப்பரங்குன்றம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நக்கீரரின் நெற்றிக்கண் வாதம்!",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், நக்கீரரின் நெற்றிக்கண் வாதம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic rock-cut temple of Thirupparankundram nestled against a rugged granite hill at warm golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய திருநாள் பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று தை ஒன்பதாம் நாள், சனிக்கிழமை. தேய்பிறை பிரதமை திதியும் ஆயில்யம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Photorealistic Tamil palm leaf almanac beside glowing brass oil lamps, red hibiscus blossoms, and sacred ash in soft dawn lighting, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சங்கப் புலவர் தலைவர் நக்கீரர்",
+      "spoken_tamil": "துணிச்சலுக்கும் சத்தியத்திற்கும் அடையாளமான வரலாறு நக்கீரருடையது. மதுரைத் தமிழ்ச் சங்கத்தின் தலைமைப் புலவராக ஒப்பற்ற அறிஞராகத் திகழ்ந்தவர்.",
+      "gflow_prompt": "Widescreen photorealistic dignified scholar elder seated at the head of an ancient Tamil literary hall surrounded by carved pillars and palm manuscripts, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நடுநிலையோடு தீர்ப்பு வழங்கும் பண்பு",
+      "spoken_tamil": "அரசனோ ஆண்டியோ யாராயினும் பாடலின் பொருளைப் பாரபட்சமின்றி ஆராய்ந்து தீர்ப்பளிப்பதே நக்கீரர் வழக்கம். புகழுக்கு அவர் வளைந்ததில்லை.",
+      "gflow_prompt": "Photorealistic close shot of an elder poet examining etched Tamil palm leaves calmly under warm natural courtyard light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அவையில் எழுந்த கருத்து வேறுபாடு",
+      "spoken_tamil": "தருமி கொண்டு வந்த பாடலை அனைவரும் பாராட்டியபோதும், நக்கீரர் மட்டும் அதில் இருந்த பொருள் குறித்துத் தன் நேர்மையான கருத்தை உரைத்தார்.",
+      "gflow_prompt": "Widescreen photorealistic sunlit royal hall in ancient Madurai where scholars debate earnestly over poetry scrolls around a calm central space, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புலவர் வடிவில் தோன்றிய ஈசன்",
+      "spoken_tamil": "புலவர் வடிவில் அவைக்கு வந்த சிவபெருமான், என் பாடலிலேயே குற்றம் காண்கிறாயா கீரா எனக் கம்பீரமாகக் கேட்டார். அவையோரெல்லாம் திகைத்தனர்.",
+      "gflow_prompt": "Photorealistic dramatic beam of golden light piercing a shadowed stone hall illuminating a serene radiant scholar challenging the assembly, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சடைமுடியும் நெற்றிக்கண்ணும் காட்டிய சோதனை",
+      "spoken_tamil": "நக்கீரர் தன் வாதத்தில் அசையாமல் நின்றபோது, வந்தவர் சடைமுடியை விலக்கி நெற்றியில் இருந்த மூன்றாவது கண்ணைச் சிறிது திறந்து காட்டினார்.",
+      "gflow_prompt": "Widescreen photorealistic intense radiant orange golden glow shimmering softly in the dim granite hall, casting dramatic highlights across ancient pillars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அதிகாரத்தைக் கண்டு அஞ்சாத மனம்",
+      "spoken_tamil": "சாதாரண மனிதர் என்றால் அந்த வெப்பத்தைக் கண்டதுமே பின்வாங்கியிருப்பார்கள். ஆனால் நக்கீரருக்கு அச்சம் என்றால் என்னவென்றே தெரியாது.",
+      "gflow_prompt": "Photorealistic close portrait of a resolute grey-bearded Tamil sage looking straight ahead with calm fearless eyes and unshaken dignity, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நெற்றிக்கண் திறப்பினும் குற்றம் குற்றமே",
+      "spoken_tamil": "நீர் முக்கண் ஈசனாகவே இருந்தாலும் நெற்றிக்கண் திறப்பினும் குற்றம் குற்றமே என இறைவன் முன்னிலையிலும் அஞ்சாமல் உண்மையை முழங்கினார் நக்கீரர்.",
+      "gflow_prompt": "Widescreen photorealistic powerful silhouette of the steadfast poet standing firmly beneath towering temple colonnades bathed in radiant amber light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பொற்றாமரைக் குளத்தில் வீழ்ந்த தருணம்",
+      "spoken_tamil": "நெற்றிக்கண் வெப்பம் தாங்காமல் பொற்றாமரைக் குளத்தில் வீழ்ந்தார். ஆனால் அவருடைய சத்திய வேட்கையைக் கண்டு ஈசன் உள்ளம் பெரிதும் மகிழ்ந்தது.",
+      "gflow_prompt": "Photorealistic rippling golden temple tank waters glistening under sunset glow surrounded by quiet granite steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குளத்திலிருந்து மீட்டு அருளிய கருணை",
+      "spoken_tamil": "நக்கீரரின் தூய தமிழ்ப்பற்றை மெச்சிய இறைவன் குளத்திலிருந்து அவரை மீட்டு நலமளித்தார். தவறுணர்ந்த நக்கீரர் ஈசனிடம் பேரருளும் ஞானமும் பெற்றார்.",
+      "gflow_prompt": "Widescreen photorealistic serene dawn mist lifting over the temple lotus pond as calm scholars welcome back the healed poet with folded hands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருப்பரங்குன்றத்தில் உதித்த திருமுருகாற்றுப்படை",
+      "spoken_tamil": "பின்னர் திருப்பரங்குன்றத்தில் முருகப்பெருமான் அருளால் திருமுருகாற்றுப்படை பாடினார். உண்மையின் வலிமை எத்தகைய உயரத்திற்குக் கொண்டு செல்லும் என்பதற்கு இதுவே சான்று.",
+      "gflow_prompt": "Photorealistic serene hillside mandapam at Thirupparankundram glowing with brass oil lamps and fresh yellow marigold garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தயக்கமின்றி உண்மையின் பக்கம் நிற்றல்",
+      "spoken_tamil": "பெரியவர்களோ அதிகாரிகளோ நம் முன் இருந்தாலும், தவறு நடக்கும்போது பணிவோடு ஆனால் துணிச்சலாக உண்மையைப் பேச வேண்டும் என்பதே நக்கீரர் பாடம்.",
+      "gflow_prompt": "Widescreen photorealistic modern Tamil workplace meeting room where a polite confident young employee speaks honestly with calm composure, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்போடு சொல்லப்படும் உண்மையே அறம்",
+      "spoken_tamil": "உண்மை பேசுவது என்றால் கடுமையாகக் கோபப்படுவது அல்ல. நக்கீரர் போலக் காழ்ப்புணர்ச்சியின்றி நியாயத்தைத் தெளிவாகவும் மரியாதையாகவும் சொல்வதே அறம்.",
+      "gflow_prompt": "Photorealistic calm father and teenage son sitting on stone veranda steps having an honest heart-to-heart talk under evening light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குடும்பத்திலும் நட்பிலும் நேர்மையின் மதிப்பு",
+      "spoken_tamil": "நண்பர்கள் தவறு செய்யும்போது பிடித்தவர்கள் என மறைக்காமல் அன்போடு திருத்தும்போது தான் அந்த நட்பு காலத்திற்கும் நிலைத்து நிற்கும்.",
+      "gflow_prompt": "Widescreen photorealistic two lifelong Tamil friends walking gently along a shady lakeside path discussing thoughtfully in morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சிறு பொய்யும் பெருங் கவலையும்",
+      "spoken_tamil": "தற்காலிக வசதிக்காகப் பேசும் சிறு பொய் பல கவலைகளைத் தரும். உண்மை பேசினால் ஆரம்பத்தில் சிரமம் இருந்தாலும் நிரந்தர நிம்மதி கிடைக்கும்.",
+      "gflow_prompt": "Photorealistic clear rippling mountain stream flowing smoothly over polished river stones in bright pure sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்று உண்மையின் பக்கம் நிற்போம்",
+      "spoken_tamil": "நக்கீரரின் துணிச்சலை நினைத்து இன்று ஒரு உறுதி ஏற்போம். எந்தச் சூழலிலும் இன்று தயக்கமின்றி உண்மையின் பக்கம் நின்று நேர்மையாகப் பேசுங்கள்.",
+      "gflow_prompt": "Widescreen photorealistic clean brass oil lamp burning upright without flicker in a calm sunlit home shrine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருப்பரங்குன்றம் சுப்பிரமணிய சுவாமி கோவில்",
+      "spoken_tamil": "மதுரை அருகே உள்ள திருப்பரங்குன்றம் சுப்பிரமணிய சுவாமி திருக்கோவிலுக்குச் சென்று முருகப்பெருமானையும் நக்கீரர் அருள் பெற்ற மலைச் சந்நிதியையும் தரிசியுங்கள்.",
+      "gflow_prompt": "Photorealistic panoramic view of Thirupparankundram temple tower set against the ancient sculpted granite hill under warm afternoon sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அறிவும் துணிவும் இணைந்த வழிபாடு",
+      "spoken_tamil": "அச்சமின்றித் தெளிந்த அறிவோடு இறைவனைப் போற்றிய நக்கீரர் பண்பு, நமது குடும்பத்திலும் அடுத்த தலைமுறையிலும் துணிச்சலான நற்பண்பை விதைக்கட்டும்.",
+      "gflow_prompt": "Widescreen photorealistic carved granite rock steps leading up toward a tranquil hillside shrine lit by sunset gold, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்!",
+      "spoken_tamil": "நக்கீரரின் சத்தியத் துணிவும் திருப்பரங்குன்றம் முருகனின் பேரருளும் உங்கள் வாழ்வில் துணையாக இருக்கட்டும். நலமோடும் நேர்மையோடும் வாழ்க வளமுடன்.",
+      "gflow_prompt": "Photorealistic radiant morning sun rising gently behind Thirupparankundram hills bathing the ancient sacred land in golden warmth, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

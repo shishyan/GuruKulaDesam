@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-10",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சிறுத்தொண்டரின் தியாகம்",
+  "temple_name_ta": "சிறுத்தொண்டரின் தியாகம்",
+  "temple_name_en": "Arivom Araneri (2027-01-10)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • சிறுத்தொண்டரின் தியாகம்",
+  "intro_blessing_ta": "உத்தராபதீஸ்வரர் திருவடியும் அடியார் தொண்டும் போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "சிறுத்தொண்டரின் தியாகம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-10)",
+  "wikimedia_search_queries": [
+    "Thiruchengattankudi Uttarapateeswarar Temple Siruthondar"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "படைத்தளபதி பரஞ்சோதியாரின் சிறுத்தொண்டு",
+      "callout": "படைத்தளபதி பரஞ்சோதியாரின் சிறுத்தொண்டு",
+      "caption": "படைத்தளபதி பரஞ்சோதியாரின் சிறுத்தொண்டு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பைரவரின் அரிய நிபந்தனை",
+      "callout": "பைரவரின் அரிய நிபந்தனை",
+      "caption": "பைரவரின் அரிய நிபந்தனை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சீராளன் ஓடிவந்த அருட்காட்சி",
+      "callout": "சீராளன் ஓடிவந்த அருட்காட்சி",
+      "caption": "சீராளன் ஓடிவந்த அருட்காட்சி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "வாக்குத் தவறாத உறுதியும் கடமையும்",
+      "callout": "வாக்குத் தவறாத உறுதியும் கடமையும்",
+      "caption": "வாக்குத் தவறாத உறுதியும் கடமையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிறுத்தொண்டரின் தியாகம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், சிறுத்தொண்டரின் தியாகம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone gopuram of Thiruchengattankudi Uttarapateeswarar Temple glowing in soft golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஆறுஆம் நாள், ஞாயிற்றுக்கிழமை. வளர்பிறை திருதியை திதியும் திருவோணம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian temple courtyard at dawn with sacred hanging brass ghantas and fresh flower offerings on stone steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வளர்பிறை போன்ற பரஞ்சோதியார் தொண்டு",
+      "spoken_tamil": "உத்தராபதீஸ்வரர் திருவடி போற்றி! திருச்செங்காட்டங்குடி பரஞ்சோதியார், மாபெரும் படைத்தளபதியாக இருந்தபோதும் சிவபக்தியில் தன்னை எளிய தொண்டராகவே கருதினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic noble South Indian Chola-era warrior-devotee in humble white dhoti with rudraksha beads bowing peacefully before a stone temple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அடியார் உண்ட பின் உண்ணும் விரதம்",
+      "spoken_tamil": "தன்னைச் சிறுத்தொண்டன் எனப் பணிவோடு அழைத்துக்கொண்ட அவர், தினமும் சிவனடியாருக்கு அமுது படைத்த பின்னரே உண்ணும் உறுதியான விரதம் பூண்டிருந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional South Indian stone kitchen and dining hall prepared cleanly with banana leaves and brass pots for guests, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பைரவர் வடிவில் வந்த பரம்பொருள்",
+      "spoken_tamil": "அவரது தியாகத்தை உலகுக்கு உணர்த்த விரும்பிய சிவபெருமான், கையில் திரிசூலத்துடன் உத்தர தேசத்து பைரவர் கோலத்தில் அவரது இல்லம் தேடி வந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic mysterious radiant ascetic sage in saffron and sacred ash standing under a grand temple mandapam arch at dusk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கலங்க வைத்த கடின நிபந்தனை",
+      "spoken_tamil": "விருந்துக்கு அழைத்த சிறுத்தொண்டரிடம், ஒரு குடும்பத்தின் ஒரே மகனைத் தாயும் தந்தையும் மனமகிழ்வோடு சமைத்துப் படைத்தால் மட்டுமே உண்பேன் என பைரவர் நிபந்தனை விதித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic intense quiet conversation in a lamp-lit traditional South Indian pillared veranda between an ascetic and a serene couple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வாக்குத் தவறத் துணியாத உறுதி",
+      "spoken_tamil": "கடுமையான நிபந்தனையைக் கேட்டு சிறுத்தொண்டரும் துணைவியார் திருவெண்காட்டு நங்கையும் திகைத்தாலும், அடியார் பசியோடு திரும்பக் கூடாது எனத் திடமாக நின்றனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic faithful husband and wife standing calm and united in prayer beside a glowing bronze oil lamp in their pooja room, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சீராளனைத் தியாகம் செய்யச் சம்மதம்",
+      "spoken_tamil": "ஒரே புதல்வன் சீராளன் மீது எல்லையற்ற பாசம் இருந்தபோதும், அடியாருக்குக் கொடுத்த வாக்கையும் விருந்தோம்பல் அறத்தையும் காக்க மனமொப்பிச் சம்மதித்தனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene traditional home courtyard bathed in soft afternoon light with sacred tulsi altar in the center, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மகனோடு அமர்ந்து உண்ண அழைத்த பைரவர்",
+      "spoken_tamil": "அன்போடு பரிமாறிய பின் உண்ண அமர்ந்த பைரவர், உன் மகன் சீராளனையும் அழைத்து வா அவனோடுதான் உண்பேன் என்றதும் பெற்றோர் நெகிழ்ந்து திகைத்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional banana leaf meal set neatly in a serene South Indian hall while warm sunlight highlights rising steam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வாசலில் தாய் அழைத்த கணமே ஓடி வந்த சீராளன்",
+      "spoken_tamil": "தாய் திருவெண்காட்டு நங்கை வாசலில் நின்று சீராளா என அழைத்த மறுநொடி, பள்ளியிலிருந்து ஓடி வருவது போல சீராளன் துள்ளி ஓடிவந்து நின்றான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant young boy in traditional silk veshti running joyfully through a sunlit wooden doorway into his parents embrace, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உத்தராபதீஸ்வரர் அருட்காட்சி",
+      "spoken_tamil": "உள்ளே பைரவரும் காணவில்லை, உணவும் காணவில்லை. வானில் உமையம்மையோடும் முருகப்பெருமானோடும் சிவபெருமான் தோன்றி அக்குடும்பத்திற்குச் சிவலோகம் அருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic divine golden radiance of Lord Shiva, Parvati, and Murugan appearing above Thiruchengattankudi temple towers in celestial light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சீராளன் பெயரில் விளங்கும் திருவிழா",
+      "spoken_tamil": "படைத்தளபதியாக இருந்தாலும் பணிவும் தியாகமும் காட்டிய சிறுத்தொண்டரின் பெருமை, இன்றும் திருச்செங்காட்டங்குடி சித்திரைத் திருவிழாவாகக் கொண்டாடப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic festive South Indian temple chariot procession decorated with marigold flowers and silk canopies at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கொடுத்த வாக்கின் உயரிய மதிப்பு",
+      "spoken_tamil": "இன்றைய வாழ்விற்கு இக்கதை உணர்த்தும் பாடம் இதுதான். நாம் ஒருவர் மீது நம்பிக்கை வைத்துக் கொடுக்கும் வாக்கு நமது பண்பாட்டின் அடையாளம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean copper sacred vessel and a bright brass lamp burning steadily on a granite temple ledge, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "துணைவர்களிடையே கருத்தொற்றுமை",
+      "spoken_tamil": "சிறுத்தொண்டரும் துணைவியாரும் ஒருவருக்கொருவர் விட்டுக்கொடுத்து ஒரே மனதாக அறம் காத்தது போல, கணவன் மனைவி ஒற்றுமையே குடும்பத்திற்குப் பலம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful elderly South Indian couple walking together harmoniously across a sunlit temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பொறுப்பும் நாணயமும் கொண்ட பணி",
+      "spoken_tamil": "தொழிலிலோ அலுவலகத்திலோ ஒரு பணியை முடித்துக் கொடுப்பதாக ஒப்புக்கொண்டால், எத்தனை சிரமம் வந்தாலும் சாக்குபோக்கு சொல்லாமல் முழுமையாக நிறைவேற்ற வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic artisan carefully finishing an intricate wooden temple carving with precision and steady patience, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பதவி இருந்தும் பணிவான உள்ளம்",
+      "spoken_tamil": "வடபுலத்துப் போரில் வென்ற படைத்தளபதியாக இருந்தும் தன்னைச் சிறுத்தொண்டன் என்றே அழைத்துக்கொண்ட பண்பு, வெற்றியிலும் பணிவு வேண்டும் என்பதை உணர்த்துகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic gentle lotus petals floating calmly on crystal clear temple water in quiet morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய வாக்கு காக்கும் பயிற்சி",
+      "spoken_tamil": "இன்று நாம் செய்ய வேண்டிய எளிய நடைமுறை இதுதான். நண்பர்களுக்கோ குடும்பத்தினருக்கோ வேலையிலோ நாம் கொடுத்த சிறிய வாக்கைத் தவறாமல் இன்றே காப்பாற்றுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic neatly tied cloth bundle and a brass lamp beside an open handwritten journal on a clean wooden table, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கூடுதல் அன்புடன் குடும்ப உணவு",
+      "spoken_tamil": "குடும்பத்தோடு அமர்ந்து இறைவனுக்கு நன்றி சொல்லி உணவு உண்பதும், சிறியவர்களுக்கு நல்லொழுக்கம் சொல்லித் தருவதும் நம் மனதைத் தூய்மையாக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm South Indian family meal served respectfully on clean banana leaves with gentle smiling faces, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருச்செங்காட்டங்குடி உத்தராபதீஸ்வரர் கோவில்",
+      "spoken_tamil": "நாகப்பட்டினம் அருகிலுள்ள திருச்செங்காட்டங்குடி உத்தராபதீஸ்வரர் கோவிலுக்குச் சென்று, வாதாபி கணபதியையும் சிறுத்தொண்டர் சந்நிதியையும் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic grand historic stone mandapam and sanctum entrance of Thiruchengattankudi temple in golden evening light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "கொடுத்த வாக்கையும் விருந்தோம்பல் அறத்தையும் கைவிடாதவர்களுக்கு இறையருள் என்றும் துணை நிற்கும். அனைவரும் மகிழ்வோடு வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful twilight silhouette of a South Indian temple gopuram framed by soft golden clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

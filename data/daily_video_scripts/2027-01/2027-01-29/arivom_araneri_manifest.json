@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-29",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சூரபத்மன் வதமும் சேவல் மயிலும்",
+  "temple_name_ta": "சூரபத்மன் வதமும் சேவல் மயிலும்",
+  "temple_name_en": "Arivom Araneri (2027-01-29)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • சூரபத்மன் வதமும் சேவல் மயிலும்",
+  "intro_blessing_ta": "பகையை மறந்து கருணையால் இணைக்கும் திருச்செந்தூர் செந்திலாண்டவன் அருள் என்றும் துணை நிற்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "சூரபத்மன் வதமும் சேவல் மயிலும் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-29)",
+  "wikimedia_search_queries": [
+    "Tiruchendur Subramanya Swamy Temple sea shore Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "திருச்செந்தூர் போர்க்களம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ஆறு நாட்கள் நடந்த ஆவேசப் போரும் மாமர மாயையும்",
+      "callout": "ஆறு நாட்கள் நடந்த ஆவேசப் போரும் மாமர மாயையும்",
+      "caption": "ஆறு நாட்கள் நடந்த ஆவேசப் போரும் மாமர மாயையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "அழிக்காமல் ஆட்கொண்ட கருணை",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "வேலால் பிளந்த மாமரம் சேவலும் மயிலுமான திருவருள்",
+      "callout": "வேலால் பிளந்த மாமரம் சேவலும் மயிலுமான திருவருள்",
+      "caption": "வேலால் பிளந்த மாமரம் சேவலும் மயிலுமான திருவருள்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மன்னிப்பும் நல்வழிப்படுத்தலும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பகையை அன்பால் வெல்லும் வாழ்வியல் ஞானம்",
+      "callout": "பகையை அன்பால் வெல்லும் வாழ்வியல் ஞானம்",
+      "caption": "பகையை அன்பால் வெல்லும் வாழ்வியல் ஞானம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "மனக்கசப்பு நீக்கும் திருச்செந்தூர்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "கடற்கரைச் செந்திலாண்டவன் தரிசனமும் அன்புப் பேச்சும்",
+      "callout": "கடற்கரைச் செந்திலாண்டவன் தரிசனமும் அன்புப் பேச்சும்",
+      "caption": "கடற்கரைச் செந்திலாண்டவன் தரிசனமும் அன்புப் பேச்சும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சூரபத்மன் வதமும் சேவல் மயிலும்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், சூரபத்மன் வதமும் சேவல் மயிலும் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, grand Tiruchendur Subramanya Swamy temple gopuram rising majestically beside golden sea waves at early dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள் குறிப்பு",
+      "spoken_tamil": "இன்று தை பதினைந்துஆம் நாள், வெள்ளிக்கிழமை. தேய்பிறை தேய்பிறை அஷ்டமி திதியும் சுவாதி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, gleaming golden Vel spear upright on a sculpted granite pedestal surrounded by fresh red oleander flowers and brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தேவர்களைக் காத்த கந்தன்",
+      "spoken_tamil": "அசுரன் சூரபத்மனின் கொடுமையால் தேவர்கள் சிறைப்பட்டபோது, அவர்களைக் காக்க அன்னை சக்தியின் திருக்கரத்திலிருந்து ஞானவேலைப் பெற்று முருகன் புறப்பட்டார்.",
+      "gflow_prompt": "Widescreen cinema still, sacred glowing golden flame and radiant energy rays inside a grand celestial stone hall filled with peaceful incense smoke, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருச்செந்தூரில் பாசறை",
+      "spoken_tamil": "முதலில் வீரபாகுவைத் தூதனுப்பி நல்வழிக்கு அழைத்தும் சூரபத்மன் கேட்காததால், முருகன் திருச்செந்தூர் கடற்கரையில் தன் படைகளுடன் பாசறை அமைத்தார்.",
+      "gflow_prompt": "Widescreen cinema still, dramatic South Indian coastal shore at Tiruchendur where deep blue sea waves kiss golden sandstone cliffs under amber clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருச்செந்தூர் போர்க்களம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆறு நாள் கந்த சஷ்டிப் போர்",
+      "spoken_tamil": "தொடர்ந்து ஆறு நாட்கள் மிகக் கடுமையாகப் போர் நடந்தது. சூரபத்மன் தன் மாயா சக்திகளால் பல வடிவங்கள் எடுத்துப் போரிட்டும் வேலின் ஆற்றலுக்கு முன் நிற்க முடியவில்லை.",
+      "gflow_prompt": "Widescreen cinema still, stormy golden dusk sky above rolling ocean swells with bright streaks of golden lightning reflecting on dark waves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருச்செந்தூர் போர்க்களம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நடுக்கடலில் நின்ற மாமரம்",
+      "spoken_tamil": "ஆறாவது நாளான சஷ்டியன்று, படைகளை எல்லாம் இழந்த சூரபத்மன் தோல்வியை ஏற்க மனமில்லாமல் நடுக்கடலில் ஒரு பிரம்மாண்டமான மாமரமாக உருமாறி நின்றான்.",
+      "gflow_prompt": "Widescreen cinema still, colossal glowing mango tree rising magically out of calm emerald ocean waters bathed in dramatic golden twilight rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருச்செந்தூர் போர்க்களம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஞானவேலின் திருவிளையாடல்",
+      "spoken_tamil": "மாயையாக ஒளிந்திருந்த சூரபத்மனின் ஆணவத்தை அறுக்கத் திருவுளம் கொண்ட செந்திலாண்டவன், தன் கைவேலை அந்த மாமரத்தின் மீது விடுத்தருளினார்.",
+      "gflow_prompt": "Widescreen cinema still, brilliant streak of warm golden light shooting cleanly across twilight ocean mist toward the horizon as a bright meteor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருச்செந்தூர் போர்க்களம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாகப் பிளந்த மரம்",
+      "spoken_tamil": "பளபளக்கும் அந்த ஞானவேல் சீறிப் பாய்ந்து, நடுக்கடலில் நின்ற அந்தப் பெரிய மாமரத்தை நேராக இரண்டாகப் பிளந்து ஆணவத்தை முற்றிலும் சிதைத்தது.",
+      "gflow_prompt": "Widescreen cinema still, radiant golden sunlight bursting open through parting storm clouds over tranquil shimmering sea water at sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "அழிக்காமல் ஆட்கொண்ட கருணை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சரணடைந்த சூரபத்மன்",
+      "spoken_tamil": "ஆணவம் அழிந்த அந்த நொடியில் சூரபத்மனுக்கு உண்மை ஞானம் பிறந்தது. தன்னை அழிக்காமல் ஆட்கொள்ளும்படி முருகனின் திருவடிகளில் சரணடைந்தான்.",
+      "gflow_prompt": "Widescreen cinema still, calm glassy sea reflecting bright dawn pastel gold and rose skies as gentle waves ripple quietly onto sandy shores, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "அழிக்காமல் ஆட்கொண்ட கருணை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சேவலும் மயிலுமான அதிசயம்",
+      "spoken_tamil": "வஞ்சம் தீர்க்க விரும்பாத முருகப்பெருமான், பிளந்த மாமரத்தின் ஒரு பாதியைக் கம்பீரமான சேவல் கொடியாகவும், மறு பாதியை அழகிய மயில் வாகனமாகவும் மாற்றினார்.",
+      "gflow_prompt": "Widescreen cinema still, vibrant royal peacock with shimmering blue-green plumage standing proudly beside a crimson-combed rooster in golden dawn light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "அழிக்காமல் ஆட்கொண்ட கருணை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பகைவனையும் இணைத்த கருணை",
+      "spoken_tamil": "கொடிய அசுரனாகத் தன்னை எதிர்த்துப் போரிட்டவனையே, வாழ்நாள் முழுவதும் தன்னோடு இருக்கும்படியான பெருந்தொண்டனாக உயர்த்திய பெருங்கருணை கந்தனின் கருணை.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian temple pavilion beside the ocean adorned with glowing oil lamps, silk flags, and fresh flower garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "அழிக்காமல் ஆட்கொண்ட கருணை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அழிப்பதல்ல திருத்துவதே வெற்றி",
+      "spoken_tamil": "இந்த உலகில் கெட்டவர்களை அழிப்பதை விட, அவர்களின் தவறுகளை நீக்கி நல்லவர்களாக மாற்றுவதுதான் இறைவனின் உண்மையான சம்ஹாரத் தத்துவம்.",
+      "gflow_prompt": "Widescreen cinema still, warm sunlight illuminating sacred granite steps leading into a quiet seaside Murugan shrine fragrant with jasmine and sandalwood, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மன்னிப்பும் நல்வழிப்படுத்தலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பகையைத் திருத்தும் பண்பு",
+      "spoken_tamil": "நம் அன்றாட வாழ்க்கையிலும் சின்னச் சின்ன மனஸ்தாபங்கள் வரத்தான் செய்யும். ஆனால் ஒருவரை நிரந்தரப் பகைவனாக நினைத்து ஒதுக்குவது உயர்ந்த பண்பல்ல.",
+      "gflow_prompt": "Widescreen cinema still, calm shaded courtyard beneath a spreading mango tree where two carved stone seats rest harmoniously beside flowering plants, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மன்னிப்பும் நல்வழிப்படுத்தலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கோபத்தை விட மன்னிப்பு பெரிது",
+      "spoken_tamil": "தவறு செய்தவர்களையும் அன்பான வார்த்தையால் திருத்தி நல்வழிப்படுத்துவதுதான் உண்மையான வெற்றி. பகையைச் சுமப்பதால் நம் மனநிம்மதிதான் கெட்டுப்போகும்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil lotus pond bathed in gentle afternoon sunshine with pink waterlilies opening gracefully above mirror-still water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மன்னிப்பும் நல்வழிப்படுத்தலும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நெஞ்சில் பாரம் வேண்டாம்",
+      "spoken_tamil": "எவரோ ஒருவர் எப்போதோ சொன்ன கடுஞ்சொல்லை மாதக்கணக்கில் மனதில் சுமந்து கொண்டிருந்தால், நம் ஆரோக்கியமும் சந்தோஷமும் தானே குறையும்?",
+      "gflow_prompt": "Widescreen cinema still, cool ocean breeze sweeping softly across smooth golden coastal sands under warm pastel sunset clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மன்னிப்பும் நல்வழிப்படுத்தலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சேவல் மயிலாய் மாறும் உறவு",
+      "spoken_tamil": "நாம் பெருந்தன்மையோடு விட்டுக்கொடுத்துப் பேசத் தொடங்கினால், பகைமை கூட ஒருநாள் நல்ல நட்பாகவும் நன்றி உணர்வாகவும் மாறிவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, traditional South Indian brass lamp casting steady warm golden reflections over woven grass mat and fresh yellow flowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "மனக்கசப்பு நீக்கும் திருச்செந்தூர்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய மன்னிப்புப் பயிற்சி",
+      "spoken_tamil": "இன்று ஒரு நல்ல முயற்சி செய்யுங்கள். உங்களோடு மனக்கசப்பு கொண்டு பேசாமல் இருக்கும் உறவினருக்கோ நண்பருக்கோ பழையதை மறந்து முதலில் நீங்களே பேசுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful traditional Tamil home porch glowing with warm evening lantern light and fresh marigold garlands on wooden doorframe, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "மனக்கசப்பு நீக்கும் திருச்செந்தூர்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புன்னகை தரும் விடுதலை",
+      "spoken_tamil": "ஒரு சின்னப் புன்னகையும் நலம் விசாரிக்கும் வார்த்தையும் எத்தனை பெரிய பகையையும் கரைத்து மனதை இறகு போல லேசாக்கிவிடும் பாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene twilight coastline with gentle silver-blue ripples washing onto clean sand under glowing evening stars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "மனக்கசப்பு நீக்கும் திருச்செந்தூர்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருச்செந்தூர் சுப்பிரமணிய சுவாமி",
+      "spoken_tamil": "திருச்செந்தூர் சுப்பிரமணிய சுவாமி திருக்கோவிலுக்குச் சென்று, கடல் அலைகளின் ஓசையோடு சேவல் மயில் நாதனைத் தரிசிப்பது வாழ்வில் புது பலம் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, majestic Tiruchendur Subramanya Swamy seaside temple gopuram glowing warmly against twilight sea waves and evening lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "மனக்கசப்பு நீக்கும் திருச்செந்தூர்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "பகைமை நீக்கும் பெருந்தன்மையும் செந்திலாண்டவனின் வெற்றி வேல் அருளும் நம் இல்லங்களில் அமைதியையும் ஒற்றுமையையும் நிலைநாட்டட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil seaside temple sanctum doorway illuminated by warm camphor glow, brass lamps, and fragrant jasmine blossoms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

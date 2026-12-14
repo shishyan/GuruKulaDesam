@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-02-09_tiruchendur_subramaniya_swamy",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருச்செந்தூர் சுப்பிரமணிய சுவாமி",
+  "temple_name_ta": "திருச்செந்தூர் அருள்மிகு சுப்பிரமணிய சுவாமி திருக்கோயில்",
+  "temple_name_en": "Arulmigu Subramaniya Swamy Temple, Tiruchendur",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருச்செந்தூர் சுப்பிரமணிய சுவாமி",
+  "intro_blessing_ta": "வெற்றிவேல் முருகனுக்கு அரோகரா! செந்திலாண்டவர் திருவடிகளே சரணம்!",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருச்செந்தூர் சுப்பிரமணிய சுவாமி திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-02-09)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Subramaniya_Swamy_Temple,_Tiruchendur",
+  "wikimedia_search_queries": [
+    "Tiruchendur Subramaniya Swamy Temple seashore gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நாழிக்கிணறும் சண்முகர் அலங்காரமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "நாழிக்கிணறு நீராடலும் சண்முகர் உருகு சட்டசேவையும்!",
+      "callout": "நாழிக்கிணறு நீராடலும் சண்முகர் உருகு சட்டசேவையும்!",
+      "caption": "நாழிக்கிணறு நீராடலும் சண்முகர் உருகு சட்டசேவையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "ஒன்பது கால பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருச்செந்தூர் திருக்கோயில் ஒன்பது கால தரிசன நேரங்கள்!",
+      "callout": "திருச்செந்தூர் திருக்கோயில் ஒன்பது கால தரிசன நேரங்கள்!",
+      "caption": "திருச்செந்தூர் திருக்கோயில் ஒன்பது கால தரிசன நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பயண வழிகாட்டியும் விதிகளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கடற்கரை நீராடல் நெறியும் திருச்செந்தூர் பயண வழிகாட்டியும்!",
+      "callout": "கடற்கரை நீராடல் நெறியும் திருச்செந்தூர் பயண வழிகாட்டியும்!",
+      "caption": "கடற்கரை நீராடல் நெறியும் திருச்செந்தூர் பயண வழிகாட்டியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இணைத் திருத்தலங்களும் நிறைவும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "குலசேகரப்பட்டினம் முத்தாரம்மன் மற்றும் கழுகுமலை முருகன்!",
+      "callout": "குலசேகரப்பட்டினம் முத்தாரம்மன் மற்றும் கழுகுமலை முருகன்!",
+      "caption": "குலசேகரப்பட்டினம் முத்தாரம்மன் மற்றும் கழுகுமலை முருகன்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருச்செந்தூர் சுப்பிரமணிய சுவாமி வழிகாட்டி!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருச்செந்தூர் அருள்மிகு சுப்பிரமணிய சுவாமி ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian coastal temple of Tiruchendur Subramaniya Swamy with towering western gopuram beside turquoise Bay of Bengal waves at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கத் திருநாள் சிறப்பு!",
+      "spoken_tamil": "இன்று தை இருபத்தி ஆறுஆம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை திருதியை திதியும் பூரட்டாதி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புண்ணிய நாளில், வங்காள விரிகுடாக் கடற்கரையில் வீற்றிருக்கும் இரண்டாம் படைவீடான திருச்செந்தூர் திருக்கோயிலை நாம் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic golden sunrise over the Bay of Bengal waves washing gently along the sacred sandy shore before Tiruchendur temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சங்க இலக்கியமும் சுப்பிரமணிய புஜங்கமும் போற்றும் தலம்!",
+      "spoken_tamil": "சூரபத்மனை வதம் செய்த பின் முருகப்பெருமான் சிவபூஜை செய்த இத்தலம், புறநானூறு, சிலப்பதிகாரம், திருமுருகாற்றுப்படை மற்றும் ஆதிசங்கரரின் சுப்பிரமணிய புஜங்கம் ஆகியவற்றால் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic ancient carved stone sea-facing mandapam bathed in warm golden dawn rays and rows of flickering brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குமார தந்திர ஆகமத்தில் ஒன்பது கால பூஜைகள்!",
+      "spoken_tamil": "பாண்டிய, சேர மற்றும் திருவிதாங்கூர் மன்னர்களின் திருப்பணிகளைக் கொண்ட இக்கோயிலில் குமார தந்திர ஆகம முறைப்படி தினசரி ஒன்பது கால பூஜைகள் தொன்றுதொட்டு நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic grand colonnaded stone prakaram of Tiruchendur illuminated by traditional brass kuthuvilakku lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நன்னீர் ஊற்றாம் நாழிக்கிணறு புனித நீராடல்!",
+      "spoken_tamil": "கடற்கரையையொட்டி அமைந்துள்ள நன்னீர் ஊற்றான நாழிக்கிணறு தீர்த்தத்திலும் கடலிலும் புனித நீராடிய பின் தரிசனம் செய்வது திருச்செந்தூரின் தொன்மையான வழிபாட்டு மரபாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic sacred stone square well Nazhikinaru overflowing with crystal-clear freshwater beside the seashore lit by morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பாலசுப்பிரமணியர் மற்றும் சண்முகர் அபிஷேகம்!",
+      "spoken_tamil": "தவக்கோலத்தில் கிழக்கு நோக்கி அருளும் பாலசுப்பிரமணியருக்கும், தெற்கு நோக்கி அருளும் ஆறுமுகப் பெருமான் சண்முகருக்கும் பால், பன்னீர், இளநீர், சந்தனம், பஞ்சாமிர்தம், விபூதி அபிஷேகங்கள் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic luminous six-faced bronze Shanmugar deity adorned in radiant golden ornaments, red lotus garlands, and glowing brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உருகு சட்டசேவையும் பன்னீர் இலை விபூதியும்!",
+      "spoken_tamil": "சண்முகப் பெருமானுக்கு வெல்லம், நெய், பருப்பு சேர்த்த உருகு சட்டசேவை நைவேத்தியமும், தாமரை செவ்வரளி மலர்களால் சண்முகார்ச்சனையும், பன்னீர் இலையில் வைத்துத் தரப்படும் திலக விபூதியும் தனிச்சிறப்பாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic sacred white vibhuti ash neatly folded inside fresh green paneel leaves alongside lotus petals on a polished brass tray, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சஷ்டி கார்த்திகை தங்கக் கவசமும் தங்கரதமும்!",
+      "spoken_tamil": "சஷ்டி மற்றும் கார்த்திகை நாட்களில் சண்முகருக்குத் தங்கக் கவச அலங்காரமும், இராக்காலத்தில் தங்கரதப் புறப்பாடும் கடல் அலைகளின் ஓசையோடு வெகு விமரிசையாக நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic ornate golden chariot moving along the brightly lit seaside corridor of Tiruchendur temple at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அதிகாலை ஐந்து மணியிலிருந்து உதயமார்த்தாண்டம் வரை!",
+      "spoken_tamil": "அதிகாலை ஐந்து மணிக்கு நடை திறக்கப்பட்டு ஐந்து பத்துக்குத் திருப்பள்ளியெழுச்சி, ஐந்து முப்பதுக்கு விஸ்வரூபம், காலை ஆறு பதினைந்துக்கு உதயமார்த்தாண்ட அபிஷேகமும் ஏழு மணிக்குத் தீபாராதனையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic early dawn sky painting crimson and gold reflections on the calm sea waves beside Tiruchendur Rajagopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நண்பகல் பன்னிரண்டு முப்பது வரை உச்சிக்கால பூஜை!",
+      "spoken_tamil": "காலை எட்டு மணிக்குக் காலசந்தி பூஜையும், பத்து முப்பதுக்கு உச்சிக்கால அபிஷேகமும் நண்பகல் பன்னிரண்டு மணிக்குத் தீபாராதனையும் நடைபெற்று பன்னிரண்டு முப்பதுக்கு நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic bright coastal sunlight shining across the massive western Rajagopuram and stone courtyard of Tiruchendur, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு மணிக்கு நடை திறப்பும் சாயரட்சையும்!",
+      "spoken_tamil": "மாலை நான்கு மணிக்கு மீண்டும் நடை திறக்கப்பட்டு, மாலை ஐந்து மணிக்குச் சாயரட்சை பூஜையும், இரவு ஏழு பதினைந்து மணிக்கு இராக்கால அபிஷேகமும் நிகழ்த்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic warm sunset hues illuminating the coastal temple corridor and rows of lit brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு எட்டு பதினைந்து ஏகாந்தமும் ஒன்பது மணி நிறைவும்!",
+      "spoken_tamil": "இரவு எட்டு பதினைந்து மணிக்கு ஏகாந்த சேவை மற்றும் இரகசிய தீபாராதனையும் நிறைவுற்று இரவு ஒன்பது மணிக்குப் பள்ளியறை பூஜையுடன் நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic peaceful night scene of the illuminated Tiruchendur seashore temple under a starry sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தரிசனச் சீட்டுகளும் இணையதள முன்பதிவும்!",
+      "spoken_tamil": "பொது தரிசன வரிசை கட்டணமற்றது. விரைவு தரிசனத்திற்கு நூறு ரூபாய் சிறப்புச் சீட்டும், விஸ்வரூப தரிசனம், சண்முகார்ச்சனைச் சீட்டுகளும் கவுண்டரில் கிடைக்கின்றன. உபயங்களை அறநிலையத் துறை இணையதளத்தில் பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic clean stone entrance corridor inside Tiruchendur temple decorated with mango leaves and glowing hanging lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கடல் நீராடல் மற்றும் உலர்ந்த உடை நெறிமுறை!",
+      "spoken_tamil": "கடல் மற்றும் நாழிக்கிணற்றில் நீராடிய பின் ஈர உடையுடன் கருவறை மண்டபத்திற்குள் செல்ல அனுமதி இல்லை. உலர்ந்த பாரம்பரிய ஆடைகளை அணிந்து தரிசனத்திற்குச் செல்ல வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic devotees dressed in dry traditional silk dhotis and sarees walking reverently across granite temple floors, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருச்செந்தூர் இரயில் மற்றும் பேருந்து நிலையங்கள்!",
+      "spoken_tamil": "திருச்செந்தூர் இரயில் நிலையம் ஒன்றரை கிலோமீட்டர் தொலைவிலும், பேருந்து நிலையம் ஒரு கிலோமீட்டர் தொலைவிலும் உள்ளன. சென்னையிலிருந்து செந்தூர் விரைவு இரயிலும், தூத்துக்குடி நாற்பது, நெல்லை அறுபது கிலோமீட்டரிலிருந்து பேருந்துகளும் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic coastal palm-lined avenue in Tiruchendur town glowing in morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தூத்துக்குடி வாகைக்குளம் விமான நிலைய வழி!",
+      "spoken_tamil": "அருகிலுள்ள விமான நிலையம் தூத்துக்குடி வாகைக்குளம் விமான நிலையம் முப்பத்தெட்டு கிலோமீட்டர் தொலைவில் அமைந்துள்ளது. அங்கிருந்து வாடகை ஊர்திகள் மற்றும் பேருந்துகள் எளிதில் கிடைக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic smooth coastal road framed by green palmyra palm trees bathed in southern Tamil Nadu sunshine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பதின்மூன்று கிலோமீட்டரில் குலசேகரப்பட்டினம் முத்தாரம்மன்!",
+      "spoken_tamil": "திருச்செந்தூரிலிருந்து பதின்மூன்று கிலோமீட்டர் தொலைவிலுள்ள குலசேகரப்பட்டினம் முத்தாரம்மன் கோயிலில் செவ்வாய், வெள்ளிகளில் அம்பிகைக்கும் சுப்பிரமணிய சுவாமிக்கும் சிறப்பு குங்கும அர்ச்சனையும் அபிஷேகமும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic glowing sanctum of Kulasekarapattinam Mutharamman temple adorned with bright kumkum and red hibiscus garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பாண்டியர் குடைவரையான கழுகுமலை கழுகாசலமூர்த்தி!",
+      "spoken_tamil": "தூத்துக்குடி மாவட்டப் பாண்டியர் குடைவரைத் தலமான கழுகுமலை கழுகாசலமூர்த்தி கோயிலில் சஷ்டி மற்றும் கார்த்திகையில் மயில் வாகன முருகனுக்குப் பன்னீர் மற்றும் சந்தன அபிஷேகம் சிறப்பாக நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic historic Pandya rock-cut granite temple of Kazhugumalai bathed in warm afternoon sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பன்னீர் இலை விபூதி தரும் மன வலிமை!",
+      "spoken_tamil": "திருச்செந்தூர், குலசேகரப்பட்டினம் மற்றும் கழுகுமலை தலங்களைத் தரிசிக்கும்போது சண்முகரின் அருளுடன் சகல வினைகளும் நீங்கி நலம் பெருகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic warm camphor flame glowing inside a granite coastal mandapam beside sea breeze and palm shadows, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "செந்திலாண்டவர் சண்முகப் பெருமான் திருவடிகளே சரணம்!",
+      "spoken_tamil": "கடற்கரையில் கோயில் கொண்ட திருச்செந்தூர் சண்முகப் பெருமானின் அருளால் உங்கள் வாழ்வில் துன்பங்கள் விலகி வெற்றி ஒளி வீசட்டும். வெற்றிவேல் முருகனுக்கு அரோகரா!",
+      "gflow_prompt": "Widescreen cinema still, photorealistic serene starlit Bay of Bengal horizon glowing gently behind the tall gopuram of Tiruchendur, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

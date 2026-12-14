@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-24_srikalahasti_kalahasteeswarar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருக்காளத்தி காளஹஸ்தீசுவரர்",
+  "temple_name_ta": "திருக்காளத்தி அருள்மிகு ஞானப்பிரசூனாம்பிகை உடனுறை காளஹஸ்தீசுவரர் திருக்கோயில்",
+  "temple_name_en": "Srikalahasteeswara Temple, Srikalahasti",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருக்காளத்தி காளஹஸ்தீசுவரர்",
+  "intro_blessing_ta": "தட்சிண கயிலாய வாயு லிங்கப் பெருமான் அருளால் சகல தோஷங்களும் விலகட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருக்காளத்தி காளஹஸ்தீசுவரர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-24)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple",
+  "wikimedia_search_queries": [
+    "Srikalahasti Temple Srikalahasteeswara gopuram Swarnamukhi"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தீண்டாத் திருமேனி அபிஷேகமும் சர்ப்ப தோஷ நிவர்த்தி பூஜையும்!",
+      "callout": "தீண்டாத் திருமேனி அபிஷேகமும் சர்ப்ப தோஷ நிவர்த்தி பூஜையும்!",
+      "caption": "தீண்டாத் திருமேனி அபிஷேகமும் சர்ப்ப தோஷ நிவர்த்தி பூஜையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருக்காளத்தி தொடர் தரிசனமும் பூஜை நேரங்களும்!",
+      "callout": "திருக்காளத்தி தொடர் தரிசனமும் பூஜை நேரங்களும்!",
+      "caption": "திருக்காளத்தி தொடர் தரிசனமும் பூஜை நேரங்களும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சர்ப்ப தோஷப் பூஜைச் சீட்டுகளும் திருப்பதி வழித் தடமும்!",
+      "callout": "சர்ப்ப தோஷப் பூஜைச் சீட்டுகளும் திருப்பதி வழித் தடமும்!",
+      "caption": "சர்ப்ப தோஷப் பூஜைச் சீட்டுகளும் திருப்பதி வழித் தடமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருச்சானூர் & சுருட்டப்பள்ளி துணைத் திருத்தலங்கள்!",
+      "callout": "திருச்சானூர் & சுருட்டப்பள்ளி துணைத் திருத்தலங்கள்!",
+      "caption": "திருச்சானூர் & சுருட்டப்பள்ளி துணைத் திருத்தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருக்காளத்தி • பஞ்சபூதங்களில் வாயுத் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருக்காளத்தி அருள்மிகு ஞானப்பிரசூனாம்பிகை உடனுறை காளஹஸ்தீசுவரர் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, majestic carved white Dravidian gopurams of Srikalahasti temple nestled beside lush rocky hill and Swarnamukhi river at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இராகு காலம், அமாவாசை & பிரதோஷப் பெருமை!",
+      "spoken_tamil": "இன்று தை பத்தாம் நாள், ஞாயிற்றுக்கிழமை. தேய்பிறை துவிதியை திதியும் மகம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். இராகு காலம், ஞாயிறு, செவ்வாய், வெள்ளி, அமாவாசை நாட்களில் வாயுத் தலமான திருக்காளத்தியை நினைப்பதே கிரக தோஷங்களை நீக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene dark granite garbhagriha illuminating swaying brass ghee lamp flame beside white Vayu Shiva Lingam in golden chiaroscuro, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிலந்தி, பாம்பு, யானையும் கண்ணப்ப நாயனார் பேரன்பும்!",
+      "spoken_tamil": "சுவர்ணமுகி நதிக்கரையில் சிலந்தி, பாம்பு, யானை முக்தி பெற்ற இத்தலத்தில், கண்ணப்ப நாயனார் தன் கண்களை இறைவனுக்கு அப்பிய பேரன்பு வரலாறு நிகழ்ந்தது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient carved hill shrine of Kannappa Nayanar perched atop rocky Srikalahasti cliff overlooking river valley in golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தட்சிண கயிலாயமும் அசையும் நெய் தீப அதிசயமும்!",
+      "spoken_tamil": "தேவார மூவரும் நக்கீரரும் பாடிய தட்சிண கயிலாயத்தில், சாளரமற்ற கருவறையில் மற்ற விளக்குகள் அசையாதிருக்க, ஒரு நெய் தீபம் மட்டும் காற்றில் அசைகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred stone sanctum interior showing steady row of oil lamps while one prominent golden ghee lamp flame gently sways, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தீண்டாத் திருமேனி வாயு லிங்கத்திற்குப் பசும்பால் தங்கக் கவசம்!",
+      "spoken_tamil": "தீண்டாத் திருமேனியான வெண்ணிற வாயு லிங்கத்திற்குக் கற்பூரம் கலந்த பசும்பால், பன்னீர், சந்தனம், பஞ்சாமிர்த அபிஷேகமும் தங்கக் கவசமும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient white stone Vayu Lingam adorned with golden serpent hood kavacham, bilva garlands, and fresh red hibiscus blossoms, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கிரகண காலத் தோஷமற்ற சர்ப்ப தோஷ நிவர்த்தி பூஜை!",
+      "spoken_tamil": "கிரகண காலங்களிலும் தோஷம் தட்டாத நவக்கிரக ஒருமைப்பாட்டுத் தலத்தில், இராகு கேது நிவர்த்திக்காக வெள்ளி நாகப் பிரதிமையுடன் சர்ப்ப தோஷப் பூஜை நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gleaming ceremonial silver serpent motifs arranged with sacred turmeric, kumkum, and fresh flowers on brass pooja platter, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஞானப்பிரசூனாம்பிகை, பாதாள விநாயகர் & கண்ணப்பர் வழிபாடு!",
+      "spoken_tamil": "ஞானப்பிரசூனாம்பிகைக்கு வெள்ளிக்கிழமை குங்கும அர்ச்சனையும், பாதாள விநாயகர் மற்றும் மலைமேல் கண்ணப்ப நாயனார் சந்நிதியில் தீபாராதனையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, illuminated deep subterranean shrine of Pathala Vinayagar and Devi sanctum glowing warmly with golden oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சுவர்ணமுகி நதித் தீர்த்தமும் சங்கல்ப வழிபாடும்!",
+      "spoken_tamil": "சுவர்ணமுகி நதிக்கரையில் புனித நீராடி மந்திர பூர்வ சங்கல்பத்துடன் வெள்ளி நாகப் பிரதிமை சமர்ப்பிப்பது பக்தர்களுக்குப் பெரும் மனநிம்மதி தருகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred Swarnamukhi river ghats bordering Srikalahasti stone walls reflecting gentle morning golden sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அதிகாலை ஐந்து முதல் இரவு ஒன்பது வரை இடைவேளையின்றி தரிசனம்!",
+      "spoken_tamil": "திருக்கோயில் நடை அதிகாலை ஐந்து மணி முதல் இரவு ஒன்பது மணி வரை மதிய இடைவேளையின்றித் தொடர்ச்சியாகத் தரிசனத்திற்குத் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornate granite temple gateway open continuously under bright warm sunlight with calm pillared courtyard inside, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "சுப்ரபாதம் ஐந்து மணி & காலை ஆறு, பத்து மணி அபிஷேகங்கள்!",
+      "spoken_tamil": "அதிகாலை ஐந்து மணிக்குச் சுப்ரபாத சேவை கோ பூஜையும், காலை ஆறு மணிக்கு முதல் காலமும், பத்து மணிக்கு இரண்டாம் கால அபிஷேகமும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, fresh brass kalashams filled with fragrant sandal water and camphor beside flickering brass lamps in sanctum hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை ஐந்து மணி சாயரட்சை & இரவு ஒன்பது மணி ஏகாந்த சேவை!",
+      "spoken_tamil": "மாலை ஐந்து மணிக்குச் சாயரட்சை மாலை அபிஷேகமும், இரவு ஒன்பது மணிக்கு ஏகாந்த சேவையும் முறைப்படி நடத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm amber dusk sunlight illuminating sculpted temple towers and hanging rows of brass lanterns, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காலை ஆறு முதல் மாலை ஆறு வரை இராகு கேது பூஜை நேரம்!",
+      "spoken_tamil": "இராகு கேது சர்ப்ப தோஷ நிவர்த்தி பூஜை காலை ஆறு முதல் மாலை ஆறு மணி வரை சுழற்சி முறையில், இராகு காலத்தில் சிறப்புச் சங்கல்பத்துடன் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene carved granite mandapam interior glowing softly with brass deepams ready for afternoon Rahu Ketu sankalpam rituals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இலவச சர்வ தரிசனமும் ஐம்பது, இருநூறு ரூபாய் சீட்டுகளும்!",
+      "spoken_tamil": "அனைவருக்கும் இலவச சர்வ தரிசனமும், விரைவு தரிசனத்திற்கு ஐம்பது மற்றும் இருநூறு ரூபாய் சிறப்புச் சீட்டுகளும் நுழைவாயில் கவுண்டர்களில் கிடைக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand carved archway entrance of Srikalahasti temple bathed in morning sunlight with clear stone queue colonnade, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சர்ப்ப தோஷப் பூஜைச் சீட்டுகளும் ஆதார், உடை விதியும்!",
+      "spoken_tamil": "இராகு கேது பூஜைச் சீட்டுகள் ஐந்நூறு முதல் ஐயாயிரம் ரூபாய் வரை தேவஸ்தான கவுண்டர், இணையதளத்தில் கிடைக்கின்றன, ஆதார் அட்டையும் பாரம்பரிய உடையும் கட்டாயம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional brass pooja trays with mango leaves, coconuts, and saffron robes neatly prepared beside carved stone temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஸ்ரீகாளஹஸ்தி, ரேணிகுண்டா இரயில் & பேருந்து வழிகள்!",
+      "spoken_tamil": "ஸ்ரீகாளஹஸ்தி இரயில் நிலையம் மூன்று, ரேணிகுண்டா முப்பத்தெட்டு, பேருந்து நிலையம் ஒரு கிலோமீட்டரில் உள்ளன, திருப்பதி, சென்னையிலிருந்து பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic morning highway winding through Tirupati foothills and palm groves toward Srikalahasti temple gopurams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருப்பதி ரேணிகுண்டா விமான நிலையத் தொடர்பு!",
+      "spoken_tamil": "திருப்பதி ரேணிகுண்டா விமான நிலையம் திருக்காளத்தியிலிருந்து சுமார் இருபத்தெட்டு கிலோமீட்டர் தொலைவில் அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful countryside landscape near Swarnamukhi valley framed by gentle hills under warm golden sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருச்சானூர் பத்மாவதித் தாயார் திருக்கோயில்!",
+      "spoken_tamil": "முப்பத்தாறு கிலோமீட்டரில் உள்ள திருச்சானூர் பத்மாவதித் தாயார் கோயிலில் வெள்ளி, பஞ்சமி நாட்களில் மஞ்சள் சந்தன அபிஷேகமும் தங்கத் தேரும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gilded Vimana and ornate entrance gopuram of Tiruchanur Padmavathi temple glowing in bright afternoon light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சயனக் கோல சுருட்டப்பள்ளி பள்ளிகொண்டேசுவரர்!",
+      "spoken_tamil": "ஐம்பத்தைந்து கிலோமீட்டரில் உள்ள சுருட்டப்பள்ளியில் அம்பிகை மடியில் சயனித்திருக்கும் சிவபெருமானுக்குப் பிரதோஷம் மாலை நான்கு முப்பதுக்கு வழிபாடு நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil stone shrine of Suruttapalli temple nestled peacefully amidst lush green trees in soft golden twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தரிசன முன்னுரிமையும் இராகு கால வருகை ஆலோசனையும்!",
+      "spoken_tamil": "சர்ப்ப தோஷப் பூஜை செய்பவர்கள் அதிகாலை அல்லது இராகு கால நேரத்திற்கு அரை மணி முன்னரே கோயில் கவுண்டரை அணுகுவது எளிதாக இருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful stone steps leading up toward hill shrine with warm morning sunshine and swaying sacred trees, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "காளஹஸ்தீசுவரர் ஞானப்பிரசூனாம்பிகை அருள் துணை நிற்கட்டும்!",
+      "spoken_tamil": "தட்சிண கயிலாய வாயு லிங்கப் பெருமானும் ஞானப்பிரசூனாம்பிகையும் உங்கள் வாழ்வில் உள்ள தடைகளை நீக்கி நல்வாழ்வு அருளட்டும், ஓம் நமசிவாய.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, radiant evening glow behind towering gopurams and Swarnamukhi river valley as sacred lamps shimmer in twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

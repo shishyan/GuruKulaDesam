@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-29_samayapuram_mariamman",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சமயபுரம் மாரியம்மன் திருக்கோயில்",
+  "temple_name_ta": "சமயபுரம் அருள்மிகு மாரியம்மன் திருக்கோயில்",
+  "temple_name_en": "Samayapuram Mariamman Temple, Tiruchirappalli",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • சமயபுரம் மாரியம்மன் திருக்கோயில்",
+  "intro_blessing_ta": "ஓம் சக்தி மாரியம்மன் துணை.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "சமயபுரம் மாரியம்மன் திருக்கோயில் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-29)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Mariamman_Temple,_Samayapuram",
+  "wikimedia_search_queries": [
+    "Samayapuram Mariamman Temple Trichy gopuram golden vimana"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சமயபுரம் மாரியம்மன் தங்கக் கவசமும் மாவிளக்கு வழிபாடும்",
+      "callout": "சமயபுரம் மாரியம்மன் தங்கக் கவசமும் மாவிளக்கு வழிபாடும்",
+      "caption": "சமயபுரம் மாரியம்மன் தங்கக் கவசமும் மாவிளக்கு வழிபாடும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தொடர் தரிசனமும் தங்கத் தேர் நேரங்களும்",
+      "callout": "தொடர் தரிசனமும் தங்கத் தேர் நேரங்களும்",
+      "caption": "தொடர் தரிசனமும் தங்கத் தேர் நேரங்களும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சமயபுரம் தரிசனச் சீட்டும் பயண வழிகாட்டியும்",
+      "callout": "சமயபுரம் தரிசனச் சீட்டும் பயண வழிகாட்டியும்",
+      "caption": "சமயபுரம் தரிசனச் சீட்டும் பயண வழிகாட்டியும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "இருக்கன்குடி மற்றும் புன்னைநல்லூர் தலங்கள்",
+      "callout": "இருக்கன்குடி மற்றும் புன்னைநல்லூர் தலங்கள்",
+      "caption": "இருக்கன்குடி மற்றும் புன்னைநல்லூர் தலங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சமயபுரம் அருள்மிகு மாரியம்மன் திருக்கோயில்",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், சமயபுரம் அருள்மிகு மாரியம்மன் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, magnificent golden vimana and towering gopuram of Samayapuram Mariamman temple glowing in dawn sunlight near Trichy, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாளும் மாரியம்மன் திருவருளும்",
+      "spoken_tamil": "இன்று தை பதினைந்துஆம் நாள், வெள்ளிக்கிழமை. தேய்பிறை தேய்பிறை அஷ்டமி திதியும் சுவாதி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நன்னாளில், சமயபுரம் மாரியம்மனின் தங்கக் கவச அலங்காரத்தையும் மாவிளக்குத் தீர்த்த வழிபாட்டையும் தெரிந்துகொள்ளலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic brass mavilakku rice-flour ghee lamps glowing warmly alongside fresh green neem leaf and red hibiscus garlands in temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "விசயநகர மற்றும் நாயக்கர் போற்றிய சக்தி தலம்",
+      "spoken_tamil": "திருச்சிக்கு வடக்கே காவிரிக் கரையோரம் அமைந்துள்ள சமயபுரம் மகா சக்தித் தலம், விசயநகர மற்றும் மதுரை நாயக்க மன்னர்கள் திருப்பணி செய்த தொன்மையான ஆலயமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ornate Nayak-era carved granite temple mandapam with tall stone pillars and warm sunlight streaming across the courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பச்சைப் பட்டினி விரதம் இருக்கும் அன்னை",
+      "spoken_tamil": "மூலவர் சுதை மூலிகைத் திருமேனியானதால் உற்சவ அம்பிகைக்கே அபிஷேகம் செய்யப்படுகிறது. உலக நலனுக்காக மாசியில் இருபத்தெட்டு நாட்கள் அன்னை விரதமிருக்கிறாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene inner stone mandapam filled with fresh tender coconut, green neem sprigs, and sacred turmeric bowls under soft lamp glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "புனுகு தைலக் காப்பும் உற்சவர் அபிஷேகமும்",
+      "spoken_tamil": "மூலவர் மாரியம்மனுக்குப் புனுகு தைலக் காப்பு சாத்தி, உற்சவர் அம்பிகைக்குப் பால், இளநீர், மஞ்சள் நீர், சந்தனம், பன்னீர் அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic glowing sanctum vessels holding turmeric water, tender coconut, and sandalwood paste beside tall brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தங்கக் கவசம் வைரக் கிரீடம் மற்றும் தங்கத் தேர்",
+      "spoken_tamil": "வெள்ளி, செவ்வாய், ஞாயிறு, அமாவாசை பௌர்ணமியில் தங்கக் கவசம், வைரக் கிரீடம், வேப்பிலை செவ்வரளி மாலை சூட்டி மாலையில் தங்கத் தேர் உலா நடைபெறும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic eight-armed Goddess Mariamman adorned in gleaming gold kavacham, diamond crown, green neem leaf and bright red hibiscus garlands lit by brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "பிணி தீர்க்கும் மாவிளக்கு மற்றும் வேப்பிலை தீர்த்தம்",
+      "spoken_tamil": "அரிசி மாவு, வெல்லம், ஏலக்காய், பசு நெய்யால் ஏற்றும் மாவிளக்கு வழிபாடும், வேப்பிலை தீர்த்தப் பிரசாதமும் உடல் பிணி தீர்க்கும் அருமருந்தாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional brass plates carrying glowing cotton-wick mavilakku rice-flour lamps and fresh neem leaves inside a stone temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மஞ்சள் காப்பும் குங்கும அர்ச்சனை தீபாராதனையும்",
+      "spoken_tamil": "உச்சிக்காலம் மற்றும் சாயரட்சை பூஜைகளில் அம்பிகைக்கு மஞ்சள் காப்பு, குங்கும அர்ச்சனை, இளநீர் நைவேத்தியத்துடன் மகா தீபாராதனை நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred turmeric and crimson kumkum heaps on silver trays with bright camphor flame illuminating granite sanctum pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மதிய சாத்துதல் இல்லாத தொடர் தரிசனம்",
+      "spoken_tamil": "அதிகாலை ஐந்து முப்பது முதல் இரவு ஒன்பது வரை மதிய சாத்துதலின்றித் தொடர் தரிசனம் உண்டு. மார்கழி, சித்திரையில் அதிகாலை நான்கு முப்பதுக்கே திறக்கப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic bright daylight view of Samayapuram temple stone entrance and bustling sunlit courtyard framed by palm trees, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உஷத்காலம் காலசந்தி மற்றும் உச்சிக்கால பூஜைகள்",
+      "spoken_tamil": "காலை ஆறு மணிக்கு உஷத்கால பூஜையும், எட்டு மணிக்குக் காலசந்தி பூஜையும், நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்கால பூஜையும் ஆகம முறைப்படி நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm morning worship inside Samayapuram mandapam with golden sunbeams illuminating brass bells and stone columns, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "சாயரட்சை அலங்காரமும் தங்கத் தேர் உலாவும்",
+      "spoken_tamil": "மாலை ஆறு மணிக்குச் சாயரட்சை சிறப்பு அலங்கார தீபாராதனையும், இரவு ஏழு மணி முதல் ஏழு முப்பது வரை தங்கத் தேர் புறப்பாடும் மிகக் கோலாகலமாக நடைபெறும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden temple chariot glowing under hundreds of warm evening lamps inside the Samayapuram temple prakaram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அர்த்தஜாம பூஜையும் இரவு நடை சாத்தலும்",
+      "spoken_tamil": "இரவு ஒன்பது மணிக்கு அர்த்தஜாம பூஜை நிறைவுற்று நடை சாத்தப்படும். மதியமும் திறந்திருப்பதால் வெளியூர் பக்தர்கள் எளிதில் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil night view of glowing golden vimana and warm stone lanterns around temple perimeter, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தரிசனச் சீட்டும் இணையதள முன்பதிவும்",
+      "spoken_tamil": "பொது தரிசனம் தவிர விரைவு தரிசனம், மாவிளக்கு, அர்ச்சனைச் சீட்டுகளைக் கவுண்டரிலும், தங்கத் தேர் உபயத்தை அறநிலையத் துறை தளத்திலும் பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean shaded temple walkways and traditional stone pillared entrance halls ready for peaceful darshan, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "விசேஷ நாட்களில் அதிகாலை தரிசனச் சிறப்பு",
+      "spoken_tamil": "வெள்ளி, ஞாயிறு, பௌர்ணமி, அமாவாசையில் கூட்டம் மிகுதியாக இருக்கும். அதிகாலை நேரத்தில் பாரம்பரிய உடையணிந்து செல்வது மிகவும் சிறந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene early morning light falling on granite temple courtyard and brass deepam stands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "திருச்சி இரயில் மற்றும் நகரப் பேருந்து வசதி",
+      "spoken_tamil": "திருச்சி சந்திப்பு இருபது, ஸ்ரீரங்கம் பத்து கிலோமீட்டரில் உள்ளன. சத்திரம் மற்றும் மத்திய நிலையத்திலிருந்து தொடர் பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic lush greenery along highway approaching Samayapuram temple towers at golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "விமான நிலையத்திலிருந்து நாற்பது நிமிடப் பயணம்",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையம் இருபத்தைந்து கிலோமீட்டரில் உள்ளது. தேசிய நெடுஞ்சாலையில் நாற்பது நிமிடங்களில் கோயிலை அடையலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic wide view of Samayapuram gopuram shining gently against clear morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இருக்கன்குடி அருள்மிகு மாரியம்மன் திருக்கோயில்",
+      "spoken_tamil": "விருதுநகர் இருக்கன்குடி தீபகற்பத் தலத்தில் வெள்ளி, ஞாயிற்றுக்கிழமைகளில் மாவிளக்கு வழிபாடும் அம்பிகைக்குத் தங்கக் கவச அலங்காரமும் சிறப்பாக நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful riverbank Mariamman temple gopuram surrounded by flowing water and green trees in southern Tamil Nadu, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புன்னைநல்லூர் மாரியம்மன் திருக்கோயில்",
+      "spoken_tamil": "தஞ்சாவூர் புன்னைநல்லூரில் புற்று மண் மாரியம்மனுக்கு ஐந்தாண்டுத் தைலக் காப்பும் ஞாயிறு, வெள்ளியில் உற்சவருக்குச் சிறப்பு அபிஷேகமும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic historic Chola-region Amman temple sanctum bathed in warm golden lamp glow with neem and floral garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "மக்களுக்காக விரதமிருக்கும் தாயுள்ளம்",
+      "spoken_tamil": "பக்தர்களின் பிணியும் துயரமும் நீங்கத் தானே விரதமிருந்து காக்கும் சமயபுரம் அன்னையை வணங்கினாலே மனதில் தைரியமும் ஆறுதலும் பிறக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene close view of glowing ghee lamps, turmeric powder, neem leaves, and bright crimson flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சமயபுரம் மாரியம்மனின் நிறைவான அருளாசி",
+      "spoken_tamil": "சமயபுரம் மாரியம்மன் பேரருளால் அனைவரது இல்லத்திலும் நோயற்ற வாழ்வும் குறைவற்ற செல்வமும் நிலைத்திருக்கட்டும். ஓம் சக்தி மாரியம்மன் துணை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm close devotional scene of golden kuthuvilakku oil lamps and fresh red hibiscus garland before sanctum radiance, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

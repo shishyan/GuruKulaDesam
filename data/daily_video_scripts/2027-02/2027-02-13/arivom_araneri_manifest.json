@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-13",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஜடாயுவின் அறவழி உயிர்த்தியாகம்",
+  "temple_name_ta": "ஜடாயுவின் உயிர்த்தியாகம்",
+  "temple_name_en": "Arivom Araneri (2027-02-13)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • ஜடாயுவின் அறவழி உயிர்த்தியாகம்",
+  "intro_blessing_ta": "தர்மத்தின் பக்கம் நிற்கும் துணிவும் சத்தியத்தின் அருளும் நம் அனைவருக்கும் கிடைக்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "ஜடாயுவின் அறவழி உயிர்த்தியாகம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-13)",
+  "wikimedia_search_queries": [
+    "Pullabhoothangudi Valvil Ramar Temple Kumbakonam"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சீதையின் அபயக் குரலும் முதிய ஜடாயுவும்",
+      "callout": "சீதையின் அபயக் குரலும் முதிய ஜடாயுவும்",
+      "caption": "சீதையின் அபயக் குரலும் முதிய ஜடாயுவும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "இறுதி மூச்சு வரை காத்த தர்மம்",
+      "callout": "இறுதி மூச்சு வரை காத்த தர்மம்",
+      "caption": "இறுதி மூச்சு வரை காத்த தர்மம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வயதோ பலமோ தடையல்ல",
+      "callout": "வயதோ பலமோ தடையல்ல",
+      "caption": "வயதோ பலமோ தடையல்ல",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நீதியின் பக்கம் நிற்கும் மனத்திடம்",
+      "callout": "நீதியின் பக்கம் நிற்கும் மனத்திடம்",
+      "caption": "நீதியின் பக்கம் நிற்கும் மனத்திடம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறிவோம் அறநெறி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், ஜடாயுவின் உயிர்த்தியாகம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone gopuram of Pullabhoothangudi Valvil Ramar temple glowing softly amid lush Cauvery delta coconut groves at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று மாசி முதலாம் நாள், சனிக்கிழமை. வளர்பிறை சப்தமி திதியும் பரணி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred tulsi garland, brass lamp, and sandalwood paste on stone mandapam pillar in quiet morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உன்னதத் தியாக வரலாறு",
+      "spoken_tamil": "ராமாயணத்தில் மனிதர்களும் தேவர்களும் மட்டுமல்ல, ஒரு வயதான பறவை அரசனும் தர்மத்திற்காக உயிரைக் கொடுத்த உன்னத வரலாறுதான் ஜடாயுவின் கதை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden morning forest canopy along Godavari riverbank where majestic aged eagle perches calmly on ancient banyan branch, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தசரதனின் அன்பு நண்பன்",
+      "spoken_tamil": "பஞ்சவடியில் ராமன், சீதை, லட்சுமணன் வசித்தபோது, தசரத மன்னனின் பழைய நண்பரான கழுகு அரசன் ஜடாயு அவர்களுக்குப் பாதுகாப்பாக அருகிலேயே இருந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful sunlit Panchavati bamboo grove with clear stream and gentle guardian bird watching from high rock, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சீதையின் அபயக் குரல்",
+      "spoken_tamil": "ஒருநாள் மாயமானின் பின்னால் ராமனும் லட்சுமணனும் சென்ற நேரத்தில், ராவணன் சீதாப்பிராட்டியைப் புஷ்பக விமானத்தில் கவர்ந்து கொண்டு வானில் பறந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dramatic stormy afternoon clouds over forested hills with golden celestial chariot soaring swiftly through dark sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அநீதியைத் தடுத்த முதிய பறவை",
+      "spoken_tamil": "அன்னையின் அபயக் குரல் கேட்ட ஜடாயு, தன் முதுமையையும் பலவீனத்தையும் ஒரு நொடி கூட எண்ணாமல், தர்மத்தைக் காக்க வானில் பறந்து ராவணனை மறித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic giant eagle spreading wide weathered golden-brown wings bravely against dark towering sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வானில் நடந்த அறப்போர்",
+      "spoken_tamil": "தசரத மன்னனின் மருமகளைத் தொட உனக்கு என்ன தகுதி என முழங்கிய ஜடாயு, தன் கூரிய அலகுகளாலும் நகங்களாலும் ராவணனின் தேரை நொறுக்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic fierce aerial duel amidst turbulent clouds, glowing sparks around shattered golden chariot wheel in dramatic cinematic light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சிறகுகள் இழந்த தியாகி",
+      "spoken_tamil": "பலம் பொருந்திய ராவணனின் சந்திரஹாச வாளால் இரு சிறகுகளும் வெட்டப்பட்டு, ஜடாயு குருதி சிந்திய நிலையில் பூமியில் வீழ்ந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic quiet forest clearing bathed in poignant amber dusk light where noble wounded eagle rests peacefully on soft earth, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தகவல் சொல்லக் காத்திருந்த உயிர்",
+      "spoken_tamil": "உயிர் பிரியும் வேதனையிலும், ராமனிடம் சீதை தெற்குத் திசையில் கொண்டு செல்லப்பட்ட செய்தியைச் சொல்லியே ஆக வேண்டும் என ஜடாயு உயிரைப் பிடித்து வைத்திருந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic misty woodland twilight where noble eagle gazes softly along forest trail waiting faithfully for Sri Rama, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ராமனின் மடியில் தந்தை நிலை",
+      "spoken_tamil": "சீதையைத் தேடி வந்த ஸ்ரீராமன் ஜடாயுவைக் கண்டு ஓடி வந்து மடியில் தாங்கினார். செய்தியைச் சொன்னதும் ஜடாயு ராமனின் திருக்கரத்திலேயே உயிர் துறந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic deeply emotional sacred dusk scene as Sri Rama cradles noble fallen eagle tenderly with tears of gratitude, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மகனாக ஈமக்கடன் செய்த ராமன்",
+      "spoken_tamil": "தன் தந்தை தசரதனுக்கே செய்ய முடியாத இறுதிச் சடங்கை, அறத்திற்காக உயிர் நீத்த ஜடாயுவுக்குத் தன் கைகளாலேயே செய்து முக்தி அளித்தார் ஸ்ரீராமன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene twilight riverbank sacred ritual fire glowing softly as Sri Rama honors noble Jatayu beside calm waters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "புள்ளபூதங்குடியின் தல சிறப்பு",
+      "spoken_tamil": "ஜடாயுவுக்கு ராமன் மோட்சம் அளித்த திருத்தலமாகத் தஞ்சாவூர் அருகே உள்ள புள்ளபூதங்குடி வல்வில் ராமர் திருக்கோவில் இன்றும் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene sanctum courtyard of Pullabhoothangudi temple glowing warmly with oil lamps and fragrant jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நம்மிடம் எழும் தயக்கம்",
+      "spoken_tamil": "இன்றைய உலகில் நம் கண் முன்னால் ஒரு அநியாயம் நடக்கும்போது, நாம் சின்ன ஆள், நமக்கு எதற்கு வம்பு எனப் பலரும் ஒதுங்கிப் போய்விடுகிறோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic busy South Indian urban crosswalk at noon where thoughtful citizen pauses attentively amid hurried crowd, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வயதும் பலமும் தடையல்ல",
+      "spoken_tamil": "நம்மால் வெல்ல முடியுமா முடியாதா என்பது இரண்டாம் பட்சம். அநீதியைக் கண்டால் எதிர்த்து நிற்கும் துணிச்சல்தான் ஜடாயுவை அமரராக்கியது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dignified silver-haired Tamil elder speaking gently yet firmly in community meeting under sunlit banyan shade, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தோல்வியிலும் மதிப்பு மிக்க அறம்",
+      "spoken_tamil": "ராவணனை ஜடாயு வெல்லாவிட்டாலும், அவர் செய்த அந்தப் போராட்டமே பின்னால் ராமன் சீதையைக் கண்டுபிடிக்கும் முதல் திறவுகோலாக அமைந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient brass oil lamp standing steady on stone ledge lighting up entire dark temple hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அறத்தின் பக்கம் நிற்கும் கடமை",
+      "spoken_tamil": "குடும்பத்திலோ சமூகத்திலோ உண்மைக்கு எதிராக ஒரு செயல் நடக்கும்போது, அமைதியாகவேனும் நியாயத்தின் குரலாக நாம் ஒலிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm South Indian home dining room where family discusses an honest ethical decision together harmoniously, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய சத்திய நிலைப்பாடு",
+      "spoken_tamil": "இன்று உங்கள் அன்றாடச் சூழலில் சௌகரியத்தைப் பார்க்காமல், மனசாட்சி சொல்லும் தர்மத்தின் பக்கமும் நியாயத்தின் பக்கமும் உறுதியாக நில்லுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean wooden desk beside window with open ledger, fresh tulsi leaves, and bright morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புள்ளபூதங்குடி தரிசனம்",
+      "spoken_tamil": "சமயம் கிடைக்கும்போது கும்பகோணம் அருகே உள்ள புள்ளபூதங்குடி வல்வில் ராமர் கோவிலுக்குச் சென்று ஜடாயு மோட்சத் தலத்தை வணங்கி அருள் பெறுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden sunrise behind Pullabhoothangudi temple vimana surrounded by lush green paddy fields, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தியாகத்தின் ஒளி",
+      "spoken_tamil": "சுயநலம் இன்றித் தர்மத்திற்காக உழைப்பவர்களைக் காலமும் சரித்திரமும் ஒருபோதும் மறப்பதில்லை என்ற உண்மையை உள்ளத்தில் பதிப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clear golden dawn sky reflecting over quiet temple tank in tranquil Tamil countryside, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "வல்வில் ராமரின் பேரருளால் உங்கள் வாழ்வில் அச்சமற்ற நேர்மையும் அறவழித் துணிவும் என்றும் ஒளிரட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant brass deepam flanked by white lotus flowers and fragrant sandalwood incense smoke, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-09",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "அர்ஜுனனின் பாசுபதாஸ்திரத் தவம்",
+  "temple_name_ta": "அர்ஜுனனின் பாசுபதாஸ்திரம்",
+  "temple_name_en": "Arivom Araneri (2027-02-09)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • அர்ஜுனனின் பாசுபதாஸ்திரத் தவம்",
+  "intro_blessing_ta": "சோதனைகளைத் தாங்கும் மனவலிமையும் ஈசன் அருளும் நம் அனைவருக்கும் கிடைக்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "அர்ஜுனனின் பாசுபதாஸ்திரத் தவம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-09)",
+  "wikimedia_search_queries": [
+    "Srikalahasti Temple Gopuram Andhra Pradesh"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "இந்திரகீல மலையில் அர்ஜுனன் தவம்",
+      "callout": "இந்திரகீல மலையில் அர்ஜுனன் தவம்",
+      "caption": "இந்திரகீல மலையில் அர்ஜுனன் தவம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "வேடனாக வந்த எம்பெருமான்",
+      "callout": "வேடனாக வந்த எம்பெருமான்",
+      "caption": "வேடனாக வந்த எம்பெருமான்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சோதனையில் மலரும் அடக்கம்",
+      "callout": "சோதனையில் மலரும் அடக்கம்",
+      "caption": "சோதனையில் மலரும் அடக்கம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சவால்களைப் புன்னகையுடன் வெல்லுதல்",
+      "callout": "சவால்களைப் புன்னகையுடன் வெல்லுதல்",
+      "caption": "சவால்களைப் புன்னகையுடன் வெல்லுதல்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறிவோம் அறநெறி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், அர்ஜுனனின் பாசுபதாஸ்திரம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic towering snow-dusted Himalayan mountain ridges glowing in crisp morning sun near ancient stone Shiva shrine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை இருபத்தி ஆறுஆம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை திருதியை திதியும் பூரட்டாதி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional brass puja tray with vibhuti, fresh marigold flowers, and morning deepam inside South Indian temple hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மகாபாரத வனபர்வம்",
+      "spoken_tamil": "மகாபாரதத்தின் வனபர்வத்தில் வரும் கிராதார்ஜுனீயம் என்ற இந்த நிகழ்வு, வீரமும் பணிவும் இணையும்போதுதான் தெய்வீக ஆற்றல் கிட்டும் என்பதை உணர்த்துகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient carved stone frieze depicting heroic archer and sage in warm South Indian temple corridor light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பாண்டவர் வனவாசம்",
+      "spoken_tamil": "பாண்டவர்கள் வனவாசம் செய்த காலத்தில், எதிர்காலப் போரில் தர்மம் வெல்லத் தெய்வீக அஸ்திரங்கள் அவசியம் என வியாச முனிவர் அர்ஜுனனுக்கு அறிவுறுத்தினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene forest ashram by mountain stream where sage advises resolute Pandava warrior beneath tall pine trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இந்திரகீல மலைத் தவம்",
+      "spoken_tamil": "அதன்படி இமயமலையின் இந்திரகீல சிகரத்தை அடைந்த அர்ஜுனன், காய்ந்த இலைகளையும் காற்றையும் மட்டும் உணவாகக் கொண்டு சிவபெருமானை நோக்கிக் கடுந்தவம் புரிந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic rocky Himalayan cliff overlooking swirling clouds where valiant warrior stands in fierce focused meditation with bow resting beside, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சோதிக்க வந்த வேடன்",
+      "spoken_tamil": "அர்ஜுனனின் பக்தியையும் கர்வமற்ற வீரத்தையும் உலகுக்குக் காட்ட எண்ணிய ஈசன், அன்னை உமையோடு மலைவாழ் வேடன் உருவத்தில் அங்கே எழுந்தருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic misty mountain woodland where a majestic charismatic forest hunter appears holding bow amidst golden sunbeams, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பன்றி உருவில் அசுரன்",
+      "spoken_tamil": "அதே நேரத்தில் மூகாசுரன் என்ற அரக்கன் காட்டுப்பன்றி உருவில் அர்ஜுனனைத் தாக்கப் பாய்ந்தான். அர்ஜுனனும் வேடனும் ஒரே கணத்தில் அதன் மீது அம்பு எய்தினர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dramatic forest clearing mist with charging dark silhouette of giant wild boar and shimmering trajectory of golden arrows, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வில்லும் சொல்லும் மோதிய தருணம்",
+      "spoken_tamil": "யார் அம்பால் வீழ்ந்தது என்ற வாக்குவாதம் எழுந்து, காண்டீபன் அர்ஜுனனுக்கும் அந்த மாய வேடனுக்கும் இடையே கடும் அம்புப் போரும் மல்யுத்தமும் மூண்டன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic intense atmospheric mountain glade with sparks flying as two warriors clash with bows amidst swirling leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மண் லிங்கத்தின் மீது மலர்கள்",
+      "spoken_tamil": "எல்லா அம்புகளும் தீர்ந்த நிலையில் அர்ஜுனன் தன் மானசீக சிவலிங்கத்திற்குப் பூஜை செய்து மலர் தூவ, அந்த மலர்கள் அத்தனையும் வேடனின் தலையில் விழுந்தன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic magical moment where fresh wildflowers offered onto small clay Shivalinga appear glowing atop the forest hunter's matted hair, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ரிஷப வாகனத்தில் தரிசனம்",
+      "spoken_tamil": "தன் எதிரில் நிற்பது வேறு யாருமல்ல, சாட்சாத் பரமேஸ்வரனே என்பதை உணர்ந்த அர்ஜுனன் கண்ணீரோடு அவர் திருவடிகளில் சரணடைந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic transcendent revelation as forest hunter transforms into radiant Lord Shiva seated on sacred white bull Nandi amidst Himalayan peaks, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பாசுபதாஸ்திரப் பேறு",
+      "spoken_tamil": "அர்ஜுனனின் தளராத வீரத்தையும் தன்னகங்காரம் அழிந்த பணிவையும் பாராட்டிய சிவபெருமான், அவனுக்கு ஒப்பற்ற பாசுபதாஸ்திரத்தை அருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic blazing golden-blue celestial arrow of divine Pashupatastra bestowed from Shiva's luminous hands onto bowing warrior, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வல்லமைக்கும் மேலான அடக்கம்",
+      "spoken_tamil": "நான் பெரிய வில்லாளி என்ற சிறு அகங்காரம் நீங்கிய கணத்தில்தான் அர்ஜுனனுக்குத் தேவையான உண்மையான அருள் கிடைத்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden sunset illuminating snowy mountain sanctuary and peaceful warrior meditating with folded hands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வாழ்வின் எதிர்பாராத சோதனைகள்",
+      "spoken_tamil": "நம் வாழ்க்கையிலும் நாம் முழுமையாக உழைக்கும்போது கூட, திடீரென எதிர்பாராத சவால்களும் விமர்சனங்களும் நம்மைத் தடுத்து நிறுத்தலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian engineer reviewing blueprints on rainy evening, staying composed despite unexpected technical hurdle, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சோதனை நமக்கு எதிரியல்ல",
+      "spoken_tamil": "சோதனைகள் வரும்போது இறைவன் நம்மைக் கைவிட்டுவிட்டார் என நினைக்கக் கூடாது. நம் தகுதியையும் பொறுமையையும் மெருகேற்றவே அந்தச் சவால்கள் வருகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden morning rays illuminating carved granite pillar inside calm South Indian temple corridor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திறமையோடு பணிவு சேரட்டும்",
+      "spoken_tamil": "படிப்பிலோ தொழிலிலோ எவ்வளவு பெரிய திறமை இருந்தாலும், பணிவும் நேர்மையும் சேர்ந்தால் மட்டுமே அந்தத் திறமைக்குத் தெய்வீக மரியாதை கிடைக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic craftsman respectfully teaching younger apprentice in traditional South Indian bronze sculpture workshop, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தோல்வியிலும் குலையாத பக்தி",
+      "spoken_tamil": "போரில் அர்ஜுனன் தடுமாறிய போதும் தன் சிவபக்தியைக் கைவிடாதது போல, நாமும் கடின நாட்களில் நம் நல்ல குணங்களை விட்டுவிடக் கூடாது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful Tamil home altar with fresh flowers and steady flame glowing gently against evening breeze, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "புன்னகையோடு எதிர்கொள்ளுங்கள்",
+      "spoken_tamil": "இன்று உங்களுக்கு வரும் சவால்களைப் பார்த்துச் சலிப்படையாமல், இது என் திறமையை வளர்க்க வந்த வாய்ப்பு எனப் புன்னகையுடன் எதிர்கொள்ளுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sunlit South Indian courtyard where smiling person waters green tulsi plant before heading out for the day, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காளஹஸ்தி மற்றும் சிவாலயங்கள்",
+      "spoken_tamil": "வாய்ப்பு கிடைக்கும்போது காளஹஸ்தி திருத்தலத்திற்கோ அல்லது இமயமலைச் சிவாலயங்களுக்கோ சென்று, சிவனருளின் ஆழத்தை உணர்ந்து வணங்கி வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic Srikalahasti temple towers framed by misty hills and warm saffron sky at twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தன்னம்பிக்கையும் இறையருளும்",
+      "spoken_tamil": "முயற்சியும் அடக்கமும் கைகோர்த்து நிற்கும் இடத்தில் எந்தப் பெரிய இலக்கும் நமக்கு எளிதாக வசப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil river flowing gently past ancient stone ghat at dawn under clear blue sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "பசுபதிநாதரின் அருளால் உங்கள் வாழ்வின் சோதனைகள் எல்லாம் வெற்றிகளாகவும் ஞானமாகவும் மலரட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic gleaming brass temple ghanta and glowing oil lamp surrounded by fragrant bilva leaves in peaceful light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

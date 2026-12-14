@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-08",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஆலகால விஷம் உண்ட நீலகண்டன்",
+  "temple_name_ta": "ஆலகால விஷம் உண்ட சிவன்",
+  "temple_name_en": "Arivom Araneri (2027-02-08)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • ஆலகால விஷம் உண்ட நீலகண்டன்",
+  "intro_blessing_ta": "உலக உயிர்களைக் காத்த நீலகண்டரின் கருணை நம் குடும்பத்திலும் ஒற்றுமையையும் பொறுமையையும் தரட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "ஆலகால விஷம் உண்ட நீலகண்டன் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-08)",
+  "wikimedia_search_queries": [
+    "Surutapalli Pallikondeshwarar Temple Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருப்பாற்கடல் கடைந்த தருணம்",
+      "callout": "திருப்பாற்கடல் கடைந்த தருணம்",
+      "caption": "திருப்பாற்கடல் கடைந்த தருணம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "அன்னை சக்தி தடுத்த ஆலகாலம்",
+      "callout": "அன்னை சக்தி தடுத்த ஆலகாலம்",
+      "caption": "அன்னை சக்தி தடுத்த ஆலகாலம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பொறுமையே உண்மையான தலைமைப் பண்பு",
+      "callout": "பொறுமையே உண்மையான தலைமைப் பண்பு",
+      "caption": "பொறுமையே உண்மையான தலைமைப் பண்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "குடும்பப் பொறுப்பைத் தாங்கும் அன்பு",
+      "callout": "குடும்பப் பொறுப்பைத் தாங்கும் அன்பு",
+      "caption": "குடும்பப் பொறுப்பைத் தாங்கும் அன்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறிவோம் அறநெறி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், ஆலகால விஷம் உண்ட சிவன் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil cosmic ocean horizon meeting ancient Dravidian stone temple silhouette at golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை இருபத்தி ஐந்துஆம் நாள், திங்கட்கிழமை. வளர்பிறை துவிதியை திதியும் சதயம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred copper abhishekam vessel, rudraksha beads, white thumbai flowers, and brass oil lamp on granite altar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருப்பாற்கடல் வரலாறு",
+      "spoken_tamil": "சிவபுராணமும் பாகவதமும் விவரிக்கும் திருப்பாற்கடல் கடைதல் நிகழ்வு, இறைவனின் தியாகத் திருக்கோலத்தை உலகுக்கு உணர்த்திய அற்புதக் காட்சியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ethereal silver-blue ocean waves shimmering under celestial twilight sky in timeless sacred realism, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அமிர்தம் வேண்டி முயற்சி",
+      "spoken_tamil": "சாவா வரம் தரும் அமிர்தத்தைப் பெறத் தேவர்களும் அசுரர்களும் ஒன்று சேர்ந்து, மந்தர மலையை மத்தாகவும் வாசுகிப் பாம்பைக் கயிறாகவும் கொண்டு திருப்பாற்கடலை மத்தினாலே கடைந்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic colossal misty mountain peak standing amidst churning luminous cosmic ocean surrounded by golden mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முதலில் தோன்றிய ஆலகாலம்",
+      "spoken_tamil": "அமிர்தம் வருவதற்கு முன்பாக, உலகையே சுட்டெரிக்கும் கொடிய ஆலகால விஷம் கடலிலிருந்து பொங்கி எழுந்து திசைகளெங்கும் பரவத் தொடங்கியது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic swirling dark violet and emerald toxic mist rising dramatically from churning sea beneath dramatic stormy clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உயிர்களின் அபயக் குரல்",
+      "spoken_tamil": "அந்த விஷத்தின் வெப்பம் தாங்காமல் தேவர்களும் அசுரர்களும் நாலாபுறமும் சிதறி ஓடி, எங்கள் உயிரைக் காத்தருளுங்கள் எனக் கைலாயநாதரிடம் முறையிட்டார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic snow-clad Mount Kailash glowing under protective golden aura as celestial beings bow in prayer from afar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உலகம் காத்த பெருங்கருணை",
+      "spoken_tamil": "நன்மையைப் பெற எல்லோரும் ஆசைப்பட்டார்கள், ஆனால் ஆபத்து வந்தபோது யாரும் நிற்கவில்லை. அப்போது பிற உயிர்கள் வாழ வேண்டும் என்பதற்காக ஈசனே அந்த விஷத்தைத் திரட்டினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic divine form of Lord Shiva standing serene amidst swirling dark fumes, radiating calm fearless compassion, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உள்ளங்கையில் ஏந்திய தியாகம்",
+      "spoken_tamil": "ஒரு நொடி கூடத் தயங்காமல் தன் உள்ளங்கையில் ஆலகால விஷத்தை அள்ளி, உலக நன்மைக்காகச் சிவபெருமான் அதைத் தானே அருந்திவிட்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant sacred palm glowing with dark sapphire swirl of cosmic energy, warm golden divine halo illuminating tranquil countenance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நீலகண்டன் திருநாமம்",
+      "spoken_tamil": "அந்த விஷம் வயிற்றுக்குள் சென்றால் உள்ளே இருக்கும் உயிர்களுக்குத் தீங்கு ஏற்படும் என்பதால், அன்னை பார்வதி தன் கரத்தால் ஈசனின் கழுத்தைப் பிடித்துத் தடுத்தாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden glow around divine throat adorned with crescent moon and sacred serpent, deep sapphire sheen resting peacefully, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தொண்டையில் நின்ற விஷம்",
+      "spoken_tamil": "விஷத்தை உள்ளேயும் இறக்காமல் வெளியேயும் விடாமல் கழுத்திலேயே நிறுத்தியதால், எம்பெருமான் நீலகண்டன் என்ற பெருமைமிகு திருநாமத்தைப் பெற்றார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic glorious South Indian temple bronze icon aesthetic, radiant Neelakanta form bathed in warm brass lamp reflections, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "காவல் இருந்த தேவர்கள்",
+      "spoken_tamil": "விஷத்தின் தாக்கம் தணியத் தேவர்கள் இரவெல்லாம் உறங்காமல் விழித்திருந்து சிவநாமம் பாடி வழிபட்ட இரவே புனித சிவராத்திரி மரபாகப் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful moonlit temple courtyard filled with hundreds of tiny clay lamps and devotees seated in quiet nocturnal prayer, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பள்ளிகொண்ட ஈசன் கோலம்",
+      "spoken_tamil": "ஆலகால விஷத்தின் மயக்கம் தணிந்து, அன்னை பார்வதியின் மடியில் ஈசன் சயனித்திருக்கும் அபூர்வ திருக்கோலம் சுருட்டப்பள்ளி திருத்தலத்தில் அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene sanctum interior of South Indian Shiva temple adorned with fresh lotus garlands and calm glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பழியும் பாராட்டும்",
+      "spoken_tamil": "இன்றைய குடும்ப வாழ்விலும் அலுவலகத்திலும் நல்ல பலன் கிடைக்கும்போது எல்லோரும் முன்னால் வருவார்கள். ஆனால் ஒரு சிக்கல் வந்தால் பலர் ஒதுங்கி விடுவார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic modern Tamil workplace meeting room where thoughtful team leader listens calmly to tense colleagues by sunlit window, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உண்மையான தலைமைப் பண்பு",
+      "spoken_tamil": "அந்த நெருக்கடியான நேரத்தில் பதறாமல், பிறர் மீதும் பழி போடாமல், சுமையைத் தானே தாங்கிச் சரி செய்வதே உண்மையான தலைமைப் பண்பு என நீலகண்டன் காட்டுகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm South Indian home dining table where elders smile reassuringly while resolving a family concern calmly, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கோபத்தைத் தொண்டையில் அடக்குவோம்",
+      "spoken_tamil": "நம் வாழ்விலும் மற்றவர்கள் பேசும் கசப்பான சொற்களை அப்படியே மனதுக்குள் கொண்டு செல்லாமலும், திருப்பிக் கொட்டாமலும், பொறுமையோடு கடந்து செல்லப் பழக வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm evening courtyard with neem tree breeze, copper tumbler of water, and peaceful person breathing deeply, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அமிர்தம் போன்ற அமைதி",
+      "spoken_tamil": "ஒரு குடும்பத்தில் ஒருவர் பொறுமையோடு விட்டுக்கொடுத்துச் சுமையை ஏற்றுக் கொள்ளும்போதுதான், அந்த வீட்டில் அமைதி என்ற அமிர்தம் ஊற்றெடுக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic harmonious South Indian joint family sharing evening tea and laughter on spacious thinnai veranda, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குடும்பப் பொறுப்பில் ஒரு பங்கு",
+      "spoken_tamil": "இன்று வீட்டில் எல்லோரும் தயங்கும் அல்லது கஷ்டப்படும் ஒரு வேலையையோ பொறுப்பையோ எந்தப் புகாரும் இன்றி நீங்களே முன்வந்து மகிழ்ச்சியோடு ஏற்றுக்கொள்ளுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic neatly arranged South Indian kitchen counter with glowing morning lamp and fresh brass filter coffee, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சுருட்டப்பள்ளி தரிசனம்",
+      "spoken_tamil": "வாய்ப்பு அமையும்போது சுருட்டப்பள்ளி பள்ளிகொண்டீஸ்வரர் கோவிலுக்குச் சென்று, அன்னை மடியில் பள்ளிகொண்டிருக்கும் ஈசனைத் தரிசித்து அமைதி பெறுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene Surutapalli Pallikondeshwarar temple gopuram surrounded by lush green palm trees and clear morning sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அன்பின் கவசம்",
+      "spoken_tamil": "பிறர் துன்பத்தை நம் துன்பமாக எண்ணித் தோள் கொடுக்கும் அன்பான மனமே இறைவனுக்கு மிக நெருக்கமான உள்ளமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene temple tank reflecting dawn sky with blooming white lilies along ancient granite steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "நீலகண்டப் பெருமானின் அருளால் உங்கள் வாழ்வின் கசப்புகள் நீங்கி, ஆனந்தம் என்ற அமிர்தம் என்றும் பொங்கட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred bilva leaves, sandalwood paste, and radiant golden brass lamp glowing peacefully in twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

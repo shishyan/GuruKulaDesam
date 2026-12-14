@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2026-12-17_ashtami_swarna_akarshana_bhairavar",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "காலபைரவர் அஷ்டமி வழிபாடு",
+  "temple_name_ta": "நன்றி மறவோம்! அஷ்டமி அதிபதி அருள்மிகு காலபைரவர் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - ashtami_swarna_akarshana_bhairavar (2026-12-17)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • காலபைரவர் அஷ்டமி வழிபாடு",
+  "intro_blessing_ta": "காலபைரவரின் திருவருளால் உங்கள் இல்லத்தில் பாதுகாப்பும் நேர்மையான வளமும் நிறையட்டும்.",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2026-12-17)",
+  "wikimedia_search_queries": [
+    "Bhairava stone sculpture Chola temple Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "செருக்கை அடக்கித் தர்மம் காத்த காலபைரவர்!",
+      "callout": "செருக்கை அடக்கித் தர்மம் காத்த காலபைரவர்!",
+      "caption": "செருக்கை அடக்கித் தர்மம் காத்த காலபைரவர்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "வீணான காலக் கடனும் பொருள் கடனும் நீங்கும் வழி!",
+      "callout": "வீணான காலக் கடனும் பொருள் கடனும் நீங்கும் வழி!",
+      "caption": "வீணான காலக் கடனும் பொருள் கடனும் நீங்கும் வழி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அப்பர் பாடிய திருச்சேறைத் தேவாரப் பைரவத் துதி!",
+      "callout": "அப்பர் பாடிய திருச்சேறைத் தேவாரப் பைரவத் துதி!",
+      "caption": "அப்பர் பாடிய திருச்சேறைத் தேவாரப் பைரவத் துதி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நல்லெண்ணெய் தீபமும் வாயில்லா நாய்களுக்கு உணவும்!",
+      "callout": "நல்லெண்ணெய் தீபமும் வாயில்லா நாய்களுக்கு உணவும்!",
+      "caption": "நல்லெண்ணெய் தீபமும் வாயில்லா நாய்களுக்கு உணவும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அஷ்டமி அதிபதி • அருள்மிகு காலபைரவர்",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், அஷ்டமி அதிபதியான அருள்மிகு காலபைரவருக்கு நன்றி செலுத்தும் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene ancient stone corridor shrine of a Tamil Shiva temple at dusk with carved black granite Lord Kalabhairava holding trishula and damaru, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்சாங்கமும் தேய்பிறை அஷ்டமி வழிபாடும்",
+      "spoken_tamil": "இன்று மார்கழி இரண்டாம் நாள், வியாழக்கிழமை. வளர்பிறை அஷ்டமி திதியும் பூரட்டாதி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நாளில் நமக்குக் கிடைத்த வாழ்நாள் காலத்திற்கு நன்றி சொல்லித் தொடங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, warm flickering brass sesame-oil lamps casting golden glow across carved black granite pillars in a peaceful shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மூச்சுக் காற்றையும் காலத்தையும் ஆளும் தெய்வம்",
+      "spoken_tamil": "காலத்தின் ஒவ்வொரு நொடியையும் மூச்சுக் காற்றின் இயக்கத்தையும் ஆட்சி செய்து தர்மம் காப்பவர் காலபைரவர்தான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, sacred brass oil lamps illuminated beside vibhuti, bilva leaves, and red oleander garlands in twilight silence, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நேர்மையான உழைப்பின் செல்வக் காவலர்",
+      "spoken_tamil": "உழைப்பால் ஈட்டும் பொருளின் பாதுகாப்பிற்கும் ஆயுளுக்கும் அரணாய் நிற்கும் பைரவருக்கு நன்றி சொல்வது சிறந்தது.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, tranquil South Indian temple courtyard with gentle hound sculpture beside stone Kalabhairava niche lit by earthen lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆணவத்தை அடக்கத் தோன்றிய பைரவ கோலம்",
+      "spoken_tamil": "புராண வரலாற்றில், படைப்புச் செருக்கால் ஆணவம் கொண்ட பிரம்மனின் ஐந்தாவது தலையைக் கொய்யச் சிவபெருமான் காலபைரவராகத் தோன்றினார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient carved Chola stone temple niche glowing dramatically in warm amber lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காசியின் காவலரும் திருச்சேறைப் பைரவரும்",
+      "spoken_tamil": "பின்னர் உயிர்களின் வினைகளைக் களையும் காவல் தெய்வமாகக் காசியிலும், தமிழ்நாட்டில் திருச்சேறை, சீர்காழி தலங்களிலும் அருள்பாலிக்கின்றார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, revered Thirucheri style granite Shiva temple corridor illuminated by evening oil lamps and floral garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஸ்வர்ணாகர்ஷண பைரவரின் கருணை",
+      "spoken_tamil": "வேதங்களின் காவலராகவும் அன்பர்களுக்குத் தர்ம வழிச் செல்வத்தைக் காத்துக் கொடுக்கும் ஸ்வர்ணாகர்ஷண பைரவராகவும் பெருமான் அருள்கிறார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, sacred gold-lit sanctum ambiance with brass lamps, red flower garlands, and traditional temple bells, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காலத்தை மதித்தால் கைகொடுக்கும் தெய்வம்",
+      "spoken_tamil": "நேரத்தையும் உழைப்பையும் மதித்துப் பைரவரை நினைத்து நன்றி சொன்னால், காலமே நம் பக்கம் நின்று இடரற்ற வாழ்வைத் தரும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, calm twilight temple courtyard lit steadily by rows of traditional earthen oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நேரத்தை வீணடித்த காலக் கடன்",
+      "spoken_tamil": "முதலாவதாக, சோம்பலாலும் தள்ளிப்போடுதலாலும் வாழ்நாளின் பொன்னான நேரத்தை வீணடித்த காலக் கடனை உணர்ந்து திருந்தப் பைரவர் உதவுவார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, quiet humble brass lamp burning gently in a clean household prayer space at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிக்கிய பொருளும் வளரும் பொருள் கடனும்",
+      "spoken_tamil": "இரண்டாவதாக, நியாயமாக உழைத்த பொருள் சிக்கி மீளாத நிலையும், வட்டியாக வளரும் பொருள் கடன் சுமையும் பைரவ வழிபாட்டால் தணியும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene temple sanctum stone steps lit warmly by glowing sesame-oil clay lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காவல் தெய்வங்களையும் ஜீவன்களையும் மறந்த தோஷம்",
+      "spoken_tamil": "மூன்றாவதாக, காவல் தெய்வங்களையும் வாயில்லா ஜீவன்களையும் மறந்த தோஷம் நீங்கி, குடும்பத்திற்குப் பாதுகாப்பும் வளமும் வாய்க்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, faithful South Indian courtyard dog resting peacefully near an earthen bowl of clean water at twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காலத்தே கடமையை முடிக்கும் நன்றி ஒழுக்கம்",
+      "spoken_tamil": "அன்றாடக் கடமைகளைத் தள்ளிப்போடாமல் உரிய நேரத்தில் முடிப்பதே காலபைரவருக்கு நாம் செலுத்தும் உண்மையான நன்றியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, tranquil evening temple pond reflecting warm temple tower lamp lights, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலபைரவர் நன்றி மூல மந்திரம்",
+      "spoken_tamil": "இன்று உறுதியோடு சொல்ல வேண்டிய நன்றி மந்திரம்... ஓம் காலபைரவாய நமஹ... ஓம் ஸ்ரீம் ஹ்ரீம் க்லீம் ஸ்வர்ணாகர்ஷண பைரவாய நமஹ.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of glowing sesame-oil lamp beside red oleander, thumbai blossoms, and rudraksha, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருநாவுக்கரசரின் திருச்சேறைத் தேவாரம்",
+      "spoken_tamil": "இதோடு, திருநாவுக்கரசர் நான்காம் திருமுறையில் திருச்சேறைப் பெருமானைப் போற்றிப் பாடிய தேவாரப் பாடலைச் சேர்ந்து சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient palm-leaf Thirumurai manuscript resting respectfully beside a glowing brass kuthuvilakku, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "விரித்தபல் கதிர்கொள் சூலம் வெடிபடு தமருகம்",
+      "spoken_tamil": "விரித்தபல் கதிர்கொள் சூலம் வெடிபடு தமருகம் கை, தரித்ததோர் கோல கால பயிரவ னாகி வேழம், உரித்துமை யஞ்சக் கண்டு வொண்டிரு மணிவாய் விள்ளச், சிரித்தருள் செய்தார் சேறைச் செந்நெறிச் செல்வ னாரே.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, majestic Chola stone shrine of Lord Kalabhairava holding trishula and damaru illuminated by golden oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புன்னகையோடு அருள் தரும் செந்நெறிச் செல்வர்",
+      "spoken_tamil": "சூலமும் உடுக்கையும் ஏந்திய காலபைரவத் திருக்கோலத்தில் செருக்கை அழித்துப் புன்னகையோடு அருள்பவர் திருச்சேறை ஈசன் என்பதே பொருள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene sanctum illumination highlighting traditional brass trishula emblem and fragrant garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தேய்பிறை அஷ்டமி மாலை நல்லெண்ணெய் தீபம்",
+      "spoken_tamil": "தேய்பிறை அஷ்டமி மாலை வேளையில் நல்லெண்ணெய் தீபம் ஏற்றி, செவ்வரளி அல்லது தும்பை மலர் சாத்திக் காலபைரவரை வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, evening prayer altar with earthen sesame-oil lamp, white thumbai flowers, and red oleander garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஒன்பது முறை பாராயணமும் நேர ஒழுக்கமும்",
+      "spoken_tamil": "திருச்சேறைத் தேவாரத்தை ஒன்பது முறை ஓதி, அன்றாடக் கடமைகளைக் காலத்தே முடிக்கும் ஒழுக்கத்தை இறைவனுக்கு நன்றியாக அர்ப்பணியுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene evening home courtyard lit with warm brass lamps and calm atmosphere, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தெரு நாய்களுக்கும் வாயில்லா ஜீவன்களுக்கும் உணவு",
+      "spoken_tamil": "தெருவில் வாழும் நாய்களுக்கும் ஆதரவற்ற வாயில்லா உயிர்களுக்கும் தூய நீரும் தயிர் அன்னமோ கோதுமை உணவோ அன்போடு கொடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, gentle friendly street dogs eating wholesome curd rice and drinking clean water from earthen bowls in a sunlit lane, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காலபைரவர் அருள் ஆசி",
+      "spoken_tamil": "காலபைரவரின் திருவருளால் உங்கள் இல்லத்தில் பாதுகாப்பும் நேர்மையான செல்வமும் பெருகட்டும். வாழ்க வளமுடன். திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, grand South Indian Shiva temple gopuram glowing peacefully beneath serene twilight sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

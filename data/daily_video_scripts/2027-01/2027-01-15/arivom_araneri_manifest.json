@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-15",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருநீலகண்டரின் சத்தியம்",
+  "temple_name_ta": "திருநீலகண்டரின் சத்தியம்",
+  "temple_name_en": "Arivom Araneri (2027-01-15)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • திருநீலகண்டரின் சத்தியம்",
+  "intro_blessing_ta": "தில்லை இளமையாக்கினார் பெருமான் திருவடி போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "திருநீலகண்டரின் சத்தியம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-15)",
+  "wikimedia_search_queries": [
+    "Chidambaram Ilamaiyakkinar Temple Thiruneelakandar"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சிதம்பரம் குயவர் திருநீலகண்டரின் பக்தி",
+      "callout": "சிதம்பரம் குயவர் திருநீலகண்டரின் பக்தி",
+      "caption": "சிதம்பரம் குயவர் திருநீலகண்டரின் பக்தி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருநீலகண்டம் என்ற சத்திய ஆணை",
+      "callout": "திருநீலகண்டம் என்ற சத்திய ஆணை",
+      "caption": "திருநீலகண்டம் என்ற சத்திய ஆணை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருவோடும் இளமையாக்கினார் குள அற்புதமும்",
+      "callout": "திருவோடும் இளமையாக்கினார் குள அற்புதமும்",
+      "caption": "திருவோடும் இளமையாக்கினார் குள அற்புதமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "பேச்சுக் கட்டுப்பாடும் இல்லற மரியாதையும்",
+      "callout": "பேச்சுக் கட்டுப்பாடும் இல்லற மரியாதையும்",
+      "caption": "பேச்சுக் கட்டுப்பாடும் இல்லற மரியாதையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருநீலகண்டரின் சத்தியம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருநீலகண்டரின் சத்தியம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm sunrise over the sacred tank and ancient granite gopuram of Chidambaram Ilamaiyakkinar Temple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று தை முதலாம் நாள், வெள்ளிக்கிழமை. வளர்பிறை சப்தமி திதியும் ரேவதி நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional potter courtyard in ancient Chidambaram with neatly arranged terracotta clay bowls bathed in golden dawn light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மண்பாண்டத் தொண்டில் மகிழ்ந்த திருநீலகண்டர்",
+      "spoken_tamil": "இளமையாக்கினார் பெருமான் திருவடி போற்றி! சிதம்பரத்தில் குயவர் குலத்தில் பிறந்து, சிவனடியார்களுக்கு இலவசமாக மண் திருவோடுகள் செய்து கொடுத்தவர் திருநீலகண்டர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic humble South Indian artisan shaping smooth wet terracotta clay on a traditional wooden potter wheel in warm light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பக்தியால் கிட்டிய நாமம்",
+      "spoken_tamil": "சிவபெருமான் நஞ்சுண்ட கருணையை எண்ணி எப்போதும் திருநீலகண்டம் எனத் துதித்துக் கொண்டிருப்பதால், ஊரார் இவரைத் திருநீலகண்டர் என்றே அன்போடு அழைத்தனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean fired terracotta alms bowls stacked neatly beside a brass oil lamp and sacred ash plate, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிறு தவறும் மனைவியின் ஆணையும்",
+      "spoken_tamil": "இளமையில் நடந்த சிறிய தவறால் மனம் வருந்திய அவரது மனைவி, எம்மைத் தீண்டுவீராகில் திருநீலகண்டம் என இறைவன் மேல் ஆணையிட்டுக் கூறினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene traditional Tamil home courtyard with a dignified wife standing beside carved wooden pillars at dusk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வாழ்நாள் முழுதும் காத்த புலனடக்கம்",
+      "spoken_tamil": "இறைவன் நாமத்தைச் சொல்லிவிட்டதால் அந்த ஆணையை மீறாமல், அன்று முதல் ஒரே வீட்டில் வாழ்ந்தும் மனைவியைத் தீண்டாமல் ஒழுக்கம் காத்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic two clean traditional reed mats placed apart inside a simple sunlit earthen-walled room symbolizing quiet self-restraint, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "முதுமை வரையிலும் மாறாத் தொண்டு",
+      "spoken_tamil": "இளமை கடந்து முதுமை எய்தியபோதும், இருவரும் ஒருவரை ஒருவர் மதித்துச் சிவத்தொண்டைத் தொடர்ந்தனர். இதனை உலகுக்கு உணர்த்த சிவன் திருவிளையாடல் புரிந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic elderly South Indian potter couple smiling serenely while preparing clay lamps on their clean stone veranda, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அடியார் கொடுத்த மண் திருவோடு",
+      "spoken_tamil": "சிவனடியார் வடிவில் வந்த சிவன், தம்மிடம் இருந்த ஒரு மண் திருவோட்டைத் திருநீலகண்டரிடம் கொடுத்து யாத்திரை முடியும் வரை பத்திரமாக வைக்கச் சொன்னார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant Shaivite mendicant entrusting a humble baked clay begging bowl to an elderly potter in warm afternoon sun, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாயமாக மறைந்த ஓடும் கடுஞ்சோதனையும்",
+      "spoken_tamil": "திரும்பி வந்த அடியார் திருவோட்டைக் கேட்டபோது அது மறைந்திருந்தது. அடியார் கோபித்து, உன் மனைவியின் கையைப் பிடித்துக் குளத்தில் மூழ்கிச் சத்தியம் செய் என்றார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm sacred temple tank steps of Ilamaiyakkinar temple where gentle ripples reflect ancient stone walls, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மூங்கில் கோல் வழியே மூழ்கிய சத்தியம்",
+      "spoken_tamil": "சத்தியத்தை மீறக் கூடாது என்பதால், இருவரும் ஒரு மூங்கில் கோலின் இரு முனைகளையும் பிடித்துக்கொண்டு இளமையாக்கினார் குளத்தில் மூழ்கி எழுந்தனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic elderly couple holding opposite ends of a golden bamboo staff stepping respectfully into shimmering temple tank waters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இளமை திரும்பி வந்த இறையருள்",
+      "spoken_tamil": "குளத்திலிருந்து எழுந்த நொடியில் இருவரின் முதுமையும் நீங்கிப் பொலிவான இளமைத் திருக்கோலம் கிட்டியது. சிவபெருமான் தோன்றிப் போற்றி வரம் அருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic miraculous golden light rising over sacred temple water transforming twilight into luminous celestial dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சத்தியமும் தியாகமும் வென்ற தில்லைத் தலம்",
+      "spoken_tamil": "சிறிய ஆணையையும் இறைவன் பெயருக்காக வாழ்நாள் முழுதும் காத்த திருநீலகண்டரின் ஒழுக்கம், இல்லறத்திற்குப் பெரும் கலங்கரை விளக்கமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene sanctum courtyard of Chidambaram Ilamaiyakkinar Temple glowing with warm earthen clay lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வார்த்தைகளின் வலிமையை உணர்வது",
+      "spoken_tamil": "திருநீலகண்டரின் வரலாறு உணர்த்தும் பாடம் இதுதான். கோபத்தில் நாம் உதிர்க்கும் ஒரு வார்த்தையோ சத்தியமோ எவ்வளவு ஆழமான விளைவுகளை உண்டாக்கும் என உணர வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil home study space with fresh jasmine garland resting beside a clean brass pooja ghanta, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடும்பத்தில் மரியாதையும் சகிப்புத்தன்மையும்",
+      "spoken_tamil": "கணவனும் மனைவியும் கோபத்தில் கடுமையான சபதங்களையும் ஆணைகளையும் போடுவதைத் தவிர்த்து, அன்போடு பேசித் தீர்த்துக்கொள்வதே இல்லற இன்பத்தைக் காக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful South Indian garden bench under neem shade where a couple converses gently and calmly, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "புலனடக்கமும் மன உறுதியும்",
+      "spoken_tamil": "தொழிலிலும் சமூகத்திலும் ஆசைகளைத் தாண்டி ஒழுக்கத்தோடும் கட்டுப்பாட்டோடும் வாழ்பவர்களுக்கு மட்டுமே நீண்டகால மரியாதையும் நிம்மதியும் நீடித்திருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic artisan neatly aligning handmade clay oil lamps to dry cleanly under warm morning sunshine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வீண் சண்டைகளைத் தவிர்க்கும் ஞானம்",
+      "spoken_tamil": "அர்த்தமில்லாத வீண் வாக்குவாதங்களில் நேரத்தையும் உறவையும் சிதைப்பதை விட, அமைதியான புன்னகையுடன் கடந்து செல்வதே மனத்திற்கு இளமை தரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic crystal clear temple tank water mirroring pure blue morning skies and stone pillars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய பேச்சுக் கட்டுப்பாட்டுப் பயிற்சி",
+      "spoken_tamil": "இன்று நாம் கடைப்பிடிக்க வேண்டிய பயிற்சி இதுதான். வீண் வாக்குவாதங்களைத் தவிர்த்து, கோபம் வரும்போது சற்று மௌனமாக இருந்து நிதானமாகப் பேசுவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful devotee lighting a clay lamp calmly in morning quietness before beginning daily duties, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிந்தனைத் தூய்மையே உண்மையான இளமை",
+      "spoken_tamil": "மனம் தெளிவாகவும் தூய்மையாகவும் இருந்தால் வயது கூடினாலும் உள்ளம் என்றும் இளமையாகவும் உற்சாகமாகவும் இருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic fresh lotus flower opening toward golden morning sunrays over calm temple water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிதம்பரம் இளமையாக்கினார் திருக்கோவில்",
+      "spoken_tamil": "கடலூர் மாவட்டம் சிதம்பரத்தில் உள்ள இளமையாக்கினார் திருக்கோவிலுக்குச் சென்று, குளக்கரையில் வணங்கித் திருநீலகண்டரைத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic authentic view of Chidambaram Ilamaiyakkinar Temple tank and traditional granite gopuram at golden twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "பேச்சில் கட்டுப்பாடும் கொடுத்த சத்தியத்தில் உறுதியும் கொண்டால் வாழ்வில் என்றுமே நலமும் இளமையும் பெருகும். அனைவரும் மகிழ்வோடு வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil row of terracotta oil lamps glowing brightly along stone steps beside calm temple water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

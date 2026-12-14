@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-18_ekadashi_narayana_lakshmi_narashima",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஏகாதசி • இலட்சுமி நரசிம்மர் & மகாவிஷ்ணு",
+  "temple_name_ta": "நன்றி மறவோம்! • ஏகாதசி இலட்சுமி நரசிம்மர் மற்றும் மகாவிஷ்ணு வழிபாடு",
+  "temple_name_en": "Nandri Maravom - ekadashi_narayana_lakshmi_narashima (2027-01-18)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • ஏகாதசி • இலட்சுமி நரசிம்மர் & மகாவிஷ்ணு",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய! ஸ்ரீ இலட்சுமி நரசிம்மர் திருவருள் துணைநிற்கட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-18)",
+  "wikimedia_search_queries": [
+    "Lakshmi Narasimha stone sculpture South Indian temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Prahlada & Sholingur Heritage",
+      "act_ta": "பிரகலாத பக்தியும் நரசிம்ம அவதாரமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தூணிலும் துரும்பிலும் தோன்றிய கருணை!",
+      "callout": "தூணிலும் துரும்பிலும் தோன்றிய கருணை!",
+      "caption": "தூணிலும் துரும்பிலும் தோன்றிய கருணை!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று நன்றிக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பொருள் கடனும் அன்ன தோஷமும் விலகும் நெறி!",
+      "callout": "பொருள் கடனும் அன்ன தோஷமும் விலகும் நெறி!",
+      "caption": "பொருள் கடனும் அன்ன தோஷமும் விலகும் நெறி!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Nammazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் திருவாய்மொழிப் பாசுரமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "நம்மாழ்வார் போற்றிய நரசிம்மத் திருநாமம்!",
+      "callout": "நம்மாழ்வார் போற்றிய நரசிம்மத் திருநாமம்!",
+      "caption": "நம்மாழ்வார் போற்றிய நரசிம்மத் திருநாமம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Home Upavasam & Dwadashi Gratitude",
+      "act_ta": "ஏகாதசி நோன்பும் துவாதசி அன்னதானமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "ஏகாதசி உபவாசமும் துவாதசி பாரணையும்!",
+      "callout": "ஏகாதசி உபவாசமும் துவாதசி பாரணையும்!",
+      "caption": "ஏகாதசி உபவாசமும் துவாதசி பாரணையும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Ekadashi & Divine Sustenance",
+      "act_ta": "ஏகாதசி திதியும் நாராயண அருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஏகாதசி இலட்சுமி நரசிம்மர் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், ஏகாதசி மற்றும் துவாதசி அதிபதியான இலட்சுமி நரசிம்மர், மகாவிஷ்ணு வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, grand Vaishnava granite temple sanctum at dawn with brass lamps glowing before Lord Lakshmi Narasimha and Mahalakshmi adorned with fresh tulsi garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Ekadashi & Divine Sustenance",
+      "act_ta": "ஏகாதசி திதியும் நாராயண அருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று தை நான்காம் நாள், திங்கட்கிழமை. வளர்பிறை தசமி திதியும் கார்த்திகை நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனித நாளில் நம் வாழ்வாதாரத்தைக் காக்கும் திருமாலையும் நரசிம்மரையும் நன்றியோடு நினைவுகூருவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sunrise golden light illuminating a Vaishnava temple courtyard with tall stone deepa stambham and sacred lotus pond, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Ekadashi & Divine Sustenance",
+      "act_ta": "ஏகாதசி திதியும் நாராயண அருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உடலும் ஆன்மாவும் நலம் பெறும்",
+      "spoken_tamil": "அண்ட சராசரங்களையும் காக்கும் நாராயணனின் கருணையால் நம் உடலின் செரிமான ஆற்றலும் ஐம்பொறிகளும் சீராக இயங்குகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful South Indian temple mandapam with carved pillars, warm morning sunlight, brass vessel of tulsi water and fresh flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Ekadashi & Divine Sustenance",
+      "act_ta": "ஏகாதசி திதியும் நாராயண அருளும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "கூப்பிட்ட குரலுக்கு ஓடி வரும் கருணை",
+      "spoken_tamil": "பக்தர்கள் கூப்பிட்ட குரலுக்கு ஓடி வந்து அபயம் தரும் இலட்சுமி நரசிம்மரை ஏகாதசி விரதத்தோடு வணங்குவது பெரும் பேறாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of antique gold kavacham and emerald tulsi garland on granite Narasimha shrine lit by glowing camphor flame, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Prahlada & Sholingur Heritage",
+      "act_ta": "பிரகலாத பக்தியும் நரசிம்ம அவதாரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரகலாதனின் அசைக்க முடியாத நம்பிக்கை",
+      "spoken_tamil": "இரண்யகசிபுவின் கொடுமைகளிலிருந்து சிறுவன் பிரகலாதனைக் காக்க, இறைவன் பொற் தூணிலிருந்து நரசிம்ம மூர்த்தியாகத் தோன்றினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient carved stone pillar inside a South Indian Vaishnava temple glowing with warm amber oil lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Prahlada & Sholingur Heritage",
+      "act_ta": "பிரகலாத பக்தியும் நரசிம்ம அவதாரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சீற்றம் தணிந்த இலட்சுமி நரசிம்மர்",
+      "spoken_tamil": "பிரகலாதனின் தூய அன்பாலும் மகாலட்சுமியின் கருணையாலும் சாந்தமடைந்த பெருமான், பக்தர்களுக்குச் செல்வமும் அபயமும் அருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene stone sculpture of Yoga Lakshmi Narasimha with Mahalakshmi seated gracefully on lotus pedestal surrounded by garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Prahlada & Sholingur Heritage",
+      "act_ta": "பிரகலாத பக்தியும் நரசிம்ம அவதாரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சோளிங்கர் மற்றும் அஹோபிலம் சிறப்பு",
+      "spoken_tamil": "சோளிங்கர் மலை ஆலயம் முதல் அஹோபிலம் வரை நரசிம்மப் பெருமான் யோக நிலையிலும் சாந்த நிலையிலும் அடியார்களுக்கு அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, panoramic view of Sholingur hill temple steps and granite gopuram under soft morning clouds in Tamil Nadu, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Prahlada & Sholingur Heritage",
+      "act_ta": "பிரகலாத பக்தியும் நரசிம்ம அவதாரமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "உணவைப் போற்றும் ஏகாதசி மரபு",
+      "spoken_tamil": "நாம் உண்ணும் ஒவ்வொரு பிடி உணவிற்கும் நன்றி சொல்லவே பெரியோர்கள் ஏகாதசி விரதத்தையும் துவாதசி பாரணையையும் வகுத்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional brass plate with fresh amla gooseberries, tulsi leaves, and agathi greens arranged in a clean Tamil home courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று நன்றிக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தீராத கடன் சுமைகளைத் தணிக்கும் அருள்",
+      "spoken_tamil": "இலட்சுமி நரசிம்ம ருண விமோசன அருளால், நம் வாழ்வில் தீராமல் தொடரும் மூன்று முக்கிய நன்றிக் கடன்கள் எளிதில் தணிகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, warm sanctuary oil lamps flickering in rhythmic harmony beside a carved granite Garuda pillar, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று நன்றிக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் நீளும் பொருள் நெருக்கடி",
+      "spoken_tamil": "முதலாவதாக, குடும்பத்தை வாட்டும் நீண்டகாலப் பொருள் கடன்களும் மீள முடியாத நிதி நெருக்கடிகளும் பெருமாளின் அருளால் மெல்ல விலகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, glowing brass kubera vilakku lamp with lotus petals and sacred turmeric root in a serene prayer room, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று நன்றிக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் அன்ன தோஷ நிவர்த்தி",
+      "spoken_tamil": "இரண்டாவதாக, அளவுக்கு மீறி உண்டதாலும் உணவை வீணாக்கியதாலும் உடலுக்கும் இயற்கைக்கும் சேர்ந்த கடன் ஏகாதசி நோன்பால் சமனப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sacred green banana leaf offering with pure sattvic rice and clean water beside a glowing clay lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று நன்றிக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் அதிதி நன்றி",
+      "spoken_tamil": "மூன்றாவதாக, துவாதசியில் விருந்தினருக்கும் வறியவர்க்கும் உணவளிப்பதால் தேவ கடனும் அதிதி கடனும் தீர்ந்து திருமகள் அருள் நிலைத்திருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, humble traditional temple annadanam hall with brass vessels and warm morning rays falling on clean floor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Nammazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் திருவாய்மொழிப் பாசுரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இலட்சுமி நரசிம்ம மூல மந்திரம்",
+      "spoken_tamil": "இப்போது மனதை ஒருநிலைப்படுத்தி, ஓம் நமோ நாராயணாய. ஓம் உக்ரம் வீரம் மஹாவிஷ்ணும் ஜ்வலந்தம் சர்வமுக்தம் ந்ருஸிம்ஹம் பீஷணம் பத்ரம் ம்ருத்யும்ருத்யும் நமாம்யஹம் என்ற மந்திரத்தைச் சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, dramatic warm candlelight illuminating ancient palm leaf manuscripts beside a small bronze Sudarshana chakra and conch, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Nammazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் திருவாய்மொழிப் பாசுரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நம்மாழ்வார் அருளிய திருவாய்மொழி",
+      "spoken_tamil": "நம்மாழ்வார் நாலாயிர திவ்வியப் பிரபந்தத்தில் உள்ள திருவாய்மொழியில் நரசிம்மப் பெருமானை உருகிப் பாடியுள்ளார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola bronze idol of Saint Nammazhwar seated in meditative mudra under a traditional Tamil temple mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Nammazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் திருவாய்மொழிப் பாசுரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவாய்மொழிப் பாசுரம்",
+      "spoken_tamil": "ஆடி ஆடி அகம் கரைந்து இசை பாடிப் பாடிக் கண்ணீர் மல்கி எங்கும் நாடி நாடி நரசிங்கா என்று வாடி வாடும் இவ்வாள் நுதலே.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sanctum darshan of Lord Narasimha adorned with jasmine and red lotus garlands glowing under golden kuthuvilakku lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Nammazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் திருவாய்மொழிப் பாசுரமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மனதை உருக்கும் பாசுரப் பொருள்",
+      "spoken_tamil": "உள்ளம் உருகி இசை பாடி, நரசிங்கா என அழைக்கும் மெய்ப்பக்தியால் கவலைகளும் கடன் நெருக்கடிகளும் கரைந்து அருள் துணைநிற்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, soft golden camphor arati smoke rising inside an ornate ancient granite sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Home Upavasam & Dwadashi Gratitude",
+      "act_ta": "ஏகாதசி நோன்பும் துவாதசி அன்னதானமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இல்லத்தில் எளிய ஏகாதசி வழிபாடு",
+      "spoken_tamil": "ஏகாதசி நன்னாளில் உடல் நலத்திற்கு ஏற்ப எளிய உபவாசம் இருந்து, துளசி தீர்த்தமும் நெய் தீபமும் வைத்துப் பெருமாளை வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene Tamil home puja altar with brass deepam, panchapathram udharani, and fresh green tulsi leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Home Upavasam & Dwadashi Gratitude",
+      "act_ta": "ஏகாதசி நோன்பும் துவாதசி அன்னதானமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நேர்மையும் சிக்கனமும் தரும் நிம்மதி",
+      "spoken_tamil": "திருவாய்மொழிப் பாசுரத்தை ஒன்பது முறை மனமுருகிப் பாடி, நியாயமான வழியில் கடன் தீர நேர்மையும் சிக்கனமும் பேண உறுதி கொள்ளுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, tranquil South Indian veranda with morning light streaming across a woven mat and prayer beads, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Home Upavasam & Dwadashi Gratitude",
+      "act_ta": "ஏகாதசி நோன்பும் துவாதசி அன்னதானமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "துவாதசி பாரணையும் அன்ன தர்மமும்",
+      "spoken_tamil": "துவாதசி காலையில் அகத்திக்கீரை, நெல்லிக்கனி உணவைப் படைத்து, பசித்த உயிருக்கு அன்னமளித்த பிறகே நீங்களும் உணவருந்துங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional Tamil kitchen meal preparation on banana leaf with agathi keerai, rice, and nellikkai beside a lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Home Upavasam & Dwadashi Gratitude",
+      "act_ta": "ஏகாதசி நோன்பும் துவாதசி அன்னதானமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "நன்றியுடன் வாழும் நிறைவான ஆசி",
+      "spoken_tamil": "நம் உணவிற்கும் நலத்திற்கும் காரணமான பெரியோரையும் இயற்கையையும் மதிப்போம். இலட்சுமி நரசிம்மர் அருளால் வாழ்வில் நிறைவு பெருகட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden sunrise rays shining over temple vimana with peaceful flock of birds flying across clear sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

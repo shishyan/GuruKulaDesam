@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-02-07_swati_narasimha_vayu_prana",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சுவாதி & சித்திரை • பிராண வாயு & நரசிம்மர்",
+  "temple_name_ta": "நன்றி மறவோம்! • சுவாதி பிராண வாயு தேவன் மற்றும் நரசிம்மப் பெருமாள் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - swati_narasimha_vayu_prana (2027-02-07)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • சுவாதி & சித்திரை • பிராண வாயு & நரசிம்மர்",
+  "intro_blessing_ta": "ஓம் நமோ பகவதே நரசிம்ஹாய! பிராண சக்தியும் அஞ்சா நெஞ்சமும் அருளட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-02-07)",
+  "wikimedia_search_queries": [
+    "Yoga Narasimha Lakshmi Narasimha granite sculpture Vijayanagara Chola South India"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Prana Vayu & Evening Avatar",
+      "act_ta": "பிராண வாயு தேவனும் அந்தி நரசிம்மரும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கணந்தோறும் நம்மைக் காக்கும் பிராண மூச்சு!",
+      "callout": "கணந்தோறும் நம்மைக் காக்கும் பிராண மூச்சு!",
+      "caption": "கணந்தோறும் நம்மைக் காக்கும் பிராண மூச்சு!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று பிராண மற்றும் அபயக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பயமும் பொருள் கடனும் விலகும் நெறி!",
+      "callout": "பயமும் பொருள் கடனும் விலகும் நெறி!",
+      "caption": "பயமும் பொருள் கடனும் விலகும் நெறி!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Periyazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் பெரியாழ்வார் திருப்பல்லாண்டும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பெரியாழ்வார் பாடிய திருப்பல்லாண்டு!",
+      "callout": "பெரியாழ்வார் பாடிய திருப்பல்லாண்டு!",
+      "caption": "பெரியாழ்வார் பாடிய திருப்பல்லாண்டு!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Twilight Pranayama & Panagam Offering",
+      "act_ta": "அந்திப் பிராணாயாமமும் பானக நிவேதனமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "ஆழ்ந்த மூச்சுடன் செய்யும் அந்தி வழிபாடு!",
+      "callout": "ஆழ்ந்த மூச்சுடன் செய்யும் அந்தி வழிபாடு!",
+      "caption": "ஆழ்ந்த மூச்சுடன் செய்யும் அந்தி வழிபாடு!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Swati & Sacred Breath of Life",
+      "act_ta": "சுவாதி நட்சத்திரமும் உயிர்மூச்சு அருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சுவாதி பிராண வாயு நரசிம்மர் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், சுவாதி மற்றும் சித்திரை அதிபதிகளான பிராண வாயு, நரசிம்மர் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene granite sanctum of Yoga Lakshmi Narasimha adorned with gold crown, tulsi, and red lotus garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Swati & Sacred Breath of Life",
+      "act_ta": "சுவாதி நட்சத்திரமும் உயிர்மூச்சு அருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று தை இருபத்தி நான்குஆம் நாள், ஞாயிற்றுக்கிழமை. வளர்பிறை பிரதமை திதியும் அவிட்டம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனிதப் பொழுதில் நமது உயிர்மூச்சிற்கும் அஞ்சா நெஞ்சத்திற்கும் காரணமான தெய்வ ஆற்றலுக்கு நன்றி செலுத்துவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful golden dusk light sweeping across tall trees and an ancient Vishnu temple gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Swati & Sacred Breath of Life",
+      "act_ta": "சுவாதி நட்சத்திரமும் உயிர்மூச்சு அருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உயிர்ப்போடு இயக்கும் பிராண வாயு",
+      "spoken_tamil": "சுவாதி அதிபதியான வாயு தேவன், நாம் பிறந்த நொடி முதல் ஒவ்வொரு கணமும் தூய பிராண மூச்சாக நின்று உடலின் நாடிகளை இயக்குகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, gentle breeze swaying green sacred neem and tulsi leaves in golden evening sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Swati & Sacred Breath of Life",
+      "act_ta": "சுவாதி நட்சத்திரமும் உயிர்மூச்சு அருளும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அஞ்சா நெஞ்சம் தரும் நரசிம்ம அருள்",
+      "spoken_tamil": "அதே சுவாதித் திருநாளில் தூணிலும் துரும்பிலும் வெளிப்பட்ட நரசிம்மப் பெருமாள், அடியார்களின் அச்சத்தையும் துயரையும் போக்குகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, warm glowing brass sandhya lamps illuminating carved granite Yoga Narasimha shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Prana Vayu & Evening Avatar",
+      "act_ta": "பிராண வாயு தேவனும் அந்தி நரசிம்மரும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அந்தி வேளையில் தோன்றிய அவதாரம்",
+      "spoken_tamil": "பகலும் இரவும் சந்திக்கும் அந்திப் பொழுதில் நரசிம்ம மூர்த்தி அவதரித்து, சிறுவன் பிரகலாதனுக்குத் தம் பேரருளைப் பொழிந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, dramatic amber sunset sky behind ancient South Indian stone temple mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Prana Vayu & Evening Avatar",
+      "act_ta": "பிராண வாயு தேவனும் அந்தி நரசிம்மரும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நாமக்கல் மற்றும் திருக்கோவிலூர் பெருமை",
+      "spoken_tamil": "நாமக்கல் குடைவரைக் கோயில் முதல் சிங்கிரிக்குடி வரை நரசிம்மப் பெருமாள் பிராண சக்தியோடும் அபய ஹஸ்தத்தோடும் அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, rock-cut granite sanctuary of Namakkal Narasimha illuminated by glowing brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Prana Vayu & Evening Avatar",
+      "act_ta": "பிராண வாயு தேவனும் அந்தி நரசிம்மரும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காற்றும் உயிரும் இணைந்த தத்துவம்",
+      "spoken_tamil": "காற்றாகிய வாயு இல்லாமல் உலகில் ஓர் உயிரும் இயங்காது. நம்மை நொடிதோறும் சுமக்கும் பிராண சக்தி இறைவனின் நேரடி அருளாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, tranquil mountain breeze blowing across temple flagstaff and tall palm trees at twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Prana Vayu & Evening Avatar",
+      "act_ta": "பிராண வாயு தேவனும் அந்தி நரசிம்மரும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "நெருக்கடியில் காத்த கைகளுக்கு நன்றி",
+      "spoken_tamil": "துன்பக் காலத்தில் நமக்குப் பாதுகாப்பாக நின்ற இறைவனையும் நல்லுள்ளங்களையும் மறவாமல் நினைப்பதே சுவாதி வழிபாட்டின் உயிர்ப்பாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene lamp glowing beside fresh tulsi leaves and panchapathram in carved stone niche, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று பிராண மற்றும் அபயக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அச்சமும் கடனும் நீங்கும் நன்றி",
+      "spoken_tamil": "வாயு தேவனையும் நரசிம்மப் பெருமாளையும் நன்றியோடு போற்றுவதால், நம் வாழ்வில் சேர்ந்த மூன்று முக்கிய கடன்கள் மெல்ல நீங்குகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, rows of evening clay oil lamps lighting up stone corridor inside ancient temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று பிராண மற்றும் அபயக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் பிராண பூதக் கடன்",
+      "spoken_tamil": "முதலாவதாக, பிறந்த கணம் முதல் இடைவிடாமல் உயிர்மூச்சை வழங்கி வரும் வாயு தேவனுக்கு உரிய பிராண பூத கடன் நிவர்த்தியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful dawn forest clearing with pure fresh mist and soft golden sunlight rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று பிராண மற்றும் அபயக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் அபய நன்றிக் கடன்",
+      "spoken_tamil": "இரண்டாவதாக, இக்கட்டான தருணங்களில் அபயம் அளித்துக் காத்த இறைவனையும் நல்உள்ளங்களையும் மறந்த அபயக் கடன் நிவர்த்தியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, protective abhaya mudra stone carving bathed in warm amber oil lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று பிராண மற்றும் அபயக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் அச்சம் மற்றும் கடன் நீக்கம்",
+      "spoken_tamil": "மூன்றாவதாக, காரணமற்ற அச்சம், மனப்பதற்றம், எதிரிகளால் ஏற்படும் கலக்கம் மற்றும் பொருள் கடன் சுமைகள் தணிந்து மனவுறுதி பிறக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, strong carved granite temple pillar illuminated cleanly by radiant brass lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Periyazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் பெரியாழ்வார் திருப்பல்லாண்டும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நரசிம்ம பிராண வாயு மூல மந்திரம்",
+      "spoken_tamil": "இப்போது ஆழ்ந்த மூச்சோடு, ஓம் நமோ பகவதே நரசிம்ஹாய. ஓம் பிராண வாயு தேவாய நமஹ என்ற மந்திரத்தை அமைதியாகச் சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, glowing ghee deepam resting beside golden conch and Sudarshana emblem on silk cloth, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Periyazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் பெரியாழ்வார் திருப்பல்லாண்டும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பெரியாழ்வார் அருளிய திருப்பல்லாண்டு",
+      "spoken_tamil": "நாலாயிர திவ்வியப் பிரபந்தத்தில் பெரியாழ்வார் பாடிய திருப்பல்லாண்டின் ஆறாம் பாசுரத்தை இப்போது நாம் மகிழ்வோடு பார்ப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola stone sculpture of Saint Periyazhwar in Srivilliputhur temple corridor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Periyazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் பெரியாழ்வார் திருப்பல்லாண்டும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "எந்தை தந்தை திருப்பல்லாண்டுப் பாடல்",
+      "spoken_tamil": "எந்தை தந்தை தந்தைதம் மூத்தப்பன் ஏழ்படிகால் தொடங்கி வந்து வழிவழி ஆட்செய்கின்றோம் திருவோணத் திருவிழவில் அந்தியம் போதில் அரியுரு வாகி அரியை அழித்தவனைப் பந்தனை தீரப் பல்லாண்டு பல்லாயிரத் தாண்டென்று பாடுதுமே.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, grand Vaishnava sanctum glowing with camphor flame, marigold, and tulsi garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Periyazhwar Pasuram",
+      "act_ta": "மூல மந்திரமும் பெரியாழ்வார் திருப்பல்லாண்டும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஏழு தலைமுறை நன்றி உணர்வு",
+      "spoken_tamil": "ஏழு தலைமுறையாக வழிபடும் நன்றியோடு, அந்தி மாலையில் பிரகலாதனைக் காத்த பெருமானுக்குப் பல்லாண்டு பாடுவதால் கடனும் பயமும் விலகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, twilight sky turning warm crimson and violet over majestic temple gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Twilight Pranayama & Panagam Offering",
+      "act_ta": "அந்திப் பிராணாயாமமும் பானக நிவேதனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அந்தி நேரப் பிராணாயாம நன்றி",
+      "spoken_tamil": "மாலை சந்தியா காலத்தில் நெய் விளக்கேற்றி, ஆழ்ந்த அமைதியான பிராணாயாம மூச்சுடன் உயிர்மூச்சு அருளும் இறைவனை வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene prayer room corner lit by evening lamp with open window letting fresh twilight breeze, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Twilight Pranayama & Panagam Offering",
+      "act_ta": "அந்திப் பிராணாயாமமும் பானக நிவேதனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பனை வெல்லப் பானகம் பகிர்ந்தளிப்போம்",
+      "spoken_tamil": "பனை வெல்லம், சுக்கு, ஏலக்காய் கலந்த தூய பானகத்தை நிவேதனம் செய்து, அண்டை வீட்டார்க்கோ வழிப்போக்கர்க்கோ அன்போடு கொடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional brass vessel filled with cool jaggery panagam garnished with cardamom and tulsi leaf, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Twilight Pranayama & Panagam Offering",
+      "act_ta": "அந்திப் பிராணாயாமமும் பானக நிவேதனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அஞ்சியோர்க்குத் துணைநிற்கும் அறம்",
+      "spoken_tamil": "பயந்தவர்களுக்கும் எளியோர்க்கும் ஆறுதல் கூறித் துணைநிற்பதுடன், பெரியாழ்வார் பாசுரத்தை ஒன்பது முறை உறுதியோடு பாடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, calm lamp light falling on palm-leaf Nalayira Divya Prabandham book and lotus petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Twilight Pranayama & Panagam Offering",
+      "act_ta": "அந்திப் பிராணாயாமமும் பானக நிவேதனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அஞ்சா நெஞ்சம் தரும் அருளாசி",
+      "spoken_tamil": "நம்மை வாழவைக்கும் தூய காற்றையும் மரங்களையும் போற்றிப் பாதுகாப்போம். நரசிம்மர் அருளால் வாழ்வில் துணிவும் அமைதியும் நிறையட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene twilight over lush swaying trees and temple tower bathed in peaceful evening light, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

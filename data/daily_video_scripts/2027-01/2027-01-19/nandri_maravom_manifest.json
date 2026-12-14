@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-19_tuesday_angaraka_rina_vimochana_murugan",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ருண விமோசன முருகன் வழிபாடு",
+  "temple_name_ta": "நன்றி மறவோம்! செவ்வாய் அதிபதி சுப்பிரமணிய சுவாமி மற்றும் அங்காரகன் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - tuesday_angaraka_rina_vimochana_murugan (2027-01-19)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • ருண விமோசன முருகன் வழிபாடு",
+  "intro_blessing_ta": "வடிவேலனின் திருவருளால் உங்கள் இல்லத்தில் கடன் சுமை நீங்கித் தைரியமும் நலமும் பெருகட்டும்.",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-19)",
+  "wikimedia_search_queries": [
+    "Subramanya Murugan Vel Chola bronze sculpture South India"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அன்னை பராசக்தியிடம் ஞானவேல் பெற்ற கந்தவேள்!",
+      "callout": "அன்னை பராசக்தியிடம் ஞானவேல் பெற்ற கந்தவேள்!",
+      "caption": "அன்னை பராசக்தியிடம் ஞானவேல் பெற்ற கந்தவேள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பொருள் கடனும் சகோதரப் பிணக்கும் தீரும் செவ்வாய் வழிபாடு!",
+      "callout": "பொருள் கடனும் சகோதரப் பிணக்கும் தீரும் செவ்வாய் வழிபாடு!",
+      "caption": "பொருள் கடனும் சகோதரப் பிணக்கும் தீரும் செவ்வாய் வழிபாடு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அருணகிரிநாதரின் கந்தர் அனுபூதி ஐம்பத்தொன்றாம் பாடல்!",
+      "callout": "அருணகிரிநாதரின் கந்தர் அனுபூதி ஐம்பத்தொன்றாம் பாடல்!",
+      "caption": "அருணகிரிநாதரின் கந்தர் அனுபூதி ஐம்பத்தொன்றாம் பாடல்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "உடன்பிறந்தோர் அன்பும் கந்தவேளின் பேரருளும்!",
+      "callout": "உடன்பிறந்தோர் அன்பும் கந்தவேளின் பேரருளும்!",
+      "caption": "உடன்பிறந்தோர் அன்பும் கந்தவேளின் பேரருளும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "செவ்வாய் அதிபதி • சுப்பிரமணிய சுவாமி",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், அருள்மிகு சுப்பிரமணிய சுவாமி மற்றும் அங்காரக பகவானுக்கு நன்றி செலுத்தும் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, hilltop Murugan temple sanctum with radiant granite and bronze Lord Subramanya holding the gleaming Vel spear adorned with red hibiscus, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்சாங்கமும் செவ்வாய் நன்றி வழிபாடும்",
+      "spoken_tamil": "இன்று தை ஐந்தாம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை துவாதசி திதியும் ரோகிணி நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நல்ல நாளில், செங்குருதி ஓட்டத்தையும் செயல் துணிவையும் ஆளும் கந்தவேளுக்கு நன்றி சொல்லித் தொடங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, crimson sunrise over sacred Palani and Tiruttani style stone temple steps glowing beside brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வீடு, நிலம் மற்றும் செங்குருதி ஆற்றல்",
+      "spoken_tamil": "நாம் வாழும் வீடு, உழுதுண்ணும் செம்மண் நிலம், உடலின் உயிர்ச் சக்தி ஆகிய அனைத்தையும் ஆட்சி செய்பவர் முருகப்பெருமான்தான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene traditional South Indian home surrounded by fertile red soil farmland and coconut palms under warm morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உடன்பிறந்தோர் பாசமும் செயல் துணிவும்",
+      "spoken_tamil": "உடன்பிறந்தோர் பாசத்திற்கும் தர்மத்தைக் காக்கும் மன வலிமைக்கும் அருளும் செவ்வேள் பரம்பொருளுக்கு நன்றி சொல்வது கடனைத் தீர்க்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, sacred brass Vel spear wrapped with fresh shenbagam and red oleander garlands glowing softly in front of six oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சரவணப் பொய்கையில் உதித்த ஆறுமுகன்",
+      "spoken_tamil": "புராண வரலாற்றில், தேவர்களின் துயர் தீர்க்க ஈசனின் நெற்றிக்கண் சுடரிலிருந்து சரவணப் பொய்கையில் ஆறுமுகனாய் குமரன் உதித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, golden temple pond filled with blooming pink lotuses illuminated by six gentle divine sparks of dawn light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்னை பராசக்தியின் ஞானவேல்",
+      "spoken_tamil": "அன்னை பராசக்தி தன் தவ ஆற்றலால் சக்தி வேலினைக் கந்தனுக்கு வழங்கியபோது, ஆணவத்தை வெல்லும் ஞான ஆற்றலும் நமக்குக் கிடைத்தது.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, gleaming sacred gold and bronze Vel spear upright on a carved granite lotus pedestal lit by warm camphor flame, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அங்காரகனுக்கு அபயம் தந்த சுப்பிரமணியர்",
+      "spoken_tamil": "பூமித் தாயின் மைந்தன் அங்காரகனும் முருகனைச் சரணடைந்ததாலே, ருண விமோசன நாயகனாகத் திருச்செந்தூரும் வைத்தீஸ்வரன் கோயிலும் திகழ்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient coastal Tamil temple corridor inspired by Vaitheeswaran Koil and Tiruchendur glowing with warm red flower garlands and brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "விதியைக் கடந்து வழிகாட்டும் குருநாதன்",
+      "spoken_tamil": "தீராத கடன் சுமையால் தவிக்கும்போது கந்தவேளை நினைத்து நன்றி சொன்னால், தடையான விதியையும் மாற்றிப் புதிய வழி பிறக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, peaceful temple peacock standing gracefully beside carved stone pillars in golden morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வட்டிக்கு மேல் வட்டியாக வளரும் பொருள் கடன்",
+      "spoken_tamil": "முதலாவதாக, வட்டிக்கு மேல் வட்டியாக வளர்ந்து குடும்ப நிம்மதியைக் கெடுக்கும் பொருள் கடன் எனும் ருண தோஷத்தை இத்தெய்வ வழிபாடு தீர்க்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, quiet humble brass lamp burning steadily in a traditional South Indian household prayer niche, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நிலம், வீடு மற்றும் சகோதரப் பிணக்குகள்",
+      "spoken_tamil": "இரண்டாவதாக, வீடு, நிலம், சொத்துப் பங்கீட்டில் உடன்பிறந்தோருடன் ஏற்பட்ட மனக்கசப்புகளும் தீர்க்க வேண்டிய கர்மக் கடன்கள்தாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, warm sunlit temple stone courtyard with fresh green mango leaves and traditional brass vessel, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சினத்தாலும் அவசரச் சொற்களாலும் வரும் வினை",
+      "spoken_tamil": "மூன்றாவதாக, கோபத்திலும் அவசரத்திலும் பிறர் மனம் நோகப் பேசிய வினையை மாற்றிப் பொறுமையை வளர்க்கச் செவ்வாய் வழிபாடு உதவும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, calm sacred vibhuti and sandalwood paste arranged neatly on a brass plate before glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நேர்மையான முயற்சியால் கரையும் சுமை",
+      "spoken_tamil": "நன்றியோடு கடனில் சிறு பகுதியையாவது நேர்மையாகத் திருப்பத் தொடங்கினால், இறைவன் நம் உழைப்பிற்குத் துணையாக நிற்பார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene morning rays illuminating red lotus and kadamba blossoms beside brass deepam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ருண விமோசன முருகன் நன்றி மந்திரம்",
+      "spoken_tamil": "இன்று மனதிற்குள் உறுதியோடு சொல்ல வேண்டிய நன்றி மந்திரம்... ஓம் சரவணபவ... ஓம் ருண விமோசன சுப்பிரமண்யாய நமஹ.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of sacred Vel emblem beside glowing six-wick clay lamp and red hibiscus petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அருணகிரிநாதரின் கந்தர் அனுபூதிப் பாடல்",
+      "spoken_tamil": "இதோடு, அருணகிரிநாதர் கந்தர் அனுபூதியில் ஐம்பத்தொன்றாவது பாடலாக அருளிய மந்திரப் பாடலை நாம் சேர்ந்து சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient palm-leaf manuscript and rudraksha beads resting beside a warm brass temple lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உருவாய் அருவாய் உளதாய் இலதாய்",
+      "spoken_tamil": "உருவாய் அருவாய் உளதாய் இலதாய், மருவாய் மலராய் மணியாய் ஒளியாய்க், கருவாய் உயிராய்க் கதியாய் விதியாய்க், குருவாய் வருவாய் அருள்வாய் குகனே.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, luminous Chola bronze Lord Shanmukha Subramaniyar in full sanctum splendor with jasmine and red oleander garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கடன் சுமை நீக்கும் குகன் அருள் பொருள்",
+      "spoken_tamil": "உயிர்களின் விதியாகவும் கதியாகவும் இருக்கிற குகப்பெருமான் குருவாக வந்து நம் கடன் தடைகளை நீக்குவார் என்பதே இதன் பொருள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, golden temple sanctum illumination glowing through wisps of pure camphor and sandalwood incense, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை ஆறு மணியில் தீபமும் ஒன்பது முறை பாராயணமும்",
+      "spoken_tamil": "காலை ஆறு மணியிலிருந்து ஏழு முப்பதுக்குள் வீட்டில் தீபம் ஏற்றி, கந்தர் அனுபூதிப் பாடலை ஒன்பது முறை அமைதியாகப் பாராயணம் செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional South Indian brass lamp burning cleanly with red oleander garlands on a clean prayer altar, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உடன்பிறந்தோர் அன்பும் நேர்மையான கடன் அடைப்பும்",
+      "spoken_tamil": "உடன்பிறந்தோரிடமும் தொழிலாளர்களிடமும் கனிவாகப் பேசி, பெற்ற கடனில் ஒரு சிறு தொகையையாவது இன்று நேர்மையாகத் திருப்பிச் செலுத்துங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene courtyard veranda lit with morning sunbeams and fresh floral kolams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "துவரம் பருப்பு உணவும் பூமித் தாய் பாதுகாப்பும்",
+      "spoken_tamil": "பசித்தோருக்குத் துவரம் பருப்பு அல்லது செவ்வாழை உணவு வழங்கி, பூமித் தாயை மாசுபடுத்தாமல் பேணும் உறுதிமொழியை எடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional plantain leaf meal with warm lentil sambar and red bananas respectfully prepared for sharing, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "செவ்வேள் பெருமானின் வெற்றி ஆசி",
+      "spoken_tamil": "சுப்பிரமணியப் பெருமானின் அருளால் உங்கள் இல்லத்தில் கடன் தீர்ந்து நலமும் வளமும் பெருகட்டும். வாழ்க வளமுடன். அரோகரா.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, majestic hilltop Murugan temple tower glowing under warm golden twilight sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

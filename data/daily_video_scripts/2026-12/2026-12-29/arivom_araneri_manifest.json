@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-29",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஏறுமயில் ஏறி விளையாடு முகம் ஒன்றே",
+  "temple_name_ta": "திருப்புகழ் – ஏறுமயில் ஏறி விளையாடு முகம் ஒன்றே",
+  "temple_name_en": "Arivom Araneri (2026-12-29)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • ஏறுமயில் ஏறி விளையாடு முகம் ஒன்றே",
+  "intro_blessing_ta": "வேலும் மயிலும் துணை நிற்கும்",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "ஏறுமயில் ஏறி விளையாடு முகம் ஒன்றே • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-29)",
+  "wikimedia_search_queries": [
+    "Palani Murugan Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "திருப்புகழும் அருணகிரிநாதர் வரமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "முத்தைத்தரு பத்தித் திருப்புகழ் நாதம்",
+      "callout": "முத்தைத்தரு பத்தித் திருப்புகழ் நாதம்",
+      "caption": "முத்தைத்தரு பத்தித் திருப்புகழ் நாதம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "ஆறு திருமுகங்களின் தெய்வீகக் காட்சி",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பன்னிரு கையும் ஆறு முகமும்",
+      "callout": "பன்னிரு கையும் ஆறு முகமும்",
+      "caption": "பன்னிரு கையும் ஆறு முகமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "அடியார் துயர் துடைக்கும் வேல் கருணை",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "எத்திசையும் ஓடி வரும் கருணை",
+      "callout": "எத்திசையும் ஓடி வரும் கருணை",
+      "caption": "எத்திசையும் ஓடி வரும் கருணை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "வாழ்வியல் தெளிவும் அச்சமற்ற மனமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மனத் தெளிவு தரும் கந்தன் அருள்",
+      "callout": "மனத் தெளிவு தரும் கந்தன் அருள்",
+      "caption": "மனத் தெளிவு தரும் கந்தன் அருள்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "திருப்புகழும் அருணகிரிநாதர் வரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருப்புகழ் ஆறுமுகம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருப்புகழ், ஏறுமயில் ஏறி விளையாடு முகம் ஒன்றே என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Majestic misty sunrise over Palani Murugan hilltop temple stone stairway surrounded by green Western Ghats hills and golden clouds, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "திருப்புகழும் அருணகிரிநாதர் வரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி பதிநான்குஆம் நாள், செவ்வாய்க்கிழமை. தேய்பிறை சஷ்டி திதியும் பூரம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Sacred brass Vel spear adorned with vibrant peacock feathers, sandalwood paste, and fresh red oleander garland in warm lamp light, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "திருப்புகழும் அருணகிரிநாதர் வரமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அருணகிரிநாதர் பெற்ற வரம்",
+      "spoken_tamil": "தமிழ் இசைக்கும் பக்திக்கும் ஒப்பற்ற சந்த இனிமையைத் தந்த அருணகிரிநாதர், திருவண்ணாமலையில் முருகப்பெருமானின் திருவருளால் திருப்புகழ் பாடும் வரத்தைப் பெற்றார்.",
+      "gflow_prompt": "Ancient granite pillared mandapam of Thiruvannamalai temple illuminated by warm sunrise beam falling onto stone inscription, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "திருப்புகழும் அருணகிரிநாதர் வரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கண்முன் நிற்கும் திருவுருவம்",
+      "spoken_tamil": "அவர் பாடிய ஆயிரக்கணக்கான பாடல்களில், ஏறுமயில் ஏறி விளையாடு முகம் ஒன்றே என்கிற பாடல் மனதில் முருகனின் திருவுருவத்தை அப்படியே கண்முன் நிறுத்தும்.",
+      "gflow_prompt": "Vibrant wild peacock spreading iridescent emerald and sapphire tail feathers along sunlit mountain shrine path, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "ஆறு திருமுகங்களின் தெய்வீகக் காட்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆறு முகங்களின் தத்துவம்",
+      "spoken_tamil": "முருகப்பெருமானின் ஆறு திருமுகங்களும் எந்தெந்தக் கருணைச் செயல்களைச் செய்கின்றன என்பதை ஒவ்வொரு அடியிலும் அழகிய காவியம் போல் பாடுகிறார்.",
+      "gflow_prompt": "Traditional bronze oil lamp with six glowing wicks burning gracefully in dark sanctum courtyard with floral petals, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "ஆறு திருமுகங்களின் தெய்வீகக் காட்சி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மயில் ஏறி விளையாடும் முகம்",
+      "spoken_tamil": "முதலாவது முகம் பச்சை மயில் மீது ஏறி மகிழ்வோடு விளையாடி, உலக உயிர்களுக்கெல்லாம் இளமையையும் உற்சாகத்தையும் அள்ளித் தருகிறது.",
+      "gflow_prompt": "Sacred temple carved wooden peacock vahana adorned with fresh marigold garlands and silk robes inside warm festival hall, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "ஆறு திருமுகங்களின் தெய்வீகக் காட்சி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வள்ளி தெய்வானை உடன் அருள்",
+      "spoken_tamil": "இரண்டாவது முகம் இச்சா சக்தியும் கிரியா சக்தியுமான வள்ளி தெய்வானையோடு அமர்ந்து, இல்லற இன்பத்தையும் அருள் நெறியையும் ஒருசேரக் காட்டுகிறது.",
+      "gflow_prompt": "Warmly lit stone temple shrine doorway framed by lush banana trunks and fresh jasmine festoons in peaceful morning glow, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "ஆறு திருமுகங்களின் தெய்வீகக் காட்சி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அஞ்சேல் எனும் அபய முகம்",
+      "spoken_tamil": "மூன்றாவது முகம் அடியார்கள் ஆபத்தில் அழைக்கும்போதெல்லாம், அஞ்சாதீர்கள் என அபயம் அளித்து ஓடி வரும் தாயின் கருணையாகத் திகழ்கிறது.",
+      "gflow_prompt": "Ancient rocky coastal cliff of Tiruchendur Murugan temple with gentle ocean waves glistening in golden sunlight, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "அடியார் துயர் துடைக்கும் வேல் கருணை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரணவப் பொருள் உணர்த்தும் முகம்",
+      "spoken_tamil": "நான்காவது முகம் தன்னைத் தேடி வரும் ஞானிகளுக்கும் தந்தையான சிவபெருமானுக்கும் கூடப் பிரணவப் பொருளை உபதேசித்த ஞான ஆசிரியனாக விளங்குகிறது.",
+      "gflow_prompt": "Swamimalai temple stone steps ascending toward high sanctum with serene ascetic elder chanting softly in morning mist, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "அடியார் துயர் துடைக்கும் வேல் கருணை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆணவம் அழிக்கும் வேல் முகம்",
+      "spoken_tamil": "ஐந்தாவது முகம் அசுரர்களின் ஆணவத்தை அழித்து, உலகில் அறத்தையும் நீதியையும் நிலைநாட்டும் வீர வேலின் வடிவமாக ஒளிர்கிறது.",
+      "gflow_prompt": "Shining brass ritual spear standing upright on granite pedestal surrounded by sacred vibhuti ash and bright camphor flame, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "அடியார் துயர் துடைக்கும் வேல் கருணை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மனக்குழப்பம் நீக்கும் கருணை",
+      "spoken_tamil": "ஆறாவது முகம் பக்தர்களின் பாவங்களையும் மனக் குழப்பங்களையும் முற்றிலுமாகப் போக்கி, அமைதியான ஞான வாழ்வை அருளும் முழுமை வடிவமாக உள்ளது.",
+      "gflow_prompt": "Lush green Thiruthani hill shrine steps bathed in cool evening light with pilgrims climbing peacefully with flower trays, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "அடியார் துயர் துடைக்கும் வேல் கருணை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "எத்திசையும் காக்கும் கந்தன்",
+      "spoken_tamil": "எந்தத் திசையிலிருந்து எவர் உள்ளம் உருகி அழைத்தாலும், மயில் மீது ஏறி நொடியில் வந்து காப்பவன் நம் தமிழ் கடவுள் முருகன் என்பதே பாடலின் சாரம்.",
+      "gflow_prompt": "Golden sunset rays shining through dense forest canopy at Pazhamudircholai hill shrine beside clear natural spring, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் தெளிவும் அச்சமற்ற மனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பன்முகப் பொறுப்புகளில் தெளிவு",
+      "spoken_tamil": "இன்றைய வாழ்வில் நாம் ஒரே நேரத்தில் குடும்பம், வேலை, பொருளாதாரம் எனப் பல பொறுப்புகளைச் சுமக்கும்போது மனம் தடுமாறுவது இயல்புதான்.",
+      "gflow_prompt": "Calm Tamil working parent organizing daily desk peacefully by sunlit window with clean ledger and brass water tumbler, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் தெளிவும் அச்சமற்ற மனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆறு நற்குணங்களின் ஒற்றுமை",
+      "spoken_tamil": "அந்தத் தருணங்களில் நம்முடைய அறிவு, பொறுமை, துணிச்சல், அன்பு, பணிவு, உழைப்பு என ஆறு குணங்களையும் ஒருங்கிணைத்தால் எந்தச் சிக்கலும் தீர்ந்துவிடும்.",
+      "gflow_prompt": "Harmony of multi-generational family sharing warm afternoon tea on wooden courtyard bench amidst flowering garden, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் தெளிவும் அச்சமற்ற மனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வேல் போன்ற மன உறுதி",
+      "spoken_tamil": "சிறு தடைகளைக் கண்டு பயந்து பின்வாங்காமல், கூர்மையான வேல் போன்ற மன உறுதியோடு இலக்கை நோக்கி முன்னேற வேண்டும் என இப்பாடல் உணர்த்துகிறது.",
+      "gflow_prompt": "Determined young student studying intently beside warm lamp light on wooden desk with calm focused expression, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் தெளிவும் அச்சமற்ற மனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பணிவும் கற்கும் மனமும்",
+      "spoken_tamil": "தந்தையானாலும் பெரியவர்களானாலும், நல்ல அறிவுரை யாரிடமிருந்து வந்தாலும் பணிவோடு ஏற்றுக்கொள்ளும் பக்குவம் குடும்பத்தில் மகிழ்ச்சியை வளர்க்கும்.",
+      "gflow_prompt": "Respectful youth listening attentively to wise grandfather under shade of courtyard mango tree in golden afternoon, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "முருகா எனும் மந்திரமும் அறுபடை தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முருகா எனும் மூச்சுப் பயிற்சி",
+      "spoken_tamil": "இன்றைய எளிய பயிற்சியாக, கடினமான ஒரு சூழல் வரும்போதெல்லாம் மனதார முருகா என மூச்சு இழுத்து அமைதியாகச் சொல்லிப் பாருங்கள்.",
+      "gflow_prompt": "Peaceful individual standing barefoot on cool stone terrace facing sunrise hills with calm folded hands, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "முருகா எனும் மந்திரமும் அறுபடை தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பயம் நீங்கும் தன்னம்பிக்கை",
+      "spoken_tamil": "பழைய பயங்களை மனதிலிருந்து விலக்கி, நம்பிக்கையோடு அந்த வேலையைத் தொடங்கினால் வழிகள் தானாகவே திறப்பதை உணர்வீர்கள்.",
+      "gflow_prompt": "Fresh fragrant vibhuti ash and vermilion kumkum offered on clean brass leaf platter beside glowing oil lamp, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "முருகா எனும் மந்திரமும் அறுபடை தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அறுபடை வீடு திருக்கோவில் தரிசனம்",
+      "spoken_tamil": "வாய்ப்பு அமையும்போது பழனி, திருச்செந்தூர், திருப்பரங்குன்றம், சுவாமிமலை, திருத்தணி, பழமுதிர்ச்சோலை ஆகிய அறுபடை வீடுகளில் ஒன்றிற்கேனும் சென்று தரிசனம் செய்து வாருங்கள்.",
+      "gflow_prompt": "Scenic aerial-angle dawn view of Thiruparankundram rock-cut hill temple gopuram surrounded by misty ponds and palm groves, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "முருகா எனும் மந்திரமும் அறுபடை தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "வேலும் மயிலும் நம் வாழ்விற்கு எப்போதும் துணை நிற்கட்டும், உள்ளத்தில் தெளிவும் இல்லத்தில் இன்பமும் பெருகட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Peacock feather gently illuminated beside glowing golden sanctum lamp inside quiet Tamil temple hall at dusk, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

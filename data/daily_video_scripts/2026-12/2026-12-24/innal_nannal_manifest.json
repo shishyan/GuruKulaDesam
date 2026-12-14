@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2026-12-24_thirunageswaram_raghu_nageswarar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருநாகேசுவரம் இராகு தலம்",
+  "temple_name_ta": "திருநாகேசுவரம் அருள்மிகு நாகநாதசுவாமி இராகு திருக்கோயில்",
+  "temple_name_en": "Naganathaswamy Temple, Thirunageswaram",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருநாகேசுவரம் இராகு தலம்",
+  "intro_blessing_ta": "ஓம் நமசிவாய! திருநாகேசுவரம் நாகநாதசுவாமி இராகு பகவான் அருளால் சகல தோஷங்களும் விலகி வாழ்வில் நலம் பிறக்கட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருநாகேசுவரம் இராகு தலம் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2026-12-24)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Naganathaswamy_Temple,_Thirunageswaram",
+  "wikimedia_search_queries": [
+    "Thirunageswaram Naganathaswamy Rahu Temple Kumbakonam"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "இராகு காலப் பாலாபிஷேக நீல நிற அதிசயம்!",
+      "callout": "இராகு காலப் பாலாபிஷேக நீல நிற அதிசயம்!",
+      "caption": "இராகு காலப் பாலாபிஷேக நீல நிற அதிசயம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருநாகேசுவரம் நடை திறப்பு & இராகுகால நேரங்கள்!",
+      "callout": "திருநாகேசுவரம் நடை திறப்பு & இராகுகால நேரங்கள்!",
+      "caption": "திருநாகேசுவரம் நடை திறப்பு & இராகுகால நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "இராகு தல தரிசன வழிகாட்டி & பயணத் தடம்!",
+      "callout": "இராகு தல தரிசன வழிகாட்டி & பயணத் தடம்!",
+      "caption": "இராகு தல தரிசன வழிகாட்டி & பயணத் தடம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "உப்பிலியப்பன் கோயில் & கும்பகோணம் துணைத் தலங்கள்!",
+      "callout": "உப்பிலியப்பன் கோயில் & கும்பகோணம் துணைத் தலங்கள்!",
+      "caption": "உப்பிலியப்பன் கோயில் & கும்பகோணம் துணைத் தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருநாகேசுவரம் • நவக்கிரக இராகு திருத்தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருநாகேசுவரம் அருள்மிகு நாகநாதசுவாமி இராகு திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, majestic Chola granite gopuram of Naganathaswamy Rahu Temple Thirunageswaram rising above lush Cauvery delta palms at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஞாயிறு இராகுகாலம், திருவாதிரை & ஆயில்யப் பெருமை!",
+      "spoken_tamil": "இன்று மார்கழி ஒன்பதாம் நாள், வியாழக்கிழமை. தேய்பிறை பிரதமை திதியும் திருவாதிரை நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். ஞாயிறு இராகுகாலம், திருவாதிரை, ஆயில்யம் மற்றும் மகாசிவராத்திரி நாட்களில் திருநாகேசுவரம் இராகு பகவானை வணங்குவது சர்ப்ப தோஷத்தை நீக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, calm morning reflections across Surya Pushkarini stone temple tank framed by ancient carved gopurams at Thirunageswaram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஆதிசேஷன் பூஜித்த நாகநாதரும் கிரிகுஜாம்பிகையும்!",
+      "spoken_tamil": "தேவாரப் பாடல் பெற்ற இத்தலத்தில் ஆதிசேஷன், கார்க்கோடகன் சிவனைப் பூஜித்தார்கள். கிரிகுஜாம்பிகை உடனுறை நாகநாதசுவாமி அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred ancient Shiva Lingam inside dimly lit Chola stone garbhagriha adorned with bilva leaves and warm flickering brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நாகவல்லி, நாககன்னி உடனுறை மங்கள இராகு!",
+      "spoken_tamil": "தென்மேற்குப் பிரகாரத்தில் நாகவல்லி, நாககன்னி தேவியருடன் மங்கள இராகு பகவானாக மனித முகத்தோடு தனிச் சந்நிதியில் அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, carved black stone Rahu Bhagavan pavilion lit by traditional brass lamps, blue silk cloth, and fragrant jasmine festoons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பாலாபிஷேகத்தின்போது நீல நிறமாக மாறும் அதிசயம்!",
+      "spoken_tamil": "இராகு கால வேளையில் இராகு பகவான் திருமேனியில் பால் ஊற்றப்படும்போது, திருமேனியில் வழிந்தோடும் பால் நீல நிறமாக மாறும் தெய்வீக அதிசயம் நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, close devotional view of sacred milk flowing over dark carved stone Rahu sculpture turning a subtle luminous sapphire blue in lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நீல வஸ்திரம், மந்தாரை மலர் & உளுந்துப் பலகாரம்!",
+      "spoken_tamil": "இராகு பகவானுக்கு உகந்த நீல நிறப் பட்டு வஸ்திரம், மந்தாரை மலர் மாலை மற்றும் உளுந்துப் பலகாரம் சமர்ப்பித்துத் தீபாராதனை காட்டுவார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, royal blue silk cloth, white mandara blossoms, and traditional black gram offerings in brass plates beside glowing lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நாகநாதர் & கிரிகுஜாம்பிகை பஞ்சாமிர்த அபிஷேகம்!",
+      "spoken_tamil": "மூலவர் நாகநாதசுவாமிக்கும் கிரிகுஜாம்பிகை அம்மனுக்கும் பால், தயிர், சந்தனம், பஞ்சாமிர்தத்தால் நாள்தோறும் ஆறுகால பூஜை நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, brass vessels of sandalwood paste, honey, and tender coconut beside green bilva leaves inside ancient stone mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இராகுப் பெயர்ச்சி & மகாசிவராத்திரிப் பெருவிழா!",
+      "spoken_tamil": "இராகுப் பெயர்ச்சி, மகாசிவராத்திரி மற்றும் பங்குனி உத்திரப் பெருவிழாக்களில் சர்ப்ப தோஷ நிவர்த்தி வேண்டிப் பல்லாயிரம் பக்தர்கள் தரிசிக்கிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand festive illuminated temple corridor at Thirunageswaram filled with rows of glowing oil lamps and fresh flower garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் மதியம் ஒன்று • மாலை நான்கு முதல் எட்டு முப்பது!",
+      "spoken_tamil": "திருக்கோயில் நடை காலை ஆறு மணியிலிருந்து மதியம் ஒரு மணி வரையும், மாலை நான்கு மணியிலிருந்து இரவு எட்டு முப்பது வரையும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sculpted granite temple entrance archway opening warmly into sunlit inner stone prakaram of Thirunageswaram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருவனந்தல், காலசந்தி & உச்சிக்கால பூஜைகள்!",
+      "spoken_tamil": "காலை ஆறு மணிக்குத் திருவனந்தலும், எட்டு முப்பதுக்குக் காலசந்தியும், மதியம் பன்னிரண்டு முப்பதுக்கு உச்சிக்கால பூஜையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden morning rays entering ancient Chola pillared hall illuminating gleaming brass kuthuvilakku stand, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தினசரி இராகு கால விசேஷ பாலாபிஷேக நேரம்!",
+      "spoken_tamil": "அந்தந்தக் கிழமைகளுக்கு உரிய இராகு கால நேரத்தில் இராகு பகவானுக்குச் சிறப்புப் பாலாபிஷேகம் தவறாமல் நடத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil stone courtyard of Rahu shrine with ceremonial brass pots and soft afternoon sunbeams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாலை சாயரட்சை & அர்த்தஜாம வழிபாடு!",
+      "spoken_tamil": "மாலை ஐந்து முப்பதுக்குச் சாயரட்சை பூஜையும், இரவு எட்டு மணிக்கு அர்த்தஜாம பூஜையும் பள்ளியறை வழிபாடும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm evening twilight inside carved stone gallery softly glowing with rows of traditional ghee wicks, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கட்டணமில்லாத் தரிசனமும் பாலாபிஷேகப் பதிவும்!",
+      "spoken_tamil": "பக்தர்கள் கட்டணமின்றிப் பொது வரிசையில் தரிசிக்கலாம். இராகு காலப் பாலாபிஷேக உபயச் சீட்டுகளைக் கோயில் தேவஸ்தானப் பதிவறையில் பெறலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional wooden temple registry pavilion adorned with fresh marigold garlands and mango leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஞாயிறு மாலை இராகுகால தரிசன ஆலோசனை!",
+      "spoken_tamil": "ஞாயிறு மாலை நான்கு முப்பது முதல் ஆறு மணி வரையிலான இராகு காலத்தில் கூட்டம் அதிகமிருக்கும் என்பதால் அரை மணி நேரம் முன்பே செல்வது நல்லது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful granite pathway shaded by temple walls leading smoothly toward Rahu Bhagavan sannidhi, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "கும்பகோணம் இரயில், பேருந்து & விமானத் தொடர்பு!",
+      "spoken_tamil": "திருநாகேசுவரம் இரயில் நிலையம் ஒரு கிலோமீட்டரிலும், கும்பகோணம் ஏழு கிலோமீட்டரிலும் உள்ளன. திருச்சி விமான நிலையம் தொண்ணூற்றாறு கிலோமீட்டரில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic Cauvery delta road flanked by emerald paddy fields and coconut palms leading toward Thirunageswaram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நந்தி வழிபாடும் பாரம்பரிய உடை மரபும்!",
+      "spoken_tamil": "முதலில் நாகநாதசுவாமியையும் கிரிகுஜாம்பிகையையும் வணங்கி, அதன் பின்னரே இராகு பகவானைத் தரிசிப்பது இத்தலத்து ஆகம மரபாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene stone Nandi bull sculpture facing softly glowing inner Shiva sanctum inside pillared mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருநாகேசுவரம் உப்பிலியப்பன் பெருமாள் கோயில்!",
+      "spoken_tamil": "ஒரு கிலோமீட்டர் தொலைவில் உள்ள உப்பிலியப்பன் கோயிலில் உப்பில்லாத நைவேத்தியம் ஏற்கும் ஒப்பிலியப்பன் பூமாதேவியுடன் அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, towering white and ochre rajagopuram of Uppiliappan Perumal temple standing serenely amidst palms in warm sun, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கும்பகோணம் ஆதி கும்பேசுவரர் & சாரங்கபாணி கோயில்கள்!",
+      "spoken_tamil": "ஏழு கிலோமீட்டரில் உள்ள கும்பகோணத்தில் ஆதி கும்பேசுவரர், சாரங்கபாணி திருக்கோயில்கள் மற்றும் மகாமகக் குளத்தைத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand historic Mahamaham tank surrounded by sixteen sculpted stone shrines in Kumbakonam under golden afternoon sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திங்கட்கிழமை அல்லது செவ்வாய் காலை அமைதி தரிசனம்!",
+      "spoken_tamil": "வார நாட்களின் இராகு கால நேரத்தில் சென்றால் கூட்ட நெரிசலின்றி இராகு பகவானின் பாலாபிஷேகத்தை மிக அருகிலிருந்து தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, calm morning light streaming over sacred temple courtyard tank and lotus blossoms, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஓம் நமசிவாய • இராகு பகவான் அருள்!",
+      "spoken_tamil": "நாகநாதசுவாமியும் கிரிகுஜாம்பிகையும் இராகு பகவானும் உங்கள் இல்லத்தில் வளமும் நிம்மதியும் அருளட்டும். ஓம் நமசிவாய.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, luminous evening twilight sky over Thirunageswaram temple spires glowing with sacred oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

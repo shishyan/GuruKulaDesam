@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-22",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஆருத்ரா தரிசனம் திருவாதிரை",
+  "temple_name_ta": "ஆருத்ரா தரிசனம் – மார்கழித் திருவாதிரை",
+  "temple_name_en": "Arivom Araneri (2026-12-22)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • ஆருத்ரா தரிசனம் திருவாதிரை",
+  "intro_blessing_ta": "சிவாய நம!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "ஆருத்ரா தரிசனம் திருவாதிரை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-22)",
+  "wikimedia_search_queries": [
+    "Chidambaram Thillai Nataraja Temple Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சேந்தனார் வரலாறு",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "எளிய விறகுவெட்டியின் அடியார் தொண்டு!",
+      "callout": "எளிய விறகுவெட்டியின் அடியார் தொண்டு!",
+      "caption": "எளிய விறகுவெட்டியின் அடியார் தொண்டு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "களியமுது லீலை",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தில்லை நடராஜர் உண்ட எளிய களி அமுது!",
+      "callout": "தில்லை நடராஜர் உண்ட எளிய களி அமுது!",
+      "caption": "தில்லை நடராஜர் உண்ட எளிய களி அமுது!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பொருளை விட உயர்ந்த எளிமையும் நன்றியும்!",
+      "callout": "பொருளை விட உயர்ந்த எளிமையும் நன்றியும்!",
+      "caption": "பொருளை விட உயர்ந்த எளிமையும் நன்றியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சிதம்பரம் தில்லை ஆருத்ரா தரிசனம்!",
+      "callout": "சிதம்பரம் தில்லை ஆருத்ரா தரிசனம்!",
+      "caption": "சிதம்பரம் தில்லை ஆருத்ரா தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆருத்ரா தரிசனம் திருவாதிரை",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், ஆருத்ரா தரிசனம், மார்கழித் திருவாதிரை என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, majestic Chidambaram Nataraja temple golden roofed sanctum bathed in early morning mist and warm lamp glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்கழித் திருவாதிரை",
+      "spoken_tamil": "இன்று மார்கழி ஏழாம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை திரயோதசி திதியும் கார்த்திகை நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, sacred bronze Nataraja silhouette backlit by warm saffron dawn light and glowing brass oil lamps in temple hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "ஆருத்ரா திருநாள்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிவனுக்கு உகந்த நட்சத்திரம்",
+      "spoken_tamil": "மார்கழி மாதப் பௌர்ணமியோடு கூடிய திருவாதிரை நட்சத்திரமே ஆருத்ரா தரிசனம் எனத் தமிழ்நாடு முழுவதும் சிவன் கோயில்களில் மிகுந்த கோலாகலத்துடன் கொண்டாடப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, grand Chidambaram temple stone gopuram and Sivaganga tank reflecting dawn sky and festival lamp flames, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "சேந்தனார் அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "எளிய விறகுவெட்டி",
+      "spoken_tamil": "சிதம்பரத்திற்கு அருகிலுள்ள ஊரில் சேந்தனார் என்ற எளிய விறகுவெட்டி வாழ்ந்து வந்தார். தினமும் விறகு விற்றுக் கிடைக்கும் சிறு கூலியில் ஒரு சிவனடியாருக்கு உணவு கொடுத்த பிறகே அவர் உண்பார்.",
+      "gflow_prompt": "Widescreen cinema still, humble thatched South Indian village hut beside a serene grove of banyan trees bathed in gentle morning drizzle, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "மழை நாளின் சோதனை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அரிசி இல்லாத வறுமை",
+      "spoken_tamil": "ஒரு முறை விடாமல் கொட்டிய மழையால் காட்டில் விறகு நனைந்துபோய் விற்பனை ஆகவில்லை. அன்றைக்கு வீட்டில் அரிசி இல்லாததால் கேழ்வரகு மாவில் எளிய களி செய்து அடியாருக்காகக் காத்திருந்தார்.",
+      "gflow_prompt": "Widescreen cinema still, traditional mud hearth inside a clean humble kitchen with an earthenware pot steaming softly in rainy twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிவனே அடியாராய் வருதல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அமுது உண்ட பெருமான்",
+      "spoken_tamil": "சேந்தனாரின் பசிக்கும் பக்திக்கும் மனமிரங்கிய தில்லை நடராஜப் பெருமான், மழையில் நனைந்த சிவனடியார் போல வீட்டுக்கு வந்து அந்த எளிய களியை மிகுந்த விருப்பத்தோடு உண்டு மீதியைத் தம்மோடு எடுத்துச் சென்றார்.",
+      "gflow_prompt": "Widescreen cinema still, simple fresh green plantain leaf holding warm dark millet kali offering illuminated by a modest clay oil lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "தில்லைக் கருவறை அற்புதம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கருவறையில் களித் துகள்கள்",
+      "spoken_tamil": "மறுநாள் அதிகாலையில் சிதம்பரம் கோயில் கருவறையைத் திறந்த தீட்சிதர்கள், நடராஜப் பெருமானின் திருமேனியிலும் சன்னதியிலும் களித் துகள்கள் சிதறியிருப்பதைக் கண்டு திகைத்துப் போனார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, awe-inspiring golden Chitsabha sanctum threshold glowing with brass oil lamps and fragrant bilva petals at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "தேர் ஓடிய பெருமை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருப்பல்லாண்டுப் பாடல்",
+      "spoken_tamil": "மன்னன் கனவில் சிவன் உண்மையை உணர்த்த, தேரோட்டத்தில் அசையாமல் நின்ற திருத்தேர் சேந்தனார் மன்னுக தில்லை எனத் திருப்பல்லாண்டு பாடியதும் நகர்ந்து ஆருத்ரா தரிசனம் தந்து அருள்புரிந்தது.",
+      "gflow_prompt": "Widescreen cinema still, ornate massive wooden temple chariot adorned with silk banners and flower garlands standing majestically in golden sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "பக்திக்குச் செல்வம் தடையல்ல",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பணிவின் உயர்வு",
+      "spoken_tamil": "தங்கத் தட்டில் படையல் வைக்க வசதியில்லாவிட்டாலும், உள்ளன்போடு படைத்த எளிய களியை உலக நாயகனே ஏற்றுக்கொண்டது நம் பக்தி மரபின் மிக உயர்ந்த சமத்துவ அடையாளமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, simple earthen lamp glowing beside fresh white flowers on granite temple steps in peaceful dawn light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "ஆனந்தத் தாண்டவத் தத்துவம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்ச பூத நடனம்",
+      "spoken_tamil": "சிதம்பரத்தில் நடராஜர் ஆடும் ஆனந்தத் தாண்டவம் படைத்தல், காத்தல், அழித்தல், மறைத்தல், அருளல் ஆகிய ஐந்தொழில்களையும் பிரபஞ்சத்தின் அணு இயக்கத்தையும் காட்டுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, luminous golden rays piercing morning mist across carved granite stone dancers on an ancient Chola temple wall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "திருவாதிரைக் களி மரபு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நன்றியின் நினைவு",
+      "spoken_tamil": "சேந்தனாரின் தூய அன்பை நினைவுகூரவே இன்றளவும் திருவாதிரை நாளில் வீடுகளிலும் கோயில்களிலும் திருவாதிரைக் களி படைத்து அனைவருக்கும் வழங்கும் இனிய வழக்கம் தொடர்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, traditional brass vessel holding sweet thiruvathirai kali garnished with coconut and cashews beside lit deepam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "பல்லாண்டு வாழ்த்து",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வளர்க நம் பத்தர்கள்",
+      "spoken_tamil": "மன்னுக தில்லை வளர்க நம் பத்தர்கள் எனச் சேந்தனார் பாடிய பாடல், இறைவனின் அடியார்களும் நல்லவர்களும் உலகில் செழித்து வாழ வேண்டும் என்ற உயர்ந்த ஆசியாக ஒலிக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian temple lotus pond bathed in warm morning sunbeams with ripples shimmering softly, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உள்ளன்பே உயர்ந்த படையல்",
+      "spoken_tamil": "பக்தியுடன் படைக்கும் எளிய உணவையும் இறைவன் ஏற்றுக்கொள்வார். ஆடம்பரம் இல்லாததால் மனம் சுருங்கத் தேவையில்லை, உண்மையான அன்பும் தூய எண்ணமுமே எந்தப் பணிக்கும் மதிப்பு சேர்க்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, warm serene traditional South Indian home kitchen veranda illuminated by soft daylight and brass water vessels, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "இருப்பதைக் கொண்டு நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நன்றி உணர்வு",
+      "spoken_tamil": "மற்றவர்களோடு ஒப்பிட்டுக் குறைபடுவதை நிறுத்தி, இன்று நம் வீட்டில் இருக்கும் எளிய உணவையும் வசதிகளையும் இறைவன் தந்த வரமாகக் கருதி நன்றியோடு ஏற்றுக்கொள்வோம்.",
+      "gflow_prompt": "Widescreen cinema still, clean traditional wooden table holding simple brass plate meal on banana leaf with calm morning window light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "உழைப்பின் மேன்மை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நேர்மையான உழைப்பு",
+      "spoken_tamil": "சேந்தனார் விறகு வெட்டி நேர்மையாகச் சம்பாதித்துத் தொண்டு செய்தார். நாம் செய்யும் வேலை சிறியதோ பெரியதோ, அதில் நேர்மையும் கருணையும் இருந்தால் தெய்வ அருள் தானாகத் தேடி வரும்.",
+      "gflow_prompt": "Widescreen cinema still, sunlit rustic courtyard shade under a green neem tree with simple woven basket and brass hand-ghanta, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "எளிமையின் அழகு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பகட்டு இல்லாத வாழ்வு",
+      "spoken_tamil": "பிறரைக் கவர வேண்டும் என்பதற்காகக் கடன் வாங்கி ஆடம்பரம் செய்யாமல், குடும்பத்தின் தகுதிக்கு ஏற்ப எளிமையாகவும் மகிழ்ச்சியாகவும் வாழ்வதே நிம்மதியான வாழ்க்கைக்கு அடித்தளம்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful traditional home altar with a single steady ghee flame, vibhuti, and fresh bilva sprigs, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பசித்தோர்க்கு உதவி",
+      "spoken_tamil": "இன்று எளிமையையும் நன்றியையும் கடைப்பிடியுங்கள். உங்கள் சக்திக்கு ஏற்பப் பசித்திருக்கும் ஒருவருக்கோ பறவைகளுக்கோ சிறிதளவு உணவளித்து மனநிறைவு பெறுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, gentle sparrows pecking golden grains placed carefully on a sunlit granite courtyard ledge beside clay water bowl, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிதம்பரம் நடராஜர் கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது சிதம்பரம் தில்லை நடராஜர் திருக்கோவிலுக்குச் சென்று பொன்னம்பலத்தில் ஆனந்த நடனம் ஆடும் பெருமானை மனமுருகித் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, majestic dusk skyline of Chidambaram temple gopurams and golden dome glowing warmly above serene temple tank, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "மன நடனம் அமைதி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பூரண நன்றி",
+      "spoken_tamil": "இன்று இரவு உறங்குவதற்கு முன் நம் வீட்டில் உணவும் உறைவிடமும் தந்த இயற்கைக்கும் இறைவனுக்கும் மனதார நன்றி சொல்லி அமைதியாக ஓய்வெடுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, quiet temple stone corridor lit by warm brass lamps reflecting peacefully on dark polished granite tiles, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "தில்லை அம்பலவாணனின் ஆனந்தத் தாண்டவ அருளும் எளிய உள்ளத்தின் நிறைவும் உங்கள் இல்லத்தில் நிலைக்கட்டும். வாழ்க வளமுடன், சிவாய நம.",
+      "gflow_prompt": "Widescreen cinema still, warm golden light cascading softly over sacred lotus petals and glowing brass oil lamps inside an ancient temple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

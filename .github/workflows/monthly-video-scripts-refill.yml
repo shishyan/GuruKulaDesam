@@ -1,0 +1,103 @@
+name: Monthly 2-Month Video Scripts Refill (@Guru-Kula-Desam & @TamilDailyLife)
+
+on:
+  schedule:
+    # Runs at 01:15 UTC (06:45 AM IST) on the 1st of every month to permanently keep a
+    # rolling 2-month (62-day) buffer of pre-authored spoken Tamil video scripts ahead.
+    - cron: '15 1 1 * *'
+  workflow_dispatch:
+    inputs:
+      start_date:
+        description: 'Optional YYYY-MM-DD start date (defaults to today+2 IST to leave queued episodes untouched)'
+        required: false
+        default: ''
+        type: string
+      days_ahead:
+        description: 'Rolling horizon in days (default: 62)'
+        required: false
+        default: '62'
+        type: string
+      force_rebuild:
+        description: 'Regenerate existing pre-authored manifests from source catalogs (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-video-scripts-refill
+  cancel-in-progress: false
+
+jobs:
+  refill-62day-video-scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+
+      - name: Restore rclone Google Drive Config
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p ~/.config/rclone
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+
+      - name: Verify Python Script Compilations
+        run: |
+          python -m py_compile \
+            tools/tdl_astro_panchangam_builder.py \
+            tools/tdl_women_lifestyle_builder.py \
+            tools/aalaya_vishesham_daily_series.py \
+            tools/daily_community_video_series_builder.py \
+            tools/refill_monthly_video_scripts.py
+
+      - name: Generate, Validate & Sync Rolling 62-Day Video Script Bank
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          START_DATE="${{ github.event.inputs.start_date }}"
+          if [ -z "$START_DATE" ]; then
+            START_DATE="$(TZ=Asia/Kolkata date -d '+2 days' +%Y-%m-%d)"
+          fi
+          DAYS_AHEAD="${{ github.event.inputs.days_ahead || '62' }}"
+          FORCE_FLAG=""
+          if [ "${{ github.event.inputs.force_rebuild }}" = "true" ]; then
+            FORCE_FLAG="--force-rebuild"
+          fi
+          SYNC_FLAG=""
+          if [ -f ~/.config/rclone/rclone.conf ]; then
+            SYNC_FLAG="--sync-drive"
+          fi
+          python tools/refill_monthly_video_scripts.py \
+            --start-date "$START_DATE" \
+            --days "$DAYS_AHEAD" \
+            $FORCE_FLAG \
+            $SYNC_FLAG
+
+      - name: Commit & Push Updated Script Bank to Master
+        run: |
+          git config user.name "gurukuladesam-bot"
+          git config user.email "bot@gurukuladesam.com"
+          git add -f data/daily_video_scripts/ data/arivom_araneri/ data/aalaya_vishesham/ data/nandri_maravom/
+          if git diff --cached --quiet; then
+            echo "No script changes to commit."
+          else
+            git commit -m "chore(scripts): monthly auto-refill of 62-day spoken video scripts"
+            git pull --rebase origin master
+            git push origin HEAD:master
+          fi

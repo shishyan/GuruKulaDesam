@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-02",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "பிரகலாதனின் பக்தி",
+  "temple_name_ta": "பிரகலாதனின் பக்தி",
+  "temple_name_en": "Arivom Araneri (2027-02-02)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • பிரகலாதனின் பக்தி",
+  "intro_blessing_ta": "தூணிலும் துரும்பிலும் உறைந்திருந்து தர்மத்தைக் காக்கும் ஸ்ரீ நரசிம்மப் பெருமானின் அருள் உங்கள் இல்லத்தில் அச்சமற்ற வலிமையையும் நன்மையையும் தரட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "பிரகலாதனின் பக்தி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-02)",
+  "wikimedia_search_queries": [
+    "Ahobilam Narasimha Swamy Temple Andhra Pradesh"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "பக்தியின் வேர்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கருவறையிலேயே விதைக்கப்பட்ட நாராயண நாமம்!",
+      "callout": "கருவறையிலேயே விதைக்கப்பட்ட நாராயண நாமம்!",
+      "caption": "கருவறையிலேயே விதைக்கப்பட்ட நாராயண நாமம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நரசிம்ம அவதாரம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தூணிலும் இருப்பார் துரும்பிலும் இருப்பார்!",
+      "callout": "தூணிலும் இருப்பார் துரும்பிலும் இருப்பார்!",
+      "caption": "தூணிலும் இருப்பார் துரும்பிலும் இருப்பார்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "உண்மையிலும் கொள்கையிலும் உறுதி!",
+      "callout": "உண்மையிலும் கொள்கையிலும் உறுதி!",
+      "caption": "உண்மையிலும் கொள்கையிலும் உறுதி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அஹோபிலம் நரசிம்மர் திருக்கோவில் தரிசனம்!",
+      "callout": "அஹோபிலம் நரசிம்மர் திருக்கோவில் தரிசனம்!",
+      "caption": "அஹோபிலம் நரசிம்மர் திருக்கோவில் தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரகலாதனின் பக்தி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், பிரகலாதனின் பக்தி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, dramatic rocky hills of Ahobilam with ancient stone shrines nestled among lush emerald forest cliffs under golden sunrise light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை பத்தொன்பதுஆம் நாள், செவ்வாய்க்கிழமை. தேய்பிறை ஏகாதசி திதியும் கேட்டை நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, glowing brass oil lamp beside fresh tulsi leaves, sandalwood paste, and panakam copper pot on carved temple stone floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இரணியனின் வரம்",
+      "spoken_tamil": "கடும் தவம் செய்து பகலிலும் இரவிலும், வீட்டிற்கு உள்ளேயும் வெளியேயும், ஆயுதத்தாலும் அழியாத அரிய வரத்தை இரணியகசிபு பெற்றான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, ancient grand stone palace hall with massive carved pillars bathed in intense amber torchlight and dramatic shadows, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தாயின் கருவில் நாமம்",
+      "spoken_tamil": "ஆனால் இரணியனின் மகன் பிரகலாதன், தாய் கயாதியின் கருவில் இருந்தபோதே நாரத மகரிஷியின் உபதேசத்தால் தூய நாராயண பக்தியைப் பெற்றான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, tranquil forest hermitage illuminated by sacred firelight with serene sage teaching under a spreading banyan tree, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "தர்மத்தின் சோதனை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மழலையின் உபதேசம்",
+      "spoken_tamil": "அசுரக் குருமார்கள் பாடம் கற்பித்தபோதும், சிறு பாலகன் பிரகலாதன் சக நண்பர்களுக்கு நாராயண நாமத்தின் பெருமையையும் அன்பையும் சொல்லிக் கொடுத்தான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, serene sunlit stone courtyard of an ancient Vedic gurukulam with palm-leaf manuscripts and fresh lotus garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "தர்மத்தின் சோதனை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கொடிய சோதனைகள்",
+      "spoken_tamil": "இதைக் கேட்டுச் சினம் கொண்ட இரணியகசிபு, தன் மகனை விஷம் கொடுத்தும், மதயானைகளை ஏவியும், மலை உச்சியிலிருந்து தள்ளியும் கொல்ல முயன்றான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, steep rugged granite cliff edge overlooking swirling forest mist under stormy twilight clouds lit by golden sunbeams, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "தர்மத்தின் சோதனை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தெய்வீகக் கவசம்",
+      "spoken_tamil": "ஆனால் ஒவ்வொரு ஆபத்திலும் திருமாலின் திருவருள் கவசமாக நின்று காத்ததால், பிரகலாதன் சிறு காயம் கூட இல்லாமல் புன்னகையுடன் மீண்டு வந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, gentle golden aura illuminating blooming wildflowers at the base of a towering canyon cliff in peaceful morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "தர்மத்தின் சோதனை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நெருப்பும் குளிர்ந்தது",
+      "spoken_tamil": "நெருப்பில் எரிந்திடாத வரம் பெற்ற ஹோலிகாவின் மடியில் அமர்ந்தபோதும், அநீதியைத் தீ சுட்டெரித்தது, உண்மையான பக்தி கொண்ட பிரகலாதன் குளிர்ந்து நின்றான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, sacred ceremonial fire pit glowing with pure saffron flames while cool soothing lotus petals drift softly through the air, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நரசிம்ம அவதாரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இருளும் ஒளியும் கலந்த மாலை",
+      "spoken_tamil": "அந்தி மாலை வேளையில் இரணியன் சினத்துடன், எங்கும் நிறைந்திருக்கும் உன் இறைவன் இந்தக் கல்தூணில் இருக்கிறானா எனக் கேட்டான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, towering sculpted granite pillar in a royal South Indian courtyard bathed in deep crimson and purple twilight rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நரசிம்ம அவதாரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தூணிலும் துரும்பிலும்",
+      "spoken_tamil": "அச்சம் சிறிதும் இல்லாத பிரகலாதன், என் இறைவன் தூணிலும் இருப்பார், துரும்பிலும் இருப்பார், எங்கும் நிறைந்திருப்பார் என உறுதியாக உரைத்தான்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, close view of a single delicate golden blade of grass shimmering beside an ancient carved stone pillar in warm dusk radiance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நரசிம்ம அவதாரம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஸ்ரீ நரசிம்மர் அவதாரம்",
+      "spoken_tamil": "இரணியன் தூணைப் பிளந்த கணமே, பிரகலாதனின் வாக்கை மெய்ப்பிக்க ஸ்ரீ நரசிம்ம மூர்த்தி பேரொளியுடன் தோன்றி, தர்மத்தை நிலைநாட்டினார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, dramatic explosion of dazzling golden divine light bursting through a fractured ancient granite pillar at twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நரசிம்ம அவதாரம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சாந்த ஸ்வரூபம்",
+      "spoken_tamil": "சிறு பாலகன் பிரகலாதனின் தூய அன்பாலும் தோத்திரத்தாலும் சினம் தணிந்த நரசிம்மப் பெருமான், அவனை அள்ளி அணைத்துத் தம் திருவருளைப் பொழிந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, serene sacred temple sanctum bathed in calm amber lamp glow with fragrant jasmine garlands and peaceful stone carvings, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அழியாத தர்மம்",
+      "spoken_tamil": "தீமை எவ்வளவு வலிமையானதாகத் தோன்றினாலும், உண்மைக்கும் தர்மத்திற்கும் ஒருபோதும் அழிவில்லை என்பதைப் பிரகலாதனின் வாழ்வு உலகிற்கு உணர்த்துகிறது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, resilient lotus plant blooming steadily through clear stone fountain water under crisp morning sunbeams, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பணிவின் வலிமை",
+      "spoken_tamil": "அதிகாரமும் ஆணவமும் தற்காலிகமானவை. ஆனால் நேர்மையும் இறை நம்பிக்கையும் எத்தனை பெரிய புயலையும் தாங்கி நிற்கும் வலிமை கொண்டவை.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, ancient carved stone temple gateway standing firm amidst gentle dawn mist and glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இன்றைய நற்செயல்",
+      "spoken_tamil": "உண்மைக்கும் தர்மத்திற்கும் எப்போதும் அழிவில்லை. சூழ்நிலை எதுவாக இருந்தாலும், இன்று உங்கள் நேர்மையான கொள்கையில் உறுதியாக இருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, peaceful traditional veranda with bright brass lamp, sacred sandalwood cup, and fresh tulsi leaves welcoming morning sunshine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "குடும்ப ஒழுக்கம்",
+      "spoken_tamil": "சிறு வயது முதலே குழந்தைகளுக்கு உண்மையையும் அச்சமற்ற நற்பண்பையும் கற்பிப்பதே நாம் தரும் மிகச் சிறந்த வாழ்வியல் சொத்தாகும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, warm South Indian home shrine corner with glowing brass lamps, fresh flower garlands, and traditional kolam patterns on granite floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அஹோபிலம் திருத்தலம்",
+      "spoken_tamil": "இந்த அவதாரத்தின் புண்ணிய சாட்சியாக ஆந்திரப் பிரதேசத்தில் நவ நரசிம்மர் தலங்களும் உக்கிர ஸ்தம்பமும் கொண்ட அஹோபிலம் நரசிம்மர் திருக்கோவில் திகழ்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, majestic Ahobilam temple gopuram surrounded by rugged Nallamala forest hills and rocky sacred peak under golden sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நவ நரசிம்ம தரிசனம்",
+      "spoken_tamil": "அஹோபில மலைகளில் பானகம் நைவேத்தியம் செய்து நரசிம்மரை வழிபட்டால், மன பயம் நீங்கி நியாயமான செயல்களில் வெற்றி கிட்டும் என்பது ஐதீகம்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, traditional South Indian copper vessel with jaggery panakam, cardamom, tulsi leaves, and brass diya inside a quiet stone shrine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இறை சாந்நித்யம்",
+      "spoken_tamil": "எங்கு தூய உண்மையும் அன்பும் இருக்கிறதோ, அங்கேயே பிரகலாதனைக் காத்த நரசிம்மப் பெருமானின் அருளும் எப்போதும் துணை நிற்கும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, deep stone pillared mandapam bathed in serene golden sunset rays and rising sacred sandalwood incense smoke, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "உங்கள் உள்ளத்தில் என்றும் சத்தியமும் அன்பும் ஒளிர, ஸ்ரீ நரசிம்மப் பெருமான் நல்வழி காட்டட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, peaceful golden dawn breaking over sacred Ahobilam hilltops with cascading mountain stream and blooming forest lotuses, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

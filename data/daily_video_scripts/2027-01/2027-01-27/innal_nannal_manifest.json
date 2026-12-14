@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-27_ettukudi_subramaniyaswamy",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "எட்டுக்குடி சுப்பிரமணியசுவாமி",
+  "temple_name_ta": "எட்டுக்குடி அருள்மிகு சுப்பிரமணியசுவாமி திருக்கோயில்",
+  "temple_name_en": "Ettukudi Murugan Temple",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • எட்டுக்குடி சுப்பிரமணியசுவாமி",
+  "intro_blessing_ta": "வெற்றிவேல் முருகனுக்கு அரோகரா! எட்டுக்குடி சுப்பிரமணியசுவாமி அருளால் வாழ்வில் துன்பம் நீங்கி அமைதி மலரட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "எட்டுக்குடி சுப்பிரமணியசுவாமி திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-27)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Ettukudi_Murugan_Temple",
+  "wikimedia_search_queries": [
+    "Ettukudi Murugan Temple Nagapattinam gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "எட்டுக்குடி சிற்ப அதிசயமும் வான்மீக சித்தர் சந்நிதியும்!",
+      "callout": "எட்டுக்குடி சிற்ப அதிசயமும் வான்மீக சித்தர் சந்நிதியும்!",
+      "caption": "எட்டுக்குடி சிற்ப அதிசயமும் வான்மீக சித்தர் சந்நிதியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "எட்டுக்குடி ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "callout": "எட்டுக்குடி ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "caption": "எட்டுக்குடி ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பால்குட வழிபாடு & எட்டுக்குடி பயணத் தடம்!",
+      "callout": "பால்குட வழிபாடு & எட்டுக்குடி பயணத் தடம்!",
+      "caption": "பால்குட வழிபாடு & எட்டுக்குடி பயணத் தடம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சிக்கல் சிங்காரவேலர் & எண்கண் துணைத் தலங்கள்!",
+      "callout": "சிக்கல் சிங்காரவேலர் & எண்கண் துணைத் தலங்கள்!",
+      "caption": "சிக்கல் சிங்காரவேலர் & எண்கண் துணைத் தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "எட்டுக்குடி • ஒற்றைச் சிற்ப அதிசய முருகத் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், எட்டுக்குடி அருள்மிகு சுப்பிரமணியசுவாமி திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tall colorful Dravidian gopuram of Ettukudi Subramaniyaswamy Temple framed by green Cauvery delta palms in soft morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தைப்பூசம், சித்ரா பௌர்ணமி & சஷ்டிப் பெருமை!",
+      "spoken_tamil": "இன்று தை பதிமூன்றுஆம் நாள், புதன்கிழமை. தேய்பிறை சஷ்டி திதியும் ஹஸ்தம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். தைப்பூசம், சித்ரா பௌர்ணமி, பங்குனி உத்திரம் மற்றும் கந்த சஷ்டி நாட்களில் எட்டுக்குடி முருகனைத் தரிசிப்பது மனத் தைரியமும் நலமும் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene stone-stepped temple tank Saravana Poigai at Ettukudi reflecting morning clouds and ancient temple spire, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிக்கல், எண்கண், எட்டுக்குடி சிற்பத் தொடர் அதிசயம்!",
+      "spoken_tamil": "சிக்கல் மற்றும் எண்கண் முருகன் சிலைகளை வடித்த சிற்பி, ஒரே கல்லில் வடித்த எட்டுக்குடி ஆறுமுகன் சிற்பம் மயிலின் ஒற்றை ஆதாரப் பீடத்தில் நிற்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, dramatically lit carved black granite pillar mandapam inside Ettukudi sanctum corridor glowing with brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வான்மீக சித்தர் ஜீவ சமாதி உள்ள புண்ணிய தலம்!",
+      "spoken_tamil": "எட்டுக்குடி திருக்கோயில் வளாகத்திற்குள் வான்மீக சித்தர் ஜீவ சமாதி அடைந்த சந்நிதியும் அமைந்திருப்பது இத்தலத்தின் பெருமையை உயர்த்துகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil stone shrine of Valmika Siddhar inside temple courtyard bathed in soft incense smoke and gentle oil wick glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பால், பஞ்சாமிர்தம் & சந்தன சிறப்பு அபிஷேகம்!",
+      "spoken_tamil": "மூலவர் சுப்பிரமணியசுவாமிக்கு நாள்தோறும் பால், தயிர், தேன், இளநீர், பஞ்சாமிர்தம் மற்றும் சந்தனத்தால் திருமஞ்சனம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional brass kalasam vessels arranged neatly with milk, coconut water, panchamrita, and vibrant green bilva leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "விபூதி காப்பும் தங்கக் கவச ராஜ அலங்காரமும்!",
+      "spoken_tamil": "காலையில் பால்குட அபிஷேகமும், உச்சிக்காலத்தில் விபூதி, சந்தனக் காப்பும், மாலையில் தங்கக் கவசம் அல்லது ராஜ அலங்காரமும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden ceremonial kavacham glow, vibrant red hibiscus garlands, and glowing brass kuthuvilakku inside temple sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வான்மீக சித்தர் சந்நிதியில் நெய் தீப வழிபாடு!",
+      "spoken_tamil": "வான்மீக சித்தர் ஜீவ சமாதிச் சந்நிதியில் நெய் தீபம் ஏற்றி வில்வம், துளசி, வெண்தாமரை மலர்களால் பக்தர்கள் வழிபடுகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, cluster of clay and brass ghee lamps flickering gently beside fresh white lotus flowers and bilva leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சித்ரா பௌர்ணமி & தைப்பூச பால்குடப் பெருவிழா!",
+      "spoken_tamil": "சித்ரா பௌர்ணமி, தைப்பூசம், பங்குனி உத்திரத்தில் பல்லாயிரக்கணக்கான பக்தர்கள் பால்குடம் மற்றும் காவடி எடுத்து வந்து நேர்த்திக்கடன் செலுத்துகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional gleaming brass milk pots crowned with mango leaves and saffron threads carried during festive morning procession, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் பன்னிரண்டு முப்பது • மாலை நான்கு முதல் எட்டு முப்பது!",
+      "spoken_tamil": "திருக்கோயில் நடை காலை ஆறு மணியிலிருந்து பன்னிரண்டு முப்பது வரையும், மாலை நான்கு மணியிலிருந்து இரவு எட்டு முப்பது வரையும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornate stone temple archway of Ettukudi opening smoothly onto clean sunlit inner courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருவனந்தல், காலசந்தி & உச்சிக்கால பூஜைகள்!",
+      "spoken_tamil": "காலை ஆறு மணிக்குத் திருவனந்தலும், எட்டு முப்பதுக்குக் காலசந்தி பூஜையும், நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்கால பூஜையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sunbeams slanting across carved granite mandapam pillars and gleaming gilded flagstaff in morning stillness, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சையும் இரவு பள்ளியறை வழிபாடும்!",
+      "spoken_tamil": "மாலை ஐந்து முப்பதுக்குச் சாயரட்சை பூஜையும், இரவு எட்டு பதினைந்துக்கு அர்த்தஜாம பூஜையும் பள்ளியறை வழிபாடும் நிகழ்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, calm evening stone corridor glowing warmly with oil wicks placed inside sculpted wall niches, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பன்னிரு திருக்கர வேலவர் தரிசன அமைதி!",
+      "spoken_tamil": "ஆறுமுகங்களும் பன்னிரு கைகளும் கொண்டு மயில் மீது அமர்ந்திருக்கும் வேலவரின் அருட்பார்வை பக்தர்களின் கவலைகளை நீக்குகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene warm camphor flame glowing inside traditional dark stone garbhagriha doorway framed by jasmine strings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கட்டணமில்லாப் பொது தரிசனமும் சண்முகார்ச்சனையும்!",
+      "spoken_tamil": "பக்தர்கள் கட்டணமின்றிப் பொது வரிசையில் தரிசிக்கலாம். பால்குட அபிஷேகம், சண்முகார்ச்சனைச் சீட்டுகளை தேவஸ்தான அலுவலகத்தில் பெறலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional carved wooden temple counter veranda adorned with fresh mango leaf festoons and brass ghantas, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவாரூர், நாகப்பட்டினம் இரயில் & பேருந்து தடம்!",
+      "spoken_tamil": "திருவாரூர் இரயில் நிலையம் இருபத்து நான்கு கிலோமீட்டரிலும், நாகப்பட்டினம் இருபத்தைந்து கிலோமீட்டரிலும் உள்ளன. திருக்குவளையிலிருந்து தொடர் பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, lush green Cauvery delta country road bordered by verdant rice paddies and palm groves leading toward Ettukudi, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருச்சி பன்னாட்டு விமான நிலையப் பயண வழிகாட்டி!",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையம் நூற்று இருபத்தைந்து கிலோமீட்டர் தொலைவில் அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden afternoon sun shining across quiet rural Tamil Nadu canal and coconut palms near Nagapattinam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சரவணப் பொய்கையும் பாரம்பரிய உடை மரபும்!",
+      "spoken_tamil": "திருக்கோயில் திருக்குளமான சரவணப் பொய்கையில் நீராடி அல்லது கை கால் சுத்தம் செய்து பாரம்பரிய உடையில் தரிசிப்பது சிறந்தது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful temple pond surface reflecting white fluffy clouds and towering Dravidian temple spire, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிக்கல் அருள்மிகு சிங்காரவேலவர் திருக்கோயில்!",
+      "spoken_tamil": "பதினெட்டு கிலோமீட்டர் தொலைவில் உள்ள சிக்கல் கோயிலில் அன்னை வேல்நெடுங்கண்ணியிடம் முருகன் சக்திவேல் வாங்கிய வரலாற்றுத் தலம் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, classic brick and granite gopuram of Sikkal Singaravelar temple glowing warmly under afternoon sun, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "எண்கண் அருள்மிகு சுப்பிரமணியசுவாமி திருக்கோயில்!",
+      "spoken_tamil": "முப்பத்தைந்து கிலோமீட்டரில் உள்ள எண்கண் கோயிலில் இதே சிற்பியின் கைவண்ணத்தில் உருவான சுப்பிரமணியசுவாமி அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil rural temple gateway of Engan Murugan temple surrounded by shady green trees in golden evening light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை எட்டு முதல் பத்து மணி வரை சிறப்பான தரிசனம்!",
+      "spoken_tamil": "காலை எட்டு முதல் பத்து மணிக்குள் சென்றால் காலசந்தி அபிஷேகத்தையும் வான்மீக சித்தர் தியானத்தையும் அமைதியாகப் பெறலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, soft morning rays falling across polished granite courtyard beside blooming hibiscus bushes, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "வெற்றிவேல் முருகனுக்கு அரோகரா!",
+      "spoken_tamil": "எட்டுக்குடி சுப்பிரமணியசுவாமியும் வான்மீக சித்தரும் உங்கள் இல்லத்தில் ஆரோக்கியமும் வெற்றியும் அருளட்டும். வெற்றிவேல் முருகனுக்கு அரோகரா.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene evening sky above Ettukudi temple tower illuminated by warm traditional oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

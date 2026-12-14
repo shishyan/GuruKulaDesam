@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-16_tirupullani_adi_jagannatha",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருப்புல்லாணி ஆதிஜெகந்நாதர்",
+  "temple_name_ta": "திருப்புல்லாணி அருள்மிகு ஆதிஜெகந்நாதப் பெருமாள் திருக்கோயில்",
+  "temple_name_en": "Adi Jagannatha Perumal Temple, Thiruppullani",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருப்புல்லாணி ஆதிஜெகந்நாதர்",
+  "intro_blessing_ta": "ஜெய் ஸ்ரீராம்! திருப்புல்லாணி ஆதிஜெகந்நாதப் பெருமாள் அருளால் வாழ்வில் அமைதியும் சந்தோஷமும் நிலைக்கட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருப்புல்லாணி ஆதிஜெகந்நாதர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-16)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Adi_Jagannatha_Perumal_Temple,_Thiruppullani",
+  "wikimedia_search_queries": [
+    "Adi Jagannatha Perumal Temple Thiruppullani"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தர்ப்பசயன இராமரும் பாயச நைவேத்தியச் சிறப்பும்!",
+      "callout": "தர்ப்பசயன இராமரும் பாயச நைவேத்தியச் சிறப்பும்!",
+      "caption": "தர்ப்பசயன இராமரும் பாயச நைவேத்தியச் சிறப்பும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருப்புல்லாணி நடை திறப்பு & பூஜை நேரங்கள்!",
+      "callout": "திருப்புல்லாணி நடை திறப்பு & பூஜை நேரங்கள்!",
+      "caption": "திருப்புல்லாணி நடை திறப்பு & பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சேதுக்கரை நீராடல் & பயண வழிகாட்டி!",
+      "callout": "சேதுக்கரை நீராடல் & பயண வழிகாட்டி!",
+      "caption": "சேதுக்கரை நீராடல் & பயண வழிகாட்டி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "தேவிபட்டினம் & உத்தரகோசமங்கை துணைத் தலங்கள்!",
+      "callout": "தேவிபட்டினம் & உத்தரகோசமங்கை துணைத் தலங்கள்!",
+      "caption": "தேவிபட்டினம் & உத்தரகோசமங்கை துணைத் தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருப்புல்லாணி • நூற்றெட்டு திவ்ய தேசம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருப்புல்லாணி அருள்மிகு ஆதிஜெகந்நாதப் பெருமாள் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, towering carved granite rajagopuram of Adi Jagannatha Perumal Temple Thiruppullani framed by coastal palm trees in warm sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அமாவாசை, இராமநவமி & பங்குனி உத்திரப் பெருமை!",
+      "spoken_tamil": "இன்று தை இரண்டாம் நாள், சனிக்கிழமை. வளர்பிறை அஷ்டமி திதியும் அசுவினி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். அமாவாசை, இராமநவமி, பங்குனி உத்திரம் மற்றும் சனிக்கிழமைகளில் திருப்புல்லாணி ஆதிஜெகந்நாதரைத் தரிசிப்பது வம்ச விருத்தியும் நலமும் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, calm morning waves gently touching the sacred Sethukarai coastline under soft pastel dawn sky near Thiruppullani, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சமுத்திர ராஜனிடம் வழி கேட்ட தர்ப்பசயன இராமர்!",
+      "spoken_tamil": "இராமாயண காலத்தில் இராமபிரான் இலங்கை செல்லும் முன் தர்ப்பைப் புல்லில் சயனித்து சமுத்திர ராஜனிடம் வழி கேட்ட புண்ணிய திவ்ய தேசம் இது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, reclining granite murti in Darbhasayanam posture illuminated softly by rows of glowing ghee lamps and green tulsi wreaths, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆதிஜெகந்நாதரும் புல்ல மகரிஷி தல விருட்சமும்!",
+      "spoken_tamil": "திருமங்கையாழ்வார் மங்களாசாசனம் பெற்ற இத்தலத்தில் ஆதிஜெகந்நாதர், பத்மாசனித் தாயார் மற்றும் புனித அரசமரம் பெருமை சேர்க்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient sacred Peepal tree spreading wide roots inside stone courtyard adorned with traditional saffron threads and stone nagas, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஆதிஜெகந்நாதர் & தர்ப்பசயன இராமர் திருமஞ்சனம்!",
+      "spoken_tamil": "மூலவர் ஆதிஜெகந்நாதருக்கும் தர்ப்பசயன இராமருக்கும் பத்மாசனித் தாயாருக்கும் பால், தேன், இளநீர் மற்றும் சந்தனத்தால் அபிஷேகம் நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional silver and brass vessels brimming with fresh milk, tender coconut water, and sandalwood paste inside stone mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தர்ப்பைப் புல் சயனமும் துளசி அலங்காரமும்!",
+      "spoken_tamil": "தர்ப்பைப் புல் படுக்கையில் சயனித்திருக்கும் இராமபிரான் திருமேனிக்குப் பச்சைப் பட்டு வஸ்திரமும் துளசி மாலையும் சாத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, close devotional view of sacred green kusha grass, fragrant tulsi garlands, and vibrant green silk cloth glowing in lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புத்திரப் பேறு அருளும் பால் பாயச நைவேத்தியம்!",
+      "spoken_tamil": "சந்தான கோபாலகிருஷ்ணன் வழிபாட்டில் பால் பாயச நைவேத்தியம் சமர்ப்பித்துப் பிரசாதமாகப் பெறுவது புத்திரப் பேறு தரும் என்பது பக்தர்களின் நம்பிக்கை.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional brass vessel filled with rich saffron-cardamom milk payasam prasad placed beside glowing oil lamps on banana leaf, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அரசமரத்தடி நாகப் பிரதிஷ்டை & சர்ப்ப தோஷ நிவர்த்தி!",
+      "spoken_tamil": "சர்ப்ப தோஷ நிவர்த்திக்காகக் கோயிலிலுள்ள அரசமரத்தடியில் நாகப் பிரதிஷ்டை செய்து மஞ்சள் மற்றும் பாலால் சிறப்பு அபிஷேகம் நிகழ்த்துகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, carved granite Naga sculptures beneath sacred Peepal tree adorned with turmeric paste, vermilion, and fresh marigold flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முப்பது முதல் பன்னிரண்டு முப்பது • மாலை மூன்று முப்பது முதல் எட்டு முப்பது!",
+      "spoken_tamil": "திருக்கோயில் நடை காலை ஆறு முப்பதிலிருந்து நண்பகல் பன்னிரண்டு முப்பது வரையும், மாலை மூன்று முப்பதிலிருந்து இரவு எட்டு முப்பது வரையும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, impressive stone entrance archway of Thiruppullani temple casting crisp morning shadows across granite courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "விஸ்வரூப தரிசனம் & உச்சிக்கால பூஜை!",
+      "spoken_tamil": "காலை ஆறு முப்பதுக்கு விஸ்வரூப தரிசனமும், எட்டு முப்பதுக்குக் காலசந்தி பூஜையும், நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்கால பூஜையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, early morning sunlight streaming through carved temple pillars onto clean brass oil lamp stand and lotus blooms, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சை & அர்த்தஜாம வழிபாடு!",
+      "spoken_tamil": "மாலை ஐந்து முப்பதுக்குச் சாயரட்சை பூஜையும், இரவு எட்டு மணிக்கு அர்த்தஜாம பூஜையும் பள்ளியறை வழிபாடும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene evening corridor inside Adi Jagannatha temple illuminated by rows of flickering oil lamps and drifting incense, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புனித சக்கர தீர்த்தமும் ஆலயக் கலையும்!",
+      "spoken_tamil": "ஆலய வளாகத்தில் அமைந்துள்ள சக்கர தீர்த்தக் குளமும் பாண்டியர் கால சிற்பத் தூண்களும் பக்தர்களின் மனதை அமைதிப்படுத்துகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil square stone-stepped temple tank Chakra Theertham reflecting carved temple towers in golden sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கட்டணமில்லாத் தரிசனமும் பாயச உபயப் பதிவும்!",
+      "spoken_tamil": "பக்தர்கள் கட்டணமின்றிப் பொது தரிசனம் செய்யலாம். பாயச நைவேத்தியம் மற்றும் நாகப் பிரதிஷ்டைச் சீட்டுகளை தேவஸ்தான அலுவலகத்தில் பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional South Indian temple administrative pavilion with carved wooden beams and warm brass hanging ghantas, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சேதுக்கரை புனிதக் கடல் நீராடல் மரபு!",
+      "spoken_tamil": "நான்கு கிலோமீட்டர் தொலைவில் உள்ள சேதுக்கரை கடலில் நீராடி விட்டுத் திருப்புல்லாணி பெருமாளைத் தரிசிப்பது இராமாயண கால மரபாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden shoreline of Sethukarai sea coast with calm turquoise waters under peaceful morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "இராமநாதபுரம் இரயில் & பேருந்து தொடர்பு!",
+      "spoken_tamil": "இராமநாதபுரம் இரயில் நிலையமும் பேருந்து நிலையமும் பத்து கிலோமீட்டர் தொலைவில் உள்ளன. மதுரை விமான நிலையம் நூற்று இருபத்தைந்து கிலோமீட்டரில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic coastal highway of Ramanathapuram lined with palm groves leading gently toward Thiruppullani temple gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பாதுகாப்பான யாத்திரை & உடை மரபு!",
+      "spoken_tamil": "சேதுக்கரை தரிசனத்திற்குப் பின் பாரம்பரிய உடையில் கோயிலுக்குள் சென்று தர்ப்பசயன இராமரைத் தரிசிப்பது மிகவும் சிறப்பானது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, devotees pathway shaded by coastal trees approaching weathered stone gateway and tall flagstaff, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தேவிபட்டினம் நவபாஷாண நவக்கிரகத் தலம்!",
+      "spoken_tamil": "இருபத்தைந்து கிலோமீட்டரில் உள்ள தேவிபட்டினத்தில் இராமபிரான் பிரதிஷ்டை செய்த நவபாஷாண நவக்கிரகங்களைக் கடல் நீரில் இறங்கி வழிபடுகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred stone Navagraha pillars standing peacefully in calm shallow coastal waters of Devipattinam bathed in sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உத்தரகோசமங்கை மரகத நடராஜர் திருக்கோயில்!",
+      "spoken_tamil": "பதினெட்டு கிலோமீட்டரில் உள்ள உத்தரகோசமங்கையில் திருவாசகம் போற்றும் தொன்மையான ஆலயத்தில் ஆறு அடி மரகத நடராஜர் அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient granite temple courtyard and towering stone spire of Uthirakosamangai glowing in warm afternoon golden light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை எட்டு முதல் பதினொன்று வரை அமைதி தரிசனம்!",
+      "spoken_tamil": "காலை எட்டு முதல் பதினொன்று மணிக்குள் சென்றால் சேதுக்கரை நீராடலோடு காலசந்தி பூஜை தரிசனத்தையும் இனிதே பெறலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sunlit stone steps beside sacred temple tank framed by blooming red hibiscus and green coconut fronds, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஆதிஜெகந்நாதன் & இராமபிரான் திருவருள்!",
+      "spoken_tamil": "ஆதிஜெகந்நாதப் பெருமாளும் தர்ப்பசயன இராமரும் உங்கள் குடும்பத்தில் ஒற்றுமையும் நலமும் அருளட்டும். ஜெய் ஸ்ரீராம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, luminous evening twilight over Thiruppullani temple gopuram glowing peacefully beside tranquil temple water, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-14",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "எறிபத்த நாயனாரின் அறச்சீற்றம்",
+  "temple_name_ta": "எறிபத்த நாயனாரின் அறச்சீற்றம்",
+  "temple_name_en": "Arivom Araneri (2027-01-14)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • எறிபத்த நாயனாரின் அறச்சீற்றம்",
+  "intro_blessing_ta": "கருவூர் பசுபதீஸ்வரப் பெருமான் திருவடி போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "எறிபத்த நாயனாரின் அறச்சீற்றம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-14)",
+  "wikimedia_search_queries": [
+    "Karur Pasupathieswarar Temple Karuvur"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கருவூர் எறிபத்தரின் தொண்டும் சிவகாமியாண்டாரும்",
+      "callout": "கருவூர் எறிபத்தரின் தொண்டும் சிவகாமியாண்டாரும்",
+      "caption": "கருவூர் எறிபத்தரின் தொண்டும் சிவகாமியாண்டாரும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பட்டத்து யானையின் பிழையும் அறச்சீற்றமும்",
+      "callout": "பட்டத்து யானையின் பிழையும் அறச்சீற்றமும்",
+      "caption": "பட்டத்து யானையின் பிழையும் அறச்சீற்றமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "புகழ்சோழ மன்னனின் பணிவும் சிவன் கருணையும்",
+      "callout": "புகழ்சோழ மன்னனின் பணிவும் சிவன் கருணையும்",
+      "caption": "புகழ்சோழ மன்னனின் பணிவும் சிவன் கருணையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அநீதிக்கு எதிராகத் துணிந்து நிற்கும் பண்பு",
+      "callout": "அநீதிக்கு எதிராகத் துணிந்து நிற்கும் பண்பு",
+      "caption": "அநீதிக்கு எதிராகத் துணிந்து நிற்கும் பண்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "எறிபத்த நாயனாரின் அறச்சீற்றம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், எறிபத்த நாயனாரின் அறச்சீற்றம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden sunrise lighting up the ancient stone tower of Karur Pasupathieswarar Temple beside Amaravathi river, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி முப்பதாம் நாள், வியாழக்கிழமை. வளர்பிறை சஷ்டி திதியும் உத்திரட்டாதி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred temple garden at dawn filled with blooming white jasmine, hibiscus, and brass flower baskets, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அடியார் துயர் துடைத்த கருவூர் வீரர்",
+      "spoken_tamil": "பசுபதீஸ்வரப் பெருமான் திருவடி போற்றி! கருவூரில் வாழ்ந்த எறிபத்த நாயனார், சிவனடியார்களுக்குத் தீங்கு நேர்ந்தால் உடனே தடுத்துத் துடைக்கும் வீரத்தொண்டர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic resolute Chola-era temple devotee carrying a traditional ceremonial steel axe walking steadily along stone temple walls, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சிவகாமியாண்டாரின் தினசரி பூசைத் தொண்டு",
+      "spoken_tamil": "அதே ஊரில் சிவகாமியாண்டார் என்ற அடியார், தினமும் அதிகாலையில் மலர்களைப் பறித்துக் கூடையில் வைத்துப் பசுபதீஸ்வரர் பூசைக்குக் கொண்டு செல்வார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic gentle elderly Shaivite devotee carefully picking fresh jasmine and vilva leaves into a woven bamboo basket in morning mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மதம்பிடித்த பட்டத்து யானையின் அடாத செயல்",
+      "spoken_tamil": "ஒரு மகாநவமி நாளில் ஆலயத்திற்கு வந்த சிவகாமியாண்டாரின் பூக்கூடையை, புகழ்சோழ மன்னனின் பட்டத்து யானை பறித்துப் பூக்களை மண்ணில் சிதறடித்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dramatic street scene outside an ancient temple wall where a decorated royal temple elephant scatters bright flowers from a fallen basket, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிவகாமியாண்டாரின் கண்ணீரும் வேதனையும்",
+      "spoken_tamil": "இறைவன் பூசை மலர்கள் சிதறினவே எனக் கதறி அழுத முதியவரின் அழுகுரல் கேட்டு, எறிபத்த நாயனார் மழுவேந்தி விரைந்து ஓடி வந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic distressed elderly devotee kneeling gently near scattered red and white temple blossoms on dusty stone pavement, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அநீதி கண்டு எழுந்த தர்மச் சீற்றம்",
+      "spoken_tamil": "அடியாருக்கு அவமரியாதை நடந்ததைக் கண்ட எறிபத்தர், பட்டத்து யானை என்றும் அரசனின் உடைமை என்றும் அஞ்சாமல் யானையையும் பாகர்களையும் தண்டித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic intense sunlit stone courtyard where a fearless defender stands firmly protecting an elderly devotee, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தவறுக்குத் தலைவணங்கிய புகழ்சோழர்",
+      "spoken_tamil": "செய்தி அறிந்து ஓடி வந்த புகழ்சோழ மன்னன், நடந்த அநியாயத்தை அறிந்ததும் சினம் தணிந்து, என் யானை தவறு செய்தால் நானே பொறுப்பு எனப் பணிந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dignified Chola king dismounting swiftly from his horse with bowed head and folded hands in deep humility, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தன்னையே தண்டிக்க உடைவாள் நீட்டிய மன்னன்",
+      "spoken_tamil": "என் யானை பிழைக்கு என்னையும் வெட்டி அறத்தைக் காப்பாற்றுங்கள் எனத் தன் உடைவாளை நீட்டிய மன்னனின் பணிவு கண்டு எறிபத்தர் மனம் உருகினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic solemn emotional moment as a Chola ruler kneels offering his ornate sword hilt forward in absolute accountability, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அசரீரியும் உயிர் பெற்ற திருவருளும்",
+      "spoken_tamil": "எறிபத்தரின் அறச்சீற்றத்தையும் மன்னனின் பணிவையும் மெச்சி, பசுபதீஸ்வரர் அசரீரியாக அருள் புரிந்து யானையையும் பாகர்களையும் உயிர்ப்பித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden beam of heavenly light descending onto a tranquil temple street restoring peace and joy among citizens, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நந்தவனத்தில் மீண்டும் மலர்ந்த பூசை",
+      "spoken_tamil": "மன்னனும் எறிபத்தரும் சிவகாமியாண்டாரும் அன்போடு கரம் கோர்க்க, மீண்டும் புதிய மலர்களோடு ஆலய வழிபாடு சிறப்பாக நடைபெற்றது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic joyful morning temple procession with a freshly filled flower basket entering Karur Pasupathieswarar sanctum, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சீற்றம் கூட அறத்தின் வடிவான வரலாறு",
+      "spoken_tamil": "சுயநலத்திற்காக அல்லாமல் நிரபராதிக்கு நேர்ந்த அவமரியாதையைத் தடுக்க எழுந்த சீற்றம் கூட இறைவனுக்கு உகந்த தொண்டானதை இச்சரிதம் காட்டுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene close-up of ancient Chola stone pillars carved with lotus motifs glowing in soft afternoon sun, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அநீதியைக் கண்டு ஒதுங்காத பொறுப்பு",
+      "spoken_tamil": "இக்கால வாழ்விற்கு இக்கதை தரும் பாடம் இதுதான். நம் கண் முன்னால் எளியவருக்கு அநியாயம் நடக்கும்போது நமக்கென்ன என்று ஒதுங்கக் கூடாது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic bright lamp glowing steadily in a quiet South Indian temple corridor symbolizing moral courage, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வீட்டிலும் பணியிலும் பொறுப்பேற்கும் பண்பு",
+      "spoken_tamil": "புகழ்சோழ மன்னனைப் போல, நம் குடும்பத்தாரோ பணியாளர்களோ தவறு செய்தால் நியாயப்படுத்தாமல் பொறுப்பேற்றுத் திருத்தத் தெரிந்திருக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm family discussion around a carved wooden table bathed in gentle morning window light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பதவி பலத்தை மதிக்காத சம நீதி",
+      "spoken_tamil": "பணியிடத்தில் அதிகாரத்தில் இருப்பவர்கள் தவறு செய்தாலும், அஞ்சாமல் நாகரிகமாகவும் தைரியமாகவும் நியாயத்தைச் சுட்டிக்காட்ட வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional stone archway framing a sunlit straight temple pathway with clean granite flooring, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அறச்சீற்றத்திற்கும் முன்கோபத்திற்கும் உள்ள வேறுபாடு",
+      "spoken_tamil": "சுயநலத்திற்காகக் கத்துவது முன்கோபம். ஆனால் பிறர் நலனுக்காகவும் நீதிக்காகவும் அமைதியான உறுதியோடு குரல் கொடுப்பதே அறச்சீற்றமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil Amaravathi river flowing steadily beside ancient stone ghats under clear morning sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய நியாயக் குரல் பயிற்சி",
+      "spoken_tamil": "இன்று நாம் கடைப்பிடிக்க வேண்டிய பண்பு இதுதான். எங்காவது அநீதியையோ அவமரியாதையையோ கண்டால் மௌனமாக இருக்காமல் நியாயமாகக் குரல் கொடுப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic compassionate citizens helping an elderly vendor gather fallen fresh flowers neatly at a sunny market corner, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நமது பிழையை ஒப்புக்கொள்ளும் பெருமை",
+      "spoken_tamil": "அதோடு நம்மால் யாருக்காவது மனவருத்தம் ஏற்பட்டிருந்தால், தயங்காமல் மன்னிப்புக் கேட்டுப் பொறுப்பேற்கும் புகழ்சோழரின் குணத்தையும் வளர்ப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic fresh bilva leaves and fragrant jasmine buds arranged on a clean brass plate for peaceful evening pooja, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கரூர் பசுபதீஸ்வரர் திருக்கோவில்",
+      "spoken_tamil": "கரூர் நகரத்தில் அமராவதி கரையில் உள்ள பசுபதீஸ்வரர் திருக்கோவிலுக்குச் சென்று, எறிபத்த நாயனாரையும் பெருமானையும் வழிபட்டு வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic twilight panorama of Karur Pasupathieswarar Temple gopuram and stone mandapam illuminated by temple lights, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "தவறைக் கண்டால் துணிந்து நியாயத்தின் பக்கம் நிற்பவர்களுக்கும் தவறைத் திருத்திக் கொள்பவர்களுக்கும் இறையருள் துணையாகும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden temple pond mirroring flickering oil lamps and tranquil night sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

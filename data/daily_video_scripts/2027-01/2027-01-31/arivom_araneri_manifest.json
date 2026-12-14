@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-31",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஔவையாரும் சுட்ட பழமும்",
+  "temple_name_ta": "ஔவையாரும் சுட்ட பழமும்",
+  "temple_name_en": "Arivom Araneri (2027-01-31)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • ஔவையாரும் சுட்ட பழமும்",
+  "intro_blessing_ta": "ஆணவமற்ற கல்விப் பண்பும் திருத்தணி வேலவனின் பேரறிவும் நம் உள்ளத்தில் என்றும் மலரட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "ஔவையாரும் சுட்ட பழமும் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-31)",
+  "wikimedia_search_queries": [
+    "Thiruttani Subramanya Swamy Temple Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நாவல் மரத்தடிச் சந்திப்பு",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சிறுவனாக வந்த முருகனின் விடுகதைக் கேள்வி",
+      "callout": "சிறுவனாக வந்த முருகனின் விடுகதைக் கேள்வி",
+      "caption": "சிறுவனாக வந்த முருகனின் விடுகதைக் கேள்வி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "சுட்ட பழம் தந்த ஞானம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "மண் ஒட்டிய பழத்தை ஊதியதால் உடைந்த கர்வம்",
+      "callout": "மண் ஒட்டிய பழத்தை ஊதியதால் உடைந்த கர்வம்",
+      "caption": "மண் ஒட்டிய பழத்தை ஊதியதால் உடைந்த கர்வம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "கல்வியும் பணிவும் என்ற அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கல்லாதது உலகளவு என்ற தன்னடக்கப் பாடம்",
+      "callout": "கல்லாதது உலகளவு என்ற தன்னடக்கப் பாடம்",
+      "caption": "கல்லாதது உலகளவு என்ற தன்னடக்கப் பாடம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "புதிய கற்றலும் திருத்தணியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நாளும் கற்கும் ஆர்வமும் திருத்தணி முருகன் தரிசனமும்",
+      "callout": "நாளும் கற்கும் ஆர்வமும் திருத்தணி முருகன் தரிசனமும்",
+      "caption": "நாளும் கற்கும் ஆர்வமும் திருத்தணி முருகன் தரிசனமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஔவையாரும் சுட்ட பழமும்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், ஔவையாரும் சுட்ட பழமும் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, majestic Thiruttani hill Subramanya Swamy temple gopuram rising gracefully beneath golden sunrise clouds and serene morning mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள் குறிப்பு",
+      "spoken_tamil": "இன்று தை பதினேழுஆம் நாள், ஞாயிற்றுக்கிழமை. தேய்பிறை தசமி திதியும் அனுஷம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful brass oil lamp glowing softly beside ancient Tamil palm leaf bundles and fresh white flowers on stone slab, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தமிழ் மூதாட்டி ஔவையார்",
+      "spoken_tamil": "தமிழ் மண்ணில் மன்னர்களும் புலவர்களும் போற்றிய பெரும் மூதாட்டி ஔவையார், தம் இனிய பாடல்களால் எங்கும் புகழ்பெற்று விளங்கினார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene rural South Indian tree-lined earthen pathway dappled in warm midday golden sunshine near quiet green fields, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அறிவின் சிறிய மயக்கம்",
+      "spoken_tamil": "மக்கள் எல்லாரும் தம் புலமையைப் பாராட்டியதால், தமக்குத் தெரியாதது இனி உலகில் எதுவும் இல்லை என்ற மெல்லிய பெருமிதம் ஔவையார் மனதில் எழுந்தது.",
+      "gflow_prompt": "Widescreen cinema still, towering ancient jamun tree with lush dark green foliage casting cool inviting shade over warm sandy earth, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "நாவல் மரத்தடிச் சந்திப்பு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நாவல் மரத்தடியில் இளைப்பாறல்",
+      "spoken_tamil": "ஒரு வெயில் நாளில் ஔவையார் களைப்புத் தீர ஒரு பெரிய நாவல் மரத்தின் நிழலில் அமர்ந்தார். அப்போது மரக்கிளையில் ஒரு ஆடு மேய்க்கும் சிறுவன் உட்கார்ந்திருந்தான்.",
+      "gflow_prompt": "Widescreen cinema still, lush leafy branches of a wild jamun tree laden with glossy dark purple ripe fruits glowing in warm dappled sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "நாவல் மரத்தடிச் சந்திப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிறுவனின் குறும்புக் கேள்வி",
+      "spoken_tamil": "வேலவனே அந்தச் சிறுவன் வடிவில் வந்திருந்தான். களைத்திருந்த ஔவையாரைப் பார்த்துப் பாட்டி, உங்களுக்குச் சுட்ட பழம் வேண்டுமா, சுடாத பழம் வேண்டுமா என்று கேட்டான்.",
+      "gflow_prompt": "Widescreen cinema still, close artistic view of rich purple jamun berries hanging quietly against blue summer sky amidst bright green leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "நாவல் மரத்தடிச் சந்திப்பு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "புலமைக்குப் புரியாத விடுகதை",
+      "spoken_tamil": "நாவல் பழத்தில் சுட்ட பழம் எங்கே இருக்கப் போகிறது என்று குழம்பிய ஔவையார், சரி தம்பி சுட்ட பழத்தையே கொடு என்று சிரித்தபடி கேட்டார்.",
+      "gflow_prompt": "Widescreen cinema still, quiet sunlit country path beneath broad boughs with soft breeze stirring fallen leaves across clean golden sand, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "நாவல் மரத்தடிச் சந்திப்பு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மண்ணில் விழுந்த பழங்கள்",
+      "spoken_tamil": "உடனே அந்தச் சிறுவன் மேலேயிருந்து கிளையை வேகமாக ஆட்ட, பழுத்திருந்த கரிய நாவல் பழங்கள் எல்லாம் கீழே இருந்த சூடான மணலில் உதிர்ந்து விழுந்தன.",
+      "gflow_prompt": "Widescreen cinema still, ripe dark purple jamun fruits resting gently on fine warm golden village sand illuminated by bright afternoon light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "சுட்ட பழம் தந்த ஞானம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மண் போக ஊதிய நொடி",
+      "spoken_tamil": "கீழே விழுந்த பழத்தில் மணல் ஒட்டியிருந்ததால், ஔவையார் ஒரு பழத்தை எடுத்துச் சாப்பிடும் முன் மணல் போக வாயால் பூ பூ என்று மெதுவாக ஊதினார்.",
+      "gflow_prompt": "Widescreen cinema still, golden afternoon sunlight slanting gently across a tranquil clay vessel and fresh dark berries on woven palm leaf, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "சுட்ட பழம் தந்த ஞானம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிறுவனின் ஞானச் சிரிப்பு",
+      "spoken_tamil": "பார்த்தீர்களா பாட்டி, பழம் சுடுவதால்தானே நீங்கள் ஊதி ஆற வைக்கிறீர்கள் என்று சிறுவன் நகைச்சுவையாகக் கேட்டதும் ஔவையார் திகைத்துப் போனார்.",
+      "gflow_prompt": "Widescreen cinema still, radiant celestial golden rays bursting softly through lush tree branches onto a quiet stone milestone along a rural path, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "சுட்ட பழம் தந்த ஞானம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கண்கலங்கிப் பாடிய உண்மை",
+      "spoken_tamil": "வந்தது ஆறுமுகத் தெய்வமே என உணர்ந்த ஔவையார், தம் கர்வம் முழுதும் கரைந்து, கற்றது கைம்மண் அளவு கல்லாதது உலகளவு என மனம் உருகி வணங்கினார்.",
+      "gflow_prompt": "Widescreen cinema still, sacred glowing mountain shrine arch bathed in golden evening light with swirling white jasmine garlands and camphor glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "சுட்ட பழம் தந்த ஞானம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "எளிய சிறுவனும் குருவே",
+      "spoken_tamil": "நாம் எவ்வளவு பெரிய அறிவாளியாக இருந்தாலும், ஒரு சின்னச் சிறுவனிடமிருந்து கூடக் கற்றுக்கொள்ள விஷயம் இருக்கிறது என்பதே முருகன் தந்த பாடம்.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian stone library courtyard with open carved wooden shelves and warm natural daylight illuminating ancient scrolls, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "கல்வியும் பணிவும் என்ற அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கர்வமே வளர்ச்சியின் தடை",
+      "spoken_tamil": "நம் வாழ்விலும் ஒரு துறையில் சின்ன வெற்றி அல்லது பட்டம் கிடைத்தவுடன், எனக்கு எல்லாம் தெரியும் என்ற கர்வம் வந்தால் அன்றே நம் வளர்ச்சி நின்றுவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, calm sunlit courtyard with a flowing terracotta water pitcher pouring gently into a wide brass bowl beside green ferns, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "கல்வியும் பணிவும் என்ற அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நிறைகுடம் தளும்பாது",
+      "spoken_tamil": "உண்மையான அறிவு என்பது ஆணவத்தைத் தராது, அது இன்னும் அடக்கத்தையும் கற்கும் ஆர்வத்தையும்தான் தரும். நிறைகுடம் எப்போதும் தளும்புவதில்லை அல்லவா?",
+      "gflow_prompt": "Widescreen cinema still, brimming polished brass kalasam pot filled with crystal clear water reflecting quiet sky without a single ripple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "கல்வியும் பணிவும் என்ற அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "எவரிடமும் கற்கும் மனம்",
+      "spoken_tamil": "வயதில் இளையவரோ அனுபவத்தில் எளியவரோ யார் நல்ல கருத்தைச் சொன்னாலும், ஈகோ பார்க்காமல் அதை மனதார ஏற்றுக் கொள்ளும் பண்பு வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, warm serene sunlit verandah with wooden desk, clean white notebook, brass inkpot, and morning blossoms swaying outside, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "கல்வியும் பணிவும் என்ற அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்நாள் மாணவன்",
+      "spoken_tamil": "இறுதி மூச்சு வரை தன்னை ஒரு மாணவனாக நினைத்து வாழ்பவர்கள்தான் எந்தக் காலத்திலும் மனதளவில் இளமையாகவும் தெளிவாகவும் இருக்கிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful banyan tree grove bathed in soft golden evening rays as tranquil village paths glow warmly beneath green leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "புதிய கற்றலும் திருத்தணியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய கற்றல் பயிற்சி",
+      "spoken_tamil": "இன்று ஒரு நல்ல விஷயத்தைப் புதிதாகக் கற்றுக்கொள்ளுங்கள். அது ஒரு நல்ல திருக்குறளாக இருக்கலாம், அல்லது புதிய திறனாகக் கூட இருக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful desk beside an open traditional window overlooking green coconut palms illuminated by warm glowing study lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "புதிய கற்றலும் திருத்தணியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அறிவைப் பெருக்கும் பணிவு",
+      "spoken_tamil": "தினமும் ஒரு புது செய்தியைப் பணிவுடன் கற்றுக்கொள்ளும்போது, நம் மூளையும் சுறுசுறுப்பாகும், உள்ளத்தில் ஞான ஒளியும் நாளுக்கு நாள் வளரும்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil lotus pond reflecting soft twilight indigo sky and distant warm temple lantern glow on gentle ripples, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "புதிய கற்றலும் திருத்தணியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருத்தணி சுப்பிரமணிய சுவாமி",
+      "spoken_tamil": "ஞானமும் அமைதியும் தரும் தலமான திருத்தணி சுப்பிரமணிய சுவாமி திருக்கோவிலுக்குச் சென்று, தணிகை மலை வேலவனை மனதாரத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, sacred Thiruttani hilltop Subramanya Swamy temple carved granite steps glowing warmly with evening lamps under twilight stars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "புதிய கற்றலும் திருத்தணியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "கர்வம் அகற்றும் கல்விப் பணிவும் தணிகை முருகனின் திருவருளும் நம் எல்லோர் இல்லத்திலும் அறிவையும் இன்பத்தையும் பெருக்கட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen cinema still, serene golden Murugan temple sanctum threshold adorned with fresh flower garlands and warm glowing brass deepam flames, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

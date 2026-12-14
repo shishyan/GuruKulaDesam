@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-20_thiruvathirai_nataraja_sabapathy",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவாதிரை • தில்லை நடராஜப் பெருமான்",
+  "temple_name_ta": "நன்றி மறவோம்! • திருவாதிரை தில்லை நடராஜப் பெருமான் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - thiruvathirai_nataraja_sabapathy (2027-01-20)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • திருவாதிரை • தில்லை நடராஜப் பெருமான்",
+  "intro_blessing_ta": "திருச்சிற்றம்பலம்! தில்லை அம்பலவாணனின் ஆனந்தத் தாண்டவ அருள் நிறையட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-20)",
+  "wikimedia_search_queries": [
+    "Chola bronze Shiva Nataraja cosmic dance Tamil Nadu museum sculpture"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Chidambaram & Cosmic Dance",
+      "act_ta": "தில்லைச் சிற்றம்பலமும் ஐந்தொழில் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "நம் இதயத் துடிப்பாய் இயங்கும் நடராஜன்!",
+      "callout": "நம் இதயத் துடிப்பாய் இயங்கும் நடராஜன்!",
+      "caption": "நம் இதயத் துடிப்பாய் இயங்கும் நடராஜன்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று கால மற்றும் நன்றிக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "காலக் கடனும் மனக் கலக்கமும் நீங்கும்!",
+      "callout": "காலக் கடனும் மனக் கலக்கமும் நீங்கும்!",
+      "caption": "காலக் கடனும் மனக் கலக்கமும் நீங்கும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Thiruvasagam",
+      "act_ta": "மூல மந்திரமும் மாணிக்கவாசகர் திருவாசகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "முத்தனே முதல்வா திருவாசகத் தேன்!",
+      "callout": "முத்தனே முதல்வா திருவாசகத் தேன்!",
+      "caption": "முத்தனே முதல்வா திருவாசகத் தேன்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Dawn Vibhuti & Service Gratitude",
+      "act_ta": "திருநீறு தியானமும் நேரத்தைப் போற்றும் அறமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "காலத்தை வீணாக்காத நன்றியுணர்வு அறம்!",
+      "callout": "காலத்தை வீணாக்காத நன்றியுணர்வு அறம்!",
+      "caption": "காலத்தை வீணாக்காத நன்றியுணர்வு அறம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Thiruvathirai & Heartbeat Rhythm",
+      "act_ta": "திருவாதிரையும் இதயத் துடிப்பின் தாளமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவாதிரை தில்லை நடராஜர் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், திருவாதிரை மற்றும் மிருகசீரிடம் அதிபதியான தில்லை நடராஜப் பெருமான் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, Chola bronze Lord Shiva Nataraja inside Chidambaram golden hall surrounded by radiant arch of flames, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Thiruvathirai & Heartbeat Rhythm",
+      "act_ta": "திருவாதிரையும் இதயத் துடிப்பின் தாளமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று தை ஆறாம் நாள், புதன்கிழமை. வளர்பிறை திரயோதசி திதியும் மிருகசீரிடம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனிதப் பொழுதில் காலத்தையும் நமது உயிர்த் துடிப்பையும் இயக்கும் அம்பலவாணனுக்கு நன்றி செலுத்துவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, majestic golden roof of Chidambaram temple mandapam bathed in serene Margazhi dawn light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Thiruvathirai & Heartbeat Rhythm",
+      "act_ta": "திருவாதிரையும் இதயத் துடிப்பின் தாளமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நம் மார்பில் துடிக்கும் ஆனந்தத் தாண்டவம்",
+      "spoken_tamil": "கோள்களின் சுழற்சியையும், நாம் உறங்கும் போதும் விழிக்கும் போதும் துடிக்கும் இதயத் தாளத்தையும் நடராஜப் பெருமானே இயக்குகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of intricate Chola bronze Nataraja hand mudra holding damaru drum illuminated by warm oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Thiruvathirai & Heartbeat Rhythm",
+      "act_ta": "திருவாதிரையும் இதயத் துடிப்பின் தாளமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஐந்தொழிலால் காக்கும் பெருங்கருணை",
+      "spoken_tamil": "படைத்தல், காத்தல், ஒடுக்குதல், மறைத்தல், அருளல் என ஐந்தொழிலால் காக்கும் தில்லை அம்பலத்தானுக்கு நன்றி சொல்வதே இயல்பான அறம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, glowing brass kuthuvilakku lamps flanking white Kondrai and rudraksha garlands in stone hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Chidambaram & Cosmic Dance",
+      "act_ta": "தில்லைச் சிற்றம்பலமும் ஐந்தொழில் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தில்லைச் சிற்றம்பலத்தின் புராணப் பெருமை",
+      "spoken_tamil": "பதஞ்சலி முனிவரும் வியாக்கிரபாதரும் தவம் இயற்ற, இறைவன் தில்லை வனத்தில் ஆனந்தத் தாண்டவம் ஆடித் தரிசனம் தந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient carved granite pillars of Chidambaram thousand-pillar hall in peaceful morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Chidambaram & Cosmic Dance",
+      "act_ta": "தில்லைச் சிற்றம்பலமும் ஐந்தொழில் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அணுவிற்குள்ளும் பிரபஞ்சத்திற்குள்ளும் நடனம்",
+      "spoken_tamil": "வான வெளியைச் சிதம்பர ரகசியமாகவும், மனித இதயத்தைச் சிற்றம்பலமாகவும் கொண்டு இறைவன் நிறைந்திருக்கிறான் என ஞானிகள் பாடினர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene sanctum curtain adorned with golden bilva garland and flickering camphor flame, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Chidambaram & Cosmic Dance",
+      "act_ta": "தில்லைச் சிற்றம்பலமும் ஐந்தொழில் கருணையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவாதிரை ஆருத்ரா தரிசன மரபு",
+      "spoken_tamil": "மார்கழித் திருவாதிரையில் திருவெம்பாவையும் திருவாசகமும் முழங்க, தில்லை நடராஜனைத் தரிசிப்பது தமிழர்களின் தொன்மையான மரபாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional bronze vessels with warm Tiruvathirai kali offering and kondrai flowers before shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Chidambaram & Cosmic Dance",
+      "act_ta": "தில்லைச் சிற்றம்பலமும் ஐந்தொழில் கருணையும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "காலத்தை மதிப்பதே இறை நன்றி",
+      "spoken_tamil": "நமக்குக் கிடைத்த ஒவ்வொரு நொடியும் இறைவன் தந்த கொடை என்பதை உணர்ந்து காலத்தை நல்வழியில் பயன்படுத்துவதே உண்மையான நன்றியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, dramatic dawn sunbeams shining through carved stone temple lattice onto floor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று கால மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அம்பலவாணன் அருளால் தீரும் கடன்கள்",
+      "spoken_tamil": "நடராஜப் பெருமானை நன்றியோடு நினைந்து போற்றுவதால், நம் வாழ்வில் தொடரும் மூன்று முக்கிய நன்றிக் கடன்கள் மெல்ல நிவர்த்தியாகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, warm oil lamps glowing steadily along granite mandapam corridor in quiet morning, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று கால மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் உயிர்த் துடிப்பு தேவ கடன்",
+      "spoken_tamil": "முதலாவதாக, இமைப்பொழுதும் சோராது நம் இதயத் துடிப்பையும் கால ஓட்டத்தையும் இயக்கி அருளும் பரம்பொருளுக்குரிய தேவ கடன் தீரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of brass pancha-arati lamp burning cleanly beside rudraksha beads and sacred ash, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று கால மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் காலமும் கலையும்",
+      "spoken_tamil": "இரண்டாவதாக, காலத்தை வீணடித்ததாலும் கலை மற்றும் மெய்யறிவைப் போற்ற மறந்ததாலும் சேரும் கர்மக் கடனும் மனக்கலக்கமும் விலகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Tamil temple relief of classical dance posture illuminated by gentle golden light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Karmic Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று கால மற்றும் நன்றிக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் ஆணவ தோஷ நீக்கம்",
+      "spoken_tamil": "மூன்றாவதாக, ஆணவத்தால் பிற உயிர்களின் முன்னேற்றத்திற்குத் தடையாக நின்ற செய்ந்நன்றி தோஷம் நீங்கி உள்ளத்தில் அமைதி நிறையும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene temple courtyard lotus tank reflecting dawn sky with calm ripples, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Thiruvasagam",
+      "act_ta": "மூல மந்திரமும் மாணிக்கவாசகர் திருவாசகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நடராஜப் பெருமான் மூல மந்திரம்",
+      "spoken_tamil": "இப்போது இதயத்தை உணர்ந்து, ஓம் நமசிவாய. திருச்சிற்றம்பலம். ஓம் சபாபதயே நமஹ என்ற திருநாமத்தை அமைதியாகச் சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, glowing brass Nataraja miniature resting on wooden altar with soft incense mist, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Thiruvasagam",
+      "act_ta": "மூல மந்திரமும் மாணிக்கவாசகர் திருவாசகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாணிக்கவாசகர் அருளிய திருவாசகம்",
+      "spoken_tamil": "எட்டாம் திருமுறையான திருவாசகத்தில் மாணிக்கவாசகர் பெருமான் அருட்பத்து பகுதியில் அம்பலவாணனை உருக்கமாக அழைத்துப் பாடியுள்ளார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola bronze image of Saint Manikkavasagar holding palm-leaf Thiruvasagam manuscript, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Thiruvasagam",
+      "act_ta": "மூல மந்திரமும் மாணிக்கவாசகர் திருவாசகமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "முத்தனே முதல்வா திருவாசகப் பாடல்",
+      "spoken_tamil": "முத்தனே முதல்வா முக்கணா முனிவா மொட்டறா மலர்பறித் திறைஞ்சிப் பத்தியாய் நினைந்து பரவுவார் தமக்குப் பரகதி கொடுத்தருள் செய்யும் சித்தனே செல்வத் திருப்பெருந் துறையில் செழுமலர்க் குருந்தமே வியசீர் அத்தனே அடியேன் ஆதரித் தழைத்தால் அதெந்துவே என்றரு ளாயே.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, majestic darshan of Sivakamasundari and Nataraja bronze idols lit by towering oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Thiruvasagam",
+      "act_ta": "மூல மந்திரமும் மாணிக்கவாசகர் திருவாசகமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பிறவித் தளை கரைக்கும் திருவாசகப் பொருள்",
+      "spoken_tamil": "மலர் தூவி பக்தியோடு அழைக்கும் அடியார்களுக்குப் பரகதி அருளும் சித்தனாம் நடராஜனைத் தொழுவதால் பிறவித் தளை கரைந்து அமைதி கிட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, soft rising camphor and dhoop smoke floating across ancient golden temple beams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Dawn Vibhuti & Service Gratitude",
+      "act_ta": "திருநீறு தியானமும் நேரத்தைப் போற்றும் அறமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வைகறையில் திருநீறு தியான வழிபாடு",
+      "spoken_tamil": "அதிகாலையில் நீராடித் தூய திருநீறு அணிந்து, கிழக்கு நோக்கி நெய் விளக்கேற்றித் தில்லை அம்பலவாணரை மனத்தில் தியானியுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, brass vibhuti bowl with sacred ash, bilva leaves, and lit ghee lamp facing dawn light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Dawn Vibhuti & Service Gratitude",
+      "act_ta": "திருநீறு தியானமும் நேரத்தைப் போற்றும் அறமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இதயத் துடிப்பை உணர்ந்து ஒன்பது முறை ஓதல்",
+      "spoken_tamil": "நமது ஒவ்வொரு இதயத் துடிப்பும் இறைவனின் திருநடனம் என்பதை உணர்ந்து, திருவாசக வரிகளை ஒன்பது முறை மெல்லிய குரலில் பாடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful home puja corner bathed in warm sunrise glow with flower petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Dawn Vibhuti & Service Gratitude",
+      "act_ta": "திருநீறு தியானமும் நேரத்தைப் போற்றும் அறமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நேரத்தை மதித்துச் செய்யும் தன்னலமற்ற தொண்டு",
+      "spoken_tamil": "இன்று நேரத்தை வீணாக்காமல் கடமைகளை நேர்மையுடன் செய்து, கோயில் திருப்பணிக்கோ எளியவர்க்கோ தன்னலமற்ற உதவி செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, clean South Indian temple courtyard being swept respectfully at early dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Dawn Vibhuti & Service Gratitude",
+      "act_ta": "திருநீறு தியானமும் நேரத்தைப் போற்றும் அறமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "சிற்றம்பலவன் தரும் இதய அமைதி",
+      "spoken_tamil": "நமக்குக் கற்ற கலையும் நேரமும் தந்த குருமார்களுக்கு நன்றி சொல்வோம். தில்லை நடராஜர் அருளால் உள்ளத்தில் பேரமைதி பெருகட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, radiant morning sun rising behind Chidambaram temple gopuram in serene golden sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

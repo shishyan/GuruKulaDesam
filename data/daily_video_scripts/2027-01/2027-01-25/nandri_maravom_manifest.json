@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-25_chaturthi_sankatahara_vinayagar",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சங்கடஹர சதுர்த்தி வழிபாடு",
+  "temple_name_ta": "நன்றி மறவோம்! சதுர்த்தி அதிபதி சங்கடஹர விக்னேசுவரர் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - chaturthi_sankatahara_vinayagar (2027-01-25)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • சங்கடஹர சதுர்த்தி வழிபாடு",
+  "intro_blessing_ta": "விக்னேசுவரப் பெருமானின் அருளால் உங்கள் இல்லத்தில் இடர்கள் நீங்கி மங்கலம் நிறையட்டும்.",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-25)",
+  "wikimedia_search_queries": [
+    "Ganesha Chola bronze sculpture South India temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சந்திரனின் சங்கடம் தீர்த்த சங்கடஹர சதுர்த்தி!",
+      "callout": "சந்திரனின் சங்கடம் தீர்த்த சங்கடஹர சதுர்த்தி!",
+      "caption": "சந்திரனின் சங்கடம் தீர்த்த சங்கடஹர சதுர்த்தி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "வாக்குறுதிக் கடனும் காரியத் தடைகளும் நீங்கும் வழி!",
+      "callout": "வாக்குறுதிக் கடனும் காரியத் தடைகளும் நீங்கும் வழி!",
+      "caption": "வாக்குறுதிக் கடனும் காரியத் தடைகளும் நீங்கும் வழி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருமூலரின் ஐந்து கரத்தனைக் காப்புச் செய்யுள்!",
+      "callout": "திருமூலரின் ஐந்து கரத்தனைக் காப்புச் செய்யுள்!",
+      "caption": "திருமூலரின் ஐந்து கரத்தனைக் காப்புச் செய்யுள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சந்திரோதயத் தீபமும் பசுவுக்கு அகத்திக்கீரையும்!",
+      "callout": "சந்திரோதயத் தீபமும் பசுவுக்கு அகத்திக்கீரையும்!",
+      "caption": "சந்திரோதயத் தீபமும் பசுவுக்கு அகத்திக்கீரையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சதுர்த்தி அதிபதி • சங்கடஹர விக்னேசுவரர்",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், சதுர்த்தி அதிபதியான அருள்மிகு சங்கடஹர விக்னேசுவரப் பெருமானுக்கு நன்றி செலுத்தும் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient carved granite Chola temple sanctum at dusk with Lord Sankatahara Vinayagar adorned with green arugampul and antique gold ornaments, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்சாங்கமும் சங்கடஹர சதுர்த்தியும்",
+      "spoken_tamil": "இன்று தை பதினொன்றுஆம் நாள், திங்கட்கிழமை. தேய்பிறை சங்கடஹர சதுர்த்தி திதியும் பூரம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனித நாளில், நம் முயற்சிகளை இனிதே நிறைவேற்றும் முழுமுதற் கடவுளுக்கு நன்றி சொல்லித் தொடங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, tranquil dusk courtyard with glowing standing brass nilavilakku lamps and fresh white jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரணவப் பொருளும் சிந்தனைத் தெளிவும்",
+      "spoken_tamil": "பிரணவப் பொருளாகிய விக்னேசுவரரே நம் நுண்ணறிவையும் சிந்தனைத் தெளிவையும் வாக்கின் மெய்ம்மையையும் நாள்தோறும் நெறிப்படுத்துகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene granite shrine illuminated by warm oil lamps with modakam offerings and green grass garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அக இருளையும் இடர்ப்பாடுகளையும் தகர்க்கும் அருள்",
+      "spoken_tamil": "எதிர்பாராமல் வரும் இடர்ப்பாடுகளையும் அக இருளையும் தகர்க்கும் ஆனைமுகப் பெருமானுக்கு நன்றி பாராட்டுவது மனிதர்களின் தலையாய கடமை.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, golden temple mandapam with flickering earthen lamps reflecting gently on polished dark granite pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முதன்மைக் கடவுளாக விநாயகரை வணங்கிய சிவன்",
+      "spoken_tamil": "புராண வரலாற்றில், திரிபுரத்தை வெல்லப் புறப்பட்ட சிவபெருமான் கூட விநாயகரை வணங்கிய பிறகே வெற்றியுடன் முன்னேறினார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient South Indian stone temple relief depicting divine chariot and sacred Ganesha blessing, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சந்திரனின் சாபம் தீர்த்த சதுர்த்தி இரவு",
+      "spoken_tamil": "தன் பிழை உணர்ந்து வருந்திய சந்திரனுக்குச் சதுர்த்தி இரவில் விநாயகர் அருள்புரிந்ததாலே, அது சங்கடஹர சதுர்த்தி எனப் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, twilight temple lotus tank under rising evening moon illuminated by brass lamps along stone steps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "விநாயகப் பெருமானின் மாங்கனி ஞானம்",
+      "spoken_tamil": "அம்மையப்பரே உலகம் என்று வலம் வந்து ஞானப்பழம் பெற்றதன் வழியே, பெற்றோரைப் போற்றும் பண்பை விநாயகர் உலகுக்கு உணர்த்தினார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, classic Chola bronze Vinayagar with warm sandalwood paste and fragrant kadamba garlands in sanctum lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தடைகள் நீங்கும் நம்பிக்கை",
+      "spoken_tamil": "எந்தத் தடையிலும் தவிக்கும்போது சங்கடஹர விக்னேசுவரரை நினைத்து நன்றி சொன்னால், மலை போன்ற துயரமும் பனி போல விலகும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene dusk light fading behind an ornate Tamil temple gopuram lit with warm lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இறைவனுக்கும் பெரியோருக்கும் கொடுத்த வாக்குக் கடன்",
+      "spoken_tamil": "முதலாவதாக, இறைவனுக்கும் பெரியோருக்கும் அளித்த நல்வாக்குறுதிகளைக் காலத்தே நிறைவேற்றாமல் விட்ட சங்கல்பக் கடனை இத்தெய்வம் தீர்க்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, clean traditional prayer niche with brass lamp, betel leaves, and coconut offering, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பாதியில் கைவிட்ட நற்காரியத் தடைகள்",
+      "spoken_tamil": "இரண்டாவதாக, நற்காரியங்களைத் தொடங்கிப் பாதியில் கைவிட்ட கர்மத் தடைகளும் உலகியல் இடர்ப்பாட்டுக் கடன்களும் சதுர்த்தி நன்றியால் விலகும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, tranquil granite courtyard with brass kuthuvilakku burning steadily beside fresh white flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முதற்கடவுளை மறந்து ஆணவத்தால் செயல்பட்ட கடன்",
+      "spoken_tamil": "மூன்றாவதாக, முதற்கடவுளை மறந்து ஆணவத்தால் செயல்பட்ட தேவ கடனைப் போக்கி, குடும்பத்தில் நிலையான மங்கல ஓட்டத்தை அருள்வார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, peaceful household altar glowing softly with sandalwood incense and fresh green arugampul, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நேர்மையோடு நிறைவேற்றும் சங்கல்ப உறுதி",
+      "spoken_tamil": "நிலுவையில் உள்ள நல்வாக்குறுதிகளை நேர்மையுடன் நிறைவேற்ற உறுதி பூண்டாலே, விநாயகரின் அருட்கவசம் நம்மைக் காக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene twilight sky over sacred temple courtyard lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சங்கடஹர விக்னேசுவரர் நன்றி மந்திரம்",
+      "spoken_tamil": "இன்று அமைதியாகச் சொல்ல வேண்டிய நன்றி மந்திரம்... ஓம் கம் கணபதயே நமஹ... ஓம் சங்கடஹர விக்னேசுவராய நமஹ.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of glowing sesame-oil lamp beside fresh green grass sprigs and white jasmine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருமூலர் அருளிய திருமந்திரக் காப்புச் செய்யுள்",
+      "spoken_tamil": "இதோடு, திருமூலர் பத்தாம் திருமுறையாகிய திருமந்திரத்தின் காப்புச் செய்யுளாக அருளிய பாடலை நாம் சேர்ந்து சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient palm-leaf manuscript resting neatly beside glowing brass lamp and sandalwood cup, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஐந்து கரத்தனை யானை முகத்தனை",
+      "spoken_tamil": "ஐந்து கரத்தனை யானை முகத்தனை, இந்தின் இளம்பிறை போலும் எயிற்றனை, நந்தி மகன்தனை ஞானக் கொழுந்தினைப், புந்தியில் வைத்தடி போற்றுகின்றேனே.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, majestic dark stone Lord Ganesha wearing silver crescent crown ornament in warm evening temple light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஞானக் கொழுந்தை உள்ளத்தில் போற்றும் பொருள்",
+      "spoken_tamil": "ஐந்து திருக்கரங்களையும் இளம்பிறை தந்தத்தையும் கொண்ட ஞானக் கொழுந்தை உள்ளத்தில் போற்றினால் காரியத் தடைகள் நீங்கும் என்பதே பொருள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, warm golden camphor glow illuminating carved temple stone pillars and floral garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சந்திரோதய வேளையில் அருகம்புல் தீப வழிபாடு",
+      "spoken_tamil": "மாலைச் சந்திரோதய வேளையில் நல்லெண்ணெய் அல்லது நெய் தீபம் ஏற்றி, அருகம்புல்லும் வெள்ளை மலரும் சாத்தி நன்றியுடன் வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, evening prayer altar lit by pure cow-ghee lamp with green arugampul and white jasmine blossoms, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஒன்பது முறை பாராயணமும் வாக்குறுதி நிறைவேற்றமும்",
+      "spoken_tamil": "திருமந்திரக் காப்புச் செய்யுளை ஒன்பது முறை அமைதியாகப் பாராயணம் செய்து, நல்வாக்குறுதிகளை நிறைவேற்ற உறுதி பூணுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, quiet South Indian courtyard lit softly by evening lamps and moonrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பசுவுக்கு அகத்திக்கீரையும் பறவைகளுக்கு உணவும்",
+      "spoken_tamil": "பசுவுக்கு அகத்திக்கீரை கொடுத்து, பறவைகளுக்கும் எளிய உயிர்களுக்கும் இனிப்பு கலந்த அரிசி உணவு அளித்துப் பூதக் கடனைத் தணியுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, gentle cow receiving fresh green leaves and clean bowl of sweet rice placed respectfully for birds, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சங்கடஹர விக்னேசுவரர் மங்கல ஆசி",
+      "spoken_tamil": "சங்கடஹர விக்னேசுவரரின் அருளால் உங்கள் இல்லத்தில் சங்கடங்கள் நீங்கி மங்கலம் பெருகட்டும். வாழ்க வளமுடன். திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene Tamil temple tower silhouetted beneath glowing evening moon and stars, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

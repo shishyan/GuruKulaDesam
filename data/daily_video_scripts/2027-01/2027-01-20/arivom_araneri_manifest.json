@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-20",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "கூன் பாண்டியன் நோய் நீங்கியது",
+  "temple_name_ta": "கூன் பாண்டியன் வெப்பு நோய் நீங்கியது",
+  "temple_name_en": "Arivom Araneri (2027-01-20)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • கூன் பாண்டியன் நோய் நீங்கியது",
+  "intro_blessing_ta": "நல்லோர் சேர்க்கையும் திருநீற்றின் அருளும் உடலுக்கும் மனதுக்கும் நலம் தரட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "கூன் பாண்டியன் நோய் நீங்கியது • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-20)",
+  "wikimedia_search_queries": [
+    "Thirugnanasambandar Madurai Meenakshi Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மன்னனின் வெப்பு நோயும் தவிப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மங்கையர்க்கரசியார் அழைப்பால் மதுரை வந்த திருஞானசம்பந்தர்",
+      "callout": "மங்கையர்க்கரசியார் அழைப்பால் மதுரை வந்த திருஞானசம்பந்தர்",
+      "caption": "மங்கையர்க்கரசியார் அழைப்பால் மதுரை வந்த திருஞானசம்பந்தர்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "மந்திரமாவது நீறு எனும் அருமருந்து",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருநீற்றுப் பதிகம் பாடி மன்னனின் கூனும் நோயும் நீக்கிய அற்புதம்",
+      "callout": "திருநீற்றுப் பதிகம் பாடி மன்னனின் கூனும் நோயும் நீக்கிய அற்புதம்",
+      "caption": "திருநீற்றுப் பதிகம் பாடி மன்னனின் கூனும் நோயும் நீக்கிய அற்புதம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "நல்லோர் நட்பின் நலப் பலன்கள்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மன வெப்பம் தணிந்து ஆரோக்கியம் பெருகும் நல்வழி",
+      "callout": "மன வெப்பம் தணிந்து ஆரோக்கியம் பெருகும் நல்வழி",
+      "caption": "மன வெப்பம் தணிந்து ஆரோக்கியம் பெருகும் நல்வழி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "திருநீறு தரிசனமும் நல்வாழ்வும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மதுரை மீனாட்சி சுந்தரேஸ்வரர் சந்நிதி அருளொளி",
+      "callout": "மதுரை மீனாட்சி சுந்தரேஸ்வரர் சந்நிதி அருளொளி",
+      "caption": "மதுரை மீனாட்சி சுந்தரேஸ்வரர் சந்நிதி அருளொளி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கூன் பாண்டியன் வெப்பு நோய் நீங்கியது!",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், கூன் பாண்டியன் வெப்பு நோய் நீங்கியது என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone arches of Madurai Meenakshi Sundareswarar Temple glowing in soft morning mist with tall brass deepam lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய திருநாள் பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று தை ஆறாம் நாள், புதன்கிழமை. வளர்பிறை திரயோதசி திதியும் மிருகசீரிடம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Photorealistic sacred palm leaf almanac with sandalwood beads and pure white vibhuti ash in a small silver bowl beside warm lamp glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மதுரை அரசவையில் எழுந்த கவலை",
+      "spoken_tamil": "நல்லறிவும் இறையருளும் இணைந்து ஒரு மன்னனை மீட்டெடுத்த நிகழ்வு இது. மதுரையை ஆண்ட நின்றசீர் நெடுமாறனின் வாழ்வில் நடந்த வரலாறு.",
+      "gflow_prompt": "Widescreen photorealistic ancient royal Pandya court hall with tall carved stone columns and worried courtiers gathered in dim afternoon light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அரசி மங்கையர்க்கரசியாரின் நம்பிக்கை",
+      "spoken_tamil": "பாண்டிய மன்னன் தவறான சேர்க்கையால் தன் ஆன்மீக நெறியிலிருந்து விலகியிருந்தான். அரசி மங்கையர்க்கரசியாரும் அமைச்சர் குலச்சிறையாரும் மிகவும் வருந்தினர்.",
+      "gflow_prompt": "Photorealistic poised South Indian queen standing beside a carved temple window overlooking Madurai towers, lighting a small brass lamp in quiet prayer, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மன்னனைத் தாக்கிய கொடிய வெப்பு நோய்",
+      "spoken_tamil": "அந்த நேரத்தில் மன்னனின் உடலில் தீராத வெப்பு நோய் தோன்றியது. உடலெங்கும் நெருப்பில் நிற்பது போல் எரிச்சலும் வலியும் தாங்காமல் துடித்தான்.",
+      "gflow_prompt": "Widescreen photorealistic royal palace chamber where cooling herbal clay pots and lotus leaves surround a troubled king resting restlessly on silk cushions, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மருந்துகள் பலனளிக்காத தவிப்பு",
+      "spoken_tamil": "தலைசிறந்த மருத்துவர்கள் எத்தனையோ மூலிகைகள் கொடுத்தும் வெப்பம் தணியவில்லை. நோயின் கொடுமையால் முதுகு வளைந்து கூன் பாண்டியன் ஆனான்.",
+      "gflow_prompt": "Photorealistic wooden table lined with stone mortar, medicinal herbs, brass bowls, and rolled palm manuscripts in soft evening oil lamp light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருஞானசம்பந்தரின் மதுரை வருகை",
+      "spoken_tamil": "இறையருளால் மட்டுமே முழு நலம் கிடைக்கும் என உணர்ந்த அரசி, சீர்காழி திருஞானசம்பந்தரை மதுரைக்கு அன்போடு வரவழைத்தார்.",
+      "gflow_prompt": "Widescreen photorealistic serene young Tamil saint holding golden cymbals walking calmly across a garlanded stone courtyard toward the royal palace, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மன்னனின் சபையில் எழுந்த நம்பிக்கை",
+      "spoken_tamil": "சம்பந்தர் மதுரை வந்ததும் அரண்மனையில் நம்பிக்கை பிறந்தது. உடலின் வெப்பத்தை நீக்கும் ஆற்றல் ஈசன் திருநீற்றுக்கே உண்டு என அரசி நம்பினார்.",
+      "gflow_prompt": "Photorealistic warm golden sunlight streaming through tall palace arches illuminating a calm gathering of scholars and courtiers awaiting healing, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மந்திரமாவது நீறு எனப் பாடிய பதிகம்",
+      "spoken_tamil": "சொக்கநாதரைத் தியானித்த திருஞானசம்பந்தர், மந்திரமாவது நீறு வானவர் மேலது நீறு எனும் புகழ்பெற்ற திருநீற்றுப் பதிகத்தைப் பாடத் தொடங்கினார்.",
+      "gflow_prompt": "Widescreen photorealistic close view of pure white sacred ash held respectfully on a fresh green betel leaf beside glowing golden temple lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பட்ட கணமே அடங்கிய வெப்பு நோய்",
+      "spoken_tamil": "மன்னனின் நெற்றியிலும் உடலிலும் திருநீறு பூசிய மறுநொடியே, கொதிக்கும் வெப்பு நோய் நீரில் பட்ட தீ போலக் குளிர்ந்து மறைந்தது.",
+      "gflow_prompt": "Photorealistic serene face of the Pandya king breathing a deep sigh of relief as peaceful cool golden light washes across the palace room, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கூன் நிமிர்ந்து நின்ற நெடுமாறன்",
+      "spoken_tamil": "நோய் நீங்கியதோடு வளைந்திருந்த மன்னனின் முதுகும் நிமிர்ந்தது. மீண்டும் நின்றசீர் நெடுமாறன் என்ற பெயரோடு நல்வழியில் ஆட்சி செய்தான்.",
+      "gflow_prompt": "Widescreen photorealistic healthy upright South Indian king in clean white silk standing with folded hands before the young saint in deep gratitude, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மதுரையில் பொங்கிய நலமும் மகிழ்ச்சியும்",
+      "spoken_tamil": "நல்லோர் சேர்க்கையும் இறைத் திருநீறும் சேர்ந்தால் எத்தகைய பிணியும் மன அழுத்தமும் நீங்கிவிடும் என்பது மதுரை மக்களுக்கு விளங்கியது.",
+      "gflow_prompt": "Photorealistic joyful festival evening in Madurai temple streets lit with hundreds of glowing oil lamps and fresh flower garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மன வெப்பத்தைக் குறைக்கும் நல்லோர் நட்பு",
+      "spoken_tamil": "உடல் நோய்களை விடக் கோபம், பொறாமை, கவலை ஆகியவற்றால் வரும் மன வெப்பம் நம்மை வாட்டுகிறது. இதற்குச் சிறந்த மருந்து நல்லோர் சேர்க்கையே.",
+      "gflow_prompt": "Widescreen photorealistic warm South Indian home courtyard with elderly grandparents gently advising younger family members in calm evening sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வார்த்தையும் சிந்தனையும் தரும் ஆரோக்கியம்",
+      "spoken_tamil": "நாம் யாரோடு பழகுகிறோம், என்ன பேசுகிறோம் என்பது நம் ஆரோக்கியத்தைத் தீர்மானிக்கிறது. நல்ல சிந்தனைகள் மனதுக்குக் குளிர்ச்சியைத் தரும்.",
+      "gflow_prompt": "Photorealistic tranquil indoor Tamil reading nook with sacred poetry books, copper tumbler of warm water, and soft sunlight through wooden shutters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பதட்டத்தைக் குறைக்கும் எளிய நம்பிக்கை",
+      "spoken_tamil": "குடும்பத்தில் யாராவது உடல்நலமில்லாமல் வாடும்போது மருத்துவத்தோடு நம் அன்பான ஆறுதலும் இறை நம்பிக்கையும் தான் விரைவில் நலம் சேர்க்கும்.",
+      "gflow_prompt": "Widescreen photorealistic caring family member placing a gentle reassuring hand on an elder shoulder in a bright peaceful room filled with warm light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருநீறு உணர்த்தும் நிலையாமையும் அமைதியும்",
+      "spoken_tamil": "நெற்றியில் அணியும் திருநீறு அகங்காரத்தை நீக்கி எளிமையையும் மன அமைதியையும் நினைவூட்டும் புனிதமான அடையாளமாகத் திகழ்கிறது.",
+      "gflow_prompt": "Photorealistic simple brass vibhuti container and rudraksha mala resting calmly on a clean teakwood table beside morning jasmine flowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்று திருநீறு அணிந்து நல்ல சிந்தனை",
+      "spoken_tamil": "இன்று காலை நீராடியதும் நெற்றியில் திருநீறு அணிந்து, இந்த நாள் முழுதும் நல்லதை மட்டுமே நினைப்போம் என மனதார உறுதி கொள்ளுங்கள்.",
+      "gflow_prompt": "Widescreen photorealistic soft dawn view of a brass oil lamp burning brightly next to a wooden altar box holding pure sacred ash, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மதுரை மீனாட்சி சுந்தரேஸ்வரர் திருத்தலம்",
+      "spoken_tamil": "மதுரை மீனாட்சி சுந்தரேஸ்வரர் ஆலயத்திற்குச் சென்று திருஞானசம்பந்தர் திருநீற்றுப் பதிகம் பாடிய புனித சந்நிதியில் வணங்கி வாருங்கள்.",
+      "gflow_prompt": "Photorealistic serene inner mandapam of Madurai Meenakshi Sundareswarar Temple with majestic stone pillars and soft evening brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உடலும் மனமும் குளிரும் திருவருள்",
+      "spoken_tamil": "மந்திரமாவது நீறு என்ற திருஞானசம்பந்தர் வரிகளைத் தினமும் நினைக்கும்போது உள்ளத்தில் உள்ள பயம் மறைந்து அமைதி நிறையும்.",
+      "gflow_prompt": "Widescreen photorealistic calm lotus pond inside Madurai temple reflecting soft golden lamps and clear dusk sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்!",
+      "spoken_tamil": "நல்லோர் சேர்க்கையும் சொக்கநாதரின் திருநீற்று அருளும் உங்கள் குடும்பத்திற்கு நீண்ட ஆரோக்கியம் தரட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Photorealistic serene golden sunrise illuminating the ancient sculpted towers of Madurai temple beneath soft pink morning clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-02-01_triplicane_parthasarathy",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவல்லிக்கேணி பார்த்தசாரதி சுவாமி",
+  "temple_name_ta": "சென்னை திருவல்லிக்கேணி அருள்மிகு பார்த்தசாரதி சுவாமி திருக்கோயில்",
+  "temple_name_en": "Sri Parthasarathy Swamy Temple, Triplicane, Chennai",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருவல்லிக்கேணி பார்த்தசாரதி சுவாமி",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய! ஆழ்வார்கள் திருவடிகளே சரணம்!",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருவல்லிக்கேணி பார்த்தசாரதி சுவாமி திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-02-01)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Chennai",
+  "wikimedia_search_queries": [
+    "Parthasarathy Temple Triplicane Chennai Gopuram Tank"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரமும் திருமஞ்சனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மீசையுடன் அருளும் பார்த்தசாரதியின் திருமஞ்சனச் சிறப்புகள்!",
+      "callout": "மீசையுடன் அருளும் பார்த்தசாரதியின் திருமஞ்சனச் சிறப்புகள்!",
+      "caption": "மீசையுடன் அருளும் பார்த்தசாரதியின் திருமஞ்சனச் சிறப்புகள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தரிசன நேரமும் பூஜைகளும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "கைரவிணித் திருக்குளக் கரையில் தினசரி வழிபாட்டு நேரங்கள்!",
+      "callout": "கைரவிணித் திருக்குளக் கரையில் தினசரி வழிபாட்டு நேரங்கள்!",
+      "caption": "கைரவிணித் திருக்குளக் கரையில் தினசரி வழிபாட்டு நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பயண வழிகாட்டியும் விதிகளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருவல்லிக்கேணி திருக்கோயிலை எளிதில் அடையும் வழிமுறைகள்!",
+      "callout": "திருவல்லிக்கேணி திருக்கோயிலை எளிதில் அடையும் வழிமுறைகள்!",
+      "caption": "திருவல்லிக்கேணி திருக்கோயிலை எளிதில் அடையும் வழிமுறைகள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இணைத் திருத்தலங்களும் நிறைவும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மயிலாப்பூர் மற்றும் திருநீர்மலை திவ்விய தேச தரிசனம்!",
+      "callout": "மயிலாப்பூர் மற்றும் திருநீர்மலை திவ்விய தேச தரிசனம்!",
+      "caption": "மயிலாப்பூர் மற்றும் திருநீர்மலை திவ்விய தேச தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவல்லிக்கேணி பார்த்தசாரதி சுவாமி சிறப்பு வழிகாட்டி!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், சென்னை திருவல்லிக்கேணி அருள்மிகு பார்த்தசாரதி சுவாமி ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, grand gopuram of Triplicane Parthasarathy temple reflected in the lotus-filled Kairavini tank at sunrise, warm golden light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கத் திருநாள் சிறப்பு!",
+      "spoken_tamil": "இன்று தை பதினெட்டுஆம் நாள், திங்கட்கிழமை. தேய்பிறை தசமி திதியும் கேட்டை நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புண்ணிய நாளில், தொண்டை நாட்டின் திருவல்லிக்கேணி திவ்விய தேசத்தை நாம் தரிசிக்க இருக்கிறோம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, devotees entering the sunlit eastern rajagopuram of Triplicane Parthasarathy temple with lotus flowers and brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மூன்று ஆழ்வார்கள் பாடிய தொண்டை நாட்டுத் திவ்விய தேசம்!",
+      "spoken_tamil": "அல்லி மலர்கள் நிறைந்த கைரவிணித் திருக்குளக் கரையில் அமைந்த இத்தலம், பேயாழ்வார், திருமழிசையாழ்வார் மற்றும் திருமங்கையாழ்வார் ஆகிய மூவரால் பாடப்பெற்ற தொண்டை நாட்டுத் திவ்விய தேசமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, ancient Dravidian stone pillared mandapam inside Triplicane temple illuminated by warm morning sunlight and traditional brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பல்லவர் மற்றும் விஜயநகர மன்னர்களின் திருப்பணி!",
+      "spoken_tamil": "எட்டாம் நூற்றாண்டுப் பல்லவ மன்னன் முதலாம் நரசிம்மவர்மன் மற்றும் விஜயநகர அரசர்களின் திருப்பணிகளால் பொலிவுற்ற இக்கோயிலில், அர்ச்சுனனுக்குத் தேரோட்டிய பார்த்தசாரதி குடும்ப சமேதராக அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, majestic carved Chola and Vijayanagara stone pillars of Triplicane temple corridor lit by soft golden lamp flames, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வீர மீசையுடன் ஒன்பதடி வேங்கடகிருஷ்ணன்!",
+      "spoken_tamil": "மகாபாரதப் போரில் ஆயுதம் ஏந்தேன் என்ற வாக்கிற்கேற்பச் சக்கரமின்றி வலக்கரத்தில் வெண்சங்கு மட்டும் ஏந்தி, வீர மீசையுடன் ஒன்பது அடி உயரத்தில் நின்ற கோலத்தில் வேங்கடகிருஷ்ணன் அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tall black granite standing Krishna charioteer deity with sacred white conch, silk Pitambaram attire and dense tulasi garlands in a lamp-lit sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடும்ப சமேதராகவும் குளிர்ந்த சந்தனக் காப்புடனும்!",
+      "spoken_tamil": "ருக்மிணி, பலராமன், சாத்யகி, பிரத்யும்னன், அநிருத்தன் புடைசூழ அருளும் பெருமாளுக்கு, போர்க்கள வடுக்களைக் குளிர்விக்க நெய் சர்க்கரை நிவேதனமும் குளிர்ந்த சந்தனக் காப்பும் சாத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, close sanctum view of Vaishnava deity adorned with cooling sandalwood paste, golden ornaments, and brass bowls of sweet ghee prasadam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பஞ்ச மூர்த்திகளுக்குச் சிறப்புத் திருமஞ்சனம்!",
+      "spoken_tamil": "சனிக்கிழமை, ஏகாதசி மற்றும் ரோகிணி நட்சத்திர நாட்களில் பார்த்தசாரதிப் பெருமாளுக்கும், தனிச் சந்நிதிகளில் அருளும் அரங்கநாதர், இராமர், கஜேந்திர வரதர், யோக நரசிம்மருக்கும் பால், தேன், இளநீர், சந்தனம் கொண்டு திருமஞ்சனம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, priests pouring sacred milk, honey, and tender coconut water from brass pots during special Vaishnava thirumanjanam inside granite sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புரட்டாசி மற்றும் வைகுண்ட ஏகாதசித் தங்கக் கவசம்!",
+      "spoken_tamil": "புரட்டாசி சனிக்கிழமை மற்றும் வைகுண்ட ஏகாதசி விழாக்களில் தங்கக் கவசம், வைர அபய ஹஸ்தம் மற்றும் துளசி செந்தாமரை மாலைகளுடன் பெருமாள் எழுந்தருளும் அலங்காரம் கண்கொள்ளாக் காட்சியாக இருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, radiant Vaishnava utsava deity dressed in gleaming gold kavacham, diamond-studded abhaya hastam, and fresh red lotus and tulasi garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை ஆறு மணிக்கு விஸ்வரூப தரிசனம்!",
+      "spoken_tamil": "இத்திருக்கோயிலில் காலை ஆறு மணிக்கு நடை திறக்கப்பட்டு விஸ்வரூப சேவை நடைபெறுகிறது. சனிக்கிழமை மற்றும் விழா நாட்களில் அதிகாலை ஐந்து முப்பது மணிக்கே நடை திறக்கப்படும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, early dawn golden lamps glowing along the ancient stone doorway of Triplicane Parthasarathy sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நண்பகல் பன்னிரண்டு முப்பது வரை காலைத் தரிசனம்!",
+      "spoken_tamil": "காலை ஆறு முப்பது மணியிலிருந்து நண்பகல் பன்னிரண்டு முப்பது மணி வரை காலசந்தி மற்றும் உச்சிக்கால பூஜைகளுடன் பஞ்ச மூர்த்திகள் தரிசனமும் தொடர்ந்து நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, morning sunlight streaming into the granite courtyard of Parthasarathy temple as devotees offer flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு மணிக்கு நடை திறப்பும் சாயரட்சையும்!",
+      "spoken_tamil": "பிற்பகல் இடைவேளைக்குப் பிறகு மாலை நான்கு மணிக்கு மீண்டும் நடை திறக்கப்பட்டு, மாலை ஆறு மணியளவில் சாயரட்சை தீபாராதனை மிகச் சிறப்பாக நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, glowing camphor harathi and evening brass kuthuvilakku lamps illuminating the carved stone mandapam at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு ஒன்பது மணி வரை தரிசனம்!",
+      "spoken_tamil": "இரவு ஒன்பது மணி வரை, சனிக்கிழமைகளில் இரவு பத்து மணி வரையிலும் பக்தர்களுக்குத் தரிசனம் நடைபெற்று, அர்த்தஜாம நிவேதனத்துடன் திருக்காப்பு இடப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tranquil indigo evening sky over the illuminated gopuram and stepped Kairavini tank of Triplicane, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பொது தரிசனம், விரைவு தரிசனம் மற்றும் பிரசாதம்!",
+      "spoken_tamil": "இலவசப் பொது தரிசன வரிசையுடன், விரைவு தரிசனச் சீட்டுகளும் சர்க்கரைப் பொங்கல், புளியோதரைப் பிரசாத கவுண்டர்களும் கிழக்கு இராஜகோபுர நுழைவாயிலில் செயல்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, traditional brass vessels of temple sakkarai pongal and puliyodharai prasadam inside a clean temple courtyard hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இணையதள முன்பதிவும் பாரம்பரிய உடை மரபும்!",
+      "spoken_tamil": "சிறப்பு தரிசனம், திருமஞ்சனம் மற்றும் தங்கத் தேர் முன்பதிவுகளை இந்து சமய அறநிலையத் துறையின் அதிகாரப்பூர்வ இணையதளத்தில் பதிவு செய்யலாம். பாரம்பரிய உடை அணிந்து குளத்தூய்மையைப் பேணித் தரிசிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, devotees dressed in traditional South Indian silk sarees and dhotis walking peacefully beside the clean lotus tank, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவல்லிக்கேணி இரயில் நிலையம் அறுநூறு மீட்டர்!",
+      "spoken_tamil": "சென்னை கடற்கரை வேளச்சேரி பறக்கும் இரயில் வழித்தடத்திலுள்ள திருவல்லிக்கேணி நிலையம் அறுநூறு மீட்டர் தொலைவிலும், சென்ட்ரல் மற்றும் எழும்பூர் நிலையங்கள் ஐந்து கிலோமீட்டர் தொலைவிலும் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian heritage view, serene tree-lined avenue in historic Triplicane leading toward the towering colorful temple gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாநகரப் பேருந்து மற்றும் விமான நிலைய வழி!",
+      "spoken_tamil": "சென்னையின் அனைத்துப் பகுதிகளிலிருந்தும் திருவல்லிக்கேணி மற்றும் காமராஜர் சாலைக்கு மாநகரப் பேருந்துகள் உள்ளன. சென்னை பன்னாட்டு விமான நிலையம் பதினெட்டு கிலோமீட்டர் தொலைவில் அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, morning sunlight over coastal Chennai cityscape leading cleanly toward the traditional gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மயிலாப்பூர் மாதவ மற்றும் ஆதிகேசவப் பெருமாள்!",
+      "spoken_tamil": "பேயாழ்வார் அவதரித்த மயிலாப்பூர் மாதவப் பெருமாள் மற்றும் ஆதிகேசவப் பெருமாள் கோயில்களில் சனிக்கிழமை மற்றும் ஏகாதசி நாட்களில் காலை ஒன்பது முப்பது மணிக்குச் சிறப்புத் திருமஞ்சனம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, historic Mylapore Vaishnava temple courtyard with tall stone dwajasthambam and glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நான்கு திருக்கோலத் திருநீர்மலை திவ்விய தேசம்!",
+      "spoken_tamil": "நின்றான், இருந்தான், கிடந்தான், நடந்தான் என நான்கு திருக்கோலங்களில் பெருமாள் அருளும் திருநீர்மலை கோயிலிலும் சனிக்கிழமை மற்றும் பங்குனி உத்திர நாட்களில் விசேஷத் திருமஞ்சனம் நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, scenic hilltop Vaishnava temple of Thiruneermalai bathed in soft golden evening light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பார்த்தசாரதிப் பெருமாளின் பரிபூரண அருள்!",
+      "spoken_tamil": "மயிலாப்பூர் மற்றும் திருநீர்மலை தலங்களையும் இணைத்துத் தரிசிக்கும்போது தொண்டை நாட்டு திவ்விய தேச யாத்திரை நிறைவு பெற்று, பார்த்தசாரதிப் பெருமாளின் பரிபூரண அருள் கிடைக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, warm golden camphor light illuminating an ornate silver and brass Vaishnava sanctum doorway, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்ரீ பார்த்தசாரதி சுவாமி திருவடிகளே சரணம்!",
+      "spoken_tamil": "அல்லிமலர்க் கைரவிணிக் கரையில் அருளும் ஸ்ரீ பார்த்தசாரதிப் பெருமாளும் வேதவல்லித் தாயாரும் நம் அனைவரது வாழ்விலும் ஞானமும் நலமும் அருள பிரார்த்திப்போம். ஓம் நமோ நாராயணாய!",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tranquil starlit sky over Triplicane Parthasarathy temple gopuram reflected in calm lotus waters, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

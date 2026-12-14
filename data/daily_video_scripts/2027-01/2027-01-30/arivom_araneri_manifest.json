@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-30",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "வள்ளி திருமண லீலை",
+  "temple_name_ta": "வள்ளி திருமண லீலை",
+  "temple_name_en": "Arivom Araneri (2027-01-30)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • வள்ளி திருமண லீலை",
+  "intro_blessing_ta": "தூய அன்பும் பணிவும் குடும்பங்களில் இனிய ஒற்றுமையையும் வள்ளிமணாளன் அருளையும் சேர்க்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "வள்ளி திருமண லீலை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-30)",
+  "wikimedia_search_queries": [
+    "Vallimalai Subramanya Swamy Temple cave Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "தினைப்புனமும் முருகன் வருகையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வேடனாகவும் விருத்தனாகவும் இறங்கி வந்த கந்தப்பெருமான்",
+      "callout": "வேடனாகவும் விருத்தனாகவும் இறங்கி வந்த கந்தப்பெருமான்",
+      "caption": "வேடனாகவும் விருத்தனாகவும் இறங்கி வந்த கந்தப்பெருமான்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கணபதியின் யானை லீலையும் திருமணமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "அண்ணன் உதவியால் நிறைவேறிய வள்ளி கல்யாணம்",
+      "callout": "அண்ணன் உதவியால் நிறைவேறிய வள்ளி கல்யாணம்",
+      "caption": "அண்ணன் உதவியால் நிறைவேறிய வள்ளி கல்யாணம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "அன்பும் பணிவும் என்ற அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கடின உள்ளத்தையும் இளக்கும் இனிய பணிவு",
+      "callout": "கடின உள்ளத்தையும் இளக்கும் இனிய பணிவு",
+      "caption": "கடின உள்ளத்தையும் இளக்கும் இனிய பணிவு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்ப ஒற்றுமையும் வள்ளிமலையும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "விட்டுக்கொடுக்கும் பண்பும் வள்ளிமலை தரிசனமும்",
+      "callout": "விட்டுக்கொடுக்கும் பண்பும் வள்ளிமலை தரிசனமும்",
+      "caption": "விட்டுக்கொடுக்கும் பண்பும் வள்ளிமலை தரிசனமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வள்ளி திருமண லீலை",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், வள்ளி திருமண லீலை என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, serene Vallimalai rock-cut hill temple nestled amidst lush green boulders and misty morning forest canopies, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள் குறிப்பு",
+      "spoken_tamil": "இன்று தை பதினாறுஆம் நாள், சனிக்கிழமை. தேய்பிறை நவமி திதியும் விசாகம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, traditional brass oil lamp glowing gently beside golden millet sheaves and fresh mountain wildflowers on granite altar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வேடர் குல வள்ளியம்மை",
+      "spoken_tamil": "வள்ளிமலைச் சாரலில் வேடர் குலத் தலைவன் நம்பிராஜனின் அன்பு மகளாகப் பிறந்து வளர்ந்த வள்ளி, இளம் வயது முதலே முருகன் மீது ஆழமான பக்தி கொண்டிருந்தாள்.",
+      "gflow_prompt": "Widescreen cinema still, idyllic sunlit South Indian hill valley with golden ripe millet fields swaying gently beneath emerald mountain slopes, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தினைப்புனம் காத்த இசை",
+      "spoken_tamil": "பச்சைப் பசேலென்ற தினைப்புனத்தில் உயர்ந்த பரணில் அமர்ந்து, பறவைகளை இனிய குரலால் விரட்டியபடி முருகனின் திருநாமத்தைப் பாடிக்கொண்டே இருந்தாள் வள்ளி.",
+      "gflow_prompt": "Widescreen cinema still, elevated wooden bamboo watchtower platform overlooking lush golden millet crops surrounded by mist-kissed hills and wildflowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "தினைப்புனமும் முருகன் வருகையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வேடனாய் வந்த குமரன்",
+      "spoken_tamil": "நாரத முனிவர் மூலம் வள்ளியின் தூய காதலை அறிந்த முருகப்பெருமான், தன் ஆறுமுகக் கோலத்தை மறைத்து எளிய வேடனைப் போல வள்ளிமலை இறங்கி வந்தார்.",
+      "gflow_prompt": "Widescreen cinema still, sun-dappled forest footpath winding past wild jasmine vines, mossy granite boulders, and clear mountain stream water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "தினைப்புனமும் முருகன் வருகையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதியவர் வடிவ சோதனை",
+      "spoken_tamil": "வள்ளியின் மன உறுதியைக் காண, பசியோடு தடுமாறும் வயதான சிவனடியார் விருத்தனாகவும் வேடம் பூண்டு வந்து வள்ளியிடம் தேனும் தினைமாவும் கேட்டார்.",
+      "gflow_prompt": "Widescreen cinema still, rustic earthenware bowl filled with golden millet flour and wild forest honey resting peacefully on a flat forest rock, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "தினைப்புனமும் முருகன் வருகையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பக்தியுடன் உபசரித்த வள்ளி",
+      "spoken_tamil": "வயதான முதியவரின் பசி கண்டு மனம் இரங்கிய வள்ளி, அன்போடு தேனும் தினைமாவும் கொடுத்து, அருகிலிருந்த சுனையில் இனிய நீரும் அருந்தக் கொடுத்தாள்.",
+      "gflow_prompt": "Widescreen cinema still, sparkling natural mountain spring pool framed by ferns and smooth wet river stones catching warm golden rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "தினைப்புனமும் முருகன் வருகையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கந்தனை மட்டுமே நினைத்த மனம்",
+      "spoken_tamil": "ஆனால் முதியவர் திருமணப் பேச்சை எடுத்தவுடன், தன் உள்ளம் கந்தப்பெருமானுக்கே சொந்தம் என்று கூறி வள்ளி தயங்கி விலகி நின்றாள்.",
+      "gflow_prompt": "Widescreen cinema still, gentle twilight golden mist drifting gracefully over a quiet forest glade filled with wild white kurinji blossoms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கணபதியின் யானை லீலையும் திருமணமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அண்ணனை அழைத்த முருகன்",
+      "spoken_tamil": "வள்ளியின் அன்பால் மகிழ்ந்த முருகன், அவளது தயக்கத்தைப் போக்க தன் அண்ணனான விநாயகப் பெருமானை மனதார நினைத்து உதவிக்கு அழைத்தார்.",
+      "gflow_prompt": "Widescreen cinema still, serene sacred forest grove illuminated by warm amber sunbeams filtering down through tall ancient timber trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கணபதியின் யானை லீலையும் திருமணமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காட்டு யானையாய் வந்த விநாயகர்",
+      "spoken_tamil": "உடனே விநாயகர் ஒரு பெரிய காட்டு யானையாகத் தோன்றிப் பிளிறிக்கொண்டு வர, மிரண்டு போன வள்ளி அஞ்சியபடி அந்த முதியவரின் கரத்தைப் பற்றிக்கொண்டாள்.",
+      "gflow_prompt": "Widescreen cinema still, majestic wild Indian elephant emerging playfully from lush sunlit green bamboo thickets amidst floating morning mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கணபதியின் யானை லீலையும் திருமணமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மெய்வடிவம் காட்டிய மணவாளன்",
+      "spoken_tamil": "யானை விலகிச் சென்ற நொடியில், முதியவராக இருந்த முருகன் தன் பேரழகான ஆறுமுக மெய்வடிவத்தைக் காட்டி வள்ளியின் உள்ளத்தைக் கொள்ளை கொண்டார்.",
+      "gflow_prompt": "Widescreen cinema still, radiant celestial golden mist rising around a tranquil stone mountain pavilion adorned with hanging flower festoons, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கணபதியின் யானை லீலையும் திருமணமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அன்போடு முடிந்த திருக்கல்யாணம்",
+      "spoken_tamil": "பின்னர் நம்பிராஜனும் வேடர் குலத்தவரும் மனம் மகிழ்ந்து ஆசி வழங்க, அன்பும் பணிவும் இணையும் அழகிய வள்ளி திருமணம் இனிதே நிறைவேறியது.",
+      "gflow_prompt": "Widescreen cinema still, festive South Indian mountain wedding mandapam decorated with fresh mango leaves, banana stalks, jasmine garlands, and glowing brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "அன்பும் பணிவும் என்ற அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இறைவனே இறங்கி வந்த பணிவு",
+      "spoken_tamil": "பாருங்கள், அகில உலகத்தையும் ஆளும் பரம்பொருளான முருகப்பெருமானே, ஒரு எளிய பக்தையின் அன்புக்காகப் பணிவுடன் மலை இறங்கி வேடனாக மாறினார்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful carved granite shrine steps in hills adorned with fragrant sandalwood paste and soft marigold blossoms in daylight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "அன்பும் பணிவும் என்ற அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கடின உள்ளம் இளகும் வழி",
+      "spoken_tamil": "அதிகாரத்தாலும் வாதத்தாலும் சாதிக்க முடியாத பல விஷயங்களை, அன்பும் பணிவான அணுகுமுறையும் மிக எளிதாகச் சாதித்துவிடும் என்பதை இந்தக் கதை காட்டுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian household garden veranda where gentle morning sunlight warms hanging clay pots and fresh tulsi leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அன்பும் பணிவும் என்ற அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உறவில் தேவைப்படும் நிதானம்",
+      "spoken_tamil": "நம் குடும்பத்திலும் சரி, உறவுகளிலும் சரி, நான் சொன்னதே சரி என்ற பிடிவாதத்தை விட, அன்போடு இறங்கி வருவதுதான் உண்மையான பலம்.",
+      "gflow_prompt": "Widescreen cinema still, warm peaceful dining courtyard with traditional brass tumblers, banana leaves, and soft natural golden daylight streaming inside, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "அன்பும் பணிவும் என்ற அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அன்புக்குக் கட்டுப்படும் மனம்",
+      "spoken_tamil": "கடினமான பாறையைப் போல இருக்கும் மனம் கூட, தூய அன்பும் இனிய பொறுமையும் தொடும்போது மென்மையான பூவைப் போல இளகிவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, delicate white mountain waterlily blooming amidst dark mossy rocks beside a calm emerald woodland pond, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "குடும்ப ஒற்றுமையும் வள்ளிமலையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய குடும்பப் பயிற்சி",
+      "spoken_tamil": "இன்று உங்கள் குடும்பத்தில் ஒரு சிறு கருத்து வேறுபாடு வந்தால் கூட, அன்போடு விட்டுக்கொடுத்துப் போய் வீட்டின் மகிழ்ச்சியைக் காப்பாற்றுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, warm serene Tamil home entrance lit by two traditional brass lamps beside a newly drawn white rice-flour kolam at dusk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "குடும்ப ஒற்றுமையும் வள்ளிமலையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வீடெங்கும் நிறைந்த இனிமை",
+      "spoken_tamil": "நாம் விட்டுக்கொடுத்து நிற்கும்போது நாம் சிறியவராகிவிடுவதில்லை. மாறாக, அன்பின் தலைவராக எல்லோர் மனதிலும் உயர்ந்து நிற்கிறோம்.",
+      "gflow_prompt": "Widescreen cinema still, calm twilight hill view with warm lamp reflections twinkling across tranquil village roofs beneath gentle evening stars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "குடும்ப ஒற்றுமையும் வள்ளிமலையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வள்ளிமலை சுப்பிரமணிய சுவாமி",
+      "spoken_tamil": "வேலூர் அருகே உள்ள அழகிய வள்ளிமலை சுப்பிரமணிய சுவாமி திருக்கோவிலுக்குச் சென்று, குகைக் கோவில் முருகனையும் வள்ளியையும் தரிசிப்பது மிகவும் சிறப்பு.",
+      "gflow_prompt": "Widescreen cinema still, ancient Vallimalai hill cave Subramanya Swamy shrine entrance carved into massive granite stone surrounded by twilight lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "குடும்ப ஒற்றுமையும் வள்ளிமலையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "வள்ளி மணாளனின் எல்லையற்ற கருணையும் இல்லற இனிமையும் நம் எல்லோர் குடும்பத்திலும் என்றும் நிறைந்திருக்கட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen cinema still, radiant golden sanctum threshold adorned with fresh jasmine strings, rose petals, and steady brass deepam flames in serene bliss, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

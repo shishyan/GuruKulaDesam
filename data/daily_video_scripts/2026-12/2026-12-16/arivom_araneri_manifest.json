@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-16",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "மார்கழித் திங்கள் திருப்பாவை",
+  "temple_name_ta": "மார்கழி முதல் நாள் – திருப்பாவை: மார்கழித் திங்கள்",
+  "temple_name_en": "Arivom Araneri (2026-12-16)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • மார்கழித் திங்கள் திருப்பாவை",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "மார்கழித் திங்கள் திருப்பாவை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-16)",
+  "wikimedia_search_queries": [
+    "Srivilliputhur Andal Temple gopuram Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராணப் பின்னணி",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மார்கழி மாதத்தின் தெய்வீகப் பெருமை!",
+      "callout": "மார்கழி மாதத்தின் தெய்வீகப் பெருமை!",
+      "caption": "மார்கழி மாதத்தின் தெய்வீகப் பெருமை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "பாவை நோன்பு",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "அதிகாலைத் தோழிகளும் கண்ணன் அழைப்பும்!",
+      "callout": "அதிகாலைத் தோழிகளும் கண்ணன் அழைப்பும்!",
+      "caption": "அதிகாலைத் தோழிகளும் கண்ணன் அழைப்பும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வார்த்தைத் தூய்மையும் தானப் பண்பும்!",
+      "callout": "வார்த்தைத் தூய்மையும் தானப் பண்பும்!",
+      "caption": "வார்த்தைத் தூய்மையும் தானப் பண்பும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் தரிசனம்!",
+      "callout": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் தரிசனம்!",
+      "caption": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மார்கழித் திங்கள் திருப்பாவை",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், மார்கழி முதல் நாள், திருப்பாவை, மார்கழித் திங்கள் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, majestic Srivilliputhur Andal temple rajagopuram silhouette under pre-dawn deep indigo and golden horizon, brass oil lamps glowing along granite steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்கழி முதல் நன்னாள்",
+      "spoken_tamil": "இன்று மார்கழி முதலாம் நாள், புதன்கிழமை. வளர்பிறை சப்தமி திதியும் சதயம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian brass vilakku lamp with cotton wick flame illuminating fresh white jasmine flowers and tulsi leaves on stone mandapam floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மார்கழி மாதச் சிறப்பு",
+      "spoken_tamil": "பன்னிரு தமிழ் மாதங்களில் மார்கழி மாதம் தேவர்களின் விடியற்காலைப் பொழுதாகப் போற்றப்படுகிறது. கீதையிலும் கண்ணபெருமான் மாதங்களில் நான் மார்கழியாக இருக்கிறேன் என்று சிறப்பித்துக் கூறியுள்ளார்.",
+      "gflow_prompt": "Widescreen cinema still, ancient South Indian temple sanctum corridor with tall carved granite pillars bathed in cool early morning mist and warm lamp reflections, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "ஆண்டாள் அவதார மண்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஸ்ரீவில்லிபுத்தூர் மரபு",
+      "spoken_tamil": "பெரியாழ்வாரின் நந்தவனத்தில் வளர்ந்த ஆண்டாள் நாச்சியார், ஸ்ரீவில்லிபுத்தூரை ஆயர்பாடியாகவும் தன்னை இளம் கோபிகையாகவும் பாவித்து முப்பது அருட்பாசுரங்களைத் திருப்பாவையாக அருளிச் செய்தார்.",
+      "gflow_prompt": "Widescreen cinema still, lush South Indian temple nandavanam garden filled with blooming red hibiscus, tulsi plants, and morning dew sparkling in soft dawn light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "முதல் பாசுரத் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மதி நிறைந்த நன்னாள்",
+      "spoken_tamil": "மார்கழித் திங்கள் மதி நிறைந்த நன்னாளால் எனத் தொடங்கும் முதல் பாசுரத்தில், பௌர்ணமி நிலவு ஒளிரும் அந்த அதிகாலை வேளையில் நீராடப் புறப்படுமாறு தன் தோழிகளை ஆண்டாள் அன்போடு அழைக்கிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, radiant full moon fading in a clear pale blue Margazhi dawn sky above a calm South Indian village temple pond with lotus buds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "நோன்பின் நெறிமுறை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அதிகாலை நீராடல்",
+      "spoken_tamil": "குளிர்ந்த ஆற்று நீரில் குளிரக் குடைந்து நீராடி, அலங்கார ஆடம்பரங்களைத் தவிர்த்து, இறைவனை நினைப்பதே பாவை நோன்பின் அடிப்படை என்பதை முதல் பாடலிலேயே தெளிவாக உணர்த்துகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, crystal clear stone stepped temple pushkarini water rippling gently at dawn with brass kalasham resting on wet granite steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "கண்ணனின் காவல்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கூர்வேல் கொடுந்தொழிலன்",
+      "spoken_tamil": "அன்பர்களுக்கு அருள் புரியும் கண்ணன், தர்மத்தைக் காக்கும் வீரனான நந்தகோபனின் திருமகன் எனப் போற்றிப் பாடும் பெண்களுக்கு மனதில் இருந்த தயக்கமும் அச்சமும் முற்றிலுமாக விலகிவிடுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, ornate South Indian silver peacock feather and wooden flute placed reverently beside glowing oil lamps on a carved teak altar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "நாராயணனின் திருவருள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நாராயணனே பறை தருவான்",
+      "spoken_tamil": "உலகியல் ஆசைகளைத் தாண்டி நமக்கு உண்மையான நலத்தையும் அருளையும் தருபவன் நாராயணன் ஒருவனே என்ற ஆழமான நம்பிக்கையோடு தோழிகள் அனைவரும் ஒருமித்த குரலில் இறைவனைப் பாடுகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, golden warm sanctum light streaming over fresh garlanded Vaishnava temple pillars and brass chimes at sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உள்ளத் தூய்மைப் படி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "செய்யாதன செய்யோம்",
+      "spoken_tamil": "தொடர்ந்து வரும் நோன்பு விதிகளில், செய்யத் தகாத தவறான காரியங்களைச் செய்ய மாட்டோம் என்றும், பிறரைப் பற்றிப் புறம் பேசும் தீய சொற்களைப் பேச மாட்டோம் என்றும் ஆண்டாள் உறுதி ஏற்கிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, traditional South Indian courtyard morning white pulli kolam freshly drawn on swept earth beside a lit brass lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கொடைப் பண்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஐயமும் பிச்சையும்",
+      "spoken_tamil": "பக்தி என்பது கோயிலுக்குள் மட்டும் முடிவதல்ல, இல்லாதவர்களுக்கு இயன்ற அளவு அன்னதானமும் உதவியும் செய்வதே உண்மையான மார்கழி வழிபாடு என நமக்குப் பாதை காட்டுகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, serene traditional South Indian temple choultry courtyard with warm brass vessels and fresh banana leaves prepared for annadanam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நலமும் வளமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உய்ந்து ஏலோர் எம்பாவாய்",
+      "spoken_tamil": "நல்ல எண்ணமும் நற்செயலும் இணையும்போது மனம் உய்வடையும் என்ற திருப்பாவை வாக்கு, அன்றைய ஆயர்பாடி முதல் இன்றைய நவீனக் குடும்பங்கள் வரை அனைவருக்கும் வாழ்வாதாரமாகத் திகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, golden morning sunrays piercing through mist over lush green South Indian paddy fields and distant temple tower, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "ஆத்ம விழிப்பு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தன்னலமற்ற பிரார்த்தனை",
+      "spoken_tamil": "அதிகாலையில் எழுந்து நீராடித் தெய்வத்தைத் துதிக்கும் பழக்கம், மனிதனின் ஆணவத்தைக் கரைத்து அவன் உள்ளத்தில் தெய்வீகமான அமைதியையும் தன்னம்பிக்கையையும் விதைத்துவிடுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, tranquil lotus blooms opening slowly at sunrise on still temple tank waters reflecting warm saffron clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அதிகாலைப் பொழுதின் சக்தி",
+      "spoken_tamil": "மார்கழி அதிகாலைப் பொழுது ஆன்மீகத்திற்கும் உடல் ஆரோக்கியத்திற்கும் மிகவும் சிறந்தது. பிரம்ம முகூர்த்த நேரத்தில் வீசும் தூய காற்று நம் நுரையீரலுக்கும் மூளைக்கும் புதிய உற்சாகத்தைத் தருகிறது.",
+      "gflow_prompt": "Widescreen cinema still, peaceful traditional Tamil home veranda at dawn with rising steam from brass filter coffee tumbler and soft incense smoke, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "இல்லற ஒழுங்கு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அமைதியான வீட்டுச் சூழல்",
+      "spoken_tamil": "காலை நேரத்தில் அவசரமும் பதற்றமும் இன்றிப் பதினைந்து நிமிடம் முன்னதாக எழுந்துவிட்டாலே, அன்றைய நாள் முழுவதும் குடும்பத்தில் வீண் வாக்குவாதங்களும் மன அழுத்தமும் வெகுவாகக் குறைந்துவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, quiet sunlit South Indian wooden prayer room shelf with silver lamp, sandalwood paste bowl, and jasmine garland, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வார்த்தைக் கட்டுப்பாடு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "புறம் பேசாத மனம்",
+      "spoken_tamil": "பிறர் இல்லாதபோது அவர்களைக் குறை பேசாமல் இருப்பது ஒரு பெரிய தவம். அந்த ஒற்றை நற்பண்பு நம் மனதைத் தூய்மைப்படுத்தி, குடும்ப உறவுகளில் ஆழமான நம்பிக்கையை வளர்த்துவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, calm water filled bronze uruli vessel floating fresh marigolds and rose petals in warm morning courtyard light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "பகிர்ந்துண்ணும் பாங்கு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இயன்றதைக் கொடுப்போம்",
+      "spoken_tamil": "நம்மிடம் இருக்கும் அளவிற்கு ஏற்பப் பசியோடு இருப்பவர்க்கு ஒரு கைப்பிடி உணவாவது கொடுக்கும் பழக்கம், வீட்டில் நிலையான செல்வத்தையும் மனநிறைவையும் கொண்டுவந்து சேர்க்கும்.",
+      "gflow_prompt": "Widescreen cinema still, neat brass plates with warm sacred ven pongal and tulsi leaf offerings glowing gently beside ghee lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "புத்துணர்ச்சித் தொடக்கம்",
+      "spoken_tamil": "இன்று அதிகாலையில் எழுந்து புத்துணர்ச்சியோடு உங்கள் அன்றாடப் பணிகளைத் தொடங்குங்கள். இயன்றால் ஒரு திருப்பாவை பாசுரத்தை அமைதியாகப் படித்து மனதில் அசைபோட்டுப் பாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, ancient South Indian palm leaf manuscript book resting gently on a carved wooden bookstand bathed in warm dawn sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது ஸ்ரீவில்லிபுத்தூர் ஆண்டாள் திருக்கோவில் அல்லது உங்கள் ஊரில் உள்ள பெருமாள் ஆலயத்திற்குச் சென்று அதிகாலை மார்கழி வழிபாட்டில் கலந்துகொண்டு வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, grand exterior view of Srivilliputhur Andal temple gopuram glowing in golden morning rays with coconut palms swaying gently, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "இரவுச் சிந்தனை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மார்கழி மன அமைதி",
+      "spoken_tamil": "இன்று இரவு உறங்கச் செல்லும் முன், பகலில் நாம் பேசிய வார்த்தைகள் யாருக்கும் வருத்தம் தராமல் இருந்ததா என அன்போடு எண்ணிப் பார்த்து நாளைக்கும் இனிமையான சிந்தனையோடு ஓய்வெடுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene starry midnight sky above an illuminated Chola stone temple tower reflected on calm tank waters, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "தூய உள்ளமும் அதிகாலை ஒழுக்கமும் எல்லா இல்லங்களிலும் இன்பத்தையும் இறையருளையும் பெருக்கட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen cinema still, warm golden light streaming across a tranquil Vaishnava temple sanctum threshold adorned with tulsi garlands and brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

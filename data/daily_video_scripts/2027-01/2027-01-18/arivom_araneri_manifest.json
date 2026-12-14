@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-18",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சண்டேசுவர நாயனாரின் சிவபூஜை",
+  "temple_name_ta": "சண்டேசுவர நாயனாரின் சிவபூஜை",
+  "temple_name_en": "Arivom Araneri (2027-01-18)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • சண்டேசுவர நாயனாரின் சிவபூஜை",
+  "intro_blessing_ta": "செய்யும் செயலில் முழு ஈடுபாடும் இறையருளும் என்றும் துணை நிற்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "சண்டேசுவர நாயனாரின் சிவபூஜை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-18)",
+  "wikimedia_search_queries": [
+    "Arunajadeswarar Temple Thiruppanandal"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மண்ணியாற்றங்கரை விசாரசருமர்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சிறுவயதிலேயே வேதம் கற்றுப் பசுக்களைக் காத்த பாலகன்",
+      "callout": "சிறுவயதிலேயே வேதம் கற்றுப் பசுக்களைக் காத்த பாலகன்",
+      "caption": "சிறுவயதிலேயே வேதம் கற்றுப் பசுக்களைக் காத்த பாலகன்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "மணல் லிங்கமும் தந்தையின் சினமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "பூஜைக்கு நேர்ந்த இடையூறும் ஈசன் அருளிய மழுவும்",
+      "callout": "பூஜைக்கு நேர்ந்த இடையூறும் ஈசன் அருளிய மழுவும்",
+      "caption": "பூஜைக்கு நேர்ந்த இடையூறும் ஈசன் அருளிய மழுவும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "கடமை உணர்வும் குவிந்த கவனமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பணியில் முழு ஈடுபாடு காட்டுவதே உயர்ந்த வழிபாடு",
+      "callout": "பணியில் முழு ஈடுபாடு காட்டுவதே உயர்ந்த வழிபாடு",
+      "caption": "பணியில் முழு ஈடுபாடு காட்டுவதே உயர்ந்த வழிபாடு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "திருப்பனந்தாள் தரிசனமும் பயிற்சியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அருணஜடேஸ்வரர் கோவில் சண்டேசுவரர் அருட்கோலம்",
+      "callout": "அருணஜடேஸ்வரர் கோவில் சண்டேசுவரர் அருட்கோலம்",
+      "caption": "அருணஜடேஸ்வரர் கோவில் சண்டேசுவரர் அருட்கோலம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சண்டேசுவர நாயனாரின் சிவபூஜை!",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், சண்டேசுவர நாயனாரின் சிவபூஜை என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient Chola stone Shiva temple of Thiruppanandal framed by fertile Kaveri delta green fields and towering palm trees at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய திருநாள் பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று தை நான்காம் நாள், திங்கட்கிழமை. வளர்பிறை தசமி திதியும் கார்த்திகை நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Photorealistic traditional Tamil panchangam palm manuscript beside a glowing brass oil lamp, sandal paste bowl, and bilva leaves on a stone pedestal, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சேய்ஞலூரில் உதித்த ஞானக் குழந்தை",
+      "spoken_tamil": "பக்தியும் கடமை உணர்வும் கலந்த வரலாறு சண்டேசுவர நாயனாருடையது. சோழ நாட்டு மண்ணியாற்றங்கரை சேய்ஞலூரில் விசாரசருமர் என்ற சிறுவன் வளர்ந்தான்.",
+      "gflow_prompt": "Widescreen photorealistic gentle flowing river in Chola country at sunrise with lush green riverbanks, lotus blooms, and ancient temple spire visible in the mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பசுக்களின் மேல் கொண்ட பரிவு",
+      "spoken_tamil": "வேத அறிஞர் எச்சதத்தனின் மகன் விசாரசருமர் சிறுவயதிலேயே வேதம் கற்றார். மாடு மேய்ப்பவன் பசுவை அடிப்பதைக் கண்டு அவர் உள்ளம் பெரிதும் வருந்தியது.",
+      "gflow_prompt": "Photorealistic young South Indian Brahmin boy in traditional white panchakacham gently stroking a calm white sacred cow beneath shady riverbank trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தானே ஏற்ற பசு மேய்க்கும் பணி",
+      "spoken_tamil": "வாயில்லா ஜீவன்களைக் காக்க விரும்பிய விசாரசருமர் தானே பசுக்களை மேய்த்தார். அவருடைய அன்பால் பசுக்கள் சினமின்றி மகிழ்ச்சியாக இருந்தன.",
+      "gflow_prompt": "Widescreen photorealistic herd of healthy South Indian white cows grazing peacefully on lush green river meadow under golden morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆற்று மணல் லிங்கமும் பால் அபிஷேகமும்",
+      "spoken_tamil": "பசுக்கள் மகிழ்ச்சியால் தாமாகவே பாலைச் சுரந்தன. ஆற்று மணலால் சிவலிங்கம் செய்து அந்தத் தூய பாலால் அபிஷேகம் செய்து பூஜை செய்தார்.",
+      "gflow_prompt": "Photorealistic close shot of a small hand-sculpted river sand Shiva Lingam on a clean riverbank adorned with fresh wild konrai yellow flowers and sacred bilva leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பால் வீணாகிறது என எழுந்த சினம்",
+      "spoken_tamil": "மணலில் பால் ஊற்றுவதாக நினைத்த ஊரார் தந்தையிடம் புகார் கூறினர். உண்மை அறியாமல் கோபத்தோடு தந்தை எச்சதத்தன் ஆற்றங்கரைக்கு ஓடி வந்தார்.",
+      "gflow_prompt": "Widescreen photorealistic stern elder striding angrily along a dusty riverbank path toward lush green trees in bright midday sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பூஜைப் பாத்திரத்தை உதைத்த தந்தை",
+      "spoken_tamil": "சிவபூஜையில் ஆழ்ந்திருந்த மகனைத் திட்டிய தந்தை, பூஜைக்கு வைத்த பால் குடத்தைக் காலால் எட்டி உதைத்தார். விசாரசருமர் திடுக்கிட்டார்.",
+      "gflow_prompt": "Photorealistic dramatic moment on a sandy riverbank where an earthen milk pot tips over in splashing white milk beside an undisturbed hand-shaped sand Lingam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மழுவாக மாறிய புல்லின் கோல்",
+      "spoken_tamil": "சிவபூஜையைக் கெடுத்தவர் தந்தையானாலும் அறம் காக்க ஒரு கோலை எடுத்தார். ஈசன் அருளால் அது மழுவாக மாறித் தந்தையின் காலைத் தடுத்தது.",
+      "gflow_prompt": "Widescreen photorealistic golden divine light flashing across the riverbank as serene young devotee stands steadfast beside the sacred sand Lingam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காட்சி தந்த சிவபெருமானின் பேரருள்",
+      "spoken_tamil": "அந்தக் கணமே உமையம்மையோடு சிவபெருமான் காட்சி தந்தார். என் பொருட்டுத் தந்தையையும் துறந்த உனக்கு இனி நானே தந்தை என அரவணைத்தார்.",
+      "gflow_prompt": "Photorealistic radiant divine golden cloud opening above the green Chola riverbank casting warm heavenly light upon the joyful young devotee kneeling in reverence, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சண்டேசுவரர் எனும் உயர்ந்த பட்டம்",
+      "spoken_tamil": "தம் தலையில் இருந்த கொன்றை மாலையைச் சூட்டிச் சண்டேசுவரர் எனப் பட்டம் அளித்தார். சிவாலயப் பூஜை பலன்களுக்கு அவரையே அதிகாரியாக்கினார்.",
+      "gflow_prompt": "Photorealistic sacred Chola stone shrine of Chandikeswarar adorned with fresh yellow golden shower konrai blossoms and warm brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நம்பிக்கையும் துணிச்சலும் தந்த வெற்றி",
+      "spoken_tamil": "உலகம் என்ன சொல்லுமோ என அஞ்சாமல் கடமையிலும் பக்தியிலும் நின்றதால் ஒரு சிறுவன் சகல சிவாலயங்களின் காவலராக உயர்ந்தார்.",
+      "gflow_prompt": "Widescreen photorealistic grand Chola temple prakaram glowing softly with golden sunlight, serene stone Chandikeswarar mandapam visible on the northern side, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வேலையில் முழு கவனமும் ஈடுபாடும்",
+      "spoken_tamil": "சண்டேசுவரர் வரலாறு நமக்குத் தரும் முக்கியப் பாடம் இதுதான். நாம் எதைச் செய்தாலும் அதில் முழு கவனமும் ஈடுபாடும் இருக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen photorealistic skilled South Indian silk weaver working with intense peaceful concentration at a traditional wooden handloom in warm natural daylight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தடைகள் வந்தாலும் கலங்காத மன உறுதி",
+      "spoken_tamil": "படிப்பிலோ தொழிலிலோ நாம் நற்செயல் செய்யும்போது புரியாதவர்கள் குறை கூறலாம். நம் நோக்கம் தூய்மையானால் துணிந்து தொடர வேண்டும்.",
+      "gflow_prompt": "Photorealistic young Tamil college student studying calmly at a wooden desk in soft lamp light while quiet courtyard rain falls gently outside, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சின்னச் சின்னக் கடமைகளும் புனிதமே",
+      "spoken_tamil": "பசுக்களைப் பரிவோடு மேய்த்த செயலையே ஈசன் பூஜையாக ஏற்றார். வீட்டுப் பணியோ அலுவலக வேலையோ அன்போடு செய்தால் அதுவும் வழிபாடே.",
+      "gflow_prompt": "Widescreen photorealistic South Indian mother lovingly arranging brass vessels and fresh flowers in a clean bright kitchen bathed in morning sunbeams, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பொறுப்புணர்வும் நேர்மையும் தரும் உயர்வு",
+      "spoken_tamil": "நம் கையில் கொடுக்கப்பட்ட பொறுப்பில் துளியும் நேர்மை தவறாமல் காத்தால் பிறர் நம்பிக்கையும் இறையருளும் தானாகவே நம்மைத் தேடி வரும்.",
+      "gflow_prompt": "Photorealistic serene farmer inspecting ripe golden paddy stalks in dawn mist with deep care and gratitude, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்று செய்யும் வேலையில் முழு ஈடுபாடு",
+      "spoken_tamil": "இன்று நாம் செய்ய வேண்டிய எளிய பயிற்சி இதுதான். இன்று உங்கள் வேலையைக் கவனச்சிதறல் இன்றி முழு ஈடுபாட்டுடனும் அன்புடனும் செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen photorealistic close shot of artisan hands gently shaping clay on a potter wheel with steady focus and warm morning studio sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருப்பனந்தாள் அருணஜடேஸ்வரர் ஆலயம்",
+      "spoken_tamil": "கும்பகோணம் அருகே உள்ள திருப்பனந்தாள் அருணஜடேஸ்வரர் கோவிலுக்குச் சென்று வாருங்கள். சண்டேசுவரர் வழிபட்ட புண்ணிய பூமி மனதைத் திடப்படுத்தும்.",
+      "gflow_prompt": "Photorealistic majestic rajagopuram and lush palm trees of Thiruppanandal Arunajadeswarar Temple bathed in warm late afternoon golden light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஆலய தரிசனத்தில் சண்டேசுவரர் வணக்கம்",
+      "spoken_tamil": "சிவன் கோவிலுக்குச் செல்லும்போது இறுதியாகச் சண்டேசுவரர் சந்நிதியில் கரம் தட்டாமல் அமைதியாக வணங்கி வழிபடுவது நம் தொன்மையான மரபு.",
+      "gflow_prompt": "Widescreen photorealistic stone Chandikeswarar shrine courtyard at dusk with glowing oil lamps and calm devotees folding hands silently in reverence, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்!",
+      "spoken_tamil": "சண்டேசுவர நாயனாரின் நேர்மையும் கடமை உணர்வும் நம் வாழ்வில் ஒளியேற்றட்டும். அருணஜடேஸ்வரர் அருளால் செயல்கள் வெல்லட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Photorealistic serene sunrise over ancient Chola temple towers beside calm river waters reflecting golden saffron skies, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

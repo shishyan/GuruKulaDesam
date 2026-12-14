@@ -29,6 +29,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -46,6 +47,8 @@ TDL_ASSETS_BASE = GDRIVE_ASSETS_ROOT / "tamil-daily-life"
 
 NM_SPOKEN_CATALOG = REPO_ROOT / "data" / "nandri_maravom" / "nandri_maravom_spoken_video_catalog.json"
 AV_SPOKEN_CATALOG = REPO_ROOT / "data" / "aalaya_vishesham" / "innal_nannal_spoken_video_catalog.json"
+AA_SPOKEN_CATALOG = REPO_ROOT / "data" / "arivom_araneri" / "arivom_araneri_spoken_video_catalog.json"
+DAILY_SCRIPTS_ROOT = REPO_ROOT / "data" / "daily_video_scripts"
 
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
@@ -60,7 +63,7 @@ from tdl_astro_panchangam_builder import (  # noqa: E402
     get_daily_astro_context,
     load_story_meta,
 )
-from tdl_women_lifestyle_builder import load_women_lifestyle_dataset  # noqa: E402
+from tdl_women_lifestyle_builder import get_women_lifestyle_entry, load_women_lifestyle_dataset  # noqa: E402
 
 FORBIDDEN_PROMO_TOKENS = (
     "சப்ஸ்கிரைப்",
@@ -121,11 +124,48 @@ TAMIL_ONES = {
     20: "இருபது",
     30: "முப்பது",
 }
+TAMIL_TENS_STAND = {
+    10: "பத்து",
+    20: "இருபது",
+    30: "முப்பது",
+    40: "நாற்பது",
+    50: "ஐம்பது",
+    60: "அறுபது",
+    70: "எழுபது",
+    80: "எண்பது",
+    90: "தொண்ணூறு",
+}
 TAMIL_TENS_JOIN = {
     20: "இருபத்தி",
     30: "முப்பத்தி",
     40: "நாற்பத்தி",
     50: "ஐம்பத்தி",
+    60: "அறுபத்தி",
+    70: "எழுபத்தி",
+    80: "எண்பத்தி",
+    90: "தொண்ணூற்றி",
+}
+TAMIL_HUNDREDS_STAND = {
+    1: "நூறு",
+    2: "இருநூறு",
+    3: "முந்நூறு",
+    4: "நானூறு",
+    5: "ஐந்நூறு",
+    6: "அறுநூறு",
+    7: "எழுநூறு",
+    8: "எண்ணூறு",
+    9: "தொள்ளாயிரம்",
+}
+TAMIL_HUNDREDS_JOIN = {
+    1: "நூற்றி",
+    2: "இருநூற்றி",
+    3: "முந்நூற்றி",
+    4: "நானூற்றி",
+    5: "ஐந்நூற்றி",
+    6: "அறுநூற்றி",
+    7: "எழுநூற்றி",
+    8: "எண்ணூற்றி",
+    9: "தொள்ளாயிரத்து",
 }
 TAMIL_ORDINALS = {
     1: "முதலாம் நாள்",
@@ -146,12 +186,31 @@ TAMIL_ORDINALS = {
 
 
 def number_to_tamil_words(n: int) -> str:
+    if n == 0:
+        return "பூஜ்ஜியம்"
     if n in TAMIL_ONES:
         return TAMIL_ONES[n]
-    tens = (n // 10) * 10
-    ones = n % 10
-    if tens in TAMIL_TENS_JOIN:
-        return f"{TAMIL_TENS_JOIN[tens]} {TAMIL_ONES[ones]}".strip()
+    if n < 100:
+        tens = (n // 10) * 10
+        ones = n % 10
+        if ones == 0 and tens in TAMIL_TENS_STAND:
+            return TAMIL_TENS_STAND[tens]
+        if tens in TAMIL_TENS_JOIN:
+            return f"{TAMIL_TENS_JOIN[tens]} {TAMIL_ONES[ones]}".strip()
+    elif n < 1000:
+        h = n // 100
+        rem = n % 100
+        if rem == 0:
+            return TAMIL_HUNDREDS_STAND[h]
+        return f"{TAMIL_HUNDREDS_JOIN[h]} {number_to_tamil_words(rem)}".strip()
+    elif n < 10000:
+        th = n // 1000
+        rem = n % 1000
+        if th == 1:
+            th_word = "ஆயிரம்" if rem == 0 else "ஆயிரத்து"
+        else:
+            th_word = f"{TAMIL_ONES[th]} ஆயிரம்" if rem == 0 else f"{TAMIL_ONES[th]} ஆயிரத்து"
+        return th_word if rem == 0 else f"{th_word} {number_to_tamil_words(rem)}".strip()
     return str(n)
 
 
@@ -193,6 +252,8 @@ def clean_spoken_punctuation(text: str) -> str:
     t = text.strip()
     t = re.sub(r"\s*[—–]\s*", ", ", t)
     t = re.sub(r"\s+-\s+", ", ", t)
+    t = re.sub(r"(\d+)\s*-\s*ஆம்", r"\1ஆம்", t)
+    t = re.sub(r"-", " ", t)
     t = re.sub(r"\s*[:;]\s*", ", ", t)
     t = re.sub(r"[()\[\]/•|]", " ", t)
     t = re.sub(r"\s+", " ", t)
@@ -232,10 +293,17 @@ def _replace_digits_with_tamil(text: str) -> str:
             return f"{number_to_tamil_words(hh)} மணி"
         return f"{number_to_tamil_words(hh)} மணி {number_to_tamil_words(mm)} நிமிடம்"
     t = re.sub(r"\b(\d{1,2}):(\d{2})\b", _repl_time, text)
+    t = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", "", t)
+    def _repl_ord(m: re.Match[str]) -> str:
+        val = int(m.group(1))
+        if 1 <= val <= 32:
+            return tamil_day_ordinal_ta(val).removesuffix(" நாள்")
+        return f"{number_to_tamil_words(val)} ஆம்"
+    t = re.sub(r"(\d{1,2})\s*-?\s*ஆம்", _repl_ord, t)
     def _repl_num(m: re.Match[str]) -> str:
         val = int(m.group(0))
-        return number_to_tamil_words(val) if 1 <= val <= 59 else m.group(0)
-    return re.sub(r"\b\d{1,2}\b", _repl_num, t)
+        return number_to_tamil_words(val) if 0 <= val <= 9999 else m.group(0)
+    return re.sub(r"\d+", _repl_num, t)
 
 
 def assert_zero_cta_and_schema(manifest: dict[str, Any], series_key: str) -> None:
@@ -282,20 +350,52 @@ def _call_gemini_json(prompt: str) -> dict[str, Any] | None:
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.35},
     }).encode("utf-8")
-    for model_name in ("gemini-2.5-flash", "gemini-2.0-flash"):
+    for wait_sec in (0, 2, 5, 10):
+        if wait_sec:
+            time.sleep(wait_sec)
+        for model_name in ("gemini-2.5-flash", "gemini-2.0-flash"):
+            try:
+                req = urllib.request.Request(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}",
+                    data=body,
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    res_json = json.loads(resp.read().decode("utf-8"))
+                raw_txt = res_json["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(raw_txt)
+            except Exception as exc:
+                print(f"  [Gemini notice {model_name}] {exc}", flush=True)
+    return None
+
+
+def load_preauthored_manifest(date_str: str, series_key: str) -> dict[str, Any] | None:
+    p = DAILY_SCRIPTS_ROOT / date_str[:7] / date_str / f"{series_key}_manifest.json"
+    if p.exists():
         try:
-            req = urllib.request.Request(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}",
-                data=body,
-                headers={"Content-Type": "application/json"},
-                method="POST",
-            )
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                res_json = json.loads(resp.read().decode("utf-8"))
-            raw_txt = res_json["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(raw_txt)
-        except Exception as exc:
-            print(f"  [Gemini notice {model_name}] {exc}", flush=True)
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if len(data.get("beats", [])) == 20 and len(data.get("interludes", [])) == 4:
+                return data
+        except Exception:
+            pass
+    return None
+
+
+def _lookup_arivom_catalog_entry(date_str: str, title_ta: str) -> dict[str, Any] | None:
+    if not AA_SPOKEN_CATALOG.exists():
+        return None
+    try:
+        rows = json.loads(AA_SPOKEN_CATALOG.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    mmdd = date_str[5:10]
+    for row in rows:
+        if row.get("date") == date_str:
+            return row
+    for row in rows:
+        if row.get("mm_dd") == mmdd or row.get("title_ta") == title_ta:
+            return row
     return None
 
 
@@ -311,11 +411,11 @@ def _polish_beats_and_interludes(
     for idx in range(20):
         raw_b = beats_in[idx] if idx < len(beats_in) else {}
         bid = f"B{idx+1:02d}"
-        spoken = clean_spoken_punctuation(str(raw_b.get("spoken_tamil", "")))
+        spoken = _replace_digits_with_tamil(clean_spoken_punctuation(str(raw_b.get("spoken_tamil", ""))))
         if idx == 0:
-            spoken = b01_spoken
+            spoken = _replace_digits_with_tamil(clean_spoken_punctuation(b01_spoken))
         elif idx == 1:
-            spoken = b02_spoken
+            spoken = _replace_digits_with_tamil(clean_spoken_punctuation(b02_spoken))
         if not spoken.endswith((".", "!", "?")):
             spoken += "."
         gp = str(raw_b.get("gflow_prompt", "")).strip()
@@ -357,7 +457,7 @@ def _polish_beats_and_interludes(
     return beats, interludes
 
 
-def build_nandri_maravom_episode(date_str: str) -> tuple[Path, dict[str, Any], dict[str, Any]]:
+def build_nandri_maravom_episode(date_str: str, force_refresh: bool = False) -> tuple[Path, dict[str, Any], dict[str, Any]]:
     d = datetime.date.fromisoformat(date_str)
     plan = plan_daily_gratitude_posts(d, 1, max_per_day=1)
     deity_id = plan[0]["slots"][0]["deity"]["deity_id"]
@@ -368,42 +468,49 @@ def build_nandri_maravom_episode(date_str: str) -> tuple[Path, dict[str, Any], d
     entry = by_id[deity_id]
 
     panch_spoken = build_spoken_panchangam_beat_ta(date_str)
-    beats = json.loads(json.dumps(entry["beats"]))
-    for b in beats:
-        b["spoken_tamil"] = b["spoken_tamil"].replace("{panchangam_spoken_ta}", "").strip()
-        if b["beat_id"] == "B02":
-            tail = b["spoken_tamil"]
-            b["spoken_tamil"] = f"{panch_spoken} {tail}".strip() if tail else panch_spoken
-
     short_ta = entry["short_title_ta"]
     ep_slug = f"{date_str}_{deity_id}"
     ep_dir = SERIES_OUTPUT_DIRS["nandri_maravom"] / ep_slug
-    manifest = {
-        "episode_id": f"NM_{date_str}_{deity_id}",
-        "series_key": "nandri_maravom",
-        "series_name_ta": "நன்றி மறவோம்!",
-        "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
-        "channel": "@guru-kula-desam",
-        "temple_place_ta": short_ta,
-        "temple_name_ta": entry["episode_title_ta"],
-        "temple_name_en": f"Nandri Maravom - {deity_id} ({date_str})",
-        "notch_pill_title_ta": f"நன்றி மறவோம்! • {short_ta}",
-        "intro_blessing_ta": entry.get("intro_blessing_ta", "சிவாய நம!"),
-        "outro_act_ta": "தெய்வத் துதி",
-        "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
-        "district": f"Panchangam Daily Series ({date_str})",
-        "wikimedia_search_queries": [entry.get("wikimedia_search_query", "Chola bronze Shiva South India")],
-        "real_photo_beat_ids": ["B01", "B05", "B09", "B14"],
-        "outro_assets": ["B01", "B03", "B05", "B07", "B09", "B12", "B14", "B17", "B20"],
-        "interludes": entry["interludes"],
-        "beats": beats,
-    }
+
+    pre_manifest = None if force_refresh else load_preauthored_manifest(date_str, "nandri_maravom")
+    if pre_manifest is not None:
+        manifest = pre_manifest
+    else:
+        beats = json.loads(json.dumps(entry["beats"]))
+        for b in beats:
+            b["spoken_tamil"] = b["spoken_tamil"].replace("{panchangam_spoken_ta}", "").strip()
+            if b["beat_id"] == "B02":
+                tail = b["spoken_tamil"]
+                b["spoken_tamil"] = f"{panch_spoken} {tail}".strip() if tail else panch_spoken
+            b["spoken_tamil"] = _replace_digits_with_tamil(clean_spoken_punctuation(b["spoken_tamil"]))
+
+        manifest = {
+            "episode_id": f"NM_{date_str}_{deity_id}",
+            "series_key": "nandri_maravom",
+            "series_name_ta": "நன்றி மறவோம்!",
+            "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+            "channel": "@guru-kula-desam",
+            "temple_place_ta": short_ta,
+            "temple_name_ta": entry["episode_title_ta"],
+            "temple_name_en": f"Nandri Maravom - {deity_id} ({date_str})",
+            "notch_pill_title_ta": f"நன்றி மறவோம்! • {short_ta}",
+            "intro_blessing_ta": entry.get("intro_blessing_ta", "சிவாய நம!"),
+            "outro_act_ta": "தெய்வத் துதி",
+            "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+            "district": f"Panchangam Daily Series ({date_str})",
+            "wikimedia_search_queries": [entry.get("wikimedia_search_query", "Chola bronze Shiva South India")],
+            "real_photo_beat_ids": ["B01", "B05", "B09", "B14"],
+            "outro_assets": ["B01", "B03", "B05", "B07", "B09", "B12", "B14", "B17", "B20"],
+            "interludes": entry["interludes"],
+            "beats": beats,
+        }
     assert_zero_cta_and_schema(manifest, "nandri_maravom")
 
     hook = entry["hook_ta"].rstrip("! ")
     title = f"{hook}! | நன்றி மறவோம் • {short_ta}"
+    base_short = re.sub(r"\s*(நன்றி\s*வழிபாடு|நன்றி|வழிபாடு)\s*$", "", short_ta).strip() or short_ta
     if len(title) > 95:
-        title = f"{short_ta} நன்றி வழிபாடும் மந்திரமும்! | {ctx['wd_ta']}"
+        title = f"{base_short} நன்றி வழிபாடும் மந்திரமும்! | {ctx['wd_ta']}"
     title = title[:95].strip()
     desc = (
         f"நன்றி மறவோம்! | {entry['episode_title_ta']} ({ctx['greg_date_ta']} • {ctx['m_ta']} {ctx['tamil_day']}, {ctx['wd_ta']})\n\n"
@@ -441,7 +548,7 @@ def build_nandri_maravom_episode(date_str: str) -> tuple[Path, dict[str, Any], d
     return ep_dir, manifest, meta
 
 
-def build_innal_nannal_episode(date_str: str) -> tuple[Path, dict[str, Any], dict[str, Any]]:
+def build_innal_nannal_episode(date_str: str, force_refresh: bool = False) -> tuple[Path, dict[str, Any], dict[str, Any]]:
     d = datetime.date.fromisoformat(date_str)
     plan = plan_daily_temples(d, 1, max_per_day=2)
     temple_id = plan[0]["slots"][0]["temple"]["temple_id"]
@@ -452,37 +559,43 @@ def build_innal_nannal_episode(date_str: str) -> tuple[Path, dict[str, Any], dic
     entry = by_id[temple_id]
 
     panch_spoken = build_spoken_panchangam_beat_ta(date_str)
-    beats = json.loads(json.dumps(entry["beats"]))
-    for b in beats:
-        b["spoken_tamil"] = b["spoken_tamil"].replace("{panchangam_spoken_ta}", "").strip()
-        if b["beat_id"] == "B02":
-            tail = b["spoken_tamil"]
-            b["spoken_tamil"] = f"{panch_spoken} {tail}".strip() if tail else panch_spoken
-
     short_ta = entry["short_title_ta"]
     ep_slug = f"{date_str}_{temple_id}"
     ep_dir = SERIES_OUTPUT_DIRS["innal_nannal"] / ep_slug
-    manifest = {
-        "episode_id": f"IN_{date_str}_{temple_id}",
-        "series_key": "innal_nannal",
-        "series_name_ta": "இந்நாள், நன்னாள்!",
-        "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
-        "channel": "@guru-kula-desam",
-        "temple_place_ta": short_ta,
-        "temple_name_ta": entry["temple_name_ta"],
-        "temple_name_en": entry["temple_name_en"],
-        "notch_pill_title_ta": f"இந்நாள், நன்னாள்! • {short_ta}",
-        "intro_blessing_ta": entry.get("intro_blessing_ta", "சிவாய நம!"),
-        "outro_act_ta": "தேவாரப் பதிகம்",
-        "outro_02_callout": f"{short_ta} திருவருள் தரிசனம்",
-        "district": f"Daily Temple Guide ({date_str})",
-        "canonical_source_url": entry.get("wikipedia_url", ""),
-        "wikimedia_search_queries": [entry.get("wikimedia_search_query", entry["temple_name_en"])],
-        "real_photo_beat_ids": ["B01", "B02", "B05", "B09", "B13", "B17"],
-        "outro_assets": ["B01", "B03", "B05", "B07", "B09", "B12", "B15", "B17", "B20"],
-        "interludes": entry["interludes"],
-        "beats": beats,
-    }
+
+    pre_manifest = None if force_refresh else load_preauthored_manifest(date_str, "innal_nannal")
+    if pre_manifest is not None:
+        manifest = pre_manifest
+    else:
+        beats = json.loads(json.dumps(entry["beats"]))
+        for b in beats:
+            b["spoken_tamil"] = b["spoken_tamil"].replace("{panchangam_spoken_ta}", "").strip()
+            if b["beat_id"] == "B02":
+                tail = b["spoken_tamil"]
+                b["spoken_tamil"] = f"{panch_spoken} {tail}".strip() if tail else panch_spoken
+            b["spoken_tamil"] = _replace_digits_with_tamil(clean_spoken_punctuation(b["spoken_tamil"]))
+
+        manifest = {
+            "episode_id": f"IN_{date_str}_{temple_id}",
+            "series_key": "innal_nannal",
+            "series_name_ta": "இந்நாள், நன்னாள்!",
+            "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+            "channel": "@guru-kula-desam",
+            "temple_place_ta": short_ta,
+            "temple_name_ta": entry["temple_name_ta"],
+            "temple_name_en": entry["temple_name_en"],
+            "notch_pill_title_ta": f"இந்நாள், நன்னாள்! • {short_ta}",
+            "intro_blessing_ta": entry.get("intro_blessing_ta", "சிவாய நம!"),
+            "outro_act_ta": "தேவாரப் பதிகம்",
+            "outro_02_callout": f"{short_ta} திருவருள் தரிசனம்",
+            "district": f"Daily Temple Guide ({date_str})",
+            "canonical_source_url": entry.get("wikipedia_url", ""),
+            "wikimedia_search_queries": [entry.get("wikimedia_search_query", entry["temple_name_en"])],
+            "real_photo_beat_ids": ["B01", "B02", "B05", "B09", "B13", "B17"],
+            "outro_assets": ["B01", "B03", "B05", "B07", "B09", "B12", "B15", "B17", "B20"],
+            "interludes": entry["interludes"],
+            "beats": beats,
+        }
     assert_zero_cta_and_schema(manifest, "innal_nannal")
 
     headline = entry["vishesham_headline_ta"].rstrip("! ")
@@ -528,7 +641,86 @@ def build_innal_nannal_episode(date_str: str) -> tuple[Path, dict[str, Any], dic
     return ep_dir, manifest, meta
 
 
-def build_arivom_araneri_episode(date_str: str) -> tuple[Path, dict[str, Any], dict[str, Any]]:
+def _structured_arivom_fallback(
+    title_ta: str,
+    short_ta: str,
+    purana_src: str,
+    story_summary: str,
+    moral_action: str,
+    temple_ta: str,
+    ctx: dict[str, Any],
+    b01_target: str,
+    panch_spoken: str,
+) -> dict[str, Any]:
+    clean_title = clean_spoken_punctuation(title_ta)
+    clean_src = clean_spoken_punctuation(purana_src)
+    clean_summary = clean_spoken_punctuation(story_summary)
+    clean_moral = clean_spoken_punctuation(moral_action)
+    clean_temple = clean_spoken_punctuation(temple_ta)
+    summary_parts = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean_summary) if s.strip()]
+    moral_parts = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean_moral) if s.strip()]
+    s1 = summary_parts[0] if summary_parts else f"{clean_title} என்ற உயர்ந்த வரலாறு {clean_src} நூலில் இடம்பெற்றுள்ளது."
+    s2 = summary_parts[1] if len(summary_parts) > 1 else f"பக்தியும் நேர்மையும் எத்தகைய சூழலிலும் மனிதனை உயர்த்தும் என்பதை இந்த நிகழ்வு காட்டுகிறது."
+    m1 = moral_parts[0] if moral_parts else "தூய உள்ளமும் அன்பும் எப்போதும் இறைவனுக்குப் பிரியமானவை."
+    m2 = moral_parts[1] if len(moral_parts) > 1 else "இன்று குடும்பத்தினரிடமும் உடன் பணிபுரிபவர்களிடமும் பொறுமையோடும் நன்றியோடும் நடந்துகொள்ளுங்கள்."
+
+    raw_beats = [
+        {"act_ta": "நேரடித் தொடக்கம்", "on_screen_callout_ta": short_ta, "spoken_tamil": b01_target,
+         "gflow_prompt": f"Widescreen cinema still, ancient South Indian temple sanctum corridor illuminated by dawn lamps, palm-leaf manuscripts of {purana_src}"},
+        {"act_ta": "நன்னாள் குறிப்பு", "on_screen_callout_ta": f"{ctx['m_ta']} • {ctx['wd_ta']}", "spoken_tamil": panch_spoken,
+         "gflow_prompt": "Widescreen cinema still, serene South Indian brass vilakku lamps glowing in morning mist"},
+        {"act_ta": "புராணப் பின்னணி", "on_screen_callout_ta": clean_src[:32], "spoken_tamil": f"நம் முன்னோர்கள் போற்றிப் பாதுகாத்த {clean_src} தரும் இந்த வரலாறு, வாழ்க்கையில் தெளிவும் மன உறுதியும் தரவல்லது.",
+         "gflow_prompt": "Widescreen cinema still, traditional South Indian temple hall with carved granite pillars and golden dawn rays"},
+        {"act_ta": "தலச் சிறப்பு", "on_screen_callout_ta": clean_temple[:32], "spoken_tamil": f"{clean_temple} திருத்தல மரபோடும் தென்னிந்திய பக்தி நெறியோடும் இணைந்த இந்த நிகழ்வு மிகுந்த உணர்ச்சிப்பூர்வமானது.",
+         "gflow_prompt": f"Widescreen cinema still, majestic South Indian stone temple gopuram reflecting in a sacred tank beside jasmine garlands depicting {temple_ta}"},
+        {"act_ta": "கதைத் தொடக்கம்", "on_screen_callout_ta": "வரலாற்றின் ஆரம்பம்", "spoken_tamil": s1,
+         "gflow_prompt": f"Widescreen cinema still, classical South Indian sacred heritage scene illustrating the opening of {title_ta}"},
+        {"act_ta": "மன உறுதி", "on_screen_callout_ta": "பக்தியின் ஆழம்", "spoken_tamil": s2,
+         "gflow_prompt": f"Widescreen cinema still, serene devotee figure in warm dawn temple light contemplating dharma and devotion for {title_ta}"},
+        {"act_ta": "சோதனையும் பொறுமையும்", "on_screen_callout_ta": "நேர்மைக் கவசம்", "spoken_tamil": "வாழ்க்கையில் சோதனைகள் வரும்போது தடுமாறாமல், உண்மையையும் கடமையையும் உறுதியாகப் பற்றிக்கொண்டதே இந்த வரலாற்றின் மையப் பகுதி.",
+         "gflow_prompt": "Widescreen cinema still, quiet twilight stone mandapam illuminated by steady brass ghee lamps amidst subtle temple incense"},
+        {"act_ta": "தூய உள்ளம்", "on_screen_callout_ta": "உள்ளன்பே வழிபாடு", "spoken_tamil": "வெளிப்புற ஆடம்பரங்களை விட, கபடமற்ற உள்ளன்பும் பணிவுமே இறைவனின் திருவருளை விரைவில் ஈர்த்துத் தருகின்றன.",
+         "gflow_prompt": "Widescreen cinema still, humble brass lamp glowing softly beside fresh lotus and bilva petals on ancient temple steps"},
+        {"act_ta": "திருப்புமுனை", "on_screen_callout_ta": "தெய்வத் திருவருள்", "spoken_tamil": "உள்ளத்தின் தூய்மை முழுமை அடைந்த தருணத்தில், இறைவன் தாமே முன்வந்து அருள்புரிந்த காட்சி நமக்கெல்லாம் நம்பிக்கை தருகிறது.",
+         "gflow_prompt": f"Widescreen cinema still, radiant golden divine illumination filling a South Indian temple sanctum depicting {title_ta}"},
+        {"act_ta": "அருள் காட்சி", "on_screen_callout_ta": "நல்லோர்க்குத் துணை", "spoken_tamil": "நல்வழியில் நிற்பவர்களுக்குப் பிரபஞ்சமும் தெய்வ அருளும் எதிர்பாராத விதத்தில் கைகொடுத்துக் காப்பாற்றும் என்பது சத்தியம்.",
+         "gflow_prompt": "Widescreen cinema still, glowing golden sunrise rays cascading over sacred temple stone sculptures and lotus offerings"},
+        {"act_ta": "பணிவும் ஞானமும்", "on_screen_callout_ta": "ஞானத் தெளிவு", "spoken_tamil": "துன்பமோ தடைகளோ நம்மைப் புடம்போட்டுப் பக்குவப்படுத்த வருகின்றனவே தவிர, நம்மை வீழ்த்த அல்ல என்ற தெளிவு இங்கு பிறக்கிறது.",
+         "gflow_prompt": "Widescreen cinema still, ancient South Indian temple library shelf of preserved palm-leaf scrolls glowing in warm lamp light"},
+        {"act_ta": "பக்திப் பரவசம்", "on_screen_callout_ta": "திருவருள் நிறைவு", "spoken_tamil": f"{clean_title} காட்டும் இந்த அறநெறி, தலைமுறைகள் கடந்தும் நம் தமிழ் மரபில் ஒளிவிளக்காக நின்று வழிகாட்டுகிறது.",
+         "gflow_prompt": "Widescreen cinema still, traditional lamp procession along a tranquil South Indian granite praharam at dusk"},
+        {"act_ta": "வாழ்வியல் அறம்", "on_screen_callout_ta": "மையப் பாடம்", "spoken_tamil": m1,
+         "gflow_prompt": "Widescreen cinema still, peaceful traditional South Indian home veranda with warm brass lamp and white kolam at dawn"},
+        {"act_ta": "குடும்ப நலம்", "on_screen_callout_ta": "இல்லறப் பண்பு", "spoken_tamil": m2,
+         "gflow_prompt": "Widescreen cinema still, serene South Indian household pooja shelf adorned with flowers, sandalwood, and silver deepam"},
+        {"act_ta": "பணி நெறி", "on_screen_callout_ta": "நேர்மை & உழைப்பு", "spoken_tamil": "நாம் செய்யும் தொழிலோ பணியோ சிறியதோ பெரியதோ, அதில் நேர்மையும் மனநிறைவும் இருந்தால் குடும்பத்தில் அமைதி பெருகும்.",
+         "gflow_prompt": "Widescreen cinema still, sunlit traditional Tamil study desk with palm-leaf notes, brass pen stand, and gentle morning breeze"},
+        {"act_ta": "சினம் தவிர்த்தல்", "on_screen_callout_ta": "அமைதிப் பேச்சு", "spoken_tamil": "சிறு கோபத்திலும் அவசரத்திலும் வார்த்தைகளை விடாமல், சற்று நிதானித்துப் பேசுவதே பெரிய மனச்சிக்கல்களைத் தவிர்க்கும்.",
+         "gflow_prompt": "Widescreen cinema still, tranquil courtyard water kalasha surrounded by fragrant jasmine blossoms in soft morning light"},
+        {"act_ta": "இன்றைய பயிற்சி", "on_screen_callout_ta": "எளிய நற்செயல்", "spoken_tamil": "இன்று காலை எழுந்ததும் ஐந்து நிமிடம் அமைதியாக இறைவனை நினைத்து, ஒருவருக்காவது உதவும் நல்ல சிந்தனையோடு நாளைத் தொடங்குங்கள்.",
+         "gflow_prompt": "Widescreen cinema still, single glowing ghee flame in an ornate brass lamp against a deep tranquil sanctum backdrop"},
+        {"act_ta": "ஆலய தரிசனம்", "on_screen_callout_ta": clean_temple[:32], "spoken_tamil": f"வாய்ப்பு கிடைக்கும்போது {clean_temple} அல்லது உங்கள் ஊரில் உள்ள திருக்கோயிலுக்குச் சென்று அமைதியாக வழிபட்டு வாருங்கள்.",
+         "gflow_prompt": f"Widescreen cinema still, peaceful twilight exterior of a classic Chola Dravidian temple gateway representing {temple_ta}"},
+        {"act_ta": "நன்றி தியானம்", "on_screen_callout_ta": "இரவு அமைதி", "spoken_tamil": "இரவு படுக்கைக்குச் செல்லும் முன் இன்று கிடைத்த அனைத்து நன்மைகளுக்கும் இறைவனுக்கு மனதார நன்றி சொல்லி ஓய்வெடுங்கள்.",
+         "gflow_prompt": "Widescreen cinema still, serene starry night above a glowing South Indian temple tower and calm water reflection"},
+        {"act_ta": "நிறைவு ஆசி", "on_screen_callout_ta": "வாழ்க வளமுடன்", "spoken_tamil": "நல்லதே நினைப்போம், நல்லதே பேசுவோம், எல்லா உயிர்களுக்கும் நன்மை சேர்க்கும் அறவழியில் நடப்போம். வாழ்க வளமுடன், சிவாய நம.",
+         "gflow_prompt": "Widescreen cinema still, warm golden light streaming gently across ancient granite temple lamps and blooming lotuses"},
+    ]
+    return {
+        "short_title_ta": short_ta,
+        "intro_blessing_ta": "ஓம் நமோ நாராயணாய!" if any(k in title_ta for k in ("ஆழ்வார்", "பெருமாள்", "கிருஷ்ண", "ராம", "ராமர்", "நரசிம்ம", "வாமன", "கஜேந்திர", "பிரகலாத")) else "சிவாய நம!",
+        "wikimedia_search_query": f"{clean_temple} South India temple",
+        "interludes": [
+            {"act_ta": "கதைத் தொடக்கம்", "title_ta": f"{short_ta} புராண வரலாற்றுத் தொடக்கம்!"},
+            {"act_ta": "தெய்வத் திருவருள்", "title_ta": "சோதனையும் இறைவனின் திருவருட் காட்சியும்!"},
+            {"act_ta": "வாழ்வியல் அறம்", "title_ta": "அன்றாட இல்லறமும் மனத் தெளிவுப் பாடமும்!"},
+            {"act_ta": "ஆலய வழிபாடு", "title_ta": f"{clean_temple[:30]} தரிசனமும் ஆசியும்!"},
+        ],
+        "beats": raw_beats,
+    }
+
+
+def build_arivom_araneri_episode(date_str: str, force_refresh: bool = False) -> tuple[Path, dict[str, Any], dict[str, Any]]:
     ctx = get_daily_astro_context(date_str)
     meta_story = load_story_meta(date_str)
     script_path = TDL_ASSETS_BASE / date_str / f"TamilDailyLife_{date_str}_Script.md"
@@ -543,12 +735,17 @@ def build_arivom_araneri_episode(date_str: str) -> tuple[Path, dict[str, Any], d
     ep_dir = SERIES_OUTPUT_DIRS["arivom_araneri"] / f"{date_str}_arivom_araneri"
     cached_manifest = ep_dir / "manifest.json"
     panch_spoken = build_spoken_panchangam_beat_ta(date_str)
+    b01_target = f"அறிவோம், அறநெறி! தொடரில் இன்று நாம், {clean_spoken_punctuation(title_ta)} என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்."
 
-    if cached_manifest.exists():
+    pre_manifest = None if force_refresh else load_preauthored_manifest(date_str, "arivom_araneri")
+    if cached_manifest.exists() and not force_refresh:
         manifest = json.loads(cached_manifest.read_text(encoding="utf-8"))
+    elif pre_manifest is not None:
+        manifest = pre_manifest
     else:
-        b01_target = f"அறிவோம், அறநெறி! தொடரில் இன்று நாம், {clean_spoken_punctuation(title_ta)} என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்."
-        prompt = f"""You are a master Tamil Purana storyteller for GuruKulaDesam (`@guru-kula-desam`).
+        parsed = _lookup_arivom_catalog_entry(date_str, title_ta)
+        if not parsed:
+            prompt = f"""You are a master Tamil Purana storyteller for GuruKulaDesam (`@guru-kula-desam`).
 Rewrite the following story & metadata into a rich 20-beat (5 Acts x 4 Beats: B01..B20) conversational spoken Tamil V4 video script (`~2,100-2,400` spoken chars total).
 
 STRICT RULES:
@@ -575,9 +772,8 @@ Moral: {moral_action}
 Temple: {temple_ta}
 Raw Script: {raw_script}
 """
-        parsed = None
-        if not ("திருமங்கையாழ்வார்" in title_ta and date_str == "2026-12-14"):
-            parsed = _call_gemini_json(prompt)
+            if not ("திருமங்கையாழ்வார்" in title_ta and date_str == "2026-12-14"):
+                parsed = _call_gemini_json(prompt)
         if not parsed or len(parsed.get("beats", [])) < 20:
             if "திருமங்கையாழ்வார்" in title_ta:
                 raw_beats = [
@@ -622,34 +818,22 @@ Raw Script: {raw_script}
                     {"act_ta": "நிறைவு ஆசி", "on_screen_callout_ta": "நல்லதே நடக்கும்", "spoken_tamil": "நல்லதே நினைப்போம், நல்லதே பேசுவோம், எல்லா உயிர்களுக்கும் நன்மை சேர்க்கும் அறவழியில் நடப்போம். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
                      "gflow_prompt": "Widescreen cinema still, warm golden light streaming across a peaceful ancient stone sanctum with brass lamps"},
                 ]
+                parsed = {
+                    "short_title_ta": short_ta,
+                    "intro_blessing_ta": "ஓம் நமோ நாராயணாய!",
+                    "wikimedia_search_query": "Tirunagari Thirumangai Alvar Ranganathar Temple South India",
+                    "interludes": [
+                        {"act_ta": "புராணப் பின்னணி", "title_ta": f"{short_ta} திருத்தொண்டு வரலாறு!"},
+                        {"act_ta": "இறைவனின் திருவருள்", "title_ta": "மணக்கோல தரிசனமும் எட்டெழுத்து உபதேசமும்!"},
+                        {"act_ta": "வாழ்வியல் அறம்", "title_ta": "வாழ்வில் நன்மாற்றமும் பணிவுப் பண்பும்!"},
+                        {"act_ta": "ஆலய வழிபாடு", "title_ta": f"{clean_spoken_punctuation(temple_ta)[:30]} தரிசனம்!"},
+                    ],
+                    "beats": raw_beats[:20],
+                }
             else:
-                sent_chunks = [clean_spoken_punctuation(s) for s in re.split(r"(?<=[.!?])\s+", raw_script) if clean_spoken_punctuation(s) and "எல்லாரும் எப்படி இருக்கீங்க" not in s and "திரும்பவும் உங்களைப் பார்க்கிறேன்" not in s]
-                raw_beats = [
-                    {"act_ta": "நேரடித் தொடக்கம்", "on_screen_callout_ta": short_ta, "spoken_tamil": b01_target,
-                     "gflow_prompt": f"Widescreen cinema still, South Indian temple corridor at golden sunrise, ancient palm-leaf scriptures of {purana_src}"},
-                    {"act_ta": "நன்னாள் குறிப்பு", "on_screen_callout_ta": f"{ctx['m_ta']} • {ctx['wd_ta']}", "spoken_tamil": panch_spoken,
-                     "gflow_prompt": "Widescreen cinema still, serene South Indian temple brass lamps lit in quiet dawn light"},
-                ]
-                for ci in range(18):
-                    chunk = sent_chunks[ci] if ci < len(sent_chunks) else f"{clean_spoken_punctuation(moral_action)} {clean_spoken_punctuation(temple_ta)} திருத்தல தரிசனம் மன அமைதியைத் தரும்."
-                    raw_beats.append({
-                        "act_ta": f"பகுதி {(ci // 4) + 1}",
-                        "on_screen_callout_ta": short_ta if ci < 10 else "வாழ்வியல் அறம்",
-                        "spoken_tamil": chunk,
-                        "gflow_prompt": f"Widescreen cinema still, photorealistic South Indian temple sanctum scene {ci+1} depicting {title_ta}",
-                    })
-            parsed = {
-                "short_title_ta": short_ta,
-                "intro_blessing_ta": "ஓம் நமோ நாராயணாய!" if "ஆழ்வார்" in title_ta or "பெருமாள்" in title_ta else "சிவாய நம!",
-                "wikimedia_search_query": "Tirunagari Thirumangai Alvar Ranganathar Temple South India",
-                "interludes": [
-                    {"act_ta": "புராணப் பின்னணி", "title_ta": f"{short_ta} திருத்தொண்டு வரலாறு!"},
-                    {"act_ta": "இறைவனின் திருவருள்", "title_ta": "மணக்கோல தரிசனமும் எட்டெழுத்து உபதேசமும்!"},
-                    {"act_ta": "வாழ்வியல் அறம்", "title_ta": "வாழ்வில் நன்மாற்றமும் பணிவுப் பண்பும்!"},
-                    {"act_ta": "ஆலய வழிபாடு", "title_ta": f"{clean_spoken_punctuation(temple_ta)[:30]} தரிசனம்!"},
-                ],
-                "beats": raw_beats[:20],
-            }
+                parsed = _structured_arivom_fallback(
+                    title_ta, short_ta, purana_src, story_summary, moral_action, temple_ta, ctx, b01_target, panch_spoken
+                )
         beats, interludes = _polish_beats_and_interludes(
             parsed["beats"], parsed.get("interludes", []), "arivom_araneri", b01_target, panch_spoken
         )
@@ -711,25 +895,28 @@ Raw Script: {raw_script}
     return ep_dir, manifest, meta
 
 
-def build_tdl_daily_guide_episode(date_str: str) -> tuple[Path, dict[str, Any], dict[str, Any]]:
+def build_tdl_daily_guide_episode(date_str: str, force_refresh: bool = False) -> tuple[Path, dict[str, Any], dict[str, Any]]:
     ctx = get_daily_astro_context(date_str)
     story_meta = load_story_meta(date_str)
     pooja_bullets = _build_womens_pooja_bullets(ctx, story_meta)
     rasi_list = [f"{r}: {_build_single_rasi_prediction(i, ctx)}" for i, r in enumerate(RASI_NAMES_TA)]
     vastu_tip = FIFTY_FOUR_VASTU_JYOTISHA_TIPS_TA[ctx["day_offset"] % len(FIFTY_FOUR_VASTU_JYOTISHA_TIPS_TA)]
-    wl = load_women_lifestyle_dataset().get(date_str, {})
+    wl = get_women_lifestyle_entry(date_str)
     panch_spoken = build_spoken_panchangam_beat_ta(date_str)
 
     ep_dir = SERIES_OUTPUT_DIRS["tdl_daily_guide"] / f"{date_str}_tdl_daily_guide"
     cached_manifest = ep_dir / "manifest.json"
+    pre_manifest = None if force_refresh else load_preauthored_manifest(date_str, "tdl_daily_guide")
 
-    if cached_manifest.exists():
+    if cached_manifest.exists() and not force_refresh:
         manifest = json.loads(cached_manifest.read_text(encoding="utf-8"))
+    elif pre_manifest is not None:
+        manifest = pre_manifest
     else:
         b01_target = f"இன்றைய வாழ்வியல் வழிகாட்டி! தொடரில் இன்று நாம், {ctx['m_ta']} மாதப் பஞ்சாங்கம், பன்னிரு ராசி பலன்கள் மற்றும் இல்லற சமையல் குறிப்புகளைப் பார்க்கலாம்."
         b02_target = (
             f"{panch_spoken} இன்று {ctx['wd_ext']['soolam']} திசையில் சூலம் இருப்பதால் "
-            f"{ctx['wd_ext']['parigaram']} பரிகாரம் செய்து பயணத்தைத் தொடங்குங்கள். "
+            f"{clean_spoken_punctuation(ctx['wd_ext']['parigaram'].replace('/', ' அல்லது '))} பரிகாரம் செய்து பயணத்தைத் தொடங்குங்கள். "
             f"{ctx['chandrashtama_rasi_ta']} ராசி நேயர்கள் இன்று சற்று நிதானம் காக்கவும்."
         )
         rasi_spoken = [_spokenize_rasi_line(r, _build_single_rasi_prediction(i, ctx)) for i, r in enumerate(RASI_NAMES_TA)]
@@ -792,7 +979,7 @@ def build_tdl_daily_guide_episode(date_str: str) -> tuple[Path, dict[str, Any], 
             "series_name_ta": "இன்றைய வாழ்வியல் வழிகாட்டி!",
             "target_channel_id": "UCDdEZ6CPCr6tIzWdDY9mzxg",
             "channel": "@TamilDailyLife",
-            "temple_place_ta": f"{ctx['m_ta']} சோமவாரம்",
+            "temple_place_ta": f"{ctx['m_ta']} {ctx['wd_ta']}",
             "temple_name_ta": f"இன்றைய வாழ்வியல் வழிகாட்டி ({date_str})",
             "temple_name_en": f"Tamil Daily Life Guide ({date_str})",
             "notch_pill_title_ta": f"வாழ்வியல் வழிகாட்டி • {ctx['m_ta']} {ctx['tamil_day']}",

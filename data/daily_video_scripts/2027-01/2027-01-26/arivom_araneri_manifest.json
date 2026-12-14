@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-26",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "பன்றிக்குட்டிகளுக்குப் பாலூட்டியது",
+  "temple_name_ta": "பன்றிக்குட்டிகளுக்குப் பாலூட்டியது",
+  "temple_name_en": "Arivom Araneri (2027-01-26)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • பன்றிக்குட்டிகளுக்குப் பாலூட்டியது",
+  "intro_blessing_ta": "எல்லா உயிர்களிடத்தும் கருணையும் தாய்மை அன்பும் நம் உள்ளத்தில் எப்போதும் பெருகட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "பன்றிக்குட்டிகளுக்குப் பாலூட்டியது • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-26)",
+  "wikimedia_search_queries": [
+    "Madurai Meenakshi Sundareswarar Temple gopuram Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "காட்டுச் சோதனையும் கதறலும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தாயை இழந்த பன்னிரண்டு பன்றிக்குட்டிகளின் பசித் துயரம்",
+      "callout": "தாயை இழந்த பன்னிரண்டு பன்றிக்குட்டிகளின் பசித் துயரம்",
+      "caption": "தாயை இழந்த பன்னிரண்டு பன்றிக்குட்டிகளின் பசித் துயரம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "ஈசனின் தாய்மைத் திருவிளையாடல்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தாய்ப்பன்றியாக வந்து பாலூட்டிய மதுரை சொக்கநாதர்",
+      "callout": "தாய்ப்பன்றியாக வந்து பாலூட்டிய மதுரை சொக்கநாதர்",
+      "caption": "தாய்ப்பன்றியாக வந்து பாலூட்டிய மதுரை சொக்கநாதர்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "கருணையின் வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வாயில்லா ஜீவன்களின் பசி தீர்க்கும் உயர்ந்த பண்பு",
+      "callout": "வாயில்லா ஜீவன்களின் பசி தீர்க்கும் உயர்ந்த பண்பு",
+      "caption": "வாயில்லா ஜீவன்களின் பசி தீர்க்கும் உயர்ந்த பண்பு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "எளிய தர்மமும் மதுரைத் தரிசனமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "பறவைகளுக்கும் விலங்குகளுக்கும் உணவும் நீரும் வைக்கும் நற்செயல்",
+      "callout": "பறவைகளுக்கும் விலங்குகளுக்கும் உணவும் நீரும் வைக்கும் நற்செயல்",
+      "caption": "பறவைகளுக்கும் விலங்குகளுக்கும் உணவும் நீரும் வைக்கும் நற்செயல்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பன்றிக்குட்டிகளுக்குப் பாலூட்டியது",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், பன்றிக்குட்டிகளுக்குப் பாலூட்டியது என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, towering Madurai Meenakshi Sundareswarar temple gopuram glowing in early saffron dawn light, brass temple lamps flickering along stone courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள் குறிப்பு",
+      "spoken_tamil": "இன்று தை பன்னிரண்டுஆம் நாள், செவ்வாய்க்கிழமை. தேய்பிறை பஞ்சமி திதியும் உத்திரம் நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian granite mandapam with polished brass kuthuvilakku oil lamp, fresh white jasmine garlands and bilva leaves on stone altar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மதுரை சொக்கநாதரின் கருணை",
+      "spoken_tamil": "மதுரை சொக்கநாதப் பெருமான் நிகழ்த்திய அறுபத்து நான்கு திருவிளையாடல்களில், தாய்மை அன்பைப் பறைசாற்றும் இந்தக் கதை மிகவும் நெகிழ்ச்சியானது.",
+      "gflow_prompt": "Widescreen cinema still, ancient Pandya kingdom Madurai temple corridor with carved stone pillars bathed in warm golden oil lamp light and sacred incense mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சாபம் பெற்ற பன்னிரு பிள்ளைகள்",
+      "spoken_tamil": "முன்னொரு காலத்தில் பாண்டிய நாட்டில் வாழ்ந்த ஒரு சிவபக்தரின் பன்னிரண்டு பிள்ளைகள், அறியாமையால் தவ முனிவர் ஒருவரைக் கேலி செய்து கடுமையான சாபத்தைப் பெற்றார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, lush South Indian forest hermitage with tall banyan trees, aged sage sitting quietly in meditation beside a forest stream, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "காட்டுச் சோதனையும் கதறலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காட்டில் பிறந்த குட்டிகள்",
+      "spoken_tamil": "அந்தச் சாபத்தால் பன்னிரண்டு சகோதரர்களும் மதுரையை ஒட்டிய அடர்ந்த காட்டில் காட்டுப்பன்றியின் குட்டிகளாகப் பிறக்க நேரிட்டது.",
+      "gflow_prompt": "Widescreen cinema still, sunlit dense South Indian woodland clearing with morning mist weaving through tall sal and bamboo groves, soft mossy forest floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "காட்டுச் சோதனையும் கதறலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தாயை இழந்த சோக நிலை",
+      "spoken_tamil": "அந்தக் குட்டிகள் பிறந்த சில நாட்களிலேயே, பாண்டிய மன்னன் வேட்டைக்கு வந்தபோது அவற்றின் தாயும் தந்தையும் உயிரிழக்க, பன்னிரண்டு குட்டிகளும் அனாதைகளாயின.",
+      "gflow_prompt": "Widescreen cinema still, quiet shadowy woodland hollow under gnarled forest roots bathed in soft pale blue morning light, gentle lonely atmosphere, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "காட்டுச் சோதனையும் கதறலும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பசியால் துடித்த குட்டிகள்",
+      "spoken_tamil": "கண் கூடத் திறக்காத அந்தப் பிஞ்சுக் குட்டிகள், தாயின் வாசனை தேடியும் பால் கிடைக்காமலும் பசியால் கதறி அழுத காட்சி கானகத்தையே உலுக்கியது.",
+      "gflow_prompt": "Widescreen cinema still, twelve tiny sleeping wild piglets huddled warmly together inside a soft leaf-lined mossy hollow under dappled sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "காட்டுச் சோதனையும் கதறலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அனாதையாய் அழுத ஓசை",
+      "spoken_tamil": "எல்லா உயிர்களின் உள்ளத்திலும் குடியிருக்கும் பரம்பொருளான சிவபெருமானின் காதுகளில், அந்த வாயில்லாப் பிஞ்சுகளின் அழுகுரல் போய் எட்டியது.",
+      "gflow_prompt": "Widescreen cinema still, ethereal golden rays of divine sunlight piercing straight down through a dense green canopy onto a tranquil forest floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "ஈசனின் தாய்மைத் திருவிளையாடல்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தாய்ப்பன்றியாக வந்த ஈசன்",
+      "spoken_tamil": "பிறவி உயர்ந்ததா தாழ்ந்ததா என்று இறைவன் பார்ப்பாரா என்ன? பிஞ்சுகளின் பசியாற்ற ஈசனே ஒரு தாய்ப்பன்றியாக வடிவம் எடுத்து வந்தார்.",
+      "gflow_prompt": "Widescreen cinema still, radiant warm golden glow enveloping a calm protective mother wild boar stepping softly through misty woodland ferns toward a clearing, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "ஈசனின் தாய்மைத் திருவிளையாடல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பாலூட்டித் தேற்றிய அருள்",
+      "spoken_tamil": "தன் மார்போடு அந்தப் பன்னிரண்டு குட்டிகளையும் அணைத்து, அன்போடு பாலூட்டி, நாவினால் வருடிக்கொடுத்து அந்தப் பிஞ்சுகளின் பசியையும் பயத்தையும் போக்கினார்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful mother boar nursing tiny piglets peacefully in a serene sun-drenched forest meadow glowing with golden firefly light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "ஈசனின் தாய்மைத் திருவிளையாடல்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஞானமும் மந்திரிப் பதவியும்",
+      "spoken_tamil": "இறைவனின் திருப்பால் அருந்திய அந்தக் கணமே குட்டிகளுக்குப் பேரறிவு பிறந்தது. பன்றி முகத்துடன் மனித உடலும் பெற்று, மன்னன் அவையில் மந்திரிகளாய் உயர்ந்தன.",
+      "gflow_prompt": "Widescreen cinema still, grand ancient Pandya royal assembly hall with carved stone pillars, silk curtains, and warm brass torches reflecting royal majesty, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "ஈசனின் தாய்மைத் திருவிளையாடல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அம்மையப்பனின் தாய்மை",
+      "spoken_tamil": "பசியால் வாடும் ஒரு சிறிய உயிருக்குக் கூடத் தாயாக மாறிப் பால் கொடுக்கும் கருணைக் கடல்தான் நம் மதுரை சொக்கநாதர் என்பதை இந்த லீலை உணர்த்துகிறது.",
+      "gflow_prompt": "Widescreen cinema still, serene close view of a traditional Pandya granite shrine sanctum glowing warmly with camphor flame and garlands of red hibiscus, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "கருணையின் வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உயிர்களிடம் சமமான கருணை",
+      "spoken_tamil": "இந்தத் திருவிளையாடல் சொல்லும் முதல் பாடம் என்ன தெரியுமா? உதவி செய்யும் முன், எதிரே இருப்பவர் யார் என்ற பாகுபாடு பார்க்கக் கூடாது.",
+      "gflow_prompt": "Widescreen cinema still, tranquil South Indian village courtyard at sunrise where a family gently places a clay bowl of water beside a flowering neem tree, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "கருணையின் வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பசி தீர்ப்பதே பெருந்தவம்",
+      "spoken_tamil": "நாம் எத்தனை பூஜைகள் செய்தாலும், பசியோடு தவிக்கும் ஒரு ஜீவனுக்கு வயிறார உணவு கொடுக்கும் கருணைக்கு ஈடாக எதுவுமே நிற்க முடியாது.",
+      "gflow_prompt": "Widescreen cinema still, warm earthen clay pot of cool water and scattered grains resting on a clean stone terrace bathed in gentle morning sunshine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "கருணையின் வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வாயில்லா ஜீவன்களின் துயர்",
+      "spoken_tamil": "மனிதர்கள் தங்கள் பசியை வார்த்தைகளால் சொல்லிவிடுவார்கள். ஆனால் தெருவில் திரியும் நாய், பசு, பறவைகள் எல்லாம் நம் கருணைப் பார்வையைத்தான் நம்பியிருக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, gentle South Indian temple cow standing peacefully beneath a shade tree while sunlight filters softly through swaying coconut fronds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "கருணையின் வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இறைவனை அடையும் எளிய வழி",
+      "spoken_tamil": "ஒரு சிறிய விலங்கின் பசியை நீங்கள் போக்கும்போது, அங்கே மனம் நெகிழ்ந்து உங்களை ஆசீர்வதிப்பது அந்த மதுரை மீனாட்சி சுந்தரேஸ்வரர்தான்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful stone temple tank golden lily pond reflecting warm evening sky and glowing brass lamps along granite steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய தர்மமும் மதுரைத் தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய கருணைப் பயிற்சி",
+      "spoken_tamil": "இன்று நீங்கள் செய்ய வேண்டிய எளிய நல்ல செயல் இதுதான். உங்கள் வாசலிலோ மொட்டை மாடியிலோ பறவைகளுக்கும் விலங்குகளுக்கும் உணவும் நீரும் வையுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, bright sunlit South Indian courtyard balcony with terracotta water dish and rice grains visited by small cheerful sparrows, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய தர்மமும் மதுரைத் தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மனதில் பிறக்கும் நிம்மதி",
+      "spoken_tamil": "அவை வயிறார உண்டு தண்ணீர் குடித்துச் செல்லும்போது உங்கள் மனதில் பிறக்கும் அந்தச் சிறு புன்னகைதான் வாழ்வின் மிகப் பெரிய புண்ணியம்.",
+      "gflow_prompt": "Widescreen cinema still, serene twilight courtyard lit by a traditional brass oil lamp beside blooming parijata jasmine shrubs under a soft violet sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய தர்மமும் மதுரைத் தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மதுரை மீனாட்சி சுந்தரேஸ்வரர்",
+      "spoken_tamil": "வாய்ப்பிருக்கும்போது மதுரை மீனாட்சி சுந்தரேஸ்வரர் திருக்கோவிலுக்குச் சென்று, அம்மையப்பனின் கருணைத் திருவிளையாடலை எண்ணி மனதாரத் தரிசனம் செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, magnificent Madurai Meenakshi Sundareswarar temple Potramarai Kulam golden lotus tank shimmering under twilight lamp reflections, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய தர்மமும் மதுரைத் தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "அன்னையின் அன்பும் அப்பனின் கருணையும் எல்லா உயிர்களிடத்தும் நாம் காட்டும் இரக்கத்தின் வழியே நம் இல்லம் தேடி வரட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen cinema still, warm golden light streaming across a tranquil Saiva temple threshold adorned with fresh jasmine garlands and glowing brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

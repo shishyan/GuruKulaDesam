@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-03",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருநாவுக்கரசரின் உழவாரப் பணி",
+  "temple_name_ta": "திருநாவுக்கரசரின் உழவாரப் பணி",
+  "temple_name_en": "Arivom Araneri (2027-01-03)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • திருநாவுக்கரசரின் உழவாரப் பணி",
+  "intro_blessing_ta": "தன்னலமற்ற தொண்டே மனதிற்குப் பேரமைதி",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "திருநாவுக்கரசரின் உழவாரப் பணி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-03)",
+  "wikimedia_search_queries": [
+    "Thiruvathigai Veerattaneswarar Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மருள்நீக்கியாரும் திலகவதியார் வழிகாட்டலும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திலகவதியாரின் அன்புப் பிரார்த்தனை",
+      "callout": "திலகவதியாரின் அன்புப் பிரார்த்தனை",
+      "caption": "திலகவதியாரின் அன்புப் பிரார்த்தனை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருவதிகை ஆலயமும் சூலை நோய் தீர்வும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "கூற்றாயினவாறு விலக்ககிலீர் பதிகம்",
+      "callout": "கூற்றாயினவாறு விலக்ககிலீர் பதிகம்",
+      "caption": "கூற்றாயினவாறு விலக்ககிலீர் பதிகம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உழவாரப் படையும் தொண்டு நெறியும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருநாவுக்கரசர் காட்டிய தொண்டு வழி",
+      "callout": "திருநாவுக்கரசர் காட்டிய தொண்டு வழி",
+      "caption": "திருநாவுக்கரசர் காட்டிய தொண்டு வழி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "உடல் உழைப்பும் தூய்மைப் பணியின் மகத்துவமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சுத்தம் தரும் மனத் தெளிவு",
+      "callout": "சுத்தம் தரும் மனத் தெளிவு",
+      "caption": "சுத்தம் தரும் மனத் தெளிவு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "மருள்நீக்கியாரும் திலகவதியார் வழிகாட்டலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருநாவுக்கரசரின் உழவாரப் பணி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருநாவுக்கரசரின் உழவாரப் பணி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Sunrise view of historic Thiruvathigai Veerattaneswarar temple stone gopuram rising majestically beside peaceful Gadilam riverbanks, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "மருள்நீக்கியாரும் திலகவதியார் வழிகாட்டலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி பத்தொன்பதுஆம் நாள், ஞாயிற்றுக்கிழமை. தேய்பிறை ஏகாதசி திதியும் விசாகம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Traditional iron hand-spade ulavaram tool resting cleanly beside woven palm basket, fresh vilvam leaves, and warm brass lamp, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "மருள்நீக்கியாரும் திலகவதியார் வழிகாட்டலும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தொண்டு நெறியின் சிகரம் அப்பர்",
+      "spoken_tamil": "சைவ சமயக் குரவர்களில் மூத்தவரான அப்பர் பெருமான் எனப்படும் திருநாவுக்கரசர், தன் நீண்ட வாழ்நாள் முழுவதும் சொல்லால் மட்டுமல்லாமல் செயலாலும் தொண்டு செய்து காட்டியவர்.",
+      "gflow_prompt": "Ancient granite temple prakaram pathway shaded by neem trees in soft golden morning light with serene meditative stillness, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "மருள்நீக்கியாரும் திலகவதியார் வழிகாட்டலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மருள்நீக்கியாரின் மனத் துயரம்",
+      "spoken_tamil": "திருவாமூரில் புகழனாருக்கும் மாதினியாருக்கும் பிறந்த மருள்நீக்கியார், பெற்றோரின் மறைவுக்குப் பின் வாழ்க்கையின் பொருளைத் தேடி அலைந்து கடுமையான சூலை நோயால் வாடினார்.",
+      "gflow_prompt": "Solitary thoughtful Tamil scholar walking at dusk along quiet rural riverbank reflecting deeply beneath overcast twilight sky, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருவதிகை ஆலயமும் சூலை நோய் தீர்வும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திலகவதியாரின் சகோதரப் பாசம்",
+      "spoken_tamil": "தன் தம்பியின் துயரைப் போக்க, திருவதிகையில் இறைத் தொண்டு செய்து வாழ்ந்த தமக்கை திலகவதியார் சிவபெருமானிடம் இரவும் பகலும் கண்ணீர் மல்க வேண்டினார்.",
+      "gflow_prompt": "Devoted elder Tamil woman lighting earthen oil lamps along ancient stone mandapam steps in quiet dawn mist, deep compassion, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருவதிகை ஆலயமும் சூலை நோய் தீர்வும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருவதிகை சந்நிதியில் சரணாகதி",
+      "spoken_tamil": "தமக்கையின் வழிகாட்டுதலால் திருவதிகை வீரட்டானேஸ்வரர் கோவிலுக்கு வந்த மருள்நீக்கியார், நெற்றியில் திருநீறு அணிந்து சந்நிதியின் முன் விழுந்து வணங்கினார்.",
+      "gflow_prompt": "Traditional Tamil devotee bowing respectfully before illuminated ancient stone Shiva temple inner threshold with glowing lamps, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருவதிகை ஆலயமும் சூலை நோய் தீர்வும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கூற்றாயினவாறு பதிக அதிசயம்",
+      "spoken_tamil": "அக்கணமே அருள் பொங்கி, கூற்றாயினவாறு விலக்ககிலீர் என முதற்பதிகம் பாட, இறைவன் மகிழ்ந்து அவருக்குத் திருநாவுக்கரசர் என்கிற திருப்பெயரையும் நோயற்ற வாழ்வையும் தந்தார்.",
+      "gflow_prompt": "Radiant morning sunlight streaming through tall stone temple pillars illuminating glowing sacred vibhuti on brass tray, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருவதிகை ஆலயமும் சூலை நோய் தீர்வும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உழவாரப் படை ஏந்திய திருக்கரம்",
+      "spoken_tamil": "நோய் நீங்கிய திருநாவுக்கரசர், இனி என் கையும் காலும் இறைவன் இல்லத்தைத் தூய்மை செய்யவே இயங்க வேண்டும் என உறுதியெடுத்துக் கையில் உழவாரப் படையை ஏந்தினார்.",
+      "gflow_prompt": "Close respectful view of humble traditional Tamil cleaning spade and natural broom resting cleanly against sun-warmed stone wall, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உழவாரப் படையும் தொண்டு நெறியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "என் கடன் பணி செய்து கிடப்பதே",
+      "spoken_tamil": "செல்லும் கோவில்களில் எல்லாம் முட்புதர்களையும் புற்களையும் களைந்து, கல் படிகளைச் சுத்தம் செய்து, என் கடன் பணி செய்து கிடப்பதே என்கிற மந்திரத்தை வாழ்ந்து காட்டினார்.",
+      "gflow_prompt": "Elderly serene devotee gently sweeping dry leaves and weeds from ancient stone temple courtyard steps in warm morning sun, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உழவாரப் படையும் தொண்டு நெறியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பற்று கடந்த தூய சேவை",
+      "spoken_tamil": "பொன்னும் மணியும் காணிக்கையாகத் தென்பட்டாலும் அவற்றையும் கல்லோடு கல்லாக எறிந்துவிட்டு, எந்தப் பலனையும் எதிர்பார்க்காத தூய சேவையில் ஆழ்ந்தார்.",
+      "gflow_prompt": "Freshly cleaned stone temple pathway sparkling cleanly beside green courtyard trees and tranquil water tank under blue sky, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உழவாரப் படையும் தொண்டு நெறியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பணிவால் உயர்ந்த அப்பர் பெருமான்",
+      "spoken_tamil": "ஆணவமில்லாத அவரது உழைப்பைக் கண்டு, அரசர்களும் இளவயது ஞானசம்பந்தரும் கூட அவரை அப்பரே எனப் பணிந்து போற்றினார்கள்.",
+      "gflow_prompt": "Respectful crowd of South Indian villagers welcoming elderly saint with traditional poorna kumbham brass pot at temple gate, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உழவாரப் படையும் தொண்டு நெறியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "செயல் வடிவப் பக்தி நெறி",
+      "spoken_tamil": "வெறும் வாய்மொழிப் பிரார்த்தனையை விட, கைகளால் செய்யும் தூய்மைப் பணியும் சமூக நலத் தொண்டுமே இறைவனை மிக விரைவில் நெருங்கும் வழி என உணர்த்தினார்.",
+      "gflow_prompt": "Sparkling clean granite temple corridor bathed in golden afternoon sun with glowing oil lamps and fresh floral garlands, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "உடல் உழைப்பும் தூய்மைப் பணியின் மகத்துவமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மன அழுத்தம் நீக்கும் உடல் உழைப்பு",
+      "spoken_tamil": "இன்றைய நவீன வாழ்வில் நாம் பல நேரங்களில் மன அழுத்தத்தால் சோர்வடையும்போது, சிறிய உடல் உழைப்பும் சுத்தம் செய்யும் வேலையும் மனதிற்குப் புத்துணர்ச்சி தரும்.",
+      "gflow_prompt": "Smiling young man cheerfully tending sunlit home terrace garden plants and sweeping clean tile floor, calm energy, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "உடல் உழைப்பும் தூய்மைப் பணியின் மகத்துவமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடும்பக் கூட்டுத் தூய்மைப் பணி",
+      "spoken_tamil": "வீட்டைச் சுத்தம் செய்வது ஒருவரின் வேலை மட்டுமல்ல, குடும்பத்தில் அனைவரும் சேர்ந்து வீட்டைத் தூய்மையாக வைத்திருப்பது கூட்டு அறம் ஆகும்.",
+      "gflow_prompt": "Tamil parents and children working together cheerfully tidying up home courtyard garden on bright weekend morning, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "உடல் உழைப்பும் தூய்மைப் பணியின் மகத்துவமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தூய்மையும் சிந்தனைத் தெளிவும்",
+      "spoken_tamil": "நம் பணியிடத்தில் மேசையையும் கருவிகளையும் ஒழுங்காகப் பராமரிக்கும்போது, சிந்தனையிலும் செயலிலும் தானாகவே ஒரு தெளிவும் வேகமும் பிறக்கும்.",
+      "gflow_prompt": "Neat well-organized wooden study and office desk by sunlit window with clean notebook, brass pen holder, and indoor plant, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "உடல் உழைப்பும் தூய்மைப் பணியின் மகத்துவமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இன்றைய கால உழவாரப் பணி",
+      "spoken_tamil": "பொது இடங்களிலும் கோவில்களிலும் குப்பை போடாமல் இருப்பதும், மற்றவர்கள் வசதிக்காகச் சிறு உதவிகள் செய்வதும் இன்றைய காலத்து உழவாரப் பணியாகும்.",
+      "gflow_prompt": "Community volunteers smiling warmly while planting saplings and cleaning peaceful neighborhood park path in morning sunlight, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "சிறு தூய்மைப் பணியும் திருவதிகை தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிறு தூய்மைப் பணிப் பயிற்சி",
+      "spoken_tamil": "இன்றைய எளிய பயிற்சியாக, உங்கள் வீட்டிலோ அல்லது தெருவிலோ காய்ந்த இலைகளையோ குப்பைகளையோ அகற்றி ஒரு சிறு தூய்மைப் பணியை மகிழ்ச்சியோடு செய்யுங்கள்.",
+      "gflow_prompt": "Clean swept entrance threshold of traditional Tamil home adorned with crisp white kolam glowing in warm morning sun, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "சிறு தூய்மைப் பணியும் திருவதிகை தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "களைப்பு நீக்கும் நமச்சிவாய நினைவு",
+      "spoken_tamil": "வேலை செய்யும்போது சோர்வு வந்தால் நமச்சிவாய என்கிற மந்திரத்தை மனதில் நினைத்துப் பாருங்கள், களைப்பு நீங்கி மன அமைதி பெருகும்.",
+      "gflow_prompt": "Serene dew-covered green vilvam leaves resting on clean brass plate beside glowing morning lamp, tranquil atmosphere, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "சிறு தூய்மைப் பணியும் திருவதிகை தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவதிகை வீரட்டானேஸ்வரர் தரிசனம்",
+      "spoken_tamil": "கடலூர் மாவட்டம் பண்ருட்டி அருகிலுள்ள திருவதிகை ஸ்ரீ வீரட்டானேஸ்வரர் திருக்கோவிலுக்குச் சென்று அப்பர் பெருமான் உழவாரப் பணி செய்த திருத்தலத்தைத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Wide golden sunset view of Thiruvathigai Veerattaneswarar temple stone tower and serene courtyard lamps, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "சிறு தூய்மைப் பணியும் திருவதிகை தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "என் கடன் பணி செய்து கிடப்பதே என்கிற உயர்ந்த சிந்தனையோடு சுறுசுறுப்பாகவும் மகிழ்ச்சியாகவும் வாழ்வோம், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Peaceful temple courtyard bathed in soft twilight golden glow with clean stone pathways and flickering earthen lamps, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

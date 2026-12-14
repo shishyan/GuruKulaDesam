@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-08",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "நந்தனாரின் விடாமுயற்சி",
+  "temple_name_ta": "நந்தனாரின் விடாமுயற்சி",
+  "temple_name_en": "Arivom Araneri (2027-01-08)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • நந்தனாரின் விடாமுயற்சி",
+  "intro_blessing_ta": "தில்லையம்பல நடராஜப் பெருமான் திருவடி போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "நந்தனாரின் விடாமுயற்சி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-08)",
+  "wikimedia_search_queries": [
+    "Thirupungur Sivalokanathar Temple Chidambaram Nataraja Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ஆதனூர் நந்தனாரின் தில்லைத் தாகம்",
+      "callout": "ஆதனூர் நந்தனாரின் தில்லைத் தாகம்",
+      "caption": "ஆதனூர் நந்தனாரின் தில்லைத் தாகம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருப்புங்கூரில் விலகிய நந்தி பகவான்",
+      "callout": "திருப்புங்கூரில் விலகிய நந்தி பகவான்",
+      "caption": "திருப்புங்கூரில் விலகிய நந்தி பகவான்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தில்லை வேள்வித் தீயும் ஆனந்தத் தரிசனமும்",
+      "callout": "தில்லை வேள்வித் தீயும் ஆனந்தத் தரிசனமும்",
+      "caption": "தில்லை வேள்வித் தீயும் ஆனந்தத் தரிசனமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "விடாமுயற்சியும் தடைகளைத் தாண்டும் மனமும்",
+      "callout": "விடாமுயற்சியும் தடைகளைத் தாண்டும் மனமும்",
+      "caption": "விடாமுயற்சியும் தடைகளைத் தாண்டும் மனமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நந்தனாரின் விடாமுயற்சி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், நந்தனாரின் விடாமுயற்சி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant morning sunbeams shining across the golden roof of Chidambaram Thillai Nataraja Temple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி நான்குஆம் நாள், வெள்ளிக்கிழமை. வளர்பிறை பிரதமை திதியும் பூராடம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional Tamil temple steps washed clean with turmeric water and adorned with white kolam flowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருநாளைப்போவார் நாயனார் சிறப்பு",
+      "spoken_tamil": "தில்லையம்பலவாணர் திருவடி போற்றி! பெரியபுராணத்தில் தூய அன்பிற்கும் தளராத மனவுறுதிக்கும் சிகரமாகத் திகழும் நாயன்மார் திருநாளைப்போவார் எனும் நந்தனார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene green Chola paddy fields surrounding ancient village shrines with coconut palms against golden clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆதனூரில் சிவத்தொண்டில் வாழ்ந்த நந்தனார்",
+      "spoken_tamil": "ஆதனூர் சிற்றூரில் பிறந்த நந்தனார், ஆலய இசைக் கருவிகளுக்குத் தோலும் வாரும் சேர்த்துக் கொடுக்கும் திருத்தொண்டை அன்போடு செய்து வந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional South Indian craftsman preparing temple mridangam drums gently beneath a shady banyan tree, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிதம்பரம் செல்லும் தினசரி ஏக்கம்",
+      "spoken_tamil": "சிதம்பரம் சென்று பொன்னம்பலத்தில் ஆடும் கூத்தப்பெருமானைக் காண வேண்டும் என்ற தாகம் உயிரோடு கலந்ததால், தினமும் நாளைப் போவேன் என ஏங்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic devotee gazing toward the distant eastern horizon at twilight with folded hands and tearful devotion, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருப்புங்கூர் சந்நிதியில் நின்ற தடை",
+      "spoken_tamil": "திருப்புங்கூர் சிவலோகநாதர் ஆலயத்திற்குச் சென்ற நந்தனார் வெளியில் நின்று மூலவரைக் காண முயன்றபோது, பெரிய நந்தி பகவான் சந்நிதியை மறைத்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic massive stone Nandi statue inside Thirupungur temple mandapam viewed from the outer courtyard bathed in lamp light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பக்திக்காக விலகி நின்ற நந்தி",
+      "spoken_tamil": "என் பெருமானைக் காண வழிவிட வேண்டும் என நந்தனார் மனமுருகிப் பாடிய கணமே, சிவபெருமான் ஆணைப்படி கல் நந்தி இடப்பக்கம் விலகி தரிசனம் தந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic magical shaft of warm temple light streaming directly through an open sanctum path past a shifted stone Nandi to a glowing Shivalingam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சிதம்பரம் பயணம் மற்றும் கடினச் சோதனை",
+      "spoken_tamil": "ஆலயக் குளத்தையும் வெட்டி விட்டுத் தில்லை எல்லையை அடைந்த நந்தனார், ஊருக்கு வெளியே நின்று இறைவனை அழைத்துக் கண்ணீரோடு கலங்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient temple town outskirts of Chidambaram at dusk with tall distant gopuram silhouettes glowing against amber sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கனவில் தோன்றி வழிநடத்திய கூத்தன்",
+      "spoken_tamil": "நந்தனாரின் கனவிலும் தில்லை வாழ் அந்தணர்களின் கனவிலும் தோன்றிய நடராஜப் பெருமான், வேள்வித் தீ அமைத்து அவரைத் தூய கோலத்தில் அழைக்க ஆணையிட்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic luminous ethereal vision of dancing Nataraja inside a golden ring of cosmic flames illuminating a midnight temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தீயில் புகுந்து ஒளிர்ந்த தூய பக்தி",
+      "spoken_tamil": "சிவநாமம் உச்சரித்தபடி வேள்வித் தீயில் புகுந்த நந்தனார், வெண்ணீறும் சடைமுடியும் தரித்த தூய முனிவர் திருக்கோலத்தில் ஒளிவீசி வெளிவந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred ceremonial temple fire glowing brightly in pure orange-gold light with rising incense smoke under starlit skies, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பொன்னம்பலத்தில் ஆனந்தத் தரிசனம்",
+      "spoken_tamil": "தில்லைப் பெருமக்கள் போற்றி வரவேற்க, திருச்சிற்றம்பலத்தில் ஆனந்தத் தாண்டவம் ஆடும் நடராஜப் பெருமானைக் கண்டு அப்பெருமானின் திருவடியில் கலந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic intricate golden temple pillars of Chidambaram Kanakasabhai filled with flickering camphor light and fragrant garlands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இன்றும் சாட்சி சொல்லும் திருப்புங்கூர் நந்தி",
+      "spoken_tamil": "உள்ளம் தூய்மையாக இருந்தால் கல்லும் கனிந்து வழிவிடும் என்பதற்கு, இன்றும் திருப்புங்கூர் ஆலயத்தில் விலகி இருக்கும் நந்தியே உயிர்ப்பான சாட்சியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful daytime view of Thirupungur Sivalokanathar Temple courtyard with vibrant stone architecture and palm trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "எந்தத் தடையும் அன்பை வெல்லாது",
+      "spoken_tamil": "நந்தனாரின் வாழ்க்கை கற்றுத் தரும் உண்மை இதுதான். புறச்சூழலோ தடைகளோ உண்மையான திறமையையும் தூய பக்தியையும் தடுத்து நிறுத்த முடியாது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clear mountain spring flowing steadily around smooth granite boulders in warm morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சோம்பலை விரட்டும் தொடர் முயற்சி",
+      "spoken_tamil": "நல்ல காரியங்களை நாளை செய்யலாம் எனத் தள்ளிப் போடாமல், உறுதியான இலக்குடன் மெதுவாக இருந்தாலும் தொடர்ந்து முன்னேற வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic stone stairway leading steadily upward through sunlit hills toward a serene hilltop South Indian shrine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தடைகளைப் படிக்கல்லாக்கும் வேலைத் திறன்",
+      "spoken_tamil": "பணியிலோ படிப்பிலோ வாய்ப்புகள் தாமதமானால் மனம் தளராமல், நந்தனாரைப் போல நமது தகுதியையும் முயற்சியையும் வளர்த்துக் கொண்டே இருக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic quiet traditional wooden study corner with notebooks, brass pen stand, and gentle sunrise light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மனிதர்களைப் பாரபட்சமின்றி மதிப்போம்",
+      "spoken_tamil": "இறைவன் முன்னால் அனைவரும் சமம் என்பதை நந்தி விலகிய நிகழ்வு உணர்த்துகிறது. பிறரின் பின்னணியை அல்ல, அவர்களின் நல்ல குணத்தையே மதிப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic diverse devotees standing side by side peacefully with folded hands in a sunlit temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய சிறிய இலக்குப் பயிற்சி",
+      "spoken_tamil": "இன்று நாம் எடுக்க வேண்டிய எளிய உறுதி இதுதான். பல நாட்களாகத் தள்ளிப் போட்டிருந்த ஒரு நல்ல இலக்கை நோக்கி இன்று முதல் சிறிய அடியை எடுத்து வையுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic person placing a neat fresh flower garland at a small stone Ganesha shrine at sunrise before starting work, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிவநாமம் தரும் மனவலிமை",
+      "spoken_tamil": "எத்தனை சோதனைகள் வந்தாலும் நமசிவாய மந்திரத்தையும் தன்னம்பிக்கையையும் பற்றிக் கொண்டால், வழி இல்லாத இடத்திலும் இறைவன் புதிய வழி திறப்பார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred rudraksha beads resting on fresh green bilva leaves beside clean white vibhuti in a copper dish, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருப்புங்கூர் மற்றும் சிதம்பரம் தரிசனம்",
+      "spoken_tamil": "திருப்புங்கூர் சிவலோகநாதர் மற்றும் சிதம்பரம் நடராஜர் கோவில் ஆகிய புண்ணியத் தலங்களுக்குச் சென்று, விலகிய நந்தியையும் கூத்தனையும் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic twin composite-free serene view of Chidambaram ancient stone temple gopurams glowing warmly under twilight skies, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "உண்மையான அன்பும் விடாமுயற்சியும் இருந்தால் எந்தத் தடையும் வழிவிடும். உங்கள் நல்ல முயற்சிகள் அனைத்தும் வெல்லட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden temple tank water shimmering under soft evening lamps and peaceful clear skies, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-19",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஓங்கி உலகளந்த உத்தமன்",
+  "temple_name_ta": "திருப்பாவை – ஓங்கி உலகளந்த உத்தமன்",
+  "temple_name_en": "Arivom Araneri (2026-12-19)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • ஓங்கி உலகளந்த உத்தமன்",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "ஓங்கி உலகளந்த உத்தமன் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-19)",
+  "wikimedia_search_queries": [
+    "Tirukoilur Ulagalantha Perumal Temple Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "வாமன அவதாரம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருக்கோவிலூரும் மூவுலகளந்த பெருமையும்!",
+      "callout": "திருக்கோவிலூரும் மூவுலகளந்த பெருமையும்!",
+      "caption": "திருக்கோவிலூரும் மூவுலகளந்த பெருமையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "பொதுநலப் பிரார்த்தனை",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "மழையும் வளமும் பெருக ஆண்டாளின் வேண்டுதல்!",
+      "callout": "மழையும் வளமும் பெருக ஆண்டாளின் வேண்டுதல்!",
+      "caption": "மழையும் வளமும் பெருக ஆண்டாளின் வேண்டுதல்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சுயநலம் தாண்டிய உலக நலச் சிந்தனை!",
+      "callout": "சுயநலம் தாண்டிய உலக நலச் சிந்தனை!",
+      "caption": "சுயநலம் தாண்டிய உலக நலச் சிந்தனை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருக்கோவிலூர் உலகளந்த பெருமாள் தரிசனம்!",
+      "callout": "திருக்கோவிலூர் உலகளந்த பெருமாள் தரிசனம்!",
+      "caption": "திருக்கோவிலூர் உலகளந்த பெருமாள் தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஓங்கி உலகளந்த உத்தமன்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருப்பாவை, ஓங்கி உலகளந்த உத்தமன் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, majestic Tirukoilur Ulagalantha Perumal temple gopuram towering gracefully against golden morning clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்கழிப் பொதுநலப் பாடல்",
+      "spoken_tamil": "இன்று மார்கழி நான்காம் நாள், சனிக்கிழமை. வளர்பிறை தசமி திதியும் ரேவதி நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, gentle rain droplets glistening on fresh green paddy blades and blooming lotus in morning temple light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "மூன்றாம் பாசுரச் சிறப்பு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உலக நலப் பாசுரம்",
+      "spoken_tamil": "திருப்பாவையின் மூன்றாவது பாசுரமான ஓங்கி உலகளந்த உத்தமன் பேர் பாடி என்ற பாடல், உலக மக்களின் கூட்டு நலத்திற்காகப் பாடப்பட்ட மிக உன்னதமான பொதுநலப் பிரார்த்தனையாகும்.",
+      "gflow_prompt": "Widescreen cinema still, ancient South Indian stone temple mandapam illuminated by sunrise filtering through carved pillars onto palm-leaf texts, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "வாமன திருவிக்கிரமக் கதை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மூவடி மண் கேட்ட பரமன்",
+      "spoken_tamil": "மகாபலி சக்கரவர்த்தியின் ஆணவத்தை அடக்கக் குள்ள வாமனனாக வந்து, பின் விண்ணும் மண்ணும் நிரம்பத் திருவிக்கிரமனாக உயர்ந்து உலகை அளந்த இறைவனின் லீலையை ஆண்டாள் நினைவூட்டுகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, soaring radiant golden sunlight beams descending from dramatic dawn clouds onto a peaceful South Indian temple river valley, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "மும்மாரி மழை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தீங்கின்றி நாடெல்லாம்",
+      "spoken_tamil": "தூய உள்ளத்தோடு நாமம் பாடி நோன்பு நோற்றால், எவ்விதத் தீங்கும் இல்லாமல் நாடு முழுவதும் மாதம் மும்முறை நல்ல மழை பொழியும் என ஆண்டாள் பெருமையோடு பாடுகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, lush South Indian emerald green fields refreshed by soft silver rain beneath dramatic sunlit clouds and distant hills, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "உயர்ந்த நெற்கதிர்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கயல் உகளும் வயல்வளம்",
+      "spoken_tamil": "மழையால் செழிக்கும் வயல்களில் நெற்கதிர்கள் வானளாவ வளர்ந்து, அந்த வயல் நீரில் கயல் மீன்கள் துள்ளி விளையாடும் வளமான காட்சியை மிக அழகாகக் கவிதை நயத்துடன் வர்ணிக்கிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, golden green ripening paddy stalks swaying in morning breeze over clear irrigation water reflecting sunrise sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "வள்ளல் பெரும் பசுக்கள்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குறையாத பால் வளம்",
+      "spoken_tamil": "தாமரை மலர்களில் வண்டுகள் துயில, பசுக்கள் கறப்பவர் கை தொட்டாலே குடங்கள் நிரம்பி வழியும் அளவிற்குப் பால் தரும் வள்ளல் பெரும் பசுக்களாகத் திகழும் எனப் பாடுகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian goshala courtyard with gentle decorated cows beside brass milk pots in golden morning sun, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "நீங்காத செல்வம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பசியற்ற சமுதாயம்",
+      "spoken_tamil": "விவசாயமும் கால்நடை வளமும் செழித்தால், எந்தக் குடும்பத்திலும் வறுமையோ பசியோ இருக்காது, நீங்காத உண்மையான செல்வம் எங்கும் நிறைந்திருக்கும் என்பதே இந்தப் பாசுரத்தின் உயிர்நாடி.",
+      "gflow_prompt": "Widescreen cinema still, vibrant traditional South Indian harvest courtyard filled with golden grain mounds, brass lamps, and sugarcane stalks, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "பணிவின் வெற்றி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வாமனன் தரும் பாடம்",
+      "spoken_tamil": "எல்லாவற்றையும் படைத்த பரம்பொருளே மகாபலியிடம் சிறியவனாக நின்று யாசகம் கேட்டது, பெருந்தன்மையும் பணிவும் எத்தகைய வலிமையான ஆணவத்தையும் வெல்லும் என்பதைக் காட்டுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, serene brass water kamandalam and sacred wooden sandals resting quietly on sunlit stone sanctum floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "திருக்கோவிலூர் மரபு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்ச கிருஷ்ண சேத்திரம்",
+      "spoken_tamil": "முதல் மூன்று ஆழ்வார்களான பொய்கையாழ்வார், பூதத்தாழ்வார், பேயாழ்வார் ஆகியோர் மழை நாளில் இடைகழியில் சந்தித்து முதல் திருவந்தாதி பாடிய திருத்தலமும் இந்தத் திருக்கோவிலூர் தான்.",
+      "gflow_prompt": "Widescreen cinema still, historic South Indian granite temple mandapam entrance illuminated by glowing clay oil lamps during soft rain, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கூட்டு நலன்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "எல்லோரும் இன்புற",
+      "spoken_tamil": "ஆண்டாள் தனக்காக ஒரு வரம் கூடக் கேட்காமல், மழை, பயிர், பசு, நாட்டு மக்கள் என அனைவரும் நலமாக இருக்க வேண்டும் என வேண்டியது நம் தமிழ் ஆன்மீகத்தின் பெருந்தன்மைக்குச் சான்று.",
+      "gflow_prompt": "Widescreen cinema still, shimmering South Indian river flowing calmly past sacred temple ghats lined with coconut groves at sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "அகமும் புறமும் வளமை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இயற்கை மதிப்பு",
+      "spoken_tamil": "இயற்கையைக் காப்பாற்றி நன்றியோடு வழிபட்டால், இயற்கையும் நம்மைக் கைவிடாமல் மழையும் உணவும் தந்து காப்பாற்றும் என்ற சூழலியல் ஞானமும் இந்தப் பாசுரத்தில் பொதிந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, crystal clear lotus pond surrounded by flowering neem and mango trees reflecting bright morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பொதுநல எண்ணம்",
+      "spoken_tamil": "நமக்காக மட்டும் வாழாமல் உலக நன்மைக்காகவும் பிரார்த்திக்க வேண்டும். சுயநல வட்டத்தைத் தாண்டி மற்றவர் நலனை நினைக்கும்போதே நம் மனமும் விசாலமாகி நிம்மதி அடைகிறது.",
+      "gflow_prompt": "Widescreen cinema still, serene South Indian veranda with brass water pot, jasmine blossoms, and morning rays touching stone courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "உழைப்பாளிகளுக்கு நன்றி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உழவுத் தொழில் மரியாதை",
+      "spoken_tamil": "நாம் உண்ணும் ஒவ்வொரு பருக்கை சோற்றுக்குப் பின்னாலும் விவசாயிகளின் வியர்வையும் இயற்கையின் அருளும் உள்ளன என்பதை உணர்ந்து உணவை வீணாக்காமல் மதிப்போம்.",
+      "gflow_prompt": "Widescreen cinema still, steaming white rice served reverently on a fresh green banana leaf with brass tumbler in warm home dining light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "நீர் வளப் பாதுகாப்பு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இயற்கைக்கு நன்றி",
+      "spoken_tamil": "மழை நீரையும் குடிநீரையும் சிக்கனமாகப் பயன்படுத்துவதும், மரங்கள் நட்டுப் பராமரிப்பதும் இன்றைய காலத்தில் நாம் செய்யும் மிகச்சிறந்த திருப்பாவைத் தொண்டாகும்.",
+      "gflow_prompt": "Widescreen cinema still, gentle water drops falling onto lush green tulsi and banana leaves in a sunlit traditional courtyard garden, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "பணிவுப் பண்பு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உயர்வும் எளிமையும்",
+      "spoken_tamil": "பதவியோ பணமோ எவ்வளவு உயர்ந்தாலும், பிறரிடம் எளிமையோடும் மரியாதையோடும் நடந்துகொள்ளும் குணமே ஒரு மனிதனை உண்மையான உத்தமனாக உயர்த்துகிறது.",
+      "gflow_prompt": "Widescreen cinema still, glowing single brass deepam flame reflecting gently upon carved stone temple pillars at dusk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அனைவர் நலன் வேண்டுவோம்",
+      "spoken_tamil": "இன்று நீங்கள் பிரார்த்தனை செய்யும்போது, உங்கள் குடும்பத்திற்கு மட்டுமன்றி உழவர்களும் அண்டை வீட்டாரும் உலக மக்கள் அனைவரும் நலமாக இருக்க மனதார வேண்டிக்கொள்ளுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene household altar glowing softly with silver oil lamp, fresh tulsi sprigs, and warm sandalwood paste, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருக்கோவிலூர் பெருமாள் கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது திருக்கோவிலூர் உலகளந்த பெருமாள் கோவிலுக்குச் சென்று திருவிக்கிரமப் பெருமானின் பிரம்மாண்டத் திருக்கோலத்தைத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, dramatic twilight view of Tirukoilur ancient granite temple tower lit by golden heritage lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "மகிழ்ச்சிப் பகிர்வு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மனநிறைவான இரவு",
+      "spoken_tamil": "மற்றவர்களின் வளர்ச்சியைக் கண்டு பொறாமைப்படாமல் மனதார வாழ்த்தக் கற்றுக்கொண்டால், நம் வாழ்க்கையிலும் நீங்காத மகிழ்ச்சி தானாகப் பெருகத் தொடங்கும்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil evening temple pond reflecting golden lantern lights and gentle ripples under starry sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "உலகெங்கும் நல்ல மழையும் பசுமையும் சமாதானமும் நீங்காத செல்வமும் பெருகட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen cinema still, radiant golden sunlight spilling across blooming lotuses and sacred temple brass chimes, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

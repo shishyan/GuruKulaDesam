@@ -26,6 +26,7 @@ from pathlib import Path
 from typing import Any
 
 TOOLS_DIR = Path(__file__).resolve().parent
+REPO_ROOT = TOOLS_DIR.parent
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
@@ -41,6 +42,10 @@ from tamil_panchangam_engine import (  # noqa: E402
 )
 
 ASSETS_BASE = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/tamil-daily-life")
+DAILY_SCRIPTS_ROOT = REPO_ROOT / "data" / "daily_video_scripts"
+TDL_365_DIR = REPO_ROOT / "data" / "tamildailylife_365"
+_STORY_365_BY_DATE: dict[str, dict[str, Any]] | None = None
+_STORY_365_BY_MMDD: dict[str, dict[str, Any]] | None = None
 START_DATE = date(2026, 11, 8)
 END_DATE = date(2026, 12, 31)
 
@@ -398,14 +403,65 @@ def get_daily_astro_context(date_str: str) -> dict[str, Any]:
     }
 
 
+def _load_365_story_index() -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]]]:
+    global _STORY_365_BY_DATE, _STORY_365_BY_MMDD
+    if _STORY_365_BY_DATE is not None and _STORY_365_BY_MMDD is not None:
+        return _STORY_365_BY_DATE, _STORY_365_BY_MMDD
+    by_date: dict[str, dict[str, Any]] = {}
+    by_mmdd: dict[str, dict[str, Any]] = {}
+    if TDL_365_DIR.exists():
+        for part_file in sorted(TDL_365_DIR.glob("part*.json")):
+            try:
+                rows = json.loads(part_file.read_text(encoding="utf-8"))
+                for row in rows:
+                    ds = str(row.get("date", "")).strip()
+                    if ds:
+                        by_date[ds] = row
+                        if len(ds) >= 10:
+                            by_mmdd.setdefault(ds[5:10], row)
+            except Exception:
+                continue
+    _STORY_365_BY_DATE = by_date
+    _STORY_365_BY_MMDD = by_mmdd
+    return by_date, by_mmdd
+
+
 def load_story_meta(date_str: str) -> dict[str, Any]:
-    """Load STORY_METADATA.json if present for `date_str`."""
+    """
+    Load story metadata for `date_str`:
+      1) Local Drive `STORY_METADATA.json` if present,
+      2) Repo-committed `data/daily_video_scripts/YYYY-MM/YYYY-MM-DD/story_metadata.json`,
+      3) Repo 365-day Purana catalog (`data/tamildailylife_365/part*.json`) by exact date or `MM-DD` (leap `02-29 -> 02-28`).
+    """
     meta_path = ASSETS_BASE / date_str / "STORY_METADATA.json"
     if meta_path.exists():
         try:
-            return json.loads(meta_path.read_text(encoding="utf-8"))
+            data = json.loads(meta_path.read_text(encoding="utf-8"))
+            if data.get("title_ta"):
+                return data
         except Exception:
-            return {}
+            pass
+
+    repo_meta_path = DAILY_SCRIPTS_ROOT / date_str[:7] / date_str / "story_metadata.json"
+    if repo_meta_path.exists():
+        try:
+            data = json.loads(repo_meta_path.read_text(encoding="utf-8"))
+            if data.get("title_ta"):
+                return data
+        except Exception:
+            pass
+
+    by_date, by_mmdd = _load_365_story_index()
+    hit = by_date.get(date_str)
+    if hit is None:
+        mmdd = date_str[5:10]
+        if mmdd == "02-29":
+            mmdd = "02-28"
+        hit = by_mmdd.get(mmdd)
+    if hit is not None:
+        out = dict(hit)
+        out["date"] = date_str
+        return out
     return {}
 
 

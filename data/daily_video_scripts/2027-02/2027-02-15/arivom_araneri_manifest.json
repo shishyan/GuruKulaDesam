@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-15",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "விபீஷணன் கொண்ட அறவழி சரணாகதி",
+  "temple_name_ta": "விபீஷணன் சரணாகதி",
+  "temple_name_en": "Arivom Araneri (2027-02-15)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • விபீஷணன் கொண்ட அறவழி சரணாகதி",
+  "intro_blessing_ta": "உண்மையின் பக்கம் நிற்கும் மனஉறுதியும் சரணாகதியின் அபயமும் நம் அனைவரையும் காக்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "விபீஷணன் கொண்ட அறவழி சரணாகதி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-15)",
+  "wikimedia_search_queries": [
+    "Thirupullani Adi Jagannatha Perumal Temple Ramanathapuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "இலங்கை அவையில் விபீஷணன் உரை",
+      "callout": "இலங்கை அவையில் விபீஷணன் உரை",
+      "caption": "இலங்கை அவையில் விபீஷணன் உரை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருப்புல்லாணி கடற்கரை அபயம்",
+      "callout": "திருப்புல்லாணி கடற்கரை அபயம்",
+      "caption": "திருப்புல்லாணி கடற்கரை அபயம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "உறவை விட உயர்ந்த உண்மை",
+      "callout": "உறவை விட உயர்ந்த உண்மை",
+      "caption": "உறவை விட உயர்ந்த உண்மை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நியாயமாக நடக்கும் அன்றாட உறுதி",
+      "callout": "நியாயமாக நடக்கும் அன்றாட உறுதி",
+      "caption": "நியாயமாக நடக்கும் அன்றாட உறுதி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறிவோம் அறநெறி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், விபீஷணன் சரணாகதி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden sunrise over Thirupullani Adi Jagannatha Perumal temple gopuram beside palm groves near seashore, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று மாசி மூன்றாம் நாள், திங்கட்கிழமை. வளர்பிறை நவமி திதியும் ரோகிணி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred conch shell, fresh tulsi garland, thirumann sandal paste, and brass lamp on granite sanctum floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "யுத்த காண்டத்தின் மணிமகுடம்",
+      "spoken_tamil": "ராமாயணத்தின் யுத்த காண்டத்தில் மிக உயர்ந்த தத்துவமாகத் திகழ்வது, சரணாகதி தர்மத்தை உலகுக்கு உணர்த்திய விபீஷணன் சரணாகதி நிகழ்வாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful sandy shoreline of Sethukarai Thirupullani glowing gently under crimson twilight clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தர்மசிந்தனையுள்ள இளைய தம்பி",
+      "spoken_tamil": "அசுர குலத்தில் பிறந்தாலும், ராவணனின் இளைய தம்பியான விபீஷணன் எப்போதும் சத்தியத்தையும் அறநெறியையும் மட்டுமே நேசித்து வாழ்ந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil palace garden chamber in Lanka where dignified Vibhishana studies sacred texts peacefully by oil lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சபையில் ஒலித்த சத்தியக் குரல்",
+      "spoken_tamil": "அண்ணன் ராவணன் சீதையைச் சிறை எடுத்தது பெருந்தவறு என்பதால், அண்ணா, சீதையை மரியாதையோடு திருப்பி அனுப்பி இலங்கையைக் காப்பாற்றுங்கள் என மன்றாடினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic grand stone royal court hall lit by torches where noble younger brother stands calmly advising stubborn mighty king, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இலங்கையை விட்டு நீங்கிய தருணம்",
+      "spoken_tamil": "நல்லுரையைக் கேட்க மறுத்த ராவணன் விபீஷணனை அவமதித்து விரட்டியதும், பாவத்தில் பங்கெடுக்க விரும்பாத விபீஷணன் தர்மத்தின் பக்கம் செல்லத் துணிந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dramatic moonlit sky over ocean waves as dignified royal figure in white attire leaves towering golden fortress behind, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வானரத் தலைவர்களின் சந்தேகம்",
+      "spoken_tamil": "கடல் தாண்டி ராமன் பாசறைக்கு வந்த விபீஷணனைக் கண்ட சுக்ரீவன் முதலானோர், எதிரியின் தம்பி உளவாளியாக வந்திருக்கலாம் எனச் சந்தேகித்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sunlit coastal encampment on grassy shore where vanara commanders confer vigilantly gazing toward sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஹனுமனின் சான்று",
+      "spoken_tamil": "அசோகவனத்திலிருந்தே விபீஷணனின் நேர்மையை அறிந்திருந்த ஹனுமன், இவர் சத்தியம் தவறாத தூய உள்ளம் கொண்டவர் எனச் சாட்சி கூறினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm wise Hanuman speaking serenely with folded hands before seated Sri Rama amidst ocean breeze, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அபயப் பிரதானம் என்ற உறுதி",
+      "spoken_tamil": "என்னிடம் உண்மையாகச் சரணடைந்தவர்கள் எதிரியே ஆனாலும் அவர்களைக் கைவிடுவது என் தர்மமல்ல எனச் சொல்லி, ராமன் விபீஷணனுக்கு அபயம் அளித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant compassionate Sri Rama standing graciously on sunlit shore extending welcoming palm of fearless protection, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கடற்கரையில் முடிசூட்டு விழா",
+      "spoken_tamil": "கடற்கரை மணலிலேயே சமுத்திர நீரால் விபீஷணனுக்குப் பட்டாபிஷேகம் செய்து, இலங்கையின் வருங்கால அறவழி மன்னனாக ராமன் அறிவித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred coastal ceremony where Lakshmana pours holy ocean water from golden kalasha over kneeling Vibhishana's head, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உண்மையே நிரந்தர உறவு",
+      "spoken_tamil": "சகோதரப் பாசம் முக்கியம்தான். ஆனால் அந்த உறவு அநியாயத்தின் பக்கம் நிற்கச் சொன்னால், உறவை விடச் சத்தியமே மேலானது என விபீஷணன் காட்டினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden temple pillar carving illuminated by clear diagonal beam of dawn sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருப்புல்லாணி தர்ப்ப சயனத் தலம்",
+      "spoken_tamil": "ராமன் தர்ப்பைப் புல்லில் சயனித்து சமுத்திர ராஜனை வேண்டியதும், விபீஷணனுக்கு அபயம் அளித்ததும் திருப்புல்லாணி ஆதிஜெகந்நாத பெருமாள் தலப் பெருமையாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil Thirupullani temple pond and sacred ashwattha tree glowing in serene golden morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உறவுக்காகத் தவறை மறைப்பதா",
+      "spoken_tamil": "நம் அன்றாட வாழ்விலும் நம் நண்பரோ உறவினரோ தவறு செய்யும்போது, நம்மவர் தானே என்று பல நேரங்களில் அதைத் தட்டிக் கேட்கத் தயங்குகிறோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian family living room at evening where calm thoughtful elder speaks gently with younger relative, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நல்லதைச் சுட்டிக்காட்டுவதே உண்மை அன்பு",
+      "spoken_tamil": "நெருக்கமானவர்கள் தவறான பாதையில் செல்லும்போது, அன்போடும் உறுதியோடும் தவறைச் சுட்டிக்காட்டுவதுதான் அவர்களுக்கு நாம் செய்யும் உண்மையான நன்மை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic two sincere colleagues sitting in sunlit office garden having honest respectful conversation, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பக்கச்சார்பற்ற நியாய உணர்வு",
+      "spoken_tamil": "வீட்டில் குழந்தைகளுக்குள் சண்டையோ அலுவலகத்தில் ஒரு முடிவோ எடுக்கும்போது, முகத்தைப் பார்க்காமல் நியாயத்தின் பக்கம் நிற்கப் பழக வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic fair Tamil household scene where parents listen calmly to both children equally with warm patience, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திறந்த மனதோடு மன்னிப்போம்",
+      "spoken_tamil": "யாராவது தவறை உணர்ந்து நம்மிடம் மன்னிப்போ நம்பிக்கையோ கேட்டு வரும்போது, பழைய கோபத்தை மறந்து ராமனைப் போல அபயம் தரும் பெருந்தன்மை வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful South Indian veranda at dusk with two family members smiling in warm reconciliation, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய நியாயமான செயல்",
+      "spoken_tamil": "இன்று எந்தவொரு விஷயத்திலும் சுயநலமோ பாரபட்சமோ இல்லாமல், உண்மையின் பக்கமும் நியாயத்தின் பக்கமும் நின்று நேர்மையாக நடந்துகொள்ளுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic neat balance scale beside glowing brass lamp and palm-leaf book on polished wooden desk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருப்புல்லாணி தரிசனம்",
+      "spoken_tamil": "ராமநாதபுரம் அருகே உள்ள திருப்புல்லாணி ஆதிஜெகந்நாத பெருமாள் கோவிலுக்குச் சென்று தர்ப்ப சயன ராமரையும் பட்டாபிஷேக ராமரையும் தரிசித்து அருள் பெறுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic Thirupullani Adi Jagannatha Perumal temple outer mandapam adorned with yellow garlands in morning glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சரணாகதி தரும் மன அமைதி",
+      "spoken_tamil": "சத்தியத்தின் பக்கம் நின்று இறைவனிடம் நம் பாரத்தை ஒப்படைத்துவிட்டால், வாழ்வில் எந்த அச்சமும் நம்மை அசைக்காது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm emerald sea horizon at sunset reflecting golden sky in soft unbroken ripples, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "ஆதிஜெகந்நாத பெருமாளின் அபய அருளால் உங்கள் இல்லத்திலும் உள்ளத்திலும் சத்தியமும் சாந்தியும் என்றும் நிலைத்திருக்கட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant brass deepam glowing peacefully beside white jasmine flowers and sacred conch shell, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

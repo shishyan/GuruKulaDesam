@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-02-09_anusham_mahaperiyava_siddhar_rishi_rina",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "அனுஷம் & மூலம் • சப்தரிஷிகள் & சித்தர் குருமார்கள்",
+  "temple_name_ta": "நன்றி மறவோம்! • அனுஷம் சப்தரிஷிகள், சித்தர்கள் மற்றும் ஞான குரு வழிபாடு",
+  "temple_name_en": "Nandri Maravom - anusham_mahaperiyava_siddhar_rishi_rina (2027-02-09)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • அனுஷம் & மூலம் • சப்தரிஷிகள் & சித்தர் குருமார்கள்",
+  "intro_blessing_ta": "ஓம் தட்சிணாமூர்த்தயே நமஹ! சப்தரிஷிகளும் சித்தர்களும் குருமார்களும் மெய்த்தெளிவு அருளட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-02-09)",
+  "wikimedia_search_queries": [
+    "Dakshinamurthy Shiva guru banyan tree granite sculpture Chola Tamil Nadu temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Rishis, Siddhars & Palm-Leaf Heritage",
+      "act_ta": "சப்தரிஷிகளும் சித்தர்களும் அருளிய ஞானம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "எவ்விதக் கைம்மாறும் கருதாது அருளிய ஞானம்!",
+      "callout": "எவ்விதக் கைம்மாறும் கருதாது அருளிய ஞானம்!",
+      "caption": "எவ்விதக் கைம்மாறும் கருதாது அருளிய ஞானம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Knowledge Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ரிஷி மற்றும் அறிவுக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தொன்றுதொட்டு வரும் ரிஷி கடன் தீரும் நெறி!",
+      "callout": "தொன்றுதொட்டு வரும் ரிஷி கடன் தீரும் நெறி!",
+      "caption": "தொன்றுதொட்டு வரும் ரிஷி கடன் தீரும் நெறி!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Thirumandhiram",
+      "act_ta": "மூல மந்திரமும் திருமூலர் திருமந்திரமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தெளிவு குருவின் திருமேனி திருமந்திரம்!",
+      "callout": "தெளிவு குருவின் திருமேனி திருமந்திரம்!",
+      "caption": "தெளிவு குருவின் திருமேனி திருமந்திரம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Reading Sacred Tamil Texts Daily",
+      "act_ta": "அருள்நூல் வாசிப்பும் ஆசிரியர்களைப் போற்றலும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "தினமும் ஐந்து நிமிடம் அருள்நூல் வாசிப்போம்!",
+      "callout": "தினமும் ஐந்து நிமிடம் அருள்நூல் வாசிப்போம்!",
+      "caption": "தினமும் ஐந்து நிமிடம் அருள்நூல் வாசிப்போம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Anusham & Lineage of Wisdom",
+      "act_ta": "அனுஷ நட்சத்திரமும் ஞான குரு பரம்பரையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அனுஷம் குருமார்கள் சித்தர்கள் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், அனுஷம், மூலம் அதிபதிகளான சப்தரிஷிகள், பதினெண் சித்தர் குருமார்கள் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, carved granite niche of Lord Dakshinamurthy seated beneath sacred banyan tree with palm-leaf manuscripts, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Anusham & Lineage of Wisdom",
+      "act_ta": "அனுஷ நட்சத்திரமும் ஞான குரு பரம்பரையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று தை இருபத்தி ஆறுஆம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை திருதியை திதியும் பூரட்டாதி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனித நாளில் நம் அறியாமை இருளை நீக்கிய முனிவர்களையும் சித்தர்களையும் ஆசிரியர்களையும் வணங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden morning sunlight filtering through banyan leaves onto ancient stone temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Anusham & Lineage of Wisdom",
+      "act_ta": "அனுஷ நட்சத்திரமும் ஞான குரு பரம்பரையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கைம்மாறு கருதாமல் கிடைத்த அருட்செல்வம்",
+      "spoken_tamil": "வேத ஆகமங்களையும், தேவார திவ்வியப் பிரபந்தங்களையும், சித்த மருத்துவத்தையும் கைம்மாறு கருதாமல் அருளியவர்கள் குருமார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, stack of ancient Tamil palm-leaf olaichuvadi manuscripts wrapped in red silk beside brass lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Anusham & Lineage of Wisdom",
+      "act_ta": "அனுஷ நட்சத்திரமும் ஞான குரு பரம்பரையும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "எழுத்தறிவித்த ஆசிரியர்க்கு நன்றி",
+      "spoken_tamil": "எழுத்தறிவித்து நல்வழி காட்டிய ஆசிரியர்களையும் ஞான குருமார்களையும் நன்றியோடு போற்றுவதே ரிஷி கடனைத் தீர்க்கும் நெறியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene stone carvings of rishi disciples listening peacefully in tranquil golden morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Rishis, Siddhars & Palm-Leaf Heritage",
+      "act_ta": "சப்தரிஷிகளும் சித்தர்களும் அருளிய ஞானம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கல்லால மரத்தடி ஆதிகுரு தட்சிணாமூர்த்தி",
+      "spoken_tamil": "ஆதி குருவாகிய தட்சிணாமூர்த்தி சனகாதி முனிவர்களுக்கு மௌனத்தின் வழியே மெய்யறிவை உபதேசித்த திருக்கதை நமது மரபின் அடித்தளமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola stone sculpture of Dakshinamurthy showing chinmudra lit by glowing brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Rishis, Siddhars & Palm-Leaf Heritage",
+      "act_ta": "சப்தரிஷிகளும் சித்தர்களும் அருளிய ஞானம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அகத்தியர் முதல் திருமூலர் வரை",
+      "spoken_tamil": "பொதிகை மலை அகத்தியர், திருமூலர், போகர் உள்ளிட்ட சித்தர்கள் உடலையும் ஆன்மாவையும் காக்கும் அரிய தமிழ் நூல்களைத் தந்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, misty Pothigai mountain forest shrine with stone carvings and ancient herbal plants at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Rishis, Siddhars & Palm-Leaf Heritage",
+      "act_ta": "சப்தரிஷிகளும் சித்தர்களும் அருளிய ஞானம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மகான்களின் எளிமை மரபு",
+      "spoken_tamil": "காஞ்சி மகாபெரியவர் உள்ளிட்ட மகான்கள் எளிய வாழ்க்கையின் மூலம் அறத்தையும் பண்பாட்டையும் தலைமுறை கடந்து காத்து வழங்கினார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, humble serene South Indian mutt courtyard with tulsi maadam and traditional oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Rishis, Siddhars & Palm-Leaf Heritage",
+      "act_ta": "சப்தரிஷிகளும் சித்தர்களும் அருளிய ஞானம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அறிவைப் பகிர்ந்து காத்த ஞானச் சங்கிலி",
+      "spoken_tamil": "குருவிடம் பெற்ற ஞானத்தைச் சிதைக்காமல் அடுத்த தலைமுறைக்குக் கொண்டு சேர்த்த புனிதச் சங்கிலிக்கு நாம் என்றும் கடமைப்பட்டுள்ளோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional wooden bookstand with brass lamp illuminating sacred Tamil scriptures, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Knowledge Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ரிஷி மற்றும் அறிவுக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மெய்த்தெளிவு தரும் ரிஷி கடன் வழிபாடு",
+      "spoken_tamil": "குரு பரம்பரையை மனமார நினைந்து நன்றி செலுத்துவதால், நம் வாழ்வில் சேர்ந்த மூன்று முக்கிய ரிஷி கடன்கள் நிவர்த்தியாகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, tranquil temple corridor bathed in soft morning glow with flickering clay lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Knowledge Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ரிஷி மற்றும் அறிவுக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் ரிஷி நன்றிக் கடன்",
+      "spoken_tamil": "முதலாவதாக, பஞ்ச மகா கடன்களில் மிக முக்கியமான முனிவர்கள், சித்தர்கள் மற்றும் ஆசிரியர்களுக்கு உரிய அறிவுக் கடன் தீரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, reverent arrangement of rudraksha mala, sandalwood paste, and fresh white flowers before lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Knowledge Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ரிஷி மற்றும் அறிவுக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் கற்ற கல்வித் தடை நீக்கம்",
+      "spoken_tamil": "இரண்டாவதாக, கற்ற கல்வியை நல்வழியில் பயன்படுத்தத் தவறியதாலும் குருவை மறந்ததாலும் உண்டான வாக்கு, ஞானத் தடைகள் நீங்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sunlit traditional veranda desk with clean wooden slate, books, and glowing brass deepam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Knowledge Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று ரிஷி மற்றும் அறிவுக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் மனக்குழப்பம் நீக்கம்",
+      "spoken_tamil": "மூன்றாவதாக, மனக்குழப்பமும் முடிவெடுக்க முடியாத தடுமாற்றமும் ஆன்மிகச் சோர்வும் விலகி உள்ளத்தில் மெய்த்தெளிவு பிறக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, calm temple lotus pond reflecting clear morning blue sky with gentle golden sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Thirumandhiram",
+      "act_ta": "மூல மந்திரமும் திருமூலர் திருமந்திரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தட்சிணாமூர்த்தி சப்தரிஷி மூல மந்திரம்",
+      "spoken_tamil": "இப்போது குருவின் திருவடிகளை நினைந்து, ஓம் தட்சிணாமூர்த்தயே நமஹ. ஓம் சப்தரிஷிப்யோ நமஹ. ஓம் சத்குருப்யோ நமஹ என உச்சரிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of brass Dakshinamurthy idol garlanded with yellow flowers and glowing ghee lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Thirumandhiram",
+      "act_ta": "மூல மந்திரமும் திருமூலர் திருமந்திரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருமூலர் அருளிய திருமந்திரம்",
+      "spoken_tamil": "பத்தாம் திருமுறையாகிய திருமந்திரத்தின் முதல் தந்திரம் உபதேசப் பகுதியில் திருமூலர் குருவின் பெருமையைத் தெளிவாகப் பாடியுள்ளார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient stone relief of Saint Thirumoolar seated in yoga beneath bodhi tree in temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Thirumandhiram",
+      "act_ta": "மூல மந்திரமும் திருமூலர் திருமந்திரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தெளிவு குருவின் திருமேனிப் பாடல்",
+      "spoken_tamil": "தெளிவு குருவின் திருமேனி காண்டல் தெளிவு குருவின் திருநாமஞ் செப்பல் தெளிவு குருவின் திருவார்த்தை கேட்டல் தெளிவு குருவுருச் சிந்தித்தல் தானே.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene sanctum darshan of Dakshinamurthy bathed in warm oil lamp light and yellow floral arch, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Thirumandhiram",
+      "act_ta": "மூல மந்திரமும் திருமூலர் திருமந்திரமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "நான்கு வழிகளில் பிறக்கும் தெளிவு",
+      "spoken_tamil": "குருவைத் தரிசித்தலும் திருநாமம் சொல்வதும் அருள்மொழி கேட்பதும் சிந்திப்பதும் உயிருக்குத் தெளிவு தந்து ரிஷி கடனைப் போக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, gentle rays of dawn sunlight falling through temple mandapam pillars onto stone floor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Reading Sacred Tamil Texts Daily",
+      "act_ta": "அருள்நூல் வாசிப்பும் ஆசிரியர்களைப் போற்றலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரம்ம முகூர்த்தத்தில் குரு வணக்கம்",
+      "spoken_tamil": "காலை பிரம்ம முகூர்த்தத்தில் தட்சிணாமூர்த்தி, சப்தரிஷிகள், சித்தர்கள் மற்றும் உங்கள் ஆசிரியர்களை வணங்கி நெய் தீபம் ஏற்றுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful home puja space with single glowing ghee lamp and yellow jasmine flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Reading Sacred Tamil Texts Daily",
+      "act_ta": "அருள்நூல் வாசிப்பும் ஆசிரியர்களைப் போற்றலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நாளும் ஐந்து நிமிடம் அருள்நூல் வாசிப்பு",
+      "spoken_tamil": "தினமும் குறைந்தது ஐந்து நிமிடங்களேனும் திருக்குறள், திருமுறை, திருமந்திரம் அல்லது பிரபந்தத்தில் ஒரு பாடலைப் பொருளுடன் வாசியுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, clean Tamil devotional book open beside warm cup of water and brass deepam in morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Reading Sacred Tamil Texts Daily",
+      "act_ta": "அருள்நூல் வாசிப்பும் ஆசிரியர்களைப் போற்றலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நற்கருத்து வழங்கும் பண்பு",
+      "spoken_tamil": "கற்ற நற்கருத்துகளைக் குழந்தைகளுக்கோ பிறர்க்கோ பணிவோடு பகிர்ந்து, திருமந்திரப் பாடலை ஒன்பது முறை சிந்தித்துப் பாடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, grandparent and child sitting calmly on traditional veranda courtyard reading together in sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Reading Sacred Tamil Texts Daily",
+      "act_ta": "அருள்நூல் வாசிப்பும் ஆசிரியர்களைப் போற்றலும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஞானத் தெளிவு தரும் குரு ஆசி",
+      "spoken_tamil": "நமக்கு அறிவும் ஒழுக்கமும் ஊட்டிய ஆசிரியர்களையும் சான்றோரையும் மறவாதிருப்போம். சத்குரு அருளால் வாழ்வில் தெளிவு பெருகட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden morning sunrise over ancient banyan tree and tranquil South Indian temple tower, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-06",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "மனுநீதிச் சோழனின் நீதி",
+  "temple_name_ta": "மனுநீதிச் சோழனின் நீதி",
+  "temple_name_en": "Arivom Araneri (2027-01-06)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • மனுநீதிச் சோழனின் நீதி",
+  "intro_blessing_ta": "தென்னாடுடைய சிவனே போற்றி, எந்நாட்டவர்க்கும் இறைவா போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "மனுநீதிச் சோழனின் நீதி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-06)",
+  "wikimedia_search_queries": [
+    "Thiruvarur Thyagaraja Temple chariot stone sculpture"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருவாரூர் நகரமும் ஆராய்ச்சி மணியும்",
+      "callout": "திருவாரூர் நகரமும் ஆராய்ச்சி மணியும்",
+      "caption": "திருவாரூர் நகரமும் ஆராய்ச்சி மணியும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தாய்ப்பசுவின் கண்ணீரும் மன்னனின் சோதனையும்",
+      "callout": "தாய்ப்பசுவின் கண்ணீரும் மன்னனின் சோதனையும்",
+      "caption": "தாய்ப்பசுவின் கண்ணீரும் மன்னனின் சோதனையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தியாகராஜர் திருவருளும் நீதி வென்ற தருணமும்",
+      "callout": "தியாகராஜர் திருவருளும் நீதி வென்ற தருணமும்",
+      "caption": "தியாகராஜர் திருவருளும் நீதி வென்ற தருணமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "இன்றைய குடும்பத்திலும் பணியிலும் நேர்மை",
+      "callout": "இன்றைய குடும்பத்திலும் பணியிலும் நேர்மை",
+      "caption": "இன்றைய குடும்பத்திலும் பணியிலும் நேர்மை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மனுநீதிச் சோழனின் நீதி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், மனுநீதிச் சோழனின் நீதி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden sunrise over the grand Chola stone gopuram of Thiruvarur Thyagaraja Temple with mist drifting across sacred temple ponds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி இரண்டுஆம் நாள், புதன்கிழமை. தேய்பிறை மாத சிவராத்திரி சதுர்த்தசி திதியும் மூலம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian temple courtyard at dawn with fresh white rice-flour kolam and glowing brass kuthuvilakku oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பெரியபுராணம் போற்றும் சோழர் அறம்",
+      "spoken_tamil": "தென்னாடுடைய சிவனே போற்றி! சேக்கிழார் பெருமான் அருளிய பெரியபுராணத்தில், சிவபக்தியோடு நீதியையும் உயிரினும் மேலாகப் போற்றிய சோழ மன்னர் மரபு பாடப்பட்டுள்ளது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient palm-leaf manuscript of Periya Puranam beside a traditional bronze oil lamp and fragrant jasmine flowers in a serene Tamil mandapam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவாரூர் அரண்மனை ஆராய்ச்சி மணி",
+      "spoken_tamil": "திருவாரூரை ஆண்ட மனுநீதிச் சோழன், குடிமக்களும் வாயில்லா உயிர்களும் குறைகளை உடனே தெரிவிக்க அரண்மனை வாயிலில் ஆராய்ச்சி மணி கட்டியிருந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic Chola palace courtyard in ancient Thiruvarur with a gleaming ornate bronze arachi mani ghanta hanging between carved granite pillars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வீதிவிடங்கன் தேரும் எதிர்பாரா விபத்தும்",
+      "spoken_tamil": "மன்னனின் ஒரே மகன் வீதிவிடங்கன் தேரில் வீதி உலா வந்தபோது, துள்ளி ஓடிய பசுங்கன்று ஒன்று எதிர்பாராமல் தேர்ச் சக்கரத்தில் அடிபட்டு இறந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sunlit ancient South Indian stone-paved royal street with an ornate wooden Chola chariot halting suddenly amidst shocked citizens, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அரண்மனை வாயிலில் தாய்ப்பசுவின் துயர்",
+      "spoken_tamil": "கன்றை இழந்த தாய்ப்பசு கண்ணீருடன் அரண்மனைக்கு வந்து, கொம்பால் ஆராய்ச்சி மணியை அடித்தது. மணி ஓசை கேட்ட மன்னன் மனம்பதறி ஓடி வந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic emotional scene of a white temple cow gently nudging a grand bronze arachi mani gong at dusk with warm torchlight illuminating carved stone walls, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பாசமும் நீதியும் மோதும் கணம்",
+      "spoken_tamil": "தன் மகன் பிழையால் கன்று இறந்தது அறிந்து மன்னன் உடைந்தான். அமைச்சர்கள் பரிகாரம் செய்தால் போதும் என்றாலும், மன்னன் மனசாட்சி அதை ஏற்கவில்லை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian king in silk dhoti and sacred rudraksha standing deeply contemplative inside a dimly lit granite council hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உலகம் வியக்கும் நீதி முடிவு",
+      "spoken_tamil": "தாய்ப்பசுவின் வயிற்றெரிச்சலை வார்த்தைகளால் ஆற்ற முடியாது என உணர்ந்த மன்னன், மகன் பாசத்தை ஒதுக்கித் தானே தேரை ஓட்டி நீதி வழங்கத் துணிந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dramatic close-up of traditional Chola royal hands gripping carved wooden chariot reins under glowing amber morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தேர்க்காலில் மகனை இட்ட தியாகம்",
+      "spoken_tamil": "சொந்த மகன் என்று இரக்கம் காட்டாமல், மகனை வீதியில் கிடத்தி மன்னனே தேர்ச் சக்கரத்தை ஏற்றினான். தன் துயரம் தாய்ப்பசுவின் துயரத்திற்கு நிகரானது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic solemn ancient Chola street scene at golden hour with citizens bowing their heads in awe beside a majestic stationary temple chariot, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "விண்ணில் தோன்றிய தியாகராஜப் பெருமான்",
+      "spoken_tamil": "மன்னனின் கலங்காத நீதி கண்டு திருவாரூர் தியாகராஜப் பெருமான் உமாதேவியுடன் இடப வாகனத்தில் வானில் தோன்றி, கருணையோடு காட்சியளித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant divine vision of Lord Shiva and Parvati on a luminous white Nandi bull emerging through golden clouds above a Chola temple tower, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கன்றும் மகனும் உயிர் பெற்ற அற்புதம்",
+      "spoken_tamil": "சிவபெருமானின் கருணைப் பார்வையால் பசுங்கன்றும் இளவரசன் வீதிவிடங்கனும் உயிர்பெற்று எழுந்தார்கள். தாய்ப்பசு கன்றை நக்கி மகிழ்ந்த காட்சி அற்புதமானது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic heartwarming scene of a white mother cow joyfully licking her healthy newborn calf in a flower-strewn temple courtyard bathed in warm sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கல்லிலும் காலத்திலும் நிலைத்த வரலாறு",
+      "spoken_tamil": "மனுநீதிச் சோழனின் வரலாறு திருவாரூர் கல் தேர் சிற்பமாகவும், பெரியபுராணப் பாடலாகவும் இன்றும் நமக்கு நேர்மைப் பாடம் உணர்த்துகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic heritage stone chariot sculpture inside Thiruvarur temple courtyard lit by warm sunlight and surrounded by brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறத்தின் அடிப்படை சமத்துவம்",
+      "spoken_tamil": "இக்கதை சொல்லும் முதல் பாடம் இதுதான். நீதி என்பது எளியவருக்கு ஒரு விதமாகவும் நம்முடையவர்களுக்கு ஒரு விதமாகவும் இருக்கக் கூடாது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic balanced brass traditional scales resting on a carved granite altar beside sacred lotus flowers and sandalwood paste, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடும்பத்திற்குள் நேர்மையான பார்வை",
+      "spoken_tamil": "வீட்டில் பிள்ளைகளுக்கு இடையே கருத்து வேறுபாடு வரும்போது, பாரபட்சம் பார்க்காமல் நியாயம் யார் பக்கம் இருக்கிறதோ அதை அமைதியாக ஆதரிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm South Indian traditional home courtyard with an elder speaking gently and fairly to family members seated on woven reed mats, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பணியிடத்திலும் பொறுப்பிலும் ஒழுங்கு",
+      "spoken_tamil": "அலுவலகத்திலோ தொழிலிலோ பொறுப்பில் இருக்கும்போது, வேண்டியவர்கள் தவறு செய்தால் மறைக்காமல் அனைவருக்கும் சமமான விதியைக் கடைப்பிடிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene modern Indian wooden study desk with neat brass paperweight, open ledger, and soft morning window light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மனசாட்சிக்குப் பயப்படும் நற்பண்பு",
+      "spoken_tamil": "யாரும் பார்க்காவிட்டாலும் நம் மனசாட்சி நம்மைக் கவனிக்கிறது என்ற விழிப்புணர்வு இருந்தாலே, பொய்யும் வஞ்சகமும் தானாக விலகிவிடும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic quiet stone temple corridor with shafts of morning sunlight illuminating serene granite pillars and floating incense smoke, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய சிறிய நேர்மைப் பயிற்சி",
+      "spoken_tamil": "இன்று நாம் செய்ய வேண்டிய எளிய பயிற்சி இதுதான். வீட்டிலோ வேலையிலோ விருப்பு வெறுப்பு இன்றி நேர்மையாக ஒரு முடிவெடுப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian devotee lighting a single serene brass ghee lamp at a clean home wooden pooja altar in the early morning, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வாயில்லா உயிர்களிடம் கருணை",
+      "spoken_tamil": "அதோடு பறவைகள், பசுக்கள் போன்ற வாயில்லா உயிர்களுக்குத் தண்ணீரோ உணவோ வைத்துக் கருணை காட்டுவதும் மனுநீதிச் சோழனின் அறமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic earthen water bowl and fresh grass placed under a shady neem tree in a peaceful South Indian village courtyard with birds drinking, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவாரூர் தியாகராஜசுவாமி திருக்கோவில்",
+      "spoken_tamil": "வாய்ப்பு கிடைக்கும்போது திருவாரூர் தியாகராஜசுவாமி திருக்கோவிலுக்குச் சென்று, மனுநீதிச் சோழன் கல் தேரையும் பெருமானையும் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic grand panoramic view of Thiruvarur Thyagaraja Swamy Temple complex and Kamalalayam sacred tank reflecting golden twilight skies, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "அதிகாரத்தை விட அறமே உயர்ந்தது என்ற சத்தியத்தோடு வாழ்ந்தால் இறையருள் என்றும் துணை நிற்கும். அனைவரும் இன்புற்று வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil sacred temple lotus pond at dusk with glowing floating oil lamps and peaceful reflections, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

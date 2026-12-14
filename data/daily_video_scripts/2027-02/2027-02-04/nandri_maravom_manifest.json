@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-02-04_uthiram_panguni_uma_maheswarar",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "உத்திரம் & பூரம் • உமாமகேசுவரர் & இல்லற தர்மம்",
+  "temple_name_ta": "நன்றி மறவோம்! • உத்திரம் உமாமகேசுவரர் மற்றும் இல்லற தர்மதேவதை வழிபாடு",
+  "temple_name_en": "Nandri Maravom - uthiram_panguni_uma_maheswarar (2027-02-04)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • உத்திரம் & பூரம் • உமாமகேசுவரர் & இல்லற தர்மம்",
+  "intro_blessing_ta": "ஓம் உமாமகேசுவராய நமஹ! அர்த்தநாரீசுவரர் அருளால் இல்லறம் இனிதே தழைக்கட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-02-04)",
+  "wikimedia_search_queries": [
+    "Uma Maheswara Somaskanda Shiva Parvati Chola bronze Tamil Nadu sculpture"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Ardhanareeswarar & Panguni Kalyanam",
+      "act_ta": "அர்த்தநாரீசுவரரும் கல்யாணசுந்தரர் அருளும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "உமையம்மையை சரிபாதியாய்த் தாங்கிய ஈசன்!",
+      "callout": "உமையம்மையை சரிபாதியாய்த் தாங்கிய ஈசன்!",
+      "caption": "உமையம்மையை சரிபாதியாய்த் தாங்கிய ஈசன்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Family Debts Pacified",
+      "act_ta": "தீரும் மூன்று இல்லற நன்றிக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "இல்லறப் பிணக்கு நீங்கி ஒற்றுமை பெருகும்!",
+      "callout": "இல்லறப் பிணக்கு நீங்கி ஒற்றுமை பெருகும்!",
+      "caption": "இல்லறப் பிணக்கு நீங்கி ஒற்றுமை பெருகும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் மண்ணில் நல்ல வண்ணம் பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மண்ணில் நல்ல வண்ணம் வாழும் பதிகம்!",
+      "callout": "மண்ணில் நல்ல வண்ணம் வாழும் பதிகம்!",
+      "caption": "மண்ணில் நல்ல வண்ணம் வாழும் பதிகம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Twin-Wick Lamp & Family Kindness",
+      "act_ta": "இரு திரி விளக்கும் துணைக்கு நன்றி கூறலும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "இரு திரி நெய் விளக்கும் இனிய சொல்லும்!",
+      "callout": "இரு திரி நெய் விளக்கும் இனிய சொல்லும்!",
+      "caption": "இரு திரி நெய் விளக்கும் இனிய சொல்லும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Uthiram & Harmony of Grihastha",
+      "act_ta": "உத்திர நட்சத்திரமும் இல்லற அறமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உத்திரம் உமாமகேசுவரர் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், உத்திரம், பூரம் அதிபதிகளான உமாமகேசுவரர், இல்லற தர்மதேவதை வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, Chola bronze Uma Maheswara Shiva and Parvati seated gracefully on lotus pedestal inside stone sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Uthiram & Harmony of Grihastha",
+      "act_ta": "உத்திர நட்சத்திரமும் இல்லற அறமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று தை இருபத்தி ஒன்றுஆம் நாள், வியாழக்கிழமை. தேய்பிறை திரயோதசி திதியும் பூராடம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனித நாளில் இல்லறத்தைத் தாங்கும் உமாமகேசுவரருக்கும் தர்மதேவதைக்கும் நன்றியோடு தலைவணங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden morning sunlight illuminating a classic South Indian marriage temple mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Uthiram & Harmony of Grihastha",
+      "act_ta": "உத்திர நட்சத்திரமும் இல்லற அறமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சரிபாதியாய் விளங்கும் சமத்துவம்",
+      "spoken_tamil": "உமையம்மையைத் தம் திருமேனியின் இடப்பாகத்தில் சரிபாதியாகத் தாங்கிய ஈசன், இல்லற ஒற்றுமைக்கும் சமத்துவத்திற்கும் ஆதாரமாக விளங்குகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient stone sculpture of Ardhanareeswarar adorned with fresh jasmine and sandalwood paste, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Uthiram & Harmony of Grihastha",
+      "act_ta": "உத்திர நட்சத்திரமும் இல்லற அறமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "வாழ்க்கைத் துணைக்கு நன்றி செலுத்தும் அறம்",
+      "spoken_tamil": "வாழ்வின் இன்ப துன்பங்களில் தோள்கொடுக்கும் வாழ்க்கைத் துணைக்கும் குடும்ப உறவுகளுக்கும் நன்றி மறவாதிருப்பதே மங்கல வழிபாடாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, twin flames burning brightly in a traditional brass kuthuvilakku surrounded by flower petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Ardhanareeswarar & Panguni Kalyanam",
+      "act_ta": "அர்த்தநாரீசுவரரும் கல்யாணசுந்தரர் அருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பங்குனி உத்திரத் திருமணப் பெருமை",
+      "spoken_tamil": "பங்குனி உத்திர நன்னாளில் சிவபார்வதி திருமணம் முதல் சீதாராமர், முருகன் தெய்வானை திருமணங்கள் வரை தெய்வீக மங்கலங்கள் நிகழ்ந்தன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ornate South Indian temple kalyana mandapam pillar carvings lit by rows of brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Ardhanareeswarar & Panguni Kalyanam",
+      "act_ta": "அர்த்தநாரீசுவரரும் கல்யாணசுந்தரர் அருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருச்செங்கோடு அர்த்தநாரீசுவரர் கருணை",
+      "spoken_tamil": "திருச்செங்கோடு மலையில் அர்த்தநாரீசுவரராக வீற்றிருக்கும் பெருமான், ஆணும் பெண்ணும் இணைந்தே அறத்தைக் காக்க வேண்டும் என உணர்த்துகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, scenic view of Tiruchengode hill temple steps winding up granite slope at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Ardhanareeswarar & Panguni Kalyanam",
+      "act_ta": "அர்த்தநாரீசுவரரும் கல்யாணசுந்தரர் அருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருமணஞ்சேரி கல்யாணசுந்தரர் அருள்",
+      "spoken_tamil": "திருமணஞ்சேரி திருத்தலத்தில் கல்யாணசுந்தரராக அருள்பாலிக்கும் ஈசன், இல்லறத்தில் அன்பும் புரிதலும் நிலைத்திருக்க ஆசி வழங்குகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sanctum darshan of Kalyanasundareswarar Shiva and Parvati decorated in silk and rose garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Ardhanareeswarar & Panguni Kalyanam",
+      "act_ta": "அர்த்தநாரீசுவரரும் கல்யாணசுந்தரர் அருளும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பரஸ்பர மரியாதையே இல்லறத்தின் கோயில்",
+      "spoken_tamil": "இல்லறம் என்ற நல்லறம் செழிக்க, குடும்ப உறுப்பினர்களிடம் காட்டும் பரஸ்பர மரியாதையும் பொறுமையுமே மிக உயர்ந்த ஆன்மிகப் பண்பாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful Tamil home courtyard with fresh kolam and blooming parijata tree at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Family Debts Pacified",
+      "act_ta": "தீரும் மூன்று இல்லற நன்றிக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குடும்பப் பிணக்கு நீக்கும் நன்றி",
+      "spoken_tamil": "உமாமகேசுவரப் பெருமானை நன்றியோடு வழிபடுவதால், இல்லற வாழ்வில் சேர்ந்த மூன்று முக்கிய நன்றிக் கடன்கள் மெல்ல நிவர்த்தியாகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, two brass oil lamps glowing side by side on clean wooden puja shelf with lotus flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Family Debts Pacified",
+      "act_ta": "தீரும் மூன்று இல்லற நன்றிக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் இல்லற நன்றிக் கடன்",
+      "spoken_tamil": "முதலாவதாக, வாழ்க்கைத் துணையின் தியாகத்தையும் உழைப்பையும் மதியாமல் கடுஞ்சொல் பேசியதால் உண்டான இல்லறக் கடன் நிவர்த்தியாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional Tamil brass vessels with turmeric, kumkum, and fresh flowers in serene home, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Family Debts Pacified",
+      "act_ta": "தீரும் மூன்று இல்லற நன்றிக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் உறவு இணக்கம்",
+      "spoken_tamil": "இரண்டாவதாக, குடும்ப உறவுகளுக்கு இடையே நிலவும் பிணக்கும் மனக்கசப்பும் நீங்கி, தர்மதேவதை அருளால் இல்லத்தில் நல்லிணக்கம் தழைக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, warm evening sunrays falling across traditional wooden swing in clean ancestral home courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Family Debts Pacified",
+      "act_ta": "தீரும் மூன்று இல்லற நன்றிக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் மங்கலத் தடை நீக்கம்",
+      "spoken_tamil": "மூன்றாவதாக, பெற்றோர் மற்றும் முன்னோர் ஆசியோடு நடத்தப்பட வேண்டிய மங்கலக் கடமைகளில் நேர்ந்த தடைகளும் தாமதங்களும் விலகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, festive brass plate with betel leaves, coconut, turmeric, and jasmine flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் மண்ணில் நல்ல வண்ணம் பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உமாமகேசுவரர் மூல மந்திரம்",
+      "spoken_tamil": "இப்போது குடும்ப நலன் கருதி, ஓம் உமாமகேசுவராய நமஹ. ஓம் கௌரீசங்கராய நமஹ என்ற மந்திரத்தை அமைதியாக உச்சரிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sacred Somaskanda bronze sculpture lit by warm camphor arati inside granite shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் மண்ணில் நல்ல வண்ணம் பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருஞானசம்பந்தர் அருளிய மங்கலப் பதிகம்",
+      "spoken_tamil": "மூன்றாம் திருமுறையில் திருஞானசம்பந்தர் பெருமான் திருக்கழுமலத்தைப் போற்றிப் பாடிய மங்கலப் பதிகத்தை இப்போது நாம் பார்ப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola stone sculpture of child Saint Thirugnanasambandar with cymbals in Sirkazhi temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் மண்ணில் நல்ல வண்ணம் பதிகமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மண்ணில் நல்ல வண்ணம் வாழலாம்",
+      "spoken_tamil": "மண்ணில் நல்ல வண்ணம் வாழலாம் வைகலும் எண்ணில் நல்லகதிக்கு யாதுமோர் குறைவிலை கண்ணில் நல்லஃதுறுங் கழுமல வளநகர்ப் பெண்ணில் நல்லாளொடும் பெருந்தகை இருந்ததே.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene darshan of Sirkazhi Thoniappar and Periyanayaki shrines glowing with brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் மண்ணில் நல்ல வண்ணம் பதிகமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மங்கலம் தரும் தேவாரப் பொருள்",
+      "spoken_tamil": "உமையம்மையோடு ஈசன் இருக்கும் திருவருளை நினைத்தால், இம்மண்ணில் நாளும் நல்ல வண்ணம் வாழலாம் எனச் சம்பந்தர் வாழ்த்துகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, soft golden sunlight filtering through carved temple arches onto fresh jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Twin-Wick Lamp & Family Kindness",
+      "act_ta": "இரு திரி விளக்கும் துணைக்கு நன்றி கூறலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இரு திரி இணைத்த நெய் விளக்கு",
+      "spoken_tamil": "மாலை வேளையில் இரு திரிகளை ஒன்றாக இணைத்த ஒரே நெய் விளக்கை ஏற்றி, உமாமகேசுவரப் பெருமானை ஒருமனதாக வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of single brass vilakku with two cotton wicks joined into one bright golden flame, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Twin-Wick Lamp & Family Kindness",
+      "act_ta": "இரு திரி விளக்கும் துணைக்கு நன்றி கூறலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "துணைக்கும் பெரியோர்க்கும் நன்றி மொழி",
+      "spoken_tamil": "குடும்பத்திற்காக உழைக்கும் வாழ்க்கைத் துணைக்கும் பெரியோர்க்கும் மனமார நன்றி சொல்லி, இனிய கனிவான சொற்களைப் பேசுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, tranquil home shrine with glowing brass lamp and plate of fresh fruits and flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Twin-Wick Lamp & Family Kindness",
+      "act_ta": "இரு திரி விளக்கும் துணைக்கு நன்றி கூறலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "விருந்தினரை உபசரிக்கும் பண்பு",
+      "spoken_tamil": "மங்கலப் பதிகத்தை ஒன்பது முறை ஓதி, இல்லத்திற்கு வரும் சுமங்கலிகளுக்கும் விருந்தினர்க்கும் மஞ்சள் குங்குமமோ நீர்மோரோ அளியுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, brass tumbler of cool spiced buttermilk with curry leaves and turmeric kumkum tray, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Twin-Wick Lamp & Family Kindness",
+      "act_ta": "இரு திரி விளக்கும் துணைக்கு நன்றி கூறலும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மங்கலம் பெருகும் குடும்ப ஆசி",
+      "spoken_tamil": "நம் குடும்பத்தைக் காக்கும் அன்புள்ளங்களுக்கும் பெரியோருக்கும் நன்றி மறவோம். உமாமகேசுவரர் அருளால் இல்லம் மகிழ்ச்சியால் நிறையட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, golden twilight glowing over traditional South Indian temple gopuram and peaceful village, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

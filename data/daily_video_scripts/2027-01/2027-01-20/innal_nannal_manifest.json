@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-20_thiruvarur_thyagarajar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவாரூர் தியாகராஜர்",
+  "temple_name_ta": "திருவாரூர் அருள்மிகு தியாகராஜசுவாமி திருக்கோயில்",
+  "temple_name_en": "Thyagaraja Temple, Thiruvarur",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருவாரூர் தியாகராஜர்",
+  "intro_blessing_ta": "ஆரூரா! தியாகேசப் பெருமானின் அஜபா நடனம் உங்கள் உள்ளத்தில் பேரமைதியை மலரச் செய்யட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருவாரூர் தியாகராஜர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-20)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Thyagaraja_Temple,_Thiruvarur",
+  "wikimedia_search_queries": [
+    "Thyagaraja Temple Thiruvarur Kamalalayam Azhi Ther"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மரகத லிங்க அபிஷேகமும் ஆழித் தேரோட்டப் பெருமையும்!",
+      "callout": "மரகத லிங்க அபிஷேகமும் ஆழித் தேரோட்டப் பெருமையும்!",
+      "caption": "மரகத லிங்க அபிஷேகமும் ஆழித் தேரோட்டப் பெருமையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருவாரூர் ஆலயப் பூஜை & நடை திறப்பு நேரங்கள்!",
+      "callout": "திருவாரூர் ஆலயப் பூஜை & நடை திறப்பு நேரங்கள்!",
+      "caption": "திருவாரூர் ஆலயப் பூஜை & நடை திறப்பு நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருவாரூர் தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "callout": "திருவாரூர் தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "caption": "திருவாரூர் தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருக்காரவாசல் & சிக்கல் துணைத் திருத்தலங்கள்!",
+      "callout": "திருக்காரவாசல் & சிக்கல் துணைத் திருத்தலங்கள்!",
+      "caption": "திருக்காரவாசல் & சிக்கல் துணைத் திருத்தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவாரூர் • பிறக்க முக்தி தரும் மூலாதாரத் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருவாரூர் அருள்மிகு தியாகராஜசுவாமி திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand eastern Chola gopuram of Thiruvarur Thyagaraja temple glowing in warm morning gold beside broad paved chariot street, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பங்குனி உத்திரம் & ஆழித் தேரோட்டத் திருநாள்!",
+      "spoken_tamil": "இன்று தை ஆறாம் நாள், புதன்கிழமை. வளர்பிறை திரயோதசி திதியும் மிருகசீரிடம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். பங்குனி உத்திரம், திருவாதிரை, பிரதோஷம் மற்றும் பௌர்ணமி நாட்களில் வீதிவிடங்கத் தியாகேசரைத் தியானிப்பது வாழ்வில் நல்லிணக்கம் சேர்க்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, expansive Kamalalayam sacred tank at dawn with shimmering emerald ripples and island Naganathar shrine bathed in amber sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வன்மீகநாதரும் அஜபா நடனத் தியாகராஜரும்!",
+      "spoken_tamil": "சப்த விடங்கத் தலங்களின் தலைமைப் பீடமான இங்கு, வன்மீகநாதர் புற்று வடிவிலும் தியாகராஜசுவாமி மூச்சுக்காற்றுப் போன்ற அஜபா நடன மூர்த்தியாகவும் அருள்பாலிக்கின்றனர்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, revered Somaskanda bronze shrine inside Thiruvarur sanctum wrapped in crimson silk, fragrant jasmine, and golden lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கமலாலயத் திருக்குளமும் மனுநீதிச் சோழன் கல் தேரும்!",
+      "spoken_tamil": "இருபத்தைந்து ஏக்கர் கமலாலயத் திருக்குளமும், பசுவிற்கு நீதி வழங்கிய மனுநீதிச் சோழனின் கல் தேர் நினைவிடமும், சுந்தரமூர்த்தி நாயனார் வரலாறும் இத்தலத்தின் அழியாப் பெருமைகளாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, historic carved granite Manuneethi Cholan stone chariot monument with sculpted cow and calf beside temple wall in morning rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தினமும் மரகத லிங்கத்திற்குச் சிறப்பு அபிஷேகம்!",
+      "spoken_tamil": "வீதிவிடங்கத் தியாகராஜர் சந்நிதியில் உள்ள புனித மரகத லிங்கத்திற்குக் காலை மற்றும் மாலை வேளைகளில் பால், தேன் மற்றும் சந்தனத்தால் சிறப்பு அபிஷேகம் செய்யப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, glowing emerald Marakatha Lingam resting on gleaming silver avudaiyar bathed in pure milk and sandalwood paste under camphor light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "புற்று வடிவ வன்மீகநாதருக்குப் புனுகு அலங்காரம்!",
+      "spoken_tamil": "பழமையான புற்று வடிவ வன்மீகநாதர் சந்நிதியில் புனுகு, ஜவ்வாது, சந்தனம் மற்றும் வில்வ மாலை சாத்தி நறுமணமிக்க தீப ஆராதனை நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient sacred anthill Shiva shrine draped in protective brass kavacham, green bilva wreaths, and bright flickering ghee lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "யோக வடிவ கமலாம்பிகை & நீலோத்பலாம்பிகை தரிசனம்!",
+      "spoken_tamil": "யோக வடிவில் தனிச் சந்நிதியில் எழுந்தருளியுள்ள கமலாம்பிகைக்கும் நீலோத்பலாம்பிகைக்கும் பட்டு வஸ்திரம், மல்லிகை மாலை சாத்தி குங்கும அர்ச்சனை நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene Goddess Kamalambikai stone idol seated in yogic posture adorned with pink lotus garland and bright silk drapery, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவாதிரை பாத தரிசனம் & பங்குனி ஆழித் தேரோட்டம்!",
+      "spoken_tamil": "மார்கழி திருவாதிரையில் பாத தரிசனமும், பங்குனி உத்திரத்தில் தொண்ணூற்றாறு அடி உயரமுள்ள ஆசியாவின் மிகப்பெரிய ஆழித் தேரோட்டமும் விமரிசையாக நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, colossal intricately carved wooden temple chariot Azhi Ther draped in colorful ceremonial red and yellow cloth canopies along wide street, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஐந்து முப்பது முதல் பன்னிரண்டு முப்பது • மாலை நான்கு முதல் ஒன்பது!",
+      "spoken_tamil": "கோயில் நடை காலை ஐந்து முப்பது மணியிலிருந்து நண்பகல் பன்னிரண்டு முப்பது வரையிலும், மாலை நான்கு மணியிலிருந்து இரவு ஒன்பது மணி வரையிலும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, vast sunlit inner prakaram corridor of Thiruvarur temple with monumental carved pillars stretching into the golden morning distance, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "காலை மரகத லிங்க அபிஷேகம் & உச்சிக்கால பூஜை!",
+      "spoken_tamil": "காலை ஐந்து நாற்பத்தைந்துக்குத் திருப்பள்ளி எழுச்சியும், எட்டு முப்பதுக்கு மரகத லிங்க அபிஷேகமும், நண்பகல் பதினொன்று நாற்பத்தைந்துக்கு உச்சிக்கால பூஜையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gleaming silver and brass puja vessels arranged with lotus buds, honey, and sandalwood paste inside sanctum hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சாயரட்சை & இரவு ஏழு முப்பது மரகத லிங்க பூஜை!",
+      "spoken_tamil": "மாலை ஐந்து முப்பது மணிக்குச் சாயரட்சையும், இரவு ஏழு முப்பது மணிக்கு இரண்டாம் கால மரகத லிங்க அபிஷேகமும் மிகுந்த பக்தியோடு நிகழ்த்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, twilight saffron sky reflecting over Kamalalayam tank waters as temple tower lamps illuminate the stone mandapam steps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு எட்டு நாற்பத்தைந்து அர்த்தஜாமப் பூஜை!",
+      "spoken_tamil": "இரவு எட்டு நாற்பத்தைந்துக்கு அர்த்தஜாமப் பூஜையும் பள்ளியறை தீபாராதனையும் நிறைவேறிய பிறகு, இரவு ஒன்பது மணிக்குத் திருக்கோயில் நடை சாத்தப்படும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil night inside Thiruvarur granite mandapam softly illuminated by rows of glowing earthen ghee lamps and fragrant incense mist, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வன்மீகநாதர், தியாகேசர் & கமலாம்பிகை பொது தரிசனம்!",
+      "spoken_tamil": "பக்தர்கள் அனைவரும் கட்டணமின்றிப் பொது வரிசையில் சென்று வன்மீகநாதர், தியாகராஜர் மற்றும் கமலாம்பிகை அம்மன் சந்நிதிகளை அமைதியாகத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene granite threshold leading toward the glowing inner sanctums of Thiruvarur temple adorned with fresh flower festoons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மரகத லிங்க அபிஷேகச் சீட்டு & உடை மரபு!",
+      "spoken_tamil": "மரகத லிங்க அபிஷேக தரிசனச் சீட்டைக் கோயில் அலுவலகத்தில் இருபது முதல் நூறு ரூபாய்க்குள் பெறலாம், வேட்டி, புடவை உள்ளிட்ட பாரம்பரிய உடை அணிவது சிறப்பு.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sunlit carved wooden doorway of temple office mandapam hung with green mango leaf garlands and brass diya stands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருவாரூர் இரயில் நிலையம் இரண்டு கிலோமீட்டர்!",
+      "spoken_tamil": "திருவாரூர் சந்திப்பு இரயில் நிலையத்திலிருந்து இரண்டு கிலோமீட்டரிலும், பழைய பேருந்து நிலையத்திலிருந்து ஒன்றரை கிலோமீட்டரிலும் திருக்கோயில் அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, broad morning street in Thiruvarur town lined with traditional tiled roofs framing the towering temple gopuram ahead, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தஞ்சை, நாகை பேருந்து & திருச்சி விமான நிலையம்!",
+      "spoken_tamil": "தஞ்சாவூர், நாகப்பட்டினம், மயிலாடுதுறையிலிருந்து தொடர் பேருந்துகள் உள்ளன, திருச்சிராப்பள்ளி விமான நிலையம் நூற்றுப் பத்து கிலோமீட்டர் தொலைவில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, emerald green paddy fields of Cauvery delta beside calm rural road beneath bright morning clouds, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருக்காரவாசல் அருள்மிகு கண்ணாயிரநாதர் திருக்கோயில்!",
+      "spoken_tamil": "பதின்மூன்று கிலோமீட்டரில் உள்ள திருக்காரவாசல் கண்ணாயிரநாதர் கோயிலில் பிரதோஷ நாட்களில் மாலை ஐந்து மணிக்கு ஆதி விடங்கருக்குச் சிறப்பு அபிஷேகம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient stone gopuram of Thirukkaravasal temple rising amid lush coconut groves in warm golden afternoon rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிக்கல் அருள்மிகு சிங்காரவேலவர் & நவநீதேசுவரர் ஆலயம்!",
+      "spoken_tamil": "பதினெட்டு கிலோமீட்டரில் உள்ள சிக்கல் நவநீதேசுவரர் மற்றும் சிங்காரவேலவர் கோயிலில் கிருத்திகை, சஷ்டி நாட்களில் விசேஷ பூஜைகள் நடத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, vibrant Sikkal Singaravelavar temple gateway and sacred tank glowing under soft late afternoon coastal light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மரகத லிங்க தரிசனமும் கமலாலயப் பிரதட்சிணமும்!",
+      "spoken_tamil": "காலை எட்டு முதல் பத்து மணிக்குள் அல்லது இரவு ஏழு முப்பதுக்குள் சென்றால் மரகத லிங்க அபிஷேகத்தையும் தியாகேசரின் தீபாராதனையையும் சிறப்பாகத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene morning view across the lotus-filled Kamalalayam tank toward the golden temple towers of Thiruvarur, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஆரூரா தியாகேசா • திருச்சிற்றம்பலம்!",
+      "spoken_tamil": "தியானத்தில் ஆடும் தியாகராஜப் பெருமானும் கமலாம்பிகையும் உங்கள் குடும்பத்தில் பேரமைதியும் வளமும் அருளட்டும், தென்னாடுடைய சிவனே போற்றி, திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden-crimson dusk reflection over Kamalalayam tank beside Thiruvarur temple towers glowing with evening oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

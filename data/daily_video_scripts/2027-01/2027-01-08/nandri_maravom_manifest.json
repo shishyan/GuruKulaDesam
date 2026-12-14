@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-08_friday_sukra_mahalakshmi_ambikai",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "மகாலட்சுமி அம்பிகை வழிபாடு",
+  "temple_name_ta": "நன்றி மறவோம்! வெள்ளி அதிபதி மகாலட்சுமித் தாயார் மற்றும் சுக்கிர பகவான் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - friday_sukra_mahalakshmi_ambikai (2027-01-08)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • மகாலட்சுமி அம்பிகை வழிபாடு",
+  "intro_blessing_ta": "மகாலட்சுமி அன்னையின் கடைக்கண் கருணையால் உங்கள் இல்லத்தில் அன்பும் நிறைவும் பெருகட்டும்.",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-08)",
+  "wikimedia_search_queries": [
+    "Goddess Lakshmi Devi Chola bronze lotus South India temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பாற்கடலில் உதித்த மகாலட்சுமியும் தாயின் அருட்கடலும்!",
+      "callout": "பாற்கடலில் உதித்த மகாலட்சுமியும் தாயின் அருட்கடலும்!",
+      "caption": "பாற்கடலில் உதித்த மகாலட்சுமியும் தாயின் அருட்கடலும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "குலமகளிர் மனம் போற்றும் வெள்ளிக்கிழமை நன்றி!",
+      "callout": "குலமகளிர் மனம் போற்றும் வெள்ளிக்கிழமை நன்றி!",
+      "caption": "குலமகளிர் மனம் போற்றும் வெள்ளிக்கிழமை நன்றி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அபிராமி பட்டரின் தனம் தரும் கல்வி தரும் அந்தாதி!",
+      "callout": "அபிராமி பட்டரின் தனம் தரும் கல்வி தரும் அந்தாதி!",
+      "caption": "அபிராமி பட்டரின் தனம் தரும் கல்வி தரும் அந்தாதி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஐந்து முகக் குத்துவிளக்கும் பசுவுக்கு அகத்திக்கீரையும்!",
+      "callout": "ஐந்து முகக் குத்துவிளக்கும் பசுவுக்கு அகத்திக்கீரையும்!",
+      "caption": "ஐந்து முகக் குத்துவிளக்கும் பசுவுக்கு அகத்திக்கீரையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வெள்ளி அதிபதி • மகாலட்சுமி அம்பிகை",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், அருள்மிகு மகாலட்சுமித் தாயார் மற்றும் சுக்கிர பகவானுக்கு நன்றி செலுத்தும் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, exquisite bronze deity of Goddess Mahalakshmi seated on a blooming pink lotus draped in crimson and green silk lit by brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்சாங்கமும் வெள்ளிக்கிழமை நன்றி வழிபாடும்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி நான்குஆம் நாள், வெள்ளிக்கிழமை. வளர்பிறை பிரதமை திதியும் பூராடம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த மங்கல நாளில், இல்லத்தில் நிறைவும் அன்பும் தரும் அன்னைக்கு நன்றி சொல்லித் தொடங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, twilight South Indian temple threshold glowing with five-wick brass kuthuvilakku lamps and fresh white jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உணவுத் தன்னிறைவும் குடும்ப ஒற்றுமையும்",
+      "spoken_tamil": "நாம் பசியின்றி உண்ணும் ஒவ்வொரு கவள உணவும், சுற்றத்தாரிடையே நிலவும் மன ஒற்றுமையும் மகாலட்சுமியின் கருணைக் கொடைகள்தான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional South Indian prayer room with brass annapoorani lamp, rice grains, turmeric, and pink lotus flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கலை உணர்வும் தூய்மையான ஈகைக் குணமும்",
+      "spoken_tamil": "இல்லற அன்பு, கலை உணர்வு, ஈகைக் குணம் என அனைத்தையும் தரும் அம்பிகைக்கும் சுக்கிரனுக்கும் நன்றி சொல்வது மனநிறைவைத் தரும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, warm golden lamp light reflecting on silver kumkum cup, fresh rose petals, and silk offerings in a stone sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பாற்கடல் கடைந்தபோது தோன்றிய திருமகள்",
+      "spoken_tamil": "புராண வரலாற்றில், தேவர்களும் அசுரர்களும் பாற்கடல் கடைந்தபோது செந்தாமரையில் அமர்ந்தபடி பேரருளோடு மகாலட்சுமி தோன்றினாள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene ocean horizon glowing golden beneath sacred lotus petals floating softly on tranquil temple waters, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அனைவரையும் ஆசீர்வதித்த தாயின் திருப்பார்வை",
+      "spoken_tamil": "அன்னையின் கருணைப் பார்வை பட்ட இடங்களில் எல்லாம் தரித்திரம் நீங்கி, அன்பும் அறமும் செல்வமும் உடனே மலர்ந்து நின்றன.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of sacred bronze Goddess Lakshmi with benevolent abhaya posture glowing warmly in golden lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சுக்கிராச்சாரியாரின் பக்தியும் அபிராமி அருளும்",
+      "spoken_tamil": "சுக்கிர பகவான் சஞ்சீவினி ஞானம் பெற்றதும், அமாவாசையில் முழு நிலவு காட்டிய அபிராமி அன்னையின் கருணையும் இதே சக்திதான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, revered Abhirami Amman temple sanctum at Thirukkadaiyur glowing with crimson floral garlands and brass deepams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உண்மையான செல்வமான மனநிறைவு",
+      "spoken_tamil": "வெள்ளிக்கிழமையில் அம்பிகையை நினைத்து நன்றி சொன்னால், அழியாச் செல்வமான மனநிறைவும் அமைதியும் இல்லத்தில் குடியேறும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene temple mandapam illuminated by rows of glowing earthen lamps at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இல்லத்துப் பெண்களின் மனக்குறைக் கடன்",
+      "spoken_tamil": "முதலாவதாக, இல்லத்துப் பெண்கள், வாழ்க்கைத் துணை, குலமகளிரின் மனம் நோக நடந்ததால் வரும் மனக்குறைக் கடனை இத்தெய்வ வழிபாடு தணிக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, peaceful South Indian courtyard threshold decorated with clean white rice-flour kolam and marigold petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உணவையும் பொருளையும் மதிக்கும் பணிவு",
+      "spoken_tamil": "இரண்டாவதாக, செல்வச் செருக்கால் உணவை அவமதித்த வறுமைக் கடனை மாற்றி, அன்னபூரணியின் அருளை இல்லத்தில் நிறுத்தும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, gleaming brass bowl filled with fresh white rice, turmeric, and pink lotus beside a soft lit oil lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மங்கல ஓசையும் குடும்பச் சமரசமும்",
+      "spoken_tamil": "மூன்றாவதாக, கணவன் மனைவி பிணக்குகளையும் திருமணத் தடைகளையும் நீக்கி, இல்லத்தில் மங்கல ஓசையும் அன்பும் வளரச் செய்யும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional brass kuthuvilakku lamp burning softly beside fresh jasmine and crimson rose garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பணிவும் அன்பும் சேர்க்கும் கடாட்சம்",
+      "spoken_tamil": "பெண்களை மதித்துப் போற்றி இல்லத்தில் இனிய சொற்கள் பேசினாலே அஷ்டலட்சுமி கடாட்சம் தானாகப் பெருகும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, warm golden light streaming across a clean temple prakaram with fragrant flower baskets, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மகாலட்சுமி நன்றி மூல மந்திரம்",
+      "spoken_tamil": "இன்று பக்தியோடு சொல்ல வேண்டிய நன்றி மந்திரம்... ஓம் ஸ்ரீம் மஹாலக்ஷ்ம்யை நமஹ... ஓம் அபிராமி அம்பிகாயை நமஹ.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of pink lotus blossom, turmeric, kumkumam, and warm ghee lamp in a tranquil sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அபிராமி பட்டரின் அபிராமி அந்தாதி",
+      "spoken_tamil": "இதோடு, அபிராமி பட்டர் அபிராமி அந்தாதியின் அறுபத்தொன்பதாவது பாடலாகப் பாடிய அருள்துதியை நாம் சேர்ந்து சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, classic palm-leaf Abhirami Anthathi manuscript beside a gleaming brass five-wick lamp and lotus buds, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தனம் தரும் கல்வி தரும் ஒருநாளும்",
+      "spoken_tamil": "தனம் தரும் கல்வி தரும் ஒருநாளும் தளர்வு அறியா, மனம் தரும் தெய்வ வடிவும் தரும் நெஞ்சில் வஞ்சம் இல்லா, இனம் தரும் நல்லன எல்லாம் தரும் அன்பர் என்பவர்க்கே, கனம் தரும் பூங்குழலாள் அபிராமி கடைக்கண்களே.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, radiant Goddess Abhirami Amman adorned in golden silk and crimson garlands illuminated by shimmering brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்னையின் கடைக்கண் அருளும் நலன்களும்",
+      "spoken_tamil": "அபிராமி அன்னையின் அருள் பார்வை செல்வம், கல்வி, தளராத மனம், நல்ல சுற்றம் என அனைத்தையும் அள்ளித் தரும் என்பதே இதன் பொருள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene temple sanctum bathing in warm lamp glow and gentle wisps of fragrant frankincense smoke, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை ஐந்து நாற்பத்தைந்து மணி விளக்கேற்றம்",
+      "spoken_tamil": "மாலை ஐந்து நாற்பத்தைந்திலிருந்து ஆறு நாற்பத்தைந்துக்குள் குத்துவிளக்கில் நெய் தீபம் ஏற்றி இப்பாடலை ஒன்பது முறை ஓதுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional South Indian threshold at dusk with glowing five-wick brass kuthuvilakku over fresh rice-flour kolam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இல்லத்துப் பெண்களுக்கும் தாயாருக்கும் மரியாதை",
+      "spoken_tamil": "இல்லத்துப் பெண்களையும் தாயாரையும் அன்போடு போற்றி, இன்று கடுஞ்சொல் பேசாமல் மங்கலமான இனிய சொற்களையே பேசுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, tranquil South Indian home veranda illuminated gently by warm oil lamps and jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பசுமாட்டிற்கும் பசித்தோருக்கும் அன்னதானம்",
+      "spoken_tamil": "பசுமாட்டிற்கு அகத்திக்கீரையோ வாழைப்பழமோ அளித்து, பசித்த குடும்பத்திற்கு அன்னதானமோ பால் பாயசமோ வழங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, gentle sacred cow and calf receiving fresh green agathi leaves in a warm sunlit South Indian temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மகாலட்சுமி அன்னையின் மங்கல ஆசி",
+      "spoken_tamil": "மகாலட்சுமித் தாயாரின் பேரருளால் உங்கள் குடும்பத்தில் அன்பும் நிறைவும் பெருகட்டும். வாழ்க வளமுடன். ஓம் சக்தி பராசக்தி.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, grand South Indian Amman temple gopuram glowing peacefully under warm golden evening light, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2026-12-22_kuladeivam_kaval_deivam_gratitude",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "குலதெய்வம் & ஊர்க் காவல் தெய்வ நன்றி",
+  "temple_name_ta": "நன்றி மறவோம்! • குலதெய்வம் மற்றும் ஊர்க் காவல் தெய்வ நன்றி வழிபாடு",
+  "temple_name_en": "Nandri Maravom - kuladeivam_kaval_deivam_gratitude (2026-12-22)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • குலதெய்வம் & ஊர்க் காவல் தெய்வ நன்றி",
+  "intro_blessing_ta": "ஓம் குலதேவதாயை நமஹ! குலதெய்வமும் காவல் தெய்வமும் நம் வம்சத்தைக் காத்தருளட்டும்!",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2026-12-22)",
+  "wikimedia_search_queries": [
+    "Ancient Tamil Nadu village temple granite sanctum banyan tree brass lamp"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2: Village Kaval Deivam Heritage",
+      "act_ta": "பிறந்த மண்ணும் ஊர்க் காவல் தெய்வ மரபும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தலைமுறை காத்த நம் குலதெய்வக் கருணை!",
+      "callout": "தலைமுறை காத்த நம் குலதெய்வக் கருணை!",
+      "caption": "தலைமுறை காத்த நம் குலதெய்வக் கருணை!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3: Three Lineage Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குல மற்றும் நேர்த்திக் கடன்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "மறந்த நேர்த்திக்கடனும் குலத் தடையும் தீரும்!",
+      "callout": "மறந்த நேர்த்திக்கடனும் குலத் தடையும் தீரும்!",
+      "caption": "மறந்த நேர்த்திக்கடனும் குலத் தடையும் தீரும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் இடரினும் தளரினும் பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "இடரினும் தளரினும் சம்பந்தர் திருப்பதிகம்!",
+      "callout": "இடரினும் தளரினும் சம்பந்தர் திருப்பதிகம்!",
+      "caption": "இடரினும் தளரினும் சம்பந்தர் திருப்பதிகம்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5: Turmeric Offering Coin & Temple Care",
+      "act_ta": "மஞ்சள் துணி காணிக்கையும் கோயில் திருப்பணியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_rl",
+      "title_ta": "மஞ்சள் முடிந்த காணிக்கையும் விளக்குத் தொண்டும்!",
+      "callout": "மஞ்சள் முடிந்த காணிக்கையும் விளக்குத் தொண்டும்!",
+      "caption": "மஞ்சள் முடிந்த காணிக்கையும் விளக்குத் தொண்டும்!",
+      "subtitle_ta": "குரு குல தேசம் • நன்றி மறவோம்!"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1: Kuladeivam & Ancestral Roots",
+      "act_ta": "குலதெய்வமும் நம் வம்ச ஆணிவேரும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குலதெய்வம் காவல் தெய்வ வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், நம் வம்சத்தைக் காக்கும் குலதெய்வம் மற்றும் ஊர்க் காவல் தெய்வ நன்றி வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional Tamil ancestral Kuladeivam sacred grove shrine beneath ancient banyan and neem tree at misty dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1: Kuladeivam & Ancestral Roots",
+      "act_ta": "குலதெய்வமும் நம் வம்ச ஆணிவேரும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்க அருள் இணைப்பு",
+      "spoken_tamil": "இன்று மார்கழி ஏழாம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை திரயோதசி திதியும் கார்த்திகை நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புனிதப் பொழுதில் நம் முன்னோர்கள் தொழுத குலதெய்வத்தையும் காவல் தெய்வத்தையும் வணங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, rows of lit clay and brass oil lamps glowing warmly before weathered carved granite village shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1: Kuladeivam & Ancestral Roots",
+      "act_ta": "குலதெய்வமும் நம் வம்ச ஆணிவேரும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கண்ணீரிலும் மகிழ்ச்சியிலும் காத்த தெய்வம்",
+      "spoken_tamil": "தலைமுறை தலைமுறையாக நம் முன்னோர்கள் தொழுத குலதெய்வமே நம் குடும்ப வளர்ச்சிக்கும் பாதுகாப்பிற்கும் ஆணிவேராகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient granite trident and stone vel adorned with yellow turmeric, sandalwood, and fresh jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1: Kuladeivam & Ancestral Roots",
+      "act_ta": "குலதெய்வமும் நம் வம்ச ஆணிவேரும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "எந்தத் திசையில் வாழ்ந்தாலும் மறவாதிருப்போம்",
+      "spoken_tamil": "உலகின் எந்த மூலையில் வாழ்ந்தாலும், நம் குலத்தைக் காத்த குலதெய்வத்திற்கும் பிறந்த மண்ணுக்கும் நன்றி மறவாதிருப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, peaceful morning rays shining through dense banyan branches onto sacred stone courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2: Village Kaval Deivam Heritage",
+      "act_ta": "பிறந்த மண்ணும் ஊர்க் காவல் தெய்வ மரபும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வெயிலிலும் மழையிலும் காக்கும் காவல் தெய்வம்",
+      "spoken_tamil": "ஊரின் எல்லையில் வெயிலிலும் மழையிலும் விழித்திருந்து காக்கும் அய்யனார், கருப்பசாமி, அம்மன் காவல் தெய்வங்கள் நம் மரபின் பெருமையாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, imposing traditional weathered granite guardian sculptures under giant neem tree in morning mist, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2: Village Kaval Deivam Heritage",
+      "act_ta": "பிறந்த மண்ணும் ஊர்க் காவல் தெய்வ மரபும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "படையலும் பொங்கலும் காட்டும் ஒற்றுமை",
+      "spoken_tamil": "உறவுகளும் பங்காளிகளும் ஆண்டுதோறும் குலதெய்வக் கோயிலில் கூடிப் பொங்கலிட்டு வழிபடும் மரபு குடும்ப ஒற்றுமையைக் காக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional decorated clay pongal pot boiling over firewood outdoors beside rural stone shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2: Village Kaval Deivam Heritage",
+      "act_ta": "பிறந்த மண்ணும் ஊர்க் காவல் தெய்வ மரபும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பிற தெய்வ அருளுக்குத் திறவுகோல்",
+      "spoken_tamil": "குலதெய்வத்தின் ஆசியும் அனுமதியும் இருந்தால் மட்டுமே மற்ற எல்லாத் தெய்வ வழிபாடுகளின் பலனும் இல்லத்திற்கு முழுமையாக வந்து சேரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene inner village Amman granite shrine glowing warmly with oil lamps and marigold garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2: Village Kaval Deivam Heritage",
+      "act_ta": "பிறந்த மண்ணும் ஊர்க் காவல் தெய்வ மரபும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "வேருக்கு நீர் ஊற்றும் நன்றி உணர்வு",
+      "spoken_tamil": "மரத்தின் உச்சிக்கு எவ்வளவு அலங்காரம் செய்தாலும் வேருக்கு நீர் ஊற்றினால் தான் செழிக்கும். குலதெய்வமே வம்சத்தின் உயிர் வேராகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, deep twisted roots of ancient sacred banyan tree illuminated by warm golden sunrise light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3: Three Lineage Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குல மற்றும் நேர்த்திக் கடன்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வம்சத் தடைகளை நீக்கும் குல நன்றி",
+      "spoken_tamil": "குலதெய்வத்தையும் காவல் தெய்வத்தையும் மனமுருகி வணங்குவதால், நம் குடும்பத்தில் உள்ள மூன்று முக்கிய குலக் கடன்கள் நீங்குகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, traditional brass iluppai oil lamp burning brightly beside turmeric cloth and betel leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3: Three Lineage Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குல மற்றும் நேர்த்திக் கடன்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் கடன் மறந்த நேர்த்திக்கடன்",
+      "spoken_tamil": "முதலாவதாக, முன்னோர்களும் நாமும் வேண்டிக்கொண்டு நிறைவேற்ற மறந்த நேர்த்திக்கடனும் கோயிலுக்குச் செல்லாத குலக் கடனும் தீரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, clean yellow turmeric-dyed cotton cloth neatly folded with coin and sacred vibhuti beside lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3: Three Lineage Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குல மற்றும் நேர்த்திக் கடன்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இரண்டாவது கடன் பிறந்த மண் தடை நீக்கம்",
+      "spoken_tamil": "இரண்டாவதாக, பிறந்த மண்ணையும் ஊர்க் காவல் தெய்வத்தையும் மறந்ததால் ஏற்படும் குலத் தடைகளும் சுபகாரியத் தாமதங்களும் விலகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, quiet Tamil Nadu village dirt pathway framed by lush green fields and distant temple gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3: Three Lineage Debts Pacified",
+      "act_ta": "நீங்கும் மூன்று குல மற்றும் நேர்த்திக் கடன்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மூன்றாவது கடன் பாதுகாப்பும் வம்ச வளமும்",
+      "spoken_tamil": "மூன்றாவதாக, குடும்பத்தில் தொடரும் இன்னல்கள், தொழில்தடை மற்றும் பாதுகாப்பற்ற மனநிலை நீங்கி வம்சம் தழைத்தோங்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene family home veranda bathed in warm morning light with blooming jasmine vine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் இடரினும் தளரினும் பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குலதெய்வம் காவல் தெய்வ மூல மந்திரம்",
+      "spoken_tamil": "இப்போது மனதைக் குலதெய்வத்தின் பால் நிறுத்தி, ஓம் குலதேவதாயை நமஹ. ஓம் கிராம பரிபாலன தேவாய நமஹ. ஓம் நமசிவாய என உச்சரிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, close-up of brass lamp, turmeric root, kumkum, and fresh neem leaves on brass plate, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் இடரினும் தளரினும் பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருஞானசம்பந்தர் அருளிய திருவாவடுதுறைப் பதிகம்",
+      "spoken_tamil": "மூன்றாம் திருமுறையில் திருஞானசம்பந்தர் அருளிய திருவாவடுதுறைப் பதிகத்தில் துன்பத்திலும் இறைவனை மறவாத உறுதி மிளிர்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola stone temple hall of Thiruvavaduthurai illuminated by golden morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் இடரினும் தளரினும் பதிகமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இடரினும் தளரினும் தேவாரப் பாடல்",
+      "spoken_tamil": "இடரினுந் தளரினும் எனதுறுநோய் தொடரினும் உனகழல் தொழுதெழுவேன் கடல்தனில் அமுதொடு கலந்தநஞ்சை மிடறினில் அடக்கிய வேதியனே",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, sacred village temple lingam and trident sanctum glowing with vibrant oil lamps and jasmine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4: Moola Mantra & Sambandar Pathigam",
+      "act_ta": "மூல மந்திரமும் இடரினும் தளரினும் பதிகமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "குறையாத அருள் சேர்க்கும் பதிகப் பொருள்",
+      "spoken_tamil": "எத்தகைய இடர் வந்தாலும் உன் திருவடிகளையே தொழுவேன் என்ற உறுதியோடு இப்பதிகத்தை ஓதினால் மறந்த குலக் கடன்கள் நீங்கி அருள் சேரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, warm camphor arati glowing before weathered granite shrine surrounded by hanging brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5: Turmeric Offering Coin & Temple Care",
+      "act_ta": "மஞ்சள் துணி காணிக்கையும் கோயில் திருப்பணியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குலதெய்வத் திசை நோக்கி விளக்கு வழிபாடு",
+      "spoken_tamil": "அதிகாலையிலோ உகந்த நாளிலோ குலதெய்வத் திசை நோக்கி இலுப்பை எண்ணெய் அல்லது நெய் விளக்கேற்றிக் குடும்பத்துடன் வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, glowing earthen and brass lamps lit peacefully on traditional home threshold facing courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5: Turmeric Offering Coin & Temple Care",
+      "act_ta": "மஞ்சள் துணி காணிக்கையும் கோயில் திருப்பணியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மஞ்சள் துணியில் காணிக்கை முடிந்து வையுங்கள்",
+      "spoken_tamil": "நிலுவையில் உள்ள நேர்த்திக்கடனுக்கு மஞ்சள் துணியில் காணிக்கை முடிந்து வைத்து, வாய்ப்பு கிடைக்கும்போது நேரில் பொங்கலிட்டு வழிபடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, neatly tied small yellow turmeric cloth bundle resting beside kumkum, flowers, and brass lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5: Turmeric Offering Coin & Temple Care",
+      "act_ta": "மஞ்சள் துணி காணிக்கையும் கோயில் திருப்பணியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பிறந்த ஊர்க் கோயில் தீபத் திருப்பணி",
+      "spoken_tamil": "பிறந்த ஊர்க் கோயிலின் தீபத் திருப்பணிக்கோ அன்னதானத்திற்கோ உதவி, திருஞானசம்பந்தர் தேவாரப் பாடலை ஒன்பது முறை மனமுருகிப் பாடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, humble stone village temple corridor freshly lit with rows of small glowing clay lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5: Turmeric Offering Coin & Temple Care",
+      "act_ta": "மஞ்சள் துணி காணிக்கையும் கோயில் திருப்பணியும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "குலதெய்வம் காக்கும் நிறைவான ஆசி",
+      "spoken_tamil": "நம் முன்னோர்களும் பிறந்த ஊரும் தந்த அடையாளத்தைப் போற்றுவோம். குலதெய்வ அருளால் உங்கள் வம்சம் என்றும் காக்கப்பட்டுச் செழிக்கட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, serene sunrise behind ancient banyan tree and rural Tamil temple tower in golden sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

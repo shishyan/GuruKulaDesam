@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-23",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருப்பள்ளி எழுச்சி தத்துவம்",
+  "temple_name_ta": "திருப்பள்ளி எழுச்சி – போற்றி என் வாழ்முதலாகிய பொருளே",
+  "temple_name_en": "Arivom Araneri (2026-12-23)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • திருப்பள்ளி எழுச்சி தத்துவம்",
+  "intro_blessing_ta": "சிவாய நம!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "திருப்பள்ளி எழுச்சி தத்துவம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-23)",
+  "wikimedia_search_queries": [
+    "Avudaiyarkoil Athmanathaswamy Temple Tamil Nadu architecture"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "திருப்பெருந்துறை அருள்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "குருந்த மரத்தடியில் மாணிக்கவாசகர் ஞானம்!",
+      "callout": "குருந்த மரத்தடியில் மாணிக்கவாசகர் ஞானம்!",
+      "caption": "குருந்த மரத்தடியில் மாணிக்கவாசகர் ஞானம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "இயற்கையின் விடியல்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தூங்கும் நம் மனதை எழுப்பும் திருப்பள்ளியெழுச்சி!",
+      "callout": "தூங்கும் நம் மனதை எழுப்பும் திருப்பள்ளியெழுச்சி!",
+      "caption": "தூங்கும் நம் மனதை எழுப்பும் திருப்பள்ளியெழுச்சி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சோம்பல் நீங்கிச் சுறுசுறுப்பாகச் செயல்படும் கலை!",
+      "callout": "சோம்பல் நீங்கிச் சுறுசுறுப்பாகச் செயல்படும் கலை!",
+      "caption": "சோம்பல் நீங்கிச் சுறுசுறுப்பாகச் செயல்படும் கலை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆவுடையார்கோவில் தரிசனப் பெருமை!",
+      "callout": "ஆவுடையார்கோவில் தரிசனப் பெருமை!",
+      "caption": "ஆவுடையார்கோவில் தரிசனப் பெருமை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருப்பள்ளி எழுச்சி தத்துவம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருப்பள்ளி எழுச்சி, போற்றி என் வாழ்முதலாகிய பொருளே என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, exquisite carved granite eaves of Avudaiyarkoil Athmanathaswamy temple catching first crimson dawn sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "விடியற்காலை நன்னாள்",
+      "spoken_tamil": "இன்று மார்கழி எட்டாம் நாள், புதன்கிழமை. வளர்பிறை சதுர்த்தசி திதியும் மிருகசீரிடம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, serene brass oil lamp glowing beside fresh pink lotus flowers and palm-leaf Tiruvachagam text on stone table, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "ஆவுடையார்கோவில் தலம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருப்பெருந்துறை ஞானம்",
+      "spoken_tamil": "பாண்டிய நாட்டு அமைச்சராக இருந்து குதிரை வாங்க வந்த வாதவூராரை, சிவபெருமானே குருந்த மரத்தடியில் குருவாக அமர்ந்து ஆட்கொண்டு மாணிக்கவாசகராக மாற்றிய புனித தலமே திருப்பெருந்துறை.",
+      "gflow_prompt": "Widescreen cinema still, ancient sacred kuruntha tree shading a peaceful stone mandapam bathed in soft saffron dawn light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "பத்துப் பாடல்களின் பிறப்பு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்முதலாகிய பொருளே",
+      "spoken_tamil": "அந்த ஆத்மநாதசுவாமியைத் துயில் எழுப்புவது போலப் போற்றி என் வாழ்முதலாகிய பொருளே எனத் தொடங்கிப் பத்து இனிமையான பாடல்களாகத் திருப்பள்ளியெழுச்சியை அருளினார்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil temple inner corridor with intricate granite stone chains and warm glowing oil lamps at sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "விடியலின் அழகிய காட்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "புலர்ந்தது பூங்கழல்",
+      "spoken_tamil": "கிழக்கு வானம் செந்நிறமாகச் சிவந்தது, குளங்களில் செந்தாமரைகள் மலரத் தொடங்கின, தோப்புகளில் குயில்கள் கூவத் தொடங்கின என விடியற்காலை இயற்கையின் எழுச்சியை வர்ணிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, brilliant crimson orange eastern sky reflecting over a calm lotus pond with morning mist rising gracefully, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அடியார்கள் காத்திருப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கருவறை வாசலில் இசை",
+      "spoken_tamil": "இரு கைகளிலும் இணைந்த மலர்களோடு தேவர்களும் முனிவர்களும் வாசலில் காத்திருக்கிறார்கள், வீணை, யாழ், மத்தளம் என மங்கல இசைக்கருவிகள் இனிமையாக ஒலிக்கின்றன எனப் பாடுகிறார்.",
+      "gflow_prompt": "Widescreen cinema still, classic South Indian wooden veena and brass cymbals resting gently beside fresh flower garlands on temple veranda, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "ஆழமான தத்துவம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உறங்காத பரம்பொருள்",
+      "spoken_tamil": "இங்கு ஒரு நுட்பமான கேள்வி எழுகிறது. ஆதியும் அந்தமும் இல்லாத பரம்பொருள் ஒருபோதும் உறங்குவதே இல்லை, அப்படி இருக்கப் பெருமானை ஏன் துயில் எழுப்ப வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, dramatic shaft of golden dawn sunbeams illuminating serene smoke rising inside an ancient silent stone sanctum, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "நம் மனதை எழுப்புதல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆன்ம விழிப்புணர்வு",
+      "spoken_tamil": "உண்மையில் இறைவனை எழுப்புவது போலப் பாடி, அறியாமை என்ற உறக்கத்தில் மூழ்கிக் கிடக்கும் நம் சொந்த ஆன்மாவையும் மனதையுமே மாணிக்கவாசகர் தட்டி எழுப்புகிறார்.",
+      "gflow_prompt": "Widescreen cinema still, clear dewdrop sparkling brightly on a fresh green leaf catching warm first rays of golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உலக வாழ்க்கையின் பிணைப்பு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தன்னிலை உணர்தல்",
+      "spoken_tamil": "நாம் கண்களைத் திறந்து நடந்தாலும், கோபம், பயம், சோம்பல் என்ற மயக்கத்திலேயே பல நேரம் உறங்கிக்கொண்டிருக்கிறோம். அந்த மனத் தூக்கத்தைக் கலைப்பதே உண்மையான விடியலாகும்.",
+      "gflow_prompt": "Widescreen cinema still, mist gently clearing away from an ancient Chola temple gopuram revealing crisp golden architectural details, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "அருவ வழிபாடு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆவுடையார் சிறப்பு",
+      "spoken_tamil": "திருப்பெருந்துறை ஆவுடையார்கோவிலில் திருவுருவச் சிலை இல்லாமல் ஆவுடையார் பீடம் மட்டுமே அருவ வடிவமாக இருப்பது, இறைவன் எங்கும் நிறைந்த ஞான வடிவம் என்பதை உணர்த்துகிறது.",
+      "gflow_prompt": "Widescreen cinema still, serene lamp-lit empty stone sanctum chamber in traditional South Indian architecture expressing pure stillness and space, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "வாழ்க்கையின் அடிப்படை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வாழ்முதலாகிய பொருள்",
+      "spoken_tamil": "இறைவனே நம் வாழ்வின் முதல் பொருளும் இறுதி இலக்குமாக இருக்கிறார் என்பதை உணர்ந்துவிட்டால், அன்றாட வாழ்க்கையில் வரும் வெற்றியும் தோல்வியும் நம்மைப் பெரிதாக அசைக்காது.",
+      "gflow_prompt": "Widescreen cinema still, calm deep blue mountain ridge beneath clear dawn sky framing a stone mandapam with glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "பள்ளி எழுச்சி இசை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மங்கல ஒலி",
+      "spoken_tamil": "இன்றும் தமிழ்நாடு முழுவதும் உள்ள திருக்கோயில்களில் அதிகாலையில் திருப்பள்ளியெழுச்சி ஓதப்பட்டு, அந்த மங்கல ஒலியோடே ஊர் மக்கள் தமது நாளைத் தொடங்குகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, traditional brass temple chimes hanging in golden morning glow with gentle dawn light touching carved stone eaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சோம்பலைத் துயில் எழுப்புதல்",
+      "spoken_tamil": "நம் மனதில் இருக்கும் சோம்பலையும் தயக்கத்தையும் துயில் எழுப்பிச் சுறுசுறுப்பாகச் செயல்பட வேண்டும். நாளைப் பார்த்துக்கொள்ளலாம் எனத் தள்ளிப்போடும் பழக்கமே முன்னேற்றத்தின் முதல் எதிரியாகும்.",
+      "gflow_prompt": "Widescreen cinema still, bright sunlit South Indian courtyard home veranda freshly swept with clean water vessel and green potted plants, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "நாளின் முதல் மணி நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புதிய தொடக்கம்",
+      "spoken_tamil": "காலையில் எழுந்த முதல் ஒரு மணி நேரத்தை எப்படிப் பயன்படுத்துகிறோம் என்பதைப் பொறுத்தே அந்த நாள் முழுவதின் உழைப்பும் மன அமைதியும் தீர்மானிக்கப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, peaceful wooden desk by an open traditional window with morning sunbeams, warm tea vessel, and neatly stacked notebooks, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தெளிவான மன விழிப்பு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "விழிப்புணர்வோடு செயல்",
+      "spoken_tamil": "நாம் பேசும்போதும் வேலை செய்யும்போதும் எந்திரம் போலச் செய்யாமல், முழுமையான கவனத்தோடும் விழிப்புணர்வோடும் செய்தால் தவறுகள் குறைந்து ஆற்றல் பெருகும்.",
+      "gflow_prompt": "Widescreen cinema still, steady glowing brass lamp flame resting cleanly beside fresh white jasmine buds on polished granite, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "நல்ல இசையும் சொல்லும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மங்கல ஒலி கேட்போம்",
+      "spoken_tamil": "காலை எழுந்ததும் கசப்பான செய்திகளைப் பார்ப்பதைத் தவிர்த்து, திருப்பள்ளியெழுச்சி போன்ற இனிமையான பக்திப் பாடல்களைக் கேட்கும்போது இல்லம் முழுவதும் நிம்மதி பரவும்.",
+      "gflow_prompt": "Widescreen cinema still, traditional brass lamp glowing softly inside a serene family prayer room framed with fresh marigold strings, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சுறுசுறுப்பான செயல்",
+      "spoken_tamil": "இன்று நீங்கள் நீண்ட நாட்களாகத் தள்ளிப்போட்டு வந்த ஒரு நல்ல வேலையையோ வீட்டுப் பொறுப்பையோ சோம்பலின்றி சுறுசுறுப்பாக இப்போதே செய்து முடியுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, warm golden sunlight illuminating clean traditional stone steps leading toward a blooming garden courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆவுடையார்கோவில் திருத்தலம்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது புதுக்கோட்டை அருகிலுள்ள திருப்பெருந்துறை ஆவுடையார்கோவிலுக்குச் சென்று அந்த அற்புதச் சிற்பங்களையும் ஆத்மநாதரையும் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, stunning architectural exterior of Avudaiyarkoil stone mandapam bathed in serene evening amber twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "மாலையில் மன ஆய்வு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நிறைவான இரவு",
+      "spoken_tamil": "இரவில் படுக்கைக்குச் செல்லும் முன் இன்று நாம் விழிப்போடு நற்செயல்கள் செய்தோம் என்ற மனநிறைவோடு இறைவனுக்கு நன்றி சொல்லி ஓய்வெடுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, calm starry night sky reflecting over ancient South Indian temple tower and peaceful courtyard lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "நம் வாழ்முதலாகிய ஆத்மநாதனின் கருணை உங்கள் உள்ளத்தில் சோம்பலை நீக்கி ஞான ஒளியை ஏற்றட்டும். வாழ்க வளமுடன், சிவாய நம.",
+      "gflow_prompt": "Widescreen cinema still, soft golden light radiating across delicate lotus flowers and ancient granite pillars inside a tranquil sanctum, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

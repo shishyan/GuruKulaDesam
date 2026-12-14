@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-26_viralimalai_shanmuganathar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "விராலிமலை சண்முகநாதர்",
+  "temple_name_ta": "விராலிமலை அருள்மிகு சண்முகநாதர் திருக்கோயில்",
+  "temple_name_en": "Viralimalai Murugan Temple",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • விராலிமலை சண்முகநாதர்",
+  "intro_blessing_ta": "வெற்றிவேல் முருகனுக்கு அரோகரா! விராலிமலை சண்முகநாதர் திருவருளால் மன உறுதியும் ஞானமும் பெருகட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "விராலிமலை சண்முகநாதர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-26)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Viralimalai_Murugan_temple",
+  "wikimedia_search_queries": [
+    "Viralimalai Murugan Temple Pudukkottai hill"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சண்முகநாதர் அலங்காரமும் மலை மயில்கள் சரணாலயமும்!",
+      "callout": "சண்முகநாதர் அலங்காரமும் மலை மயில்கள் சரணாலயமும்!",
+      "caption": "சண்முகநாதர் அலங்காரமும் மலை மயில்கள் சரணாலயமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "விராலிமலை நடை திறப்பு & பூஜை நேரங்கள்!",
+      "callout": "விராலிமலை நடை திறப்பு & பூஜை நேரங்கள்!",
+      "caption": "விராலிமலை நடை திறப்பு & பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மலைப்பாதை தரிசன வழிகாட்டி & பயணத் தடம்!",
+      "callout": "மலைப்பாதை தரிசன வழிகாட்டி & பயணத் தடம்!",
+      "caption": "மலைப்பாதை தரிசன வழிகாட்டி & பயணத் தடம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "குடுமியான்மலை & திருச்சி மலைக்கோட்டை துணைத் தலங்கள்!",
+      "callout": "குடுமியான்மலை & திருச்சி மலைக்கோட்டை துணைத் தலங்கள்!",
+      "caption": "குடுமியான்மலை & திருச்சி மலைக்கோட்டை துணைத் தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "விராலிமலை • அருணகிரிநாதர் திருப்புகழ் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், விராலிமலை அருள்மிகு சண்முகநாதர் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic rocky hillock of Viralimalai Murugan temple crowned with ancient gopuram and stone stairway rising above green plains in dawn light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கந்த சஷ்டி, தைப்பூசம் & கிருத்திகைப் பெருமை!",
+      "spoken_tamil": "இன்று தை பன்னிரண்டுஆம் நாள், செவ்வாய்க்கிழமை. தேய்பிறை பஞ்சமி திதியும் உத்திரம் நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள். கந்த சஷ்டி, தைப்பூசம், வைகாசி விசாகம் மற்றும் கிருத்திகை நாட்களில் விராலிமலை சண்முகநாதரைத் தரிசிப்பது அச்சம் நீக்கி வெற்றி தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, wild Indian peacocks perched gracefully along weathered granite temple parapet walls at sunrise on Viralimalai hill, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அருணகிரிநாதருக்கு அஷ்டமா சித்தி அருளிய தலம்!",
+      "spoken_tamil": "சந்தக் கவிஞர் அருணகிரிநாதருக்கு முருகப்பெருமான் அஷ்டமா சித்திகளை உபதேசித்த திருப்புகழ் தலமாக விராலிமலை போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil stone mandapam shrine dedicated to Saint Arunagirinathar lit by glowing brass oil lamps and jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆறுமுக சண்முகநாதரும் மயில்கள் சரணாலயமும்!",
+      "spoken_tamil": "ஆறுமுகங்களும் பன்னிரு கைகளும் கொண்டு மயில் மீது வள்ளி, தெய்வானையுடன் சண்முகநாதர் அருள்பாலிக்க, மலையெங்கும் தோகை மயில்கள் உலா வருகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peacock spreading vibrant iridescent feathers peacefully in lush green hill grove beside carved stone temple steps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பால், பன்னீர் & பஞ்சாமிர்த சிறப்பு அபிஷேகம்!",
+      "spoken_tamil": "மலை உச்சி மூலவர் சண்முகநாதருக்கும் வள்ளி, தெய்வானைக்கும் நாள்தோறும் பால், பன்னீர், இளநீர், தேன் மற்றும் பஞ்சாமிர்தத்தால் அபிஷேகம் நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, brass abhishekam pots holding rose water, fresh milk, honey, and panchamrita beside sacred vel spear and lotus flowers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ராஜ அலங்காரம், விபூதி காப்பு & செவ்வரளி மாலை!",
+      "spoken_tamil": "கிருத்திகை, சஷ்டி மற்றும் செவ்வாய்க்கிழமைகளில் சண்முகநாதருக்கு ராஜ அலங்காரம், விபூதி காப்பு, செவ்வரளி மாலை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, fragrant red oleander garlands, sacred white vibhuti bowls, and shimmering golden silk cloth glowing in lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அருணகிரிநாதர் சந்நிதியில் திருப்புகழ் பாராயணம்!",
+      "spoken_tamil": "அருணகிரிநாதர் சந்நிதியில் திருப்புகழ் பாடல்களைப் பாடித் தியானிப்பது யோக சக்தியையும் மன அமைதியையும் வழங்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional brass ghanta, sandalwood cup, and palm-leaf manuscripts glowing warmly before stone sanctum doorway, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வைகாசி விசாகம், சஷ்டி & தைப்பூசக் காவடி விழா!",
+      "spoken_tamil": "வைகாசி விசாகம், கந்த சஷ்டி, தைப்பூசத் திருவிழாக்களில் மலைப்பாதை முழுவதும் காவடி, பால்குட ஊர்வலங்களுடன் கோலாகலமாக இருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornate ceremonial peacock-feathered wooden kavadi resting beside brass oil lamps on granite temple floor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் பன்னிரண்டு • மாலை நான்கு முதல் எட்டு முப்பது!",
+      "spoken_tamil": "திருக்கோயில் நடை காலை ஆறு மணியிலிருந்து நண்பகல் பன்னிரண்டு வரையும், மாலை நான்கு மணியிலிருந்து இரவு எட்டு முப்பது வரையும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, long ancient carved granite stairway climbing smoothly up Viralimalai hill shaded by stone mandapam arches, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருவனந்தல், காலசந்தி & உச்சிக்கால பூஜைகள்!",
+      "spoken_tamil": "காலை ஆறு மணிக்குத் திருவனந்தலும், எட்டு முப்பதுக்குக் காலசந்தியும், நண்பகல் பதினொன்று முப்பதுக்கு உச்சிக்கால பூஜையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden morning rays entering hill temple mandapam illuminating brass lamp stand and fresh flower offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சையும் இரவு அர்த்தஜாம வழிபாடும்!",
+      "spoken_tamil": "மாலை ஐந்து முப்பதுக்குச் சாயரட்சை பூஜையும், இரவு எட்டு மணிக்கு அர்த்தஜாம பூஜையும் பள்ளியறை வழிபாடும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm evening lamps glowing gently along hilltop stone balustrade overlooking twilight valley below, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குராமரத் தல விருட்சமும் நாரதர் மண்டபமும்!",
+      "spoken_tamil": "மலையின் மீது அமைந்துள்ள குராமரத் தல விருட்சமும் நாரதர் மண்டபமும் இக்கோயிலின் தொன்மையான வரலாற்றை நினைவூட்டுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient flowering sacred Kura tree growing beside carved granite pillar pavilion on rocky hilltop, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இருநூற்று ஏழு படிகள் ஏறும் கட்டணமில்லா தரிசனம்!",
+      "spoken_tamil": "மலை அடிவாரத்திலிருந்து இருநூற்று ஏழு படிகள் ஏறிச் சென்று அனைத்து பக்தர்களும் கட்டணமின்றிச் சண்முகநாதரைத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, clean stone steps adorned with auspicious turmeric and kumkum leading up toward ornate hilltop gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அர்ச்சனைப் பதிவும் மயில் சரணாலயப் பாதுகாப்பும்!",
+      "spoken_tamil": "அபிஷேக உபயம் மற்றும் சண்முகார்ச்சனையை மலைக்கோயில் அலுவலகத்தில் பதிவு செய்யலாம். மலையில் உள்ள மயில்களுக்கு இடையூறு இன்றி அமைதியாகத் தரிசிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, pair of vibrant wild peacocks resting quietly on sunlit stone boulders near shady banyan tree, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருச்சி, மணப்பாறை இரயில் & பேருந்து வசதி!",
+      "spoken_tamil": "திருச்சி இரயில் நிலையம் முப்பது கிலோமீட்டரிலும், மணப்பாறை இருபது கிலோமீட்டரிலும் உள்ளன. திருச்சி மதுரை நெடுஞ்சாலையில் உள்ள பேருந்து நிறுத்தத்திலிருந்து கோயில் ஒரு கிலோமீட்டரில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, smooth tree-lined highway approaching Viralimalai town with distant temple hill silhouetted against morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருச்சி பன்னாட்டு விமான நிலைய வழிகாட்டி!",
+      "spoken_tamil": "திருச்சி பன்னாட்டு விமான நிலையத்திலிருந்து முப்பத்திரண்டு கிலோமீட்டர் தொலைவில் உள்ளதால் விராலிமலைக்கு எளிதில் பயணம் செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic rural Pudukkottai landscape with granite hills, green fields, and clear blue morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடுமியான்மலை சிகாநாதசுவாமி திருக்கோயில்!",
+      "spoken_tamil": "இருபத்து நான்கு கிலோமீட்டரில் உள்ள குடுமியான்மலை கோயிலில் பல்லவர், பாண்டியர் கால இசைக் கல்வெட்டுகளும் அழகிய சிற்பங்களும் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient sculpted stone temple complex of Kudumiyanmalai resting at the base of dramatic granite cliff face, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருச்சி மலைக்கோட்டை உச்சிப் பிள்ளையார் கோயில்!",
+      "spoken_tamil": "முப்பது கிலோமீட்டரில் உள்ள திருச்சி மலைக்கோட்டையில் இருநூற்று எழுபத்து மூன்று அடி உயரப் பாறை மீது உச்சிப் பிள்ளையார் அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, iconic rock-fort summit temple of Uchippillayar Tiruchirappalli glowing warmly in late afternoon sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஏழு மணி தரிசனமும் மயில்கள் தரிசனமும்!",
+      "spoken_tamil": "அதிகாலை ஏழு மணிக்குள் மலை ஏறினால் குளிர்ந்த காற்றில் மயில்கள் உலாவையும் காலசந்தி அபிஷேகத்தையும் ஒருசேரக் காணலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, cool misty morning view from Viralimalai temple terrace overlooking emerald plains and peacocks, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "வெற்றிவேல் முருகனுக்கு அரோகரா!",
+      "spoken_tamil": "விராலிமலை சண்முகநாதப் பெருமானும் வள்ளி, தெய்வானையும் உங்கள் இல்லத்தில் வெற்றியும் அமைதியும் அருளட்டும். வெற்றிவேல் முருகனுக்கு அரோகரா.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, luminous golden twilight sky behind Viralimalai hilltop temple gopuram lit by warm temple lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

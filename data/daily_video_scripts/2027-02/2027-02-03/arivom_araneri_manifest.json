@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-03",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "குசேலரின் அவல்",
+  "temple_name_ta": "குசேலரின் அவல்",
+  "temple_name_en": "Arivom Araneri (2027-02-03)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • குசேலரின் அவல்",
+  "intro_blessing_ta": "அன்போடு அளிக்கும் ஒரு பிடி அவலுக்கும் குபேர சம்பத்து தரும் கருணைக்கடல் ஸ்ரீகிருஷ்ணரின் அருள் உங்கள் இல்லத்தில் என்றும் பொழியட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "குசேலரின் அவல் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-03)",
+  "wikimedia_search_queries": [
+    "Guruvayur Sri Krishna Temple Kerala"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "தூய நட்பு",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வறுமையிலும் மாறாத குருகுல நட்பு!",
+      "callout": "வறுமையிலும் மாறாத குருகுல நட்பு!",
+      "caption": "வறுமையிலும் மாறாத குருகுல நட்பு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கண்ணனின் அன்பு",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஒரு பிடி அவலும் குபேர சம்பத்தும்!",
+      "callout": "ஒரு பிடி அவலும் குபேர சம்பத்தும்!",
+      "caption": "ஒரு பிடி அவலும் குபேர சம்பத்தும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பேதமற்ற நட்பும் அன்பின் மதிப்பும்!",
+      "callout": "பேதமற்ற நட்பும் அன்பின் மதிப்பும்!",
+      "caption": "பேதமற்ற நட்பும் அன்பின் மதிப்பும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "குருவாயூர் ஸ்ரீகிருஷ்ணர் திருக்கோவில் தரிசனம்!",
+      "callout": "குருவாயூர் ஸ்ரீகிருஷ்ணர் திருக்கோவில் தரிசனம்!",
+      "caption": "குருவாயூர் ஸ்ரீகிருஷ்ணர் திருக்கோவில் தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குசேலரின் அவல்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், குசேலரின் அவல் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, luminous Guruvayur temple entrance illuminated by hundreds of golden brass oil lamps on traditional wooden chuttuvilakku walls at twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை இருபதாம் நாள், புதன்கிழமை. தேய்பிறை துவாதசி திதியும் மூலம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, brass uruli bowl filled with crystal water and floating golden yellow flowers beside a lit nilavilakku lamp, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குருகுலக் காலம்",
+      "spoken_tamil": "சந்தீபனி முனிவரின் குருகுலத்தில், கண்ணனும் சுதாமர் எனும் குசேலரும் ஒன்றாகப் படித்து, காட்டில் விறகு சேகரித்த அழியாத தோழமையுடன் வளர்ந்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, lush monsoon ashram forest with tall teak trees, bundled dry firewood, and golden sunbeams piercing rain mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "குசேலரின் எளிமை",
+      "spoken_tamil": "காலங்கள் கடந்தன. கண்ணன் துவாரகையின் சக்கரவர்த்தியானார். குசேலரோ கொடிய வறுமையிலும், திருப்தியுடனும் வேத ஒழுக்கத்துடனும் வாழ்ந்து வந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, humble quiet mud-and-thatch cottage in a serene village grove with sacred tulsi plant and clay water pot in soft sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "அன்பின் காணிக்கை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மனைவியின் சொல்",
+      "spoken_tamil": "குழந்தைகள் பசியால் வாடியதைக் கண்ட குசேலரின் மனைவி சுசீலா, ஒருமுறையாவது உன் பால்ய நண்பன் கண்ணனைப் பார்த்து வாருங்கள் என அன்புடன் வேண்டினார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, modest traditional hearth corner inside a simple clean dwelling lit by a single small earthen oil lamp at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அன்பின் காணிக்கை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நான்கு பிடி அவல்",
+      "spoken_tamil": "வெறுங்கையோடு நண்பனைப் பார்க்க மனம் ஒப்பாத குசேலர், அக்கம் பக்கத்தில் கிடைத்த நான்கு பிடி அவலைப் பழைய துணியில் முடிந்து எடுத்துக் கொண்டார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, humble handwoven cotton cloth bundle containing golden flattened rice poha resting softly on a woven reed mat in warm light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "அன்பின் காணிக்கை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "துவாரகைப் பயணம்",
+      "spoken_tamil": "மன்னர் கண்ணன் தன்னை அடையாளம் காண்பாரா என்ற தயக்கத்துடன், குசேலர் கால்நடையாகப் பல காதம் கடந்து துவாரகை மாநகரை அடைந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, golden coastal city gates of ancient Dwaraka gleaming beside tranquil turquoise sea waves under clear bright morning sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "அன்பின் காணிக்கை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஓடி வந்த கண்ணன்",
+      "spoken_tamil": "வாயிலில் தன் நண்பன் வந்த செய்தி கேட்ட கணமே, கண்ணன் அரியணையிலிருந்து காலணி கூட அணியாமல் ஓடி வந்து குசேலரை ஆரத் தழுவிக் கொண்டார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, grand royal carved palace doorway draped with fresh marigold and jasmine garlands opening toward sunlit ocean horizon, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கண்ணனின் கருணை",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பாத பூஜை",
+      "spoken_tamil": "குசேலரைப் பொன்னாசனத்தில் அமரவைத்து, கண்ணன் தம் கைகளாலேயே அவருடைய தூசி படிந்த பாதங்களைக் கழுவிப் பழைய குருகுல நினைவுகளைப் பகிர்ந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, ornate golden lotus seat inside an opulent pillared hall adorned with brass oil lamps, silver vessels, and rose petals, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கண்ணனின் கருணை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அவல் உண்ட அழகு",
+      "spoken_tamil": "குசேலர் கூச்சத்துடன் மறைத்து வைத்திருந்த அவல் முடிச்சைக் கண்ணன் வாங்கி, அன்புடன் ஒரு பிடி எடுத்து அமிர்தம் போல் சுவைத்து மகிழ்ந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, golden royal tray holding humble white beaten rice beside fragrant tulsi leaves and glowing sandalwood lamp in warm palace light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கண்ணனின் கருணை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ருக்மிணியின் பணிவு",
+      "spoken_tamil": "இரண்டாவது பிடியை கண்ணன் எடுக்க முற்பட்டபோது, ஒரு பிடிக்கே சகல ஐஸ்வர்யமும் அருளியாயிற்று என ருக்மிணி தாயார் அன்புடன் தடுத்தருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, radiant golden lamps and silk tapestries reflecting warm candlelight inside a serene royal palace sanctuary, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கண்ணனின் கருணை",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நிறைந்த குபேர சம்பத்து",
+      "spoken_tamil": "ஒரு வார்த்தை கூட உதவி கேட்காமல் கண்ணனின் அன்பை மட்டும் நெஞ்சில் சுமந்து திரும்பிய குசேலரின் குடிசை, குபேர மாளிகையாக மாறி நின்றது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, luminous prosperous courtyard garden filled with blooming lotus ponds, stone lamps, and serene sunlit pillared veranda, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பேதமற்ற நட்பு",
+      "spoken_tamil": "உண்மையான நட்பில் ஏழை பணக்காரன் என்ற பேதம் ஒருபோதும் இல்லை. பதவி உயர்ந்தாலும் பழைய தோழமையை மறக்காத பண்பே உயர்ந்த குணம்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, two glowing brass oil lamps burning side by side in equal brightness on a carved stone pedestal, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்பின் அளவுகோல்",
+      "spoken_tamil": "இறைவனும் மனிதர்களும் பொருளின் விலையைப் பார்ப்பதில்லை. அன்புடன் கொடுக்கும் ஒரு பிடி அவலும் ஆயிரம் பொற்காசுகளுக்கு இணையான பலன் தரும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, simple fresh banana leaf offering with beaten rice, jaggery, and pure hibiscus flower glowing in gentle sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இன்றைய நற்செயல்",
+      "spoken_tamil": "நட்பில் ஏற்றத்தாழ்வு பார்க்கக் கூடாது, தூய அன்போடு கொடுக்கும் சிறிய பொருளும் பெரிய பலன் தரும். இன்று பழைய நண்பரை அழைத்துப் பேசுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, warm serene traditional courtyard veranda with two brass cups of steaming coffee beside blooming jasmine vines in morning sun, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "செல்வத்திலும் பணிவு",
+      "spoken_tamil": "வறுமையிலும் இறைவனை மறவாத குசேலர், செல்வம் வந்தபோதும் பணிவு மாறாமல் இருந்தார். அந்த மனநிறைவே உண்மையான ஐஸ்வர்யமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, peaceful golden sunlit temple tank reflecting palm trees and ancient carved granite gopuram in stillness, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குருவாயூர் திருத்தலம்",
+      "spoken_tamil": "கண்ணனின் இந்த அன்பு லீலையைப் போற்றும் புண்ணியத் தலமாக பூலோக வைகுண்டம் எனப் புகழப்படும் குருவாயூர் ஸ்ரீகிருஷ்ணர் திருக்கோவில் திகழ்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, authentic Kerala temple architecture of Guruvayur with copper-tiled curved roofs, golden flagstaff, and glowing rows of lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அவல் நிவேதனம்",
+      "spoken_tamil": "குருவாயூரப்பனுக்கு அவல் அல்லது வெண்ணெய் நிவேதனம் செய்து அன்போடு பிரார்த்தனை செய்தால், இல்லத்தில் வறுமை நீங்கிச் செல்வ வளம் பெருகும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, traditional brass vessel holding fresh butter, tulsi leaves, and sweet avil prasadam before glowing temple sanctum lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நல்லுறவுப் பாலம்",
+      "spoken_tamil": "கண்ணன் அருளால் நம் வாழ்விலும் சுயநலமற்ற நண்பர்களும், இல்லத்தில் அன்பும் நிறைந்த நல்லுறவும் எப்போதும் நிலைத்திருக்கட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, tranquil Kerala temple courtyard adorned with hanging brass brass chime garlands and soft morning incense haze, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "குருவாயூர் ஸ்ரீகிருஷ்ணரின் திருவருளால் உங்கள் இல்லத்தில் அன்பும் நட்பும் ஐஸ்வர்யமும் என்றும் நிறையட்டும். வாழ்க வளமுடன், ஓம் நமோ பகவதே வாசுதேவாய.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, golden dawn light illuminating calm temple lotus pond beside traditional Kerala stone steps and sandalwood lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

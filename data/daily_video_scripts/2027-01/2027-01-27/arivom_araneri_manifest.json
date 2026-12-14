@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-27",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "கண்ணப்பர் போலக் காகம் பெற்ற வரம்",
+  "temple_name_ta": "கண்ணப்பர் போலக் காகம் பெற்ற வரம்",
+  "temple_name_en": "Arivom Araneri (2027-01-27)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • கண்ணப்பர் போலக் காகம் பெற்ற வரம்",
+  "intro_blessing_ta": "தூய ஐந்தெழுத்து மந்திரத்தின் ஒலி நம் செவியிலும் மனதிலும் எப்போதும் நன்மையையே விதைக்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "கண்ணப்பர் போலக் காகம் பெற்ற வரம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-27)",
+  "wikimedia_search_queries": [
+    "Thirukazhukundram Vedagiriswarar Temple hill Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறு காகத்தின் தவிப்பு",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பறவைகளால் ஒதுக்கப்பட்ட எளிய காகத்தின் சோதனை",
+      "callout": "பறவைகளால் ஒதுக்கப்பட்ட எளிய காகத்தின் சோதனை",
+      "caption": "பறவைகளால் ஒதுக்கப்பட்ட எளிய காகத்தின் சோதனை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "பஞ்சாட்சரமும் ஈசன் வரமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஐந்தெழுத்து மந்திரம் கேட்டுக் கருடன் போல உயர்ந்த அற்புதம்",
+      "callout": "ஐந்தெழுத்து மந்திரம் கேட்டுக் கருடன் போல உயர்ந்த அற்புதம்",
+      "caption": "ஐந்தெழுத்து மந்திரம் கேட்டுக் கருடன் போல உயர்ந்த அற்புதம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "நற்சொற்களின் வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "நல்ல சொற்களைக் கேட்பதால் நிகழும் உள்ள மாற்றம்",
+      "callout": "நல்ல சொற்களைக் கேட்பதால் நிகழும் உள்ள மாற்றம்",
+      "caption": "நல்ல சொற்களைக் கேட்பதால் நிகழும் உள்ள மாற்றம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "சொற்பொழிவும் திருக்கழுக்குன்றமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "வேதகிரீஸ்வரர் திருக்கோவில் தரிசனமும் மந்திரப் பயிற்சியும்",
+      "callout": "வேதகிரீஸ்வரர் திருக்கோவில் தரிசனமும் மந்திரப் பயிற்சியும்",
+      "caption": "வேதகிரீஸ்வரர் திருக்கோவில் தரிசனமும் மந்திரப் பயிற்சியும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காகம் பெற்ற தெய்வீக வரம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், கண்ணப்பர் போலக் காகம் பெற்ற வரம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, hilltop Thirukazhukundram Vedagiriswarar stone temple perched atop a misty green hill against a warm sunrise sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள் குறிப்பு",
+      "spoken_tamil": "இன்று தை பதிமூன்றுஆம் நாள், புதன்கிழமை. தேய்பிறை சஷ்டி திதியும் ஹஸ்தம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, glowing South Indian brass nilavilakku lamp placed beside freshly washed rudraksha beads and sacred vibhuti on stone slab, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "புறக்கணிக்கப்பட்ட எளிய உயிர்",
+      "spoken_tamil": "உலகில் எல்லாராலும் அழகாகப் பார்க்கப்படும் மயிலையும் கிளியையும் போல இல்லாமல், காகம் பல நேரங்களில் பிற பறவைகளால் கூட ஒதுக்கப்பட்டுத் துரத்தப்படுவதுண்டு.",
+      "gflow_prompt": "Widescreen cinema still, ancient South Indian temple stone gopuram tower roof at dawn with morning mist rising over surrounding palm groves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கோவில் மண்டபத்து ஓரம்",
+      "spoken_tamil": "ஆனால் திருவிளையாடல் புராணத்தில் வரும் ஒரு சின்னக் காகத்தின் உள்ளத்தில், எந்த மனிதருக்கும் குறையாத அளவுக்கு ஆழ்ந்த பக்தியும் நேர்மையும் இருந்தது.",
+      "gflow_prompt": "Widescreen cinema still, single calm black crow perched respectfully on a carved granite cornice of an ancient South Indian Shiva temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறு காகத்தின் தவிப்பு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அன்றாடம் கேட்ட திருநாமம்",
+      "spoken_tamil": "அந்தக் காகம் தினமும் சிவாலயத் தூண் உச்சியில் அமர்ந்து, அடியார்கள் மனமுருகி உச்சரிக்கும் நமசிவாய மந்திரத்தைக் கேட்டுக் கொண்டிருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, soft golden sunlight filtering into a quiet granite temple hall where flickering oil lamps illuminate an ancient stone pillar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறு காகத்தின் தவிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வேற்றுப் பறவைகளின் வம்பு",
+      "spoken_tamil": "பிற பறவைகள் இந்த எளிய காகத்தைப் பார்த்து எள்ளி நகையாடி, உணவைப் பறித்து விரட்டியடித்தபோதும் அது மனம் தளரவில்லை.",
+      "gflow_prompt": "Widescreen cinema still, dramatic afternoon cloudscape above ancient temple stone walls with distant birds flying across warm golden beams, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறு காகத்தின் தவிப்பு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உள்ளத்தில் பதிந்த ஐந்தெழுத்து",
+      "spoken_tamil": "பேச்சு வராத பறவையாக இருந்தாலும், தன் காதுகளில் விழுந்த பஞ்சாட்சர மந்திரத்தை உயிர்மூச்சாகக் கருதி, ஆலயப் பிரகாரத்தில் அமைதியாகத் தவம் போல் வாழ்ந்தது.",
+      "gflow_prompt": "Widescreen cinema still, peaceful stone circumambulation corridor of a heritage Shiva temple glowing with warm afternoon sunlight and subtle incense smoke, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறு காகத்தின் தவிப்பு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கண்ணப்பர் போன்ற கபடமற்ற அன்பு",
+      "spoken_tamil": "வேத சாஸ்திரம் படிக்காத கண்ணப்ப நாயனாரின் கபடமற்ற அன்பை ஈசன் ஏற்றது போல, இந்தச் சிறு காகத்தின் மௌனமான சிரத்தையையும் சிவபெருமான் கவனித்தார்.",
+      "gflow_prompt": "Widescreen cinema still, gentle sunbeam falling onto a mossy granite temple steps adorned with fallen vilva leaves and a warm glowing earthen diya, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "பஞ்சாட்சரமும் ஈசன் வரமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஈசன் அளித்த தெய்வீக அருள்",
+      "spoken_tamil": "ஒரு திருநாளில், சிவபெருமான் அந்த எளிய காகத்தின் தூய பக்திக்கு இரங்கி, அதன் முன்பு தம் கருணை ஒளியுடன் காட்சி கொடுத்து வேண்டிய வரத்தைத் தந்தருளினார்.",
+      "gflow_prompt": "Widescreen cinema still, radiant celestial golden luminescence filling a tranquil South Indian Shiva sanctum archway as white jasmine petals drift gently, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "பஞ்சாட்சரமும் ஈசன் வரமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கருடனாக உயர்ந்த அதிசயம்",
+      "spoken_tamil": "பஞ்சாட்சர மந்திரத்தைக் கேட்ட புண்ணியத்தால், எளிய காகமாக இருந்த அந்தப் பறவை வலிய கருடனைப் போன்ற அஞ்சா நெஞ்சமும் உயர்ந்த ஆற்றலும் கொண்ட வரத்தைப் பெற்றது.",
+      "gflow_prompt": "Widescreen cinema still, majestic golden-winged bird soaring gracefully through radiant saffron sunrise clouds high above a temple hill peak, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "பஞ்சாட்சரமும் ஈசன் வரமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பலம் அல்ல பக்தியே உயர்வு",
+      "spoken_tamil": "நேற்று வரை அதைப் பார்த்துச் சிரித்த பறவைகள் இன்று அதன் தேஜஸைக் கண்டு வியந்து ஒதுங்கி நின்றன. பிறப்பு சிறிதென்றாலும் அருள் பெரிதல்லவா?",
+      "gflow_prompt": "Widescreen cinema still, panoramic mountain ridge bathed in shimmering golden light looking over misty South Indian valleys and temple towers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "பஞ்சாட்சரமும் ஈசன் வரமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காது வழியே புகும் ஞானம்",
+      "spoken_tamil": "ஒரு மந்திரத்தை வாய்விட்டுச் சொல்லத் தெரியாவிட்டாலும், தூய மனதோடு காது கொடுத்துக் கேட்டாலே வாழ்வின் தலையெழுத்தே மாறும் என்பது இந்தக் கதையின் சாரம்.",
+      "gflow_prompt": "Widescreen cinema still, serene antique brass temple ghanta hanging from an ornate stone bracket catching morning sunbeams inside a quiet pavilion, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "நற்சொற்களின் வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "செவிச் செல்வத்தின் வலிமை",
+      "spoken_tamil": "நம் அன்றாட வாழ்விலும் நாம் எதைக் கேட்கிறோம் என்பது முக்கியம். வள்ளுவர் கூடச் செல்வத்துள் செல்வம் செவிச்செல்வம் என்றல்லவா பாடினார்!",
+      "gflow_prompt": "Widescreen cinema still, calm sunlit traditional Tamil home veranda with wooden pillars, clean stone bench, and warm morning breeze through mango leaves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "நற்சொற்களின் வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வீண் பேச்சுகளைத் தவிர்ப்போம்",
+      "spoken_tamil": "நாள் முழுவதும் கோபம், வதந்தி, எதிர்மறைப் பேச்சுகளைக் கேட்டுக்கொண்டே இருந்தால், நம் மனமும் சோர்வடைந்து ஆற்றலை இழந்துவிடும் என்பதை மறக்கக் கூடாது.",
+      "gflow_prompt": "Widescreen cinema still, peaceful tranquil garden corner beside a clean stone water fountain with ripples reflecting soft blue morning sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "நற்சொற்களின் வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நல்ல சொற்கள் தரும் மாற்றம்",
+      "spoken_tamil": "அதற்குப் பதிலாகத் தேவாரம், திருவாசகம், பெரியோர் சொற்பொழிவு, இனிமையான மந்திரங்களைக் கேட்கும்போது, அந்த ஒலி அதிர்வுகள் நம் சிந்தனையையே உயர்த்திவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, ancient Tamil palm leaf manuscripts resting gently beside a glowing brass oil lamp and fragrant fresh flowers on a wooden low table, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "நற்சொற்களின் வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உயர்வுக்கு வழிவகுக்கும் கேள்வி",
+      "spoken_tamil": "காகத்தைக் கருடனாக்கிய அந்தத் தெய்வீக ஒலி, சாதாரண மனிதனையும் சான்றோனாக மாற்றும் ஆற்றல் கொண்டது என்பதில் ஐயமில்லை.",
+      "gflow_prompt": "Widescreen cinema still, golden evening sunlight illuminating a peaceful temple courtyard where white stone steps lead upward toward the sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "சொற்பொழிவும் திருக்கழுக்குன்றமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய நன்னெறிப் பயிற்சி",
+      "spoken_tamil": "இன்று பதினைந்து நிமிடங்களாவது மனதை ஒருமுகப்படுத்தி, நல்ல ஆன்மீகச் சொற்பொழிவையோ சிவ மந்திரத்தையோ அமைதியாகக் கேளுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, calm dawn meditation room with woven grass mat, warm glowing copper lamp, and gentle incense trail rising toward an open window, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "சொற்பொழிவும் திருக்கழுக்குன்றமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அமைதி தரும் நாதம்",
+      "spoken_tamil": "தினமும் தூய வார்த்தைகளைக் கேட்கக் கேட்க, உங்கள் உள்ளத்தில் இருந்த குழப்பங்கள் நீங்கி ஒரு தெளிவான நம்பிக்கையும் தைரியமும் உருவாவதை நீங்களே உணர்வீர்கள்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil lotus pond rippling softly under early twilight violet skies with stone lanterns flickering warmly along the bank, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "சொற்பொழிவும் திருக்கழுக்குன்றமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருக்கழுக்குன்றம் வேதகிரீஸ்வரர்",
+      "spoken_tamil": "பறவைகளுக்கும் அருள் பாலிக்கும் தலமான திருக்கழுக்குன்றம் வேதகிரீஸ்வரர் கோவிலுக்குச் சென்று மலைமீது வீற்றிருக்கும் ஈசனைத் தரிசித்து வருவது மிகவும் சிறப்பு.",
+      "gflow_prompt": "Widescreen cinema still, sacred Thirukazhukundram hilltop Vedagiriswarar temple ancient stone steps winding upward through green hillside trees in warm golden light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "சொற்பொழிவும் திருக்கழுக்குன்றமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "நல்ல சொற்களைக் கேட்கும் நற்பண்பும் வேதகிரீஸ்வரரின் பேரருளும் நம் இல்லத்தில் நலத்தையும் உயர்வையும் நாளும் சேர்க்கட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen cinema still, serene stone hilltop temple sanctum gateway bathed in golden sunset glow with fresh bilva garlands and oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

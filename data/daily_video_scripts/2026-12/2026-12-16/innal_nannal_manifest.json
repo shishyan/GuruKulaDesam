@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2026-12-16_srirangam_ranganathaswamy",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவரங்கம் அரங்கநாதசுவாமி",
+  "temple_name_ta": "திருவரங்கம் அருள்மிகு அரங்கநாதசுவாமி திருக்கோயில்",
+  "temple_name_en": "Sri Ranganathaswamy Temple, Srirangam",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருவரங்கம் அரங்கநாதசுவாமி",
+  "intro_blessing_ta": "பூலோக வைகுண்ட அரங்கநாதர் திருவருளால் வாழ்வில் நிம்மதியும் வளமும் செழிக்கட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருவரங்கம் அரங்கநாதசுவாமி திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2026-12-16)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+  "wikimedia_search_queries": [
+    "Srirangam Ranganathaswamy Temple Rajagopuram Pranavakara Vimanam"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "விஸ்வரூப கோ கஜ பூஜையும் நம்பெருமாள் முத்தங்கி சேவையும்!",
+      "callout": "விஸ்வரூப கோ கஜ பூஜையும் நம்பெருமாள் முத்தங்கி சேவையும்!",
+      "caption": "விஸ்வரூப கோ கஜ பூஜையும் நம்பெருமாள் முத்தங்கி சேவையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருவரங்கம் நடை திறப்பு, விஸ்வரூப & தரிசன நேரங்கள்!",
+      "callout": "திருவரங்கம் நடை திறப்பு, விஸ்வரூப & தரிசன நேரங்கள்!",
+      "caption": "திருவரங்கம் நடை திறப்பு, விஸ்வரூப & தரிசன நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தரிசனச் சீட்டு, உடை நாகரிகம் & திருவரங்கப் பயணம்!",
+      "callout": "தரிசனச் சீட்டு, உடை நாகரிகம் & திருவரங்கப் பயணம்!",
+      "caption": "தரிசனச் சீட்டு, உடை நாகரிகம் & திருவரங்கப் பயணம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருக்கோயிலூர் & திருக்கண்ணபுரம் திவ்விய தேசங்கள்!",
+      "callout": "திருக்கோயிலூர் & திருக்கண்ணபுரம் திவ்விய தேசங்கள்!",
+      "caption": "திருக்கோயிலூர் & திருக்கண்ணபுரம் திவ்விய தேசங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவரங்கம் • நூற்றெட்டு திவ்விய தேசங்களில் முதன்மைத் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருவரங்கம் அருள்மிகு அரங்கநாதசுவாமி திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, towering colourful Rajagopuram and concentric walled prakaram towers of Srirangam Ranganathaswamy Temple bathed in golden sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஏகாதசி, மார்கழி, ரோகிணி & சனிக்கிழமைச் சிறப்பு!",
+      "spoken_tamil": "இன்று மார்கழி முதலாம் நாள், புதன்கிழமை. வளர்பிறை சப்தமி திதியும் சதயம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். ஏகாதசி, வைகுண்ட ஏகாதசி, சனிக்கிழமை, மார்கழி நாட்களில் பூலோக வைகுண்டமான திருவரங்கத்தை நினைப்பதே பெருமாளின் பேரருளைத் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gleaming golden Pranavakara Vimanam glowing under serene dawn sky surrounded by ancient carved stone corridors, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "காவிரி கொள்ளிடம் நடுவே ஏழு திருச்சுற்றுப் பூலோக வைகுண்டம்!",
+      "spoken_tamil": "காவிரி கொள்ளிடம் நடுவே ஏழு திருச்சுற்றுகளுடன் திகழும் திருவரங்கம், பதினோரு ஆழ்வார்களால் இருநூற்று நாற்பத்தேழு பாசுரங்களால் மங்களாசாசனம் செய்யப்பட்டது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene island temple skyline framed by shimmering Cauvery and Kollidam rivers and lush palm groves at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இராமானுஜர் வகுத்த பாஞ்சராத்திர ஆகம ஒழுங்கு முறை!",
+      "spoken_tamil": "சோழர், பாண்டியர், போசளர், விஜயநகரக் கொடைகள் நிறைந்த இத்தலத்தில் இராமானுஜர் வகுத்த பாஞ்சராத்திர ஆகம முறை இன்றும் தடையின்றிப் பேணப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand sculpted hundred-pillared and Garuda mandapam corridors glowing warmly in morning golden sunbeams, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "வீணை நாதத் திருப்பள்ளி எழுச்சியும் கோ கஜ பூஜையும்!",
+      "spoken_tamil": "வைகறை வீணை நாதத் திருப்பள்ளி எழுச்சிக்குப் பின் பசு மற்றும் யானை தரிசனத்துடன் பெரிய பெருமாளுக்கு விஸ்வரூப கோ கஜ பூஜை நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ceremonial decorated temple elephant and sacred cow standing peacefully in sunlit Srirangam courtyard during morning rituals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சுதைத் திருமேனி பெரிய பெருமாளுக்குத் தைலக்காப்பு வழிபாடு!",
+      "spoken_tamil": "மூலவர் பெரிய பெருமாள் சுதைத் திருமேனி என்பதால் நீராட்டுக்குப் பதிலாகத் தைலக்காப்பு, சந்தனம், குங்குமப்பூ, பச்சைக் கற்பூரம், புனுகுக் கலவை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred reclining Lord Ranganatha sanctum atmosphere beneath golden canopy with fragrant tulasi and lotus garlands and glowing brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்கழிப் பகல்பத்து இராப்பத்தில் நம்பெருமாள் முத்தங்கி சேவை!",
+      "spoken_tamil": "நம்பெருமாளுக்குப் பால், தேன், இளநீர், காவிரி நீர் திருமஞ்சனம் செய்து, மார்கழியில் முத்தங்கி அலங்காரமும் இரத்தின அங்கி சேவையும் செய்விக்கப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, radiant utsava Perumal adorned in luminous pearl muthangi armor, red silk, and dense tulasi garlands illuminated by camphor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வைகுண்ட ஏகாதசி பரமபத வாசலும் அரையர் சேவையும்!",
+      "spoken_tamil": "வைகுண்ட ஏகாதசியில் பரமபத வாசல் திறக்கப்பட்டு திருமாமணி மண்டபத்தில் அரையர் சேவையுடன் நாலாயிர திவ்வியப் பிரபந்த விண்ணப்பம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand open stone gateway Paramapada Vasal framed by fresh marigold festoons and glowing brass lamp pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் ஏழு பதினைந்து விஸ்வரூபம் & பகல் தரிசனம்!",
+      "spoken_tamil": "காலை ஆறு முதல் ஏழு பதினைந்து வரை விஸ்வரூபம், ஏழு பதினைந்து முதல் ஒன்பது வரை திருவாராதனத் திரை, ஒன்பது முதல் பன்னிரண்டு வரை பொது தரிசனம் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, majestic white and multi-coloured temple gateway towers glowing under clear morning sun with clean stone forecourt, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பிற்பகல் ஒன்று பதினைந்து முதல் மாலை ஐந்து முப்பது வரை தரிசனம்!",
+      "spoken_tamil": "பிற்பகல் ஒன்று பதினைந்து முதல் மாலை ஐந்து முப்பது வரை தரிசனம் நடைபெறுகிறது, மார்கழி மற்றும் பெருவிழா நாட்களில் விஸ்வரூப நேரம் மாறுபடும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sunbeams crossing sculpted granite courtyard of Srirangam Seshagirirayar Mandapam with carved horse pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சாயரட்சை க்ஷீரான்ன நிவேதனம் & இரவு தரிசனம்!",
+      "spoken_tamil": "மாலை ஐந்து முப்பது முதல் ஆறு நாற்பத்தைந்து வரை சாயரட்சை க்ஷீரான்ன நிவேதனமும், தொடர்ந்து இரவு எட்டு நாற்பத்தைந்து வரை தரிசனமும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm amber evening glow illuminating tall brass lamp posts and carved pillars along inner Srirangam corridor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு ஒன்பது மணி அரவணை நிவேதனமும் திருக்காப்பும்!",
+      "spoken_tamil": "இரவு ஒன்பது மணியளவில் அரவணை நிவேதனத்துடன் திருவரங்கம் திருக்கோயிலில் திருக்காப்பு இடப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene night view of Srirangam towering Rajagopuram illuminated softly against tranquil starry sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இலவச தரிசனமும் ஐம்பது, இருநூற்று ஐம்பது ரூபாய் சீட்டுகளும்!",
+      "spoken_tamil": "இலவசப் பொது தரிசனத்துடன் ஐம்பது மற்றும் இருநூற்று ஐம்பது ரூபாய் விரைவுச் சீட்டுகளும் விஸ்வரூப தரிசனச் சீட்டுகளும் கோயில் கவுண்டர்களில் வழங்கப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, clean shaded temple courtyard walkway beneath ornate Vaishnava namam emblem gateway in bright daylight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆன்லைன் உற்சவ முன்பதிவும் பாரம்பரிய உடை நாகரிகமும்!",
+      "spoken_tamil": "அதிகாரப்பூர்வ இணையதளங்களில் உற்சவத் தகவல்கள் உள்ளன, ஆண்கள் வேட்டி அல்லது முழு நீளக் கால்சட்டை, பெண்கள் புடவை அல்லது துப்பட்டா சுடிதார் அணிய வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional brass oil lamps and carved pillars lining peaceful temple veranda in warm morning sunshine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருவரங்கம், திருச்சி இரயில் & நகரப் பேருந்து வழி!",
+      "spoken_tamil": "திருவரங்கம் இரயில் நிலையம் ஒரு கிலோமீட்டரிலும், திருச்சி சந்திப்பு பன்னிரண்டு கிலோமீட்டரிலும் உள்ளன, மத்திய சத்திரம் நிலையங்களிலிருந்து நகரப் பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, wide clean avenue approaching grand Srirangam Rajagopuram framed by historic stone mandapams and lush trees, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருச்சிராப்பள்ளி விமான நிலையத் தொடர்பு!",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையம் திருவரங்கத்திலிருந்து சுமார் பதினைந்து கிலோமீட்டர் தொலைவில் தேசிய நெடுஞ்சாலையில் அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic Cauvery river bridge bathed in golden sunrise connecting Trichy city toward Srirangam temple island, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதலாழ்வார்கள் தரிசித்த திருக்கோயிலூர் உலகளந்த பெருமாள்!",
+      "spoken_tamil": "முதலாழ்வார்கள் மூவரும் ஒருசேரத் தரிசித்த திருக்கோயிலூர் உலகளந்த பெருமாளில் ஏகாதசி, சனி காலை ஒன்பது முப்பதுக்குத் திருமஞ்சனமும் கருட சேவையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient towering temple gopuram of Thirukoilur Ulagalantha Perumal temple glowing warmly in afternoon sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பஞ்ச கிருஷ்ண தலமான திருக்கண்ணபுரம் சௌரிராஜப் பெருமாள்!",
+      "spoken_tamil": "பஞ்ச கிருஷ்ண தலங்களுள் ஒன்றான திருக்கண்ணபுரத்தில் அமாவாசை, ஏகாதசியில் தைலக் காப்புத் திருமஞ்சனமும் முனியோதரன்காலப் பொங்கல் நிவேதனமும் நிகழ்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil sandstone temple tank and gopuram of Thirukannapuram Sowriraja Perumal temple in serene golden dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "விஸ்வரூப தரிசனமும் ஏழு பிரகார அமைதி வலமும்!",
+      "spoken_tamil": "அதிகாலை ஆறு மணி விஸ்வரூப கோ கஜ பூஜையைக் காண்பதும், மாலையில் ஏழு பிரகாரங்களை அமைதியாக வலம் வருவதும் மறக்க முடியாத அனுபவமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gentle dawn sunlight filtering through ancient carved pillars of Srirangam inner courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அரங்கநாதர் தாயார் அருளால் வாழ்வு வைகுண்டமாகட்டும்!",
+      "spoken_tamil": "பூலோக வைகுண்ட நாயகரான அரங்கநாதசுவாமியும் அரங்கநாயகித் தாயாரும் உங்கள் வாழ்வில் பேரானந்தமும் அமைதியும் அருளட்டும், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, radiant evening illumination of Srirangam Rajagopuram rising peacefully above shimmering river waters, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

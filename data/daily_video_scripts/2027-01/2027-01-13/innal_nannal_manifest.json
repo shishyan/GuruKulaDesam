@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-13_pazhamudircholai_solaimalai_murugan",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "பழமுதிர்ச்சோலை சோலைமலை முருகன்",
+  "temple_name_ta": "பழமுதிர்ச்சோலை அருள்மிகு சோலைமலை முருகன் திருக்கோயில்",
+  "temple_name_en": "Arulmigu Solaimalai Murugan Temple, Pazhamudircholai",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • பழமுதிர்ச்சோலை சோலைமலை முருகன்",
+  "intro_blessing_ta": "வெற்றிவேல் முருகனுக்கு அரோகரா! சோலைமலை முருகன் திருவடிகளே சரணம்!",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "பழமுதிர்ச்சோலை சோலைமலை முருகன் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-13)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Murugan_Temple,_Pazhamudircholai",
+  "wikimedia_search_queries": [
+    "Pazhamudircholai Solaimalai Murugan Temple Madurai"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூபுர கங்கை தீர்த்த அபிஷேகம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வள்ளி தெய்வானை சமேத மூலவரும் நூபுர கங்கை தீர்த்த மகிமையும்!",
+      "callout": "வள்ளி தெய்வானை சமேத மூலவரும் நூபுர கங்கை தீர்த்த மகிமையும்!",
+      "caption": "வள்ளி தெய்வானை சமேத மூலவரும் நூபுர கங்கை தீர்த்த மகிமையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தரிசன நேரமும் பூஜைகளும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆறாம் படைவீடு பழமுதிர்ச்சோலை கோயில் தரிசன நேரங்கள்!",
+      "callout": "ஆறாம் படைவீடு பழமுதிர்ச்சோலை கோயில் தரிசன நேரங்கள்!",
+      "caption": "ஆறாம் படைவீடு பழமுதிர்ச்சோலை கோயில் தரிசன நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மலைப்பாதை விதிகளும் பயண வழியும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அழகர்கோவில் சிற்றுந்து வசதியும் பழமுதிர்ச்சோலை பயண வழிகாட்டியும்!",
+      "callout": "அழகர்கோவில் சிற்றுந்து வசதியும் பழமுதிர்ச்சோலை பயண வழிகாட்டியும்!",
+      "caption": "அழகர்கோவில் சிற்றுந்து வசதியும் பழமுதிர்ச்சோலை பயண வழிகாட்டியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இணைத் திருத்தலங்களும் நிறைவும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அடிவாரம் அழகர்கோவில் கள்ளழகர் மற்றும் திருப்பரங்குன்றம் சேவை!",
+      "callout": "அடிவாரம் அழகர்கோவில் கள்ளழகர் மற்றும் திருப்பரங்குன்றம் சேவை!",
+      "caption": "அடிவாரம் அழகர்கோவில் கள்ளழகர் மற்றும் திருப்பரங்குன்றம் சேவை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பழமுதிர்ச்சோலை சோலைமலை முருகன் வழிகாட்டி!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், பழமுதிர்ச்சோலை அருள்மிகு சோலைமலை முருகன் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic lush green forest hill shrine of Pazhamudircholai atop Alagar hills glowing amidst misty emerald foliage at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கத் திருநாள் சிறப்பு!",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஒன்பதுஆம் நாள், புதன்கிழமை. வளர்பிறை பஞ்சமி திதியும் பூரட்டாதி நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புண்ணிய நாளில், மதுரை அழகர்மலைச் சோலையின் உச்சியில் இயற்கை எழில் சூழ அமைந்துள்ள ஆறாம் படைவீடான பழமுதிர்ச்சோலையை நாம் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic sunlit tropical forest orchard canopy framing the colorful stone gopuram of Solaimalai Murugan temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஔவையாருக்கு ஞானம் அருளிய நாவல் மரச் சோலை!",
+      "spoken_tamil": "நக்கீரரின் திருமுருகாற்றுப்படையிலும் அருணகிரிநாதரின் திருப்புகழிலும் பாடப்பெற்ற இச்சோலைமலையில், தமிழ் மூதாட்டி ஔவையாருக்கு முருகன் சிறுவனாகத் தோன்றி சுட்ட பழமா சுடாத பழமா எனக் கேட்டு ஞானோபதேசம் அருளினார்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic ancient sacred jamun naval tree beside a serene forest mandapam illuminated by traditional brass lamps and morning mist, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிலம்பாறு எனப்படும் நூபுர கங்கை மற்றும் இராக்காயி!",
+      "spoken_tamil": "இத்தலத்திற்கு மேலே சிலம்பாறு எனப்படும் புனித நூபுர கங்கை தீர்த்தமும் இராக்காயி அம்மன் சந்நிதியும் இயற்கை வனப்புடன் அமைந்திருப்பது தனிப்பெரும் புனிதத்துவம் வாய்ந்ததாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic crystal-clear Nupura Ganga mountain spring flowing softly from sculpted stone gargoyle above Pazhamudircholai shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறுபடை வீட்டில் வள்ளி தெய்வானையுடன் மூலவர்!",
+      "spoken_tamil": "அறுபடை வீடுகளுள் வள்ளி மற்றும் தெய்வானை ஆகிய இரு தேவியருடன் முருகப்பெருமான் ஒருங்கே நின்ற கோலத்தில் மூலவராகக் காட்சியளிக்கும் சிறப்புடைய தலம் பழமுதிர்ச்சோலையாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic sanctum view of Lord Murugan flanked by Goddesses Valli and Deivanai adorned in gleaming gold kavacham and lush forest flower garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மூலிகை நூபுர கங்கைத் தீர்த்த அபிஷேகம்!",
+      "spoken_tamil": "மலை உச்சியில் வற்றாது சுரக்கும் மூலிகை வளம் நிறைந்த நூபுர கங்கை தீர்த்தத்தைக் கொண்டு மூலவருக்குத் தினசரி அபிஷேகம் செய்யப்படுவது இத்தலத்தின் முதன்மை வழிபாட்டு மரபாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic gleaming brass kalasam filled with crystal-clear mountain spring water beside glowing brass oil lamps inside the sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஏழு திரவிய அபிஷேகமும் வெள்ளி தங்கக் கவசமும்!",
+      "spoken_tamil": "பால், தேன், பழரசம், பஞ்சாமிர்தம், இளநீர், சந்தனம் மற்றும் விபூதி அபிஷேகங்களைத் தொடர்ந்து வள்ளி தெய்வானை சமேத சுப்பிரமணியருக்கு வெள்ளி மற்றும் தங்கக் கவச அலங்காரம் செய்விக்கப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic radiant silver and gold armor adorning the three-deity Murugan sanctum amidst fragrant jasmine, marikolunthu, and rose petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மரத்தாலான வேல், வித்தக விநாயகர் மற்றும் தங்கரதம்!",
+      "spoken_tamil": "தனிச் சந்நிதியில் அருளும் மரத்தாலான வேல் மற்றும் வித்தக விநாயகருக்குச் செவ்வாய், சஷ்டி நாட்களில் சிறப்பு மலர் அர்ச்சனையும், மாலையில் தங்கரத உலாவும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic ancient carved wooden Vel shrine and golden chariot glowing warmly under forest dusk lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை ஆறு மணிக்குத் திருக்கோயில் நடை திறப்பு!",
+      "spoken_tamil": "காலை ஆறு மணிக்குத் திருக்கோயில் நடை திறக்கப்பட்டு விஸ்வரூப தரிசனமும், காலை ஏழு முப்பது மணிக்குக் காலசந்தி அபிஷேக ஆராதனையும் பக்திப் பரவசத்துடன் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic early morning golden sunbeams piercing the misty emerald forest surrounding Solaimalai temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நூபுர கங்கைத் தீர்த்த உச்சிக்கால அபிஷேகம்!",
+      "spoken_tamil": "முற்பகல் பதினொன்று முப்பதுக்கு நூபுர கங்கைத் தீர்த்தத்தால் உச்சிக்கால அபிஷேகமும் பன்னிரண்டு மணிக்குத் தீபாராதனையும் நடைபெற்று ஒரு மணிக்கு நடை சாத்தப்படும். வார இறுதி, விசேஷ நாட்களில் பகல் முழுவதும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic bright afternoon forest sunlight illuminating the colorful gopuram and granite courtyard of Pazhamudircholai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு மணிக்கு நடை திறப்பும் தங்கரதமும்!",
+      "spoken_tamil": "மாலை நான்கு மணிக்கு நடை திறக்கப்பட்டு, மாலை ஐந்து முப்பது மணிக்குச் சாயரட்சை பூஜையும், மாலை ஆறு மணிக்குத் தங்கரதப் புறப்பாடும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic warm twilight lamps glowing across the stone corridor and golden chariot amidst forest evening calm, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு எட்டு மணிக்கு இராக்கால நடை சாத்துதல்!",
+      "spoken_tamil": "இரவு ஏழு முப்பது மணிக்கு இராக்கால பூஜையும் நிறைவுற்று, இரவு எட்டு மணிக்குத் திருக்கோயில் நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic serene starlit mountain forest night over the softly illuminated Pazhamudircholai temple roof, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "விரைவு தரிசனம், சிற்றுந்து சீட்டு மற்றும் இணையதளம்!",
+      "spoken_tamil": "பொது தரிசன வரிசை கட்டணமற்றது. விரைவு தரிசனத்திற்கு ஐம்பது ரூபாய் சிறப்புச் சீட்டும், நூபுர கங்கை நீராடல் மற்றும் மலைப்பாதை தேவஸ்தான சிற்றுந்துச் சீட்டும் அடிவாரத்தில் கிடைக்கும். உபயங்களை அறநிலையத் துறை இணையதளத்தில் பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic peaceful stone mandapam at Alagar hill foothills framed by lush green forest trees and traditional lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாலை ஆறு மணிக்கு முன்பே தரிசனத் திட்டமிடல்!",
+      "spoken_tamil": "அழகர்கோயில் அடிவாரத்திலிருந்து வனத்துறைச் சோதனைச் சாவடி வழியாக மலைப்பாதையில் மாலை ஆறு மணிக்கு மேல் தனியார் வாகனங்களுக்குக் கட்டுப்பாடு உள்ளதால் பகல் மற்றும் மாலை வேளைக்குள் தரிசனத்தைத் திட்டமிடுவது நன்று.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic scenic forested mountain road winding gracefully upward through lush Alagar hills in clear afternoon light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மதுரை இரயில் நிலையம் இருபத்தைந்து கிலோமீட்டர்!",
+      "spoken_tamil": "மதுரை சந்திப்பு இரயில் நிலையம் பழமுதிர்ச்சோலையிலிருந்து இருபத்தைந்து கிலோமீட்டர் தொலைவில் அமைந்துள்ளது. மதுரை பெரியார், மாட்டுத்தாவணி பேருந்து நிலையங்களிலிருந்து அழகர்கோயில் அடிவாரத்திற்குத் தொடர் பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic lush orchard landscape approaching the majestic fortified outer wall of Azhagarkovil foothills, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சிற்றுந்து வழி மற்றும் மதுரை விமான நிலையம்!",
+      "spoken_tamil": "அழகர்கோயில் அடிவாரம் இருபத்தொரு கிலோமீட்டரிலிருந்து நான்கு கிலோமீட்டர் மலைப்பாதையில் கோயில் சிற்றுந்துகள் இயக்கப்படுகின்றன. மதுரை விமான நிலையம் முப்பத்தாறு கிலோமீட்டர் தொலைவில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic sun-dappled forest canopy road climbing gently up Solaimalai hill, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மலை அடிவாரம் அழகர்கோவில் கள்ளழகர்!",
+      "spoken_tamil": "பழமுதிர்ச்சோலை மலையடிவாரத்தில் அமைந்துள்ள அழகர்கோவில் கள்ளழகர் சுந்தரராஜப் பெருமாள் கோயிலில் சனி, பௌர்ணமியில் நூபுர கங்கைத் தீர்த்தத் திருமஞ்சனமும் பதினெட்டாம்படி கருப்பண்ணசுவாமி வழிபாடும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic grand Dravidian Rajagopuram and ancient stone fortress walls of Azhagarkovil Kallazhagar temple at the hill base, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதல் படைவீடான திருப்பரங்குன்றம் முருகன்!",
+      "spoken_tamil": "மதுரை முதல் படைவீடான திருப்பரங்குன்றம் சுப்பிரமணிய சுவாமி கோயிலிலும் செவ்வாய் மற்றும் கார்த்திகை நாட்களில் மாலை ஐந்து முப்பது மணிக்கு வெற்றி வேலுக்குச் சிறப்பு பஞ்சாமிர்த அபிஷேகம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic rock-cut hilltop temple gopuram of Thirupparankundram illuminated in warm golden afternoon rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முதல் மற்றும் ஆறாம் படைவீடு தரிசன நிறைவு!",
+      "spoken_tamil": "அழகர்கோவில், பழமுதிர்ச்சோலை மற்றும் திருப்பரங்குன்றம் தலங்களைத் தரிசிக்கும்போது கள்ளழகரின் கருணையும் சோலைமலை முருகனின் ஞானமும் நம்மை வழிநடத்தும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic glowing camphor flame and fragrant jasmine garlands inside a serene forest stone mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சோலைமலை முருகன் திருவடிகளே சரணம்!",
+      "spoken_tamil": "பழமுதிர்ச்சோலையில் வள்ளி தெய்வானை சமேதராய் அருள்பாலிக்கும் சோலைமலை முருகப்பெருமான் அனைவருக்கும் ஞானப் பழமாம் நல்வாழ்வை அருளட்டும். வெற்றிவேல் முருகனுக்கு அரோகரா!",
+      "gflow_prompt": "Widescreen cinema still, photorealistic peaceful starlit night sky above the lush forested Alagar hills and illuminated Pazhamudircholai shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

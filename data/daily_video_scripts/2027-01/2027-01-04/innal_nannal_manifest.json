@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-04_rameswaram_ramanathaswamy",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "இராமேசுவரம் இராமநாதசுவாமி",
+  "temple_name_ta": "இராமேசுவரம் அருள்மிகு இராமநாதசுவாமி திருக்கோயில்",
+  "temple_name_en": "Ramanathaswamy Temple, Rameswaram",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • இராமேசுவரம் இராமநாதசுவாமி",
+  "intro_blessing_ta": "ராமநாதசுவாமி திருவருளால் தீர்த்தப் புண்ணியமும் மன அமைதியும் பெருகட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "இராமேசுவரம் இராமநாதசுவாமி திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-04)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+  "wikimedia_search_queries": [
+    "Ramanathaswamy Temple Rameswaram third corridor pillars gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ஸ்படிக லிங்க தரிசனமும் இருபத்திரண்டு தீர்த்த நீராடலும்!",
+      "callout": "ஸ்படிக லிங்க தரிசனமும் இருபத்திரண்டு தீர்த்த நீராடலும்!",
+      "caption": "ஸ்படிக லிங்க தரிசனமும் இருபத்திரண்டு தீர்த்த நீராடலும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "இராமேசுவரம் நடை திறப்பு & ஆறுகால பூஜை நேரங்கள்!",
+      "callout": "இராமேசுவரம் நடை திறப்பு & ஆறுகால பூஜை நேரங்கள்!",
+      "caption": "இராமேசுவரம் நடை திறப்பு & ஆறுகால பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தீர்த்தச் சீட்டு, உடை மரபு & பாம்பன் பயண வழிகாட்டி!",
+      "callout": "தீர்த்தச் சீட்டு, உடை மரபு & பாம்பன் பயண வழிகாட்டி!",
+      "caption": "தீர்த்தச் சீட்டு, உடை மரபு & பாம்பன் பயண வழிகாட்டி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருப்புல்லாணி & உத்தரகோசமங்கை துணைத் திருத்தலங்கள்!",
+      "callout": "திருப்புல்லாணி & உத்தரகோசமங்கை துணைத் திருத்தலங்கள்!",
+      "caption": "திருப்புல்லாணி & உத்தரகோசமங்கை துணைத் திருத்தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இராமேசுவரம் • பன்னிரண்டு ஜோதிர்லிங்கத் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், இராமேசுவரம் அருள்மிகு இராமநாதசுவாமி திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, symmetrical perspective of famous third corridor of Ramanathaswamy Temple Rameswaram with carved stone pillars glowing in sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அமாவாசை, பிரதோஷம் & மகா சிவராத்திரிப் பெருமை!",
+      "spoken_tamil": "இன்று மார்கழி இருபதாம் நாள், திங்கட்கிழமை. தேய்பிறை துவாதசி திதியும் அனுஷம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். அமாவாசை, திங்கட்கிழமை, பிரதோஷம் மற்றும் மகா சிவராத்திரி நாட்களில் இராமேசுவரத்தை நினைப்பதே பித்ரு மற்றும் சிவ புண்ணியம் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, calm sunrise ocean waves at Agni Theertham seashore gently glowing in amber dawn light beside ancient temple towers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஸ்ரீராமர் சீதையுடன் வழிபட்ட மணல் லிங்கப் பெருமை!",
+      "spoken_tamil": "இராவண வதத்திற்குப் பின் ஸ்ரீராமபிரான் சீதாபிராட்டியுடன் மணல் லிங்கம் அமைத்து வழிபட்ட இத்தலம், நான்கு தாமங்களில் தென்னகத் திருத்தலமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred granite Shiva Lingam inside dark stone garbhagriha adorned with bilva leaves, sandalwood paste, and warm camphor lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தேவாரப் பதிகமும் ஆயிரத்து இருநூற்றுப் பன்னிரண்டு தூண்களும்!",
+      "spoken_tamil": "சம்பந்தர், அப்பர் தேவாரம் பாடிய இக்கோயில், சேதுபதி மன்னர்கள் எழுப்பிய மூன்றாம் பிரகார ஆயிரத்து இருநூற்றுப் பன்னிரண்டு தூண்களுடன் திகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, monumental sculpted granite colonnade of Rameswaram third prakaram illuminated by soft warm sunlight and hanging brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அதிகாலை ஐந்து முதல் ஆறு வரை ஸ்படிக லிங்க பாலாபிஷேகம்!",
+      "spoken_tamil": "நாள்தோறும் அதிகாலை ஐந்து முதல் ஆறு மணி வரை ஆதிசங்கரர் பிரதிஷ்டை செய்த ஸ்படிக லிங்கத்திற்குப் பசும்பால் அபிஷேகம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, translucent crystal Sphatika Lingam receiving gentle stream of pure cow milk amidst glowing brass lamps in pre-dawn sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அக்னித் தீர்த்தக் கடலும் இருபத்திரண்டு புனிதக் கிணறுகளும்!",
+      "spoken_tamil": "அக்னித் தீர்த்தக் கடலில் நீராடிய பின் கோயிலுக்குள் மகாலட்சுமி முதல் கோடித் தீர்த்தம் வரை இருபத்திரண்டு புனிதக் கிணறுகளில் நீராடும் மரபு உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient stone-rimmed sacred temple well inside sunlit Rameswaram corridor with brass pots and pure holy water, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இராமலிங்கம், விசுவலிங்கத்திற்குக் கங்கை கோடித் தீர்த்த அபிஷேகம்!",
+      "spoken_tamil": "இராமலிங்க சுவாமிக்கும் அனுமன் கொணர்ந்த விசுவலிங்கத்திற்கும் கங்கை, கோடித் தீர்த்த அபிஷேகமும் உருத்திராட்ச மண்டபம் தங்கக் கவசமும் சாத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred Rudraksha canopy hanging above richly garlanded Shiva Lingam wrapped in golden kavacham and jasmine blossoms, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பர்வதவர்த்தினி அம்பாள் சந்தனக் காப்பு & தங்க ரதம்!",
+      "spoken_tamil": "பர்வதவர்த்தினி அம்பாளுக்கு வெள்ளி, பௌர்ணமிகளில் சந்தனக் காப்பு, குங்கும அர்ச்சனை மற்றும் தங்க ரத உலா சிறப்பாக நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, goddess sanctum adorned with warm golden sandalwood paste, crimson kumkum offerings, and glowing brass oil lamp rows, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அதிகாலை நான்கு முப்பது முதல் ஒரு மணி • மாலை மூன்று முதல் எட்டு முப்பது!",
+      "spoken_tamil": "நடை அதிகாலை நான்கு முப்பது முதல் பிற்பகல் ஒரு மணி வரையிலும், மாலை மூன்று மணி முதல் இரவு எட்டு முப்பது வரையிலும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand eastern carved gopuram of Rameswaram temple standing tall against soft pink pre-dawn sky and gentle sea breeze, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "காலை ஐந்து ஸ்படிக லிங்கம் & ஐந்து நாற்பத்தைந்து திருவனந்தல்!",
+      "spoken_tamil": "அதிகாலை ஐந்து முதல் ஆறு வரை ஸ்படிக லிங்க பாலாபிஷேக தரிசனமும், ஐந்து நாற்பத்தைந்துக்குத் திருவனந்தல் பூஜையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional silver and brass pooja vessels glowing softly beside lit camphor tray inside stone mandapam at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "விளா பூஜை, காலசந்தி & நண்பகல் பன்னிரண்டு உச்சிக்காலம்!",
+      "spoken_tamil": "காலை ஏழு மணிக்கு விளா பூஜையும், பத்து மணிக்குக் காலசந்தியும், நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்கால பூஜையும் நடத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm noon sunbeams falling through carved stone roof openings along the long granite corridor of Rameswaram temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாலை ஆறு மணி சாயரட்சை & இரவு எட்டு முப்பது அர்த்தஜாமம்!",
+      "spoken_tamil": "மாலை ஆறு மணிக்குச் சாயரட்சை பூஜையும், இரவு எட்டு முப்பது மணிக்கு அர்த்தஜாமம் மற்றும் பள்ளியறை பூஜையும் நிறைவுறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil evening glow along stone columns of Rameswaram temple lit by rows of traditional oil lamps in twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இலவச தரிசனம் & ஐம்பது, இருநூறு ரூபாய் சிறப்புச் சீட்டுகள்!",
+      "spoken_tamil": "பொது தரிசனம் இலவசம், ஸ்படிக லிங்கம், விரைவு தரிசனத்துக்கு ஐம்பது, இருநூறு ரூபாய் சீட்டுகள் கிழக்குக் கோபுர கவுண்டரில் கிடைக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tall sculpted eastern Raja Gopuram gateway bathed in bright morning sunlight over stone courtyard entrance, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இருபத்தைந்து ரூபாய் தீர்த்தச் சீட்டும் உலர்ந்த உடை மரபும்!",
+      "spoken_tamil": "இருபத்திரண்டு தீர்த்த நீராடல் சீட்டு இருபத்தைந்து ரூபாய், ஈர உடையுடன் கருவறைக்கு அனுமதி இல்லை, உலர்ந்த பாரம்பரிய உடை அவசியம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, clean stone temple veranda bathed in warm morning sunlight with traditional folded silk dhoti and sacred ash tray nearby, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பாம்பன் பாலம் வழியாக இராமேசுவரம் இரயில் & பேருந்து வழி!",
+      "spoken_tamil": "பாம்பன் கடல் பாலம் வழியாக இராமேசுவரம் இரயில் நிலையம் ஒன்றரை கிலோமீட்டரிலும், பேருந்து நிலையம் இரண்டு கிலோமீட்டரிலும் அமைந்துள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic Pamban sea bridge spanning shimmering turquoise ocean waters under golden sunrise leading to Rameswaram island, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மதுரை, திருச்சி பேருந்துகள் & மதுரை விமான நிலையம்!",
+      "spoken_tamil": "மதுரை, திருச்சி, சென்னையிலிருந்து நேரடிப் பேருந்துகள் உள்ளன, மதுரை பன்னாட்டு விமான நிலையம் நூற்று எழுபத்தைந்து கிலோமீட்டரில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene coastal island road bordered by swaying palm trees and turquoise sea horizon on Rameswaram island, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருப்புல்லாணி ஆதி ஜெகந்நாதர் & தர்பசயன இராமர்!",
+      "spoken_tamil": "அறுபது கிலோமீட்டரில் உள்ள திருப்புல்லாணியில் அமாவாசை, சனிக்கிழமைகளில் சேதுக்கரை தீர்த்த நீராடலுடன் சிறப்புத் திருமஞ்சனம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient sandstone gopuram of Thiruppullani temple beside serene coastal grove glowing in warm golden afternoon light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உத்தரகோசமங்கை பச்சை மரகத நடராஜர் திருக்கோயில்!",
+      "spoken_tamil": "எழுபது கிலோமீட்டரில் உள்ள உத்தரகோசமங்கையில் தொன்மையான பச்சை மரகத நடராஜருக்குச் சந்தனக் காப்பும் திருவாதிரை அபிஷேகமும் புகழ்பெற்றவை.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, historic stone sanctum tower of Uthirakosamangai temple surrounded by lush ancient temple trees in peaceful evening glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அதிகாலை நீராடல் & உலர்ந்த மாற்று உடை ஏற்பாடு!",
+      "spoken_tamil": "ஸ்படிக லிங்க தரிசனத்திற்கு அதிகாலை நான்கு முப்பதுக்கே வரிசையில் நிற்பதும், தீர்த்த நீராடலுக்கு உலர்ந்த மாற்று உடை வைத்திருப்பதும் உதவியாக இருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gentle morning sunlight illuminating calm sea waters of Rameswaram shore lined with sacred brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ராமநாதசுவாமி பர்வதவர்த்தினி அருள் நிறைந்திடட்டும்!",
+      "spoken_tamil": "பன்னிரு ஜோதிர்லிங்க நாயகர் இராமநாதசுவாமியும் பர்வதவர்த்தினி அம்பாளும் உங்கள் வாழ்வில் புண்ணியமும் நிம்மதியும் பொழியட்டும், ஓம் நமசிவாய.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, dramatic golden dusk sky behind Ramanathaswamy temple towers overlooking serene glistening Bay of Bengal waters, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

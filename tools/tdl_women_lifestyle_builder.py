@@ -135,6 +135,47 @@ def format_cat3_date_header(date_str: str, entry: dict[str, Any], tamil_date_hea
     return hdr
 
 
+def get_women_lifestyle_entry(date_str: str) -> dict[str, Any]:
+    """
+    Return the women lifestyle & household entry for `date_str` across any year (`2026`, `2027+`),
+    falling back seamlessly to deterministic coprime rotation over the curated 365+ day pool.
+    """
+    dataset = load_women_lifestyle_dataset()
+    if date_str in dataset:
+        return dataset[date_str]
+
+    dt = date.fromisoformat(date_str)
+    from tdl_astro_panchangam_builder import get_daily_astro_context
+    astro_ctx = get_daily_astro_context(date_str)
+    sorted_entries = [dataset[k] for k in sorted(dataset.keys())]
+    all_k = [t.strip() for e in sorted_entries for t in e["kitchen_tips"]]
+    all_w = [t.strip() for e in sorted_entries for t in e["wellness_tips"]]
+    all_f = [t.strip() for e in sorted_entries for t in e["family_harmony_tips"]]
+    all_b = [e["blessing_ta"].strip() for e in sorted_entries]
+    off = max(0, (dt - START_DATE).days)
+    return {
+        "date": date_str,
+        "gregorian_date_ta": astro_ctx["greg_date_ta"],
+        "tamil_month": astro_ctx["m_ta"],
+        "tamil_day": astro_ctx["tamil_day"],
+        "weekday_ta": astro_ctx["wd_ta"],
+        "kitchen_tips": [
+            all_k[(off * 3 + 0) % len(all_k)],
+            all_k[(off * 3 + 17) % len(all_k)],
+            all_k[(off * 3 + 53) % len(all_k)],
+        ],
+        "wellness_tips": [
+            all_w[(off * 2 + 7) % len(all_w)],
+            all_w[(off * 2 + 41) % len(all_w)],
+        ],
+        "family_harmony_tips": [
+            all_f[(off * 2 + 11) % len(all_f)],
+            all_f[(off * 2 + 47) % len(all_f)],
+        ],
+        "blessing_ta": all_b[(off * 5 + 3) % len(all_b)],
+    }
+
+
 def build_cat3_women_lifestyle_post(date_str: str, tamil_date_header: str | None = None) -> str:
     """
     Build Category 3 (`இல்லறம், சமையல் & மகளிர் நலக் குறிப்புகள்`) Community Post for `@TamilDailyLife`.
@@ -146,47 +187,12 @@ def build_cat3_women_lifestyle_post(date_str: str, tamil_date_header: str | None
       - `குடும்ப நலம், சேமிப்பு & இல்லற மேன்மை:` (2 `- ` bullets)
       - Closing 1-line warm blessing + `வாழ்க வளமுடன். சிவாயநம.`
     """
-    dataset = load_women_lifestyle_dataset()
-    if date_str in dataset:
-        entry = dataset[date_str]
-        header_ta = format_cat3_date_header(date_str, entry, tamil_date_header)
-        kitchen_tips = entry["kitchen_tips"]
-        wellness_tips = entry["wellness_tips"]
-        family_tips = entry["family_harmony_tips"]
-        blessing_ta = entry["blessing_ta"].strip()
-    else:
-        # Rolling 365+ day deterministic synthesis for any future date (2027+) using distinct coprime rotations
-        # over the 162 unique kitchen tips, 108 unique wellness tips, 108 unique family tips & 54 unique blessings!
-        dt = date.fromisoformat(date_str)
-        from tdl_astro_panchangam_builder import get_daily_astro_context
-        astro_ctx = get_daily_astro_context(date_str)
-        sorted_entries = [dataset[k] for k in sorted(dataset.keys())]
-        all_k = [t.strip() for e in sorted_entries for t in e["kitchen_tips"]]
-        all_w = [t.strip() for e in sorted_entries for t in e["wellness_tips"]]
-        all_f = [t.strip() for e in sorted_entries for t in e["family_harmony_tips"]]
-        all_b = [e["blessing_ta"].strip() for e in sorted_entries]
-        off = max(0, (dt - START_DATE).days)
-        kitchen_tips = [
-            all_k[(off * 3 + 0) % len(all_k)],
-            all_k[(off * 3 + 17) % len(all_k)],
-            all_k[(off * 3 + 53) % len(all_k)],
-        ]
-        wellness_tips = [
-            all_w[(off * 2 + 7) % len(all_w)],
-            all_w[(off * 2 + 41) % len(all_w)],
-        ]
-        family_tips = [
-            all_f[(off * 2 + 11) % len(all_f)],
-            all_f[(off * 2 + 47) % len(all_f)],
-        ]
-        blessing_ta = all_b[(off * 5 + 3) % len(all_b)]
-        synth_entry = {
-            "gregorian_date_ta": astro_ctx["greg_date_ta"],
-            "tamil_month": astro_ctx["m_ta"],
-            "tamil_day": astro_ctx["tamil_day"],
-            "weekday_ta": astro_ctx["wd_ta"],
-        }
-        header_ta = format_cat3_date_header(date_str, synth_entry, tamil_date_header)
+    entry = get_women_lifestyle_entry(date_str)
+    header_ta = format_cat3_date_header(date_str, entry, tamil_date_header)
+    kitchen_tips = entry["kitchen_tips"]
+    wellness_tips = entry["wellness_tips"]
+    family_tips = entry["family_harmony_tips"]
+    blessing_ta = entry["blessing_ta"].strip()
 
     assert len(kitchen_tips) == 3, f"Expected 3 kitchen tips on {date_str}, got {len(kitchen_tips)}"
     assert len(wellness_tips) == 2, f"Expected 2 wellness tips on {date_str}, got {len(wellness_tips)}"

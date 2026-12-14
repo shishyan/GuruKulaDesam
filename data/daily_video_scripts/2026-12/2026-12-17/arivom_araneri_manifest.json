@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-17",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவெம்பாவை அரும்பெருஞ்சோதி",
+  "temple_name_ta": "திருவெம்பாவை – ஆதியும் அந்தமும் இல்லா அரும்பெருஞ்சோதி",
+  "temple_name_en": "Arivom Araneri (2026-12-17)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • திருவெம்பாவை அரும்பெருஞ்சோதி",
+  "intro_blessing_ta": "சிவாய நம!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "திருவெம்பாவை அரும்பெருஞ்சோதி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-17)",
+  "wikimedia_search_queries": [
+    "Tiruvannamalai Arunachaleswarar Temple gopuram Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "திருவாசகத் தேன்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருவண்ணாமலையில் மாணிக்கவாசகரின் திருவெம்பாவை!",
+      "callout": "திருவண்ணாமலையில் மாணிக்கவாசகரின் திருவெம்பாவை!",
+      "caption": "திருவண்ணாமலையில் மாணிக்கவாசகரின் திருவெம்பாவை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தூங்கும் மனம் விழித்தல்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆதியும் அந்தமும் இல்லாத பெருஞ்சோதி தரிசனம்!",
+      "callout": "ஆதியும் அந்தமும் இல்லாத பெருஞ்சோதி தரிசனம்!",
+      "caption": "ஆதியும் அந்தமும் இல்லாத பெருஞ்சோதி தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சோம்பல் நீக்கும் அதிகாலைச் சிவ சிந்தனை!",
+      "callout": "சோம்பல் நீக்கும் அதிகாலைச் சிவ சிந்தனை!",
+      "caption": "சோம்பல் நீக்கும் அதிகாலைச் சிவ சிந்தனை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருவண்ணாமலை அருணாசலேஸ்வரர் ஆலய மகிமை!",
+      "callout": "திருவண்ணாமலை அருணாசலேஸ்வரர் ஆலய மகிமை!",
+      "caption": "திருவண்ணாமலை அருணாசலேஸ்வரர் ஆலய மகிமை!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவெம்பாவை அரும்பெருஞ்சோதி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், திருவெம்பாவை, ஆதியும் அந்தமும் இல்லா அரும்பெருஞ்சோதி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, majestic Arunachala sacred mountain silhouetted behind Tiruvannamalai temple towers at golden pre-dawn mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்கழிப் பாவை நோன்பு",
+      "spoken_tamil": "இன்று மார்கழி இரண்டாம் நாள், வியாழக்கிழமை. வளர்பிறை அஷ்டமி திதியும் பூரட்டாதி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, glowing brass deepam with sacred white vibhuti and rudraksha beads resting on an ancient granite temple pedestal, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "திருவாசக அருள்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மாணிக்கவாசகர் பெருமை",
+      "spoken_tamil": "திருவாசகத்திற்கு உருகார் ஒரு வாசகத்திற்கும் உருகார் என்று போற்றப்படும் மாணிக்கவாசகப் பெருமான், மார்கழி மாத அதிகாலையில் திருவண்ணாமலைத் திருத்தலத்தில் தங்கியிருந்தபோது திருவெம்பாவையை அருளினார்.",
+      "gflow_prompt": "Widescreen cinema still, serene stone mandapam courtyard inside a classic Tamil Shaiva temple lit by rows of clay oil lamps before sunrise, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "பாவை நோன்பின் நோக்கம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தீபத் தலத்தில் பாடல்",
+      "spoken_tamil": "அண்ணாமலை என்றாலே நெருப்புப் பிழம்பான ஜோதி வடிவம் அல்லவா. அந்த மலைச் சாரலில் பெண்கள் அதிகாலையில் நீராடிச் சிவபெருமானைப் போற்றிப் பாடும் அழகான மரபை இருபது பாடல்களாக வடித்துத் தந்தார்.",
+      "gflow_prompt": "Widescreen cinema still, radiant first light of dawn touching the misty peak of Mount Arunachala above ancient banyan trees and stone shrines, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "முதல் பாடல் அழைப்பு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அரும்பெருஞ்சோதித் துதி",
+      "spoken_tamil": "ஆதியும் அந்தமும் இல்லா அரும்பெருஞ்சோதியை யாம் பாடக் கேட்டேயும் வாள் தடங்கண் மாதே வளருதியோ எனத் தோழிகள் கதவைத் தட்டித் தூங்குபவளை எழுப்புகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, carved antique South Indian wooden doorway slightly ajar with warm golden oil lamp light spilling onto stone veranda steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "உறக்கமும் விழிப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஓசை கேட்ட பிறகும் உறக்கமா",
+      "spoken_tamil": "வீதி முழுக்கச் சிவ நாமம் ஒலிக்கும்போதும், இனிமையான பாடல் காதில் விழும்போதும் நீ இன்னும் மெத்தையில் உறங்கலாமா எனக் கேட்பது, அறியாமையில் தூங்கும் நம் மனதை எழுப்பும் குரலாகும்.",
+      "gflow_prompt": "Widescreen cinema still, quiet cobblestone temple street at twilight dawn illuminated by gentle brass lanterns and morning incense mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "பொய்கை நீராடல்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குளிர் பொய்கையில் பக்தி",
+      "spoken_tamil": "அனைவரும் ஒன்றுகூடிக் குளிர்ந்த பொய்கையில் இறங்கி, நீரில் தாமரை மலர்கள் போலக் கைகூப்பிச் சிவபெருமானின் கருணையையும் ஐந்தொழில் ஆற்றலையும் மெய்மறந்து பாடி மகிழ்கிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene sacred temple pond at sunrise with pink lotus flowers blooming in misty water beside carved stone ghats, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "தூய வரம் வேண்டுதல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உன் அடியார் துணை",
+      "spoken_tamil": "செல்வமோ சுகபோகமோ கேட்காமல், எத்தனை பிறவி எடுத்தாலும் உன் அடியார்களோடு இணைந்து உனக்குத் தொண்டு செய்யும் பாக்கியத்தையே தர வேண்டும் எனத் திருவெம்பாவையில் வேண்டுகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, fresh bilva leaves and fragrant white flowers resting on an ancient granite Shiva lingam bathed in golden lamp light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "ஞான ஒளி பிறப்பு",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நமச்சிவாய மந்திர சக்தி",
+      "spoken_tamil": "மாணிக்கவாசகர் காட்டும் பெருஞ்சோதி வெளியிலிருந்து வருவதல்ல, அது நம் உள்ளத்தின் ஆழத்தில் எப்போதும் எரிந்துகொண்டிருக்கும் ஆத்ம ஒளி என்பதை இந்தப் பாடல்கள் நமக்கு உணர்த்துகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, glowing golden beam of morning sunlight illuminating swirling incense smoke inside an ancient granite temple hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நல்லோர் கூட்டுறவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நல்ல சிந்தனை வளரும்",
+      "spoken_tamil": "தனி ஒருவராகச் சோர்ந்து போகாமல், நண்பர்களும் அன்பர்களும் சேர்ந்து இறைவனைப் பாடும்போது மனதில் இருந்த பாரம் எல்லாம் பனியாகக் கரைந்து புதிய வலிமை பிறக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, tranquil temple praharam corridor with brass hanging lamps glowing along both sides in soft morning haze, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "இயற்கையோடு இறைவன்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மழை போல அருள்",
+      "spoken_tamil": "வான் முகில் வண்ணத்து மழை பொழிவது போல, சிவபெருமானின் கருணையும் உயர்வு தாழ்வு பாராமல் அனைவர் மீதும் சரிசமமாகப் பொழிகிறது எனப் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, gentle monsoon clouds drifting gracefully over lush green sacred hills and temple towers in South India, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "அக இருள் நீக்கம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தெளிவான மனநிலை",
+      "spoken_tamil": "தொடக்கமும் முடிவும் இல்லாத அந்தப் பரம்பொருளை நினைக்கும் நொடியிலேயே, மனிதனின் சிறிய கவலைகளும் பயங்களும் தானாக விலகிப் பெரிய தெளிவு பிறந்துவிடுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, luminous brass pancha mukha deepam burning brightly against deep tranquil stone sanctum walls, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அதிகாலை வழிபாட்டின் பலன்",
+      "spoken_tamil": "அதிகாலை இறைவழிபாடு மனதிற்குத் தெளிவையும் மகிழ்ச்சியையும் தரும். பகல் நேரத்து இரைச்சலும் வேலைப் பளுவும் தொடங்குவதற்கு முன்பாக மனதை அமைதிப்படுத்த இதுவே சிறந்த நேரம்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful South Indian home courtyard bathed in soft dawn twilight with freshly watered tulsi shrine and brass hand-ghanta, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "சோம்பலை வெல்லுதல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மன விழிப்பு முக்கியம்",
+      "spoken_tamil": "திருவெம்பாவையில் தோழியை எழுப்புவது போல, நாமும் நம் மனதில் இருக்கும் சோம்பலையும் தள்ளிப்போடும் பழக்கத்தையும் அன்போடு தட்டி எழுப்பிச் சுறுசுறுப்பாகச் செயல்பட வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, sunlit traditional South Indian study corner with wooden desk, palm-leaf scripts, and fresh white jasmine blossoms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "நல்ல நண்பர்களின் துணை",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உயர்த்தும் நட்பு",
+      "spoken_tamil": "வாழ்க்கையில் நம்மை நல்வழிப்படுத்தி, தவறு செய்யும்போது அன்போடு சுட்டிக்காட்டும் நல்ல நண்பர்களைப் பெற்றிருப்பதே இறைவன் தரும் மிகப்பெரிய வரமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, two brass oil lamps glowing side by side on a polished stone threshold framed by marigold flowers at dawn, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "இல்லற அமைதி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பணிவும் அன்பும்",
+      "spoken_tamil": "குடும்பத்தில் யாராவது மனச்சோர்வோடு இருந்தால் அவர்களைக் கடிந்துகொள்ளாமல், ஆறுதலான வார்த்தைகளால் தட்டிக்கொடுத்து உற்சாகப்படுத்துவதே சிறந்த அறமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, serene household pooja niche illuminated by warm ghee flame with sacred ash vessel and lotus blossoms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நமசிவாய ஜபம்",
+      "spoken_tamil": "இன்று காலை எழுந்ததும் ஐந்து நிமிடம் கண்களை மூடி அமைதியாக அமர்ந்து, நமசிவாய என்ற ஐந்தெழுத்து மந்திரத்தை மனதாரச் சொல்லி உங்கள் நாளை இனிதாகத் தொடங்குங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil close view of glowing brass vilakku flame reflecting softly on rudraksha mala beads and bilva petals, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அருணாசலேஸ்வரர் திருக்கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது திருவண்ணாமலை அருணாசலேஸ்வரர் திருக்கோவிலுக்குச் சென்று கிரிவலம் வந்து, அந்த அரும்பெருஞ்சோதி வடிவான ஈசனை மனதாரத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, panoramic golden sunrise view of Tiruvannamalai Arunachaleswarar massive temple complex against sacred red hill, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "மாலைத் தியானம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அமைதி நிறைந்த மாலை",
+      "spoken_tamil": "மாலையில் வீட்டில் விளக்கேற்றிய பின் திருவாசகப் பாடல்களில் ஒரு சிறு பகுதியையாவது கேட்டுப் பாருங்கள், நாள் முழுதும் இருந்த மனக்களைப்பு உடனே மறைந்துவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, dusk golden light illuminating ancient stone Nandi statue facing a glowing South Indian Shiva temple sanctum, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "அரும்பெருஞ்சோதியான ஈசனின் திருவருள் உங்கள் இல்லத்தில் ஞானத்தையும் ஆரோக்கியத்தையும் நிறைக்கட்டும். வாழ்க வளமுடன், சிவாய நம.",
+      "gflow_prompt": "Widescreen cinema still, warm saffron radiance illuminating ancient stone granite sanctum pillars and sacred lotus offerings at twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

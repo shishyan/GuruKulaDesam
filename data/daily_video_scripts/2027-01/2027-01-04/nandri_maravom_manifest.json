@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-04_monday_chandra_somasundarar",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சந்திரமௌளீசுவரர் நன்றி வழிபாடு",
+  "temple_name_ta": "நன்றி மறவோம்! திங்கள் அதிபதி சந்திரமௌளீசுவரர் மற்றும் சந்திர பகவான் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - monday_chandra_somasundarar (2027-01-04)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • சந்திரமௌளீசுவரர் நன்றி வழிபாடு",
+  "intro_blessing_ta": "சந்திரமௌளீசுவரரின் தண்ணருளால் உங்கள் இல்லத்தில் மன அமைதியும் மகிழ்ச்சியும் நிறையட்டும்.",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-04)",
+  "wikimedia_search_queries": [
+    "Somaskanda Chandrasekhara Chola bronze Shiva South India"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தேய்ந்த பிறைக்கு அபயம் அளித்த சந்திரமௌளீசுவரர்!",
+      "callout": "தேய்ந்த பிறைக்கு அபயம் அளித்த சந்திரமௌளீசுவரர்!",
+      "caption": "தேய்ந்த பிறைக்கு அபயம் அளித்த சந்திரமௌளீசுவரர்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "மாத்ரு கடனும் பூத கடனும் தீரும் நன்றி உணர்வு!",
+      "callout": "மாத்ரு கடனும் பூத கடனும் தீரும் நன்றி உணர்வு!",
+      "caption": "மாத்ரு கடனும் பூத கடனும் தீரும் நன்றி உணர்வு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அப்பர் பெருமானின் மாசில் வீணையும் தேவாரத் தியானம்!",
+      "callout": "அப்பர் பெருமானின் மாசில் வீணையும் தேவாரத் தியானம்!",
+      "caption": "அப்பர் பெருமானின் மாசில் வீணையும் தேவாரத் தியானம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "தாயாருக்கு நன்றியும் பறவைகளுக்குத் தண்ணீரும்!",
+      "callout": "தாயாருக்கு நன்றியும் பறவைகளுக்குத் தண்ணீரும்!",
+      "caption": "தாயாருக்கு நன்றியும் பறவைகளுக்குத் தண்ணீரும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திங்கள் அதிபதி • சந்திரமௌளீசுவரர் வழிபாடு",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், மனதிற்குக் குளிர்ச்சியும் தாயன்புக்கும் காரணமான சந்திரமௌளீசுவரர் மற்றும் சந்திர பகவானுக்கு நன்றி செலுத்தும் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, classical Chola bronze deity of Lord Shiva as Chandrasekhara wearing a silver crescent moon on his matted locks inside a tranquil stone sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சோமவார நாளின் குளிர்ந்த வழிபாடு",
+      "spoken_tamil": "இன்று மார்கழி இருபதாம் நாள், திங்கட்கிழமை. தேய்பிறை துவாதசி திதியும் அனுஷம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். சோமவார நாளில் நம் சிந்தையைக் குளிரவைக்கும் சந்திரமௌளீசுவரர் நன்றி வழிபாட்டைத் தொடங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, soft evening moonlight mingling with warm brass nilavilakku lamps in a serene South Indian temple mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மனதை ஆளும் சந்திரனும் இளம்பிறை ஈசனும்",
+      "spoken_tamil": "திங்கட்கிழமை என்றாலே நம் மனதை ஆளக்கூடிய சந்திர பகவானுக்கும், அந்த இளம்பிறையைத் தன் சடாமுடியில் சூடி அருளும் சிவபெருமானுக்கும் உரிய நாள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, carved black granite Shiva Lingam adorned with white jasmine flowers, sacred bilva leaves, and a gleaming silver crescent moon crest, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நீர்ச்சத்து, தாயன்பு மற்றும் நிம்மதியான உறக்கம்",
+      "spoken_tamil": "நம் உடலில் ஓடும் நீர்ச்சத்து, தாயின் தியாகம், இரவில் கிடைக்கும் நிம்மதியான உறக்கம்... இவை எல்லாவற்றிற்கும் பின்னால் இருப்பது சந்திரனின் தண்ணொளிதான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, calm sacred temple lotus pond reflecting gentle silver moonlight and glowing clay oil lamps along granite steps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தக்கனின் சாபத்தால் தேய்ந்த சந்திரன்",
+      "spoken_tamil": "புராண வரலாற்றைப் பார்த்தால், தக்கனின் சாபத்தால் சந்திரன் ஒவ்வொரு கலையாகத் தேய்ந்து தன் ஒளியை இழந்து தவித்தபோது, சிவபெருமானின் திருவடிகளையே சரணடைந்தான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, dramatic moonlight over an ancient coastal Tamil stone temple inspired by Somnath and Prabhasa shores under a starry sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஒற்றைப் பிறையைச் சூடி அபயம் தந்த ஈசன்",
+      "spoken_tamil": "தன்னை நம்பி வந்த சந்திரனை ஈசன் கைவிடவில்லை. ஒற்றைப் பிறையாகத் தேய்ந்த நிலவைத் தன் திருமுடியில் சூடி அபயம் கொடுத்து, மீண்டும் வளரும் வரத்தை அருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close-up of antique Chola bronze Chandrasekhara Shiva with glowing brass oil lamps casting warm highlights on the silver crescent moon, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சந்திரசேகரர் பெயரும் சோமவார விரதமும்",
+      "spoken_tamil": "அன்று முதல் பெருமானுக்குச் சந்திரசேகரர், சந்திரமௌளீசுவரர் என்ற திருப்பெயர்கள் நிலைத்தன. சோமவார விரதம் இருந்தே சந்திரன் தன் முழுப் பொலிவையும் திரும்பப் பெற்றான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene Soma-vara evening ritual arrangement with white lilies, bilva leaves, pure vibhuti, and glowing brass lamps on a stone pedestal, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சோர்ந்த மனம் மீண்டும் துளிர்க்கும் நம்பிக்கை",
+      "spoken_tamil": "அதனால்தான், நம் மனம் சோர்ந்து கலங்கும்போது சந்திரமௌளீசுவரரை நினைத்து நன்றி சொன்னால், தேய்ந்த நிலவு வளர்வது போல நம் மன உறுதியும் மீண்டும் துளிர்க்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, peaceful stone prakaram lit by warm oil lamps with a waxing silver crescent moon visible above the temple tower, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தாய்க்கும் முன்னோருக்கும் செலுத்தும் மாத்ரு கடன்",
+      "spoken_tamil": "வாழ்க்கைப் பரபரப்பில் நாம் அறியாமலே சில கடன்களைச் சேர்த்துவிடுகிறோம். அதில் மிக முக்கியமானது, நம்மைப் பெற்றெடுத்து வளர்த்த தாய்க்கும் தாய்வழி முன்னோர்களுக்கும் செலுத்த வேண்டிய மாத்ரு கடன்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, warm traditional South Indian home courtyard with brass kuthuvilakku lamp and jasmine flowers evoking maternal grace, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உறவுகளில் பாசக் குறைவு நீங்கும் நாள்",
+      "spoken_tamil": "தாயின் மனதை அறியாமல் நோகடித்திருந்தாலோ, குடும்ப உறவுகளில் பாசக் குறைவு ஏற்பட்டிருந்தாலோ, இன்று மனதார மன்னிப்புக் கேட்டு நன்றி சொல்ல வேண்டிய நாள் இது.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, gentle glowing ghee lamp surrounded by fresh white jasmine garlands on a clean wooden prayer platform, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மனக்கலக்கமும் உறக்கமின்மையும் எனும் மனக்கடன்",
+      "spoken_tamil": "அதேபோல, காரணமில்லாத பயம், இரவில் தூக்கமின்மை, ஓயாத சிந்தனை என்று மனதை வருத்திக்கொள்வதும் நம் உள்ளத்திற்கு நாம் வைக்கும் ஒரு வகை மனக்கடன்தான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, quiet tranquil temple hall with soft lamp light reflecting over calm water in a traditional brass uruli bowl with white lotus petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நீரையும் உணவையும் மதிக்கும் பூத கடன்",
+      "spoken_tamil": "மூன்றாவதாக, குடிநீரையும் உணவையும் வீணாக்காமல் போற்றுவது இயற்கைக்கு நாம் செலுத்தும் பூத கடன். நீரை மதிக்கும் வீட்டில் எப்போதும் மனநிறைவு நிலைத்திருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, gleaming pure copper water pot and fresh white rice grains placed reverently beside a soft glowing earthen oil lamp, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சந்திரமௌளீசுவரர் நன்றி மந்திரம்",
+      "spoken_tamil": "இன்று நாம் மனதிற்குள் அமைதியாகச் சொல்ல வேண்டிய நன்றி மந்திரம் ரொம்பவே எளிமையானது... ஓம் நமசிவாய... ஓம் சந்திரமௌளீசுவராய நமஹ.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of sacred rudraksha mala, white jasmine buds, and flickering ghee lamp in a quiet temple sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருநாவுக்கரசரின் ஐந்தாம் திருமுறைத் தேவாரம்",
+      "spoken_tamil": "இதோடு, திருநாவுக்கரசு சுவாமிகள் ஐந்தாம் திருமுறையில் பாடிய, கேட்கும்போதே நெஞ்சைக் குளிர வைக்கிற இந்தத் தேவாரப் பாடலை ஒருமுறை சேர்ந்து சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient palm-leaf Thirumurai manuscript resting beside a brass oil lamp and fragrant white flowers on stone, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாசில் வீணையும் மாலை மதியமும்",
+      "spoken_tamil": "மாசில் வீணையும் மாலை மதியமும், வீசு தென்றலும் வீங்கிள வேனிலும், மூசு வண்டறை பொய்கையும் போன்றதே, ஈசன் எந்தை இணையடி நீழலே.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, poetic twilight temple lotus pond with blooming lotuses, gentle breeze ripples, and warm temple lamps reflecting under evening moon, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஈசன் திருவடி நிழல் தரும் பேரமைதி",
+      "spoken_tamil": "குற்றமில்லாத வீணையின் இசை, மாலை நிலவின் குளிர்ச்சி, மெல்ல வீசும் தென்றல், தாமரைப் பொய்கை... இவை எல்லாம் தரும் அமைதியை ஈசனின் திருவடி நிழல் நமக்குத் தருகிறது என்பதே இதன் அழகான பொருள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, classical South Indian Saraswati veena resting quietly beside a glowing brass kuthuvilakku and white lotus blossoms in a temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை ஆறு மணி தீபமும் வெண்ணிற மலரும்",
+      "spoken_tamil": "இந்த நன்றியை இன்று எப்படிச் செலுத்தலாம்? மாலை ஆறு மணியிலிருந்து ஏழு மணிக்குள் பூஜையறையில் பசு நெய் அல்லது நல்லெண்ணெய் தீபம் ஏற்றி, வெண்ணிற மலர் சாத்தி ஈசனை வணங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional South Indian prayer room at twilight with pure cow-ghee brass lamp and fresh white jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தாயார் ஆசியும் ஒன்பது முறை பாராயணமும்",
+      "spoken_tamil": "தாயாரின் நலனை அன்போடு விசாரித்து ஆசி பெறுங்கள். வீட்டில் உள்ள பெரியவர்களிடம் கனிவாகப் பேசி, மாசில் வீணையும் பதிகத்தை ஒன்பது முறை அமைதியாகப் பாராயணம் செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, peaceful South Indian family courtyard lit by warm evening lamps with fragrant sandalwood incense drifting softly, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பறவைகளுக்கும் ஜீவன்களுக்கும் நீரும் அரிசியும்",
+      "spoken_tamil": "வாசலில் பறவைகளுக்கும் வாயில்லா ஜீவன்களுக்கும் ஒரு கிண்ணத்தில் சுத்தமான தண்ணீரும் கொஞ்சம் பச்சரிசியும் வையுங்கள், அதுவே சந்திர பகவானுக்குச் செய்யும் மிகப்பெரிய நன்றி வழிபாடு.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, clean earthen bowl of fresh drinking water and raw rice grains placed on a sunlit stone courtyard ledge with sparrows sipping, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சந்திரமௌளீசுவரரின் தண்ணருள் ஆசி",
+      "spoken_tamil": "சந்திரமௌளீசுவரரின் தண்ணருளால் உங்கள் குடும்பத்தில் மன அமைதியும் நலமும் நிறையட்டும். வாழ்க வளமுடன். தென்னாடுடைய சிவனே போற்றி, திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene Chola Shiva temple gopuram glowing softly beneath a silver crescent moon and warm temple lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

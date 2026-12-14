@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2026-12-22_sikkal_singaravelavar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "சிக்கல் சிங்காரவேலவர் திருக்கோயில்",
+  "temple_name_ta": "சிக்கல் அருள்மிகு நவநீதேசுவரர் மற்றும் சிங்காரவேலவர் திருக்கோயில்",
+  "temple_name_en": "Arulmigu Navaneetheswarar and Singaravelavar Temple, Sikkal",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • சிக்கல் சிங்காரவேலவர் திருக்கோயில்",
+  "intro_blessing_ta": "வேலும் மயிலும் துணை.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "சிக்கல் சிங்காரவேலவர் திருக்கோயில் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2026-12-22)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Sikkal_Singaravelan_Temple",
+  "wikimedia_search_queries": [
+    "Sikkal Singaravelavar Navaneetheswarar Temple gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சக்தி வேல் வாங்கிய சிங்காரவேலவர் அற்புதம்",
+      "callout": "சக்தி வேல் வாங்கிய சிங்காரவேலவர் அற்புதம்",
+      "caption": "சக்தி வேல் வாங்கிய சிங்காரவேலவர் அற்புதம்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "சிக்கல் திருக்கோயில் தினசரி பூஜை நேரங்கள்",
+      "callout": "சிக்கல் திருக்கோயில் தினசரி பூஜை நேரங்கள்",
+      "caption": "சிக்கல் திருக்கோயில் தினசரி பூஜை நேரங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சிக்கல் தரிசன முறைகளும் பயண வழிகளும்",
+      "callout": "சிக்கல் தரிசன முறைகளும் பயண வழிகளும்",
+      "caption": "சிக்கல் தரிசன முறைகளும் பயண வழிகளும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "எண்கண் மற்றும் எட்டுக்குடி முருகன் தலங்கள்",
+      "callout": "எண்கண் மற்றும் எட்டுக்குடி முருகன் தலங்கள்",
+      "caption": "எண்கண் மற்றும் எட்டுக்குடி முருகன் தலங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிக்கல் நவநீதேசுவரர் மற்றும் சிங்காரவேலவர் கோயில்",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், சிக்கல் அருள்மிகு நவநீதேசுவரர் மற்றும் சிங்காரவேலவர் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, grand Chola temple rajagopuram and temple tank of Sikkal illuminated by golden morning sunlight in Cauvery delta, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாளும் சக்தி வேல் வழிபாடும்",
+      "spoken_tamil": "இன்று மார்கழி ஏழாம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை திரயோதசி திதியும் கார்த்திகை நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நன்னாளில், வேல் வாங்கும் சிங்காரவேலவர் வியர்வை அற்புதத்தையும் சத்ரு சம்ஹார அபிஷேகத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred golden Sakthi Vel spear resting on a flower-decked silver pedestal beside glowing brass oil lamps in an ancient Chola temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "தேவாரமும் திருப்புகழும் போற்றும் மாடக்கோயில்",
+      "spoken_tamil": "சம்பந்தர் தேவாரமும் அருணகிரிநாதர் திருப்புகழும் பாடிய திருச்சிக்கல், கோச்செங்கட்சோழன் கட்டிய காவிரி தென்கரைத் தொன்மையான மாடக்கோயிலாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic elevated Chola maadakkoyil stone shrine atop a carved masonry platform with stone stairways and ancient Tamil temple architecture, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "சிக்கலில் வேல் வாங்கிச் செந்தூரில் சூரசம்ஹாரம்",
+      "spoken_tamil": "வெண்ணெய்ப்பிரான் நவநீதேசுவரரும் கோலவாமனப் பெருமாளும் அருளும் இத்தலத்தில், அன்னை வேல்நெடுங்கண்ணி சிங்காரவேலவருக்குச் சக்தி வேலை வழங்கினாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone sanctum corridor where Shiva, Vishnu, and Goddess shrines coexist harmoniously lit by hanging brass temple lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிங்காரவேலவருக்கு ஏழு வகை அபிஷேகம்",
+      "spoken_tamil": "கட்டுமலை மீது வள்ளி தெய்வானையுடன் அருளும் சிங்காரவேலவருக்குப் பால், தயிர், தேன், பஞ்சாமிர்தம், இளநீர், பன்னீர், சந்தன அபிஷேகம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic Chola sanctum bronze Murugan idol with Valli and Deivanai holding a golden Sakthi Vel, adorned with fragrant jasmine and red kanakambaram garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கந்த சஷ்டி வியர்வை அரும்பும் தெய்வீக அற்புதம்",
+      "spoken_tamil": "கந்த சஷ்டியில் அன்னையிடம் வேல் வாங்கும் வேளையில் சிங்காரவேலவர் திருமேனியில் வியர்வை அரும்பிப் பட்டுத் துணியால் ஒற்றி எடுக்கும் அற்புதம் நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic close sacred still of a radiant antique bronze Murugan murti glistening with delicate moisture beads under soft golden camphor and lamp light, silk vestments and flower malas, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "சத்ரு சம்ஹார அர்ச்சனையும் தங்கக் கவசமும்",
+      "spoken_tamil": "மாதந்தோறும் சஷ்டி, கார்த்திகை, செவ்வாய்க்கிழமைகளில் சத்ரு சம்ஹார அர்ச்சனையும் தங்கக் கவச மற்றும் இரத்தின ஆபரண அலங்காரமும் செய்யப்படுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian temple sanctum glowing with warm ghee lamps, bronze Murugan adorned in gleaming gold kavacham armor and gem ornaments, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "நவநீதேசுவரர் மற்றும் கோலவாமனப் பெருமாள் பூஜை",
+      "spoken_tamil": "ஒரே வளாகத்தில் எழுந்தருளியுள்ள நவநீதேசுவரருக்கும் கோலவாமனப் பெருமாளுக்கும் தினசரி சிறப்புத் திருமஞ்சனமும் தீபாராதனையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred stone Shiva Lingam decorated with bilva leaves and white jasmine garlands beside flickering brass oil lamps in an ancient Chola shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை நடை திறப்பும் காலசந்தி ஆராதனையும்",
+      "spoken_tamil": "காலை ஆறு மணிக்குத் திருக்கோயில் நடை திறக்கப்பட்டுத் திருவனந்தல் பூஜையும், எட்டு முப்பதுக்குக் காலசந்தி அபிஷேக ஆராதனையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil morning light streaming into a granite temple prakaram, traditional brass lamps burning brightly along carved stone pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உச்சிக்கால அபிஷேகமும் மதிய நடை சாத்தலும்",
+      "spoken_tamil": "முற்பகல் பதினொரு முப்பது மணிக்கு உச்சிக்கால அபிஷேகமும் நண்பகல் பன்னிரண்டு மணிக்கு மகா தீபாராதனையும் முடிந்து பன்னிரண்டு முப்பதுக்கு நடை சாத்தப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic noon temple worship inside a stone mandapam, brass plate of offerings, fresh coconut, banana, and fragrant flowers illuminated by warm lamp glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சை மற்றும் அர்த்தஜாம பூஜை",
+      "spoken_tamil": "மாலை நான்கு மணிக்கு நடை திறந்து ஐந்து முப்பதுக்குச் சாயரட்சையும், இரவு எட்டு மணிக்கு அர்த்தஜாமமும் முடிந்து எட்டு முப்பதுக்கு நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene dusk view of Sikkal temple courtyard with traditional oil lamps lighting stone corridors and stepped maadakkoyil facade, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "கட்டுமலைப் படிகளில் அமைதியான தரிசனம்",
+      "spoken_tamil": "கட்டுமலைப் படிகளில் ஏறி நவநீதேசுவரர், வேல்நெடுங்கண்ணி மற்றும் சிங்காரவேலவரை வரிசையாகத் தரிசிப்பது மன நிறைவைத் தரும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone staircase ascending a Chola maadakkoyil with carved balustrades, soft sunlight and traditional stone pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தரிசனச் சீட்டு மற்றும் கட்டளைப் பதிவு முறை",
+      "spoken_tamil": "பொது தரிசனம் இலவசம். சத்ரு சம்ஹார அர்ச்சனை, சஷ்டி கார்த்திகை அபிஷேகக் கட்டளைகளைத் தேவஸ்தான கவுண்டரிலும் அறநிலையத் துறை தளத்திலும் பதியலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful South Indian temple inner courtyard with stone mandapam columns, brass lamp stands, and clean granite walkways, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பாரம்பரிய உடையுடன் ஆலய வழிபாடு",
+      "spoken_tamil": "மாடக்கோயில் படிக்கட்டுகளில் ஏறி மூன்று மூர்த்திகளையும் தரிசிக்கத் தூய பாரம்பரிய ஆடை அணிந்து வருவது திருக்கோயில் மரபாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic devotees in traditional South Indian attire walking serenely across stone temple courtyard toward carved entrance gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "இரயில் மற்றும் பேருந்து பயண வழிகள்",
+      "spoken_tamil": "சிக்கல் இரயில் நிலையம் ஒரு கிலோமீட்டரிலும், நாகப்பட்டினம் ஐந்து, திருவாரூர் பதினெட்டு கிலோமீட்டரிலும் உள்ளன. நெடுஞ்சாலையில் எல்லாப் பேருந்துகளும் நிற்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic lush green paddy fields of Nagapattinam Cauvery delta with a distant temple gopuram rising above coconut palms under clear morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "விமான நிலையத்திலிருந்து சிக்கல் வரும் வழி",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையம் நூற்று முப்பத்தைந்து கிலோமீட்டரில் உள்ளது. தஞ்சாவூர், திருவாரூர் வழியாகச் சாலை மார்க்கமாக வரலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sunlit Cauvery delta highway framed by palm trees and green fields leading toward an ancient temple town, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "எண்கண் சுப்பிரமணிய சுவாமி திருக்கோயில்",
+      "spoken_tamil": "இருபத்தெட்டு கிலோமீட்டரிலுள்ள எண்கண் கோயிலில் கார்த்திகை, சஷ்டி நாட்களில் மயில் வாகன ஆறுமுகப் பெருமானுக்குப் பால் சந்தன அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ornate bronze six-faced Shanmugar deity seated on a carved peacock vahana glowing in warm oil lamp light inside a Chola sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "எட்டுக்குடி சுப்பிரமணிய சுவாமி திருக்கோயில்",
+      "spoken_tamil": "இருபத்திரண்டு கிலோமீட்டரிலுள்ள எட்டுக்குடி தலத்திலும் செவ்வாய், கார்த்திகையில் சத்ரு சம்ஹார அர்ச்சனையும் சாயரட்சை அபிஷேகமும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene Chola Murugan temple gopuram and stone mandapam surrounded by green delta trees in soft golden evening light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "சக்தி வேல் தரும் துணிவும் நம்பிக்கையும்",
+      "spoken_tamil": "சிக்கல் சிங்காரவேலவர் பெற்ற சக்தி வேல் போல, இறைவழிபாடு நம் வாழ்வின் தடைகளை வெல்லும் மன உறுதியையும் துணிவையும் தருகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic glowing temple lamp reflection on still sacred waters of Sikkal temple tank at dusk with gopuram silhouette, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிங்காரவேலவரின் நிறைவான அருளாசி",
+      "spoken_tamil": "நவநீதேசுவரர், வேல்நெடுங்கண்ணி மற்றும் சிங்காரவேலவர் அருளால் சத்ரு பயம் நீங்கி வெற்றியும் நல்வாழ்வும் அமையட்டும். வேலும் மயிலும் துணை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm close view of glowing brass kuthuvilakku oil lamps, red hibiscus garlands, and golden sacred radiance in temple sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

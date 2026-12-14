@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-10_alangudi_apatsahayeswarar_guru",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "ஆலங்குடி குரு பகவான் திருக்கோயில்",
+  "temple_name_ta": "ஆலங்குடி அருள்மிகு ஆபத்சகாயேசுவரர் (குரு பகவான்) திருக்கோயில்",
+  "temple_name_en": "Apatsahayesvarar Guru Bhagavan Temple, Alangudi",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • ஆலங்குடி குரு பகவான் திருக்கோயில்",
+  "intro_blessing_ta": "ஓம் பிரஹஸ்பதயே நமஹ. திருச்சிற்றம்பலம்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "ஆலங்குடி குரு பகவான் திருக்கோயில் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-10)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Apatsahayesvarar_Temple,_Alangudi",
+  "wikimedia_search_queries": [
+    "Apatsahayesvarar Temple Alangudi Guru Sthalam gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "குருவார இருபத்து நான்கு நெய் தீப வழிபாடு",
+      "callout": "குருவார இருபத்து நான்கு நெய் தீப வழிபாடு",
+      "caption": "குருவார இருபத்து நான்கு நெய் தீப வழிபாடு",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆலங்குடி குரு பகவான் பூஜை நேரங்கள்",
+      "callout": "ஆலங்குடி குரு பகவான் பூஜை நேரங்கள்",
+      "caption": "ஆலங்குடி குரு பகவான் பூஜை நேரங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தீப வழிபாட்டு விதிகளும் பயண வழியும்",
+      "callout": "தீப வழிபாட்டு விதிகளும் பயண வழியும்",
+      "caption": "தீப வழிபாட்டு விதிகளும் பயண வழியும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "தென்குடித்திட்டை மற்றும் திருச்செந்தூர் குரு தலங்கள்",
+      "callout": "தென்குடித்திட்டை மற்றும் திருச்செந்தூர் குரு தலங்கள்",
+      "caption": "தென்குடித்திட்டை மற்றும் திருச்செந்தூர் குரு தலங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆலங்குடி ஆபத்சகாயேசுவரர் குரு பகவான் கோயில்",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், ஆலங்குடி அருள்மிகு ஆபத்சகாயேசுவரர் குரு பகவான் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient Chola temple rajagopuram of Alangudi Guru Sthalam rising above lush green Cauvery delta trees at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாளும் குரு பகவான் திருவருளும்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஆறுஆம் நாள், ஞாயிற்றுக்கிழமை. வளர்பிறை திருதியை திதியும் திருவோணம் நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நன்னாளில், குருவார இருபத்து நான்கு நெய் தீப வழிபாட்டையும் முல்லை மஞ்சள் வஸ்திரத் தங்கக் கவசத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic twenty-four glowing brass cow-ghee lamps arranged neatly on a granite temple platform beside fresh yellow mullai and chickpea garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "தேவாரப் பாடல் பெற்ற நவக்கிரக குருத் தலம்",
+      "spoken_tamil": "வலங்கைமான் அருகிலுள்ள திருஇரும்பூளை எனும் ஆலங்குடி, சம்பந்தர் தேவாரப் பதிகம் பெற்ற சோழர் காலத் தலமும் முதன்மை குரு பரிகாரத் தலமுமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic historic Chola granite temple complex with sculpted corridors and warm morning rays illuminating ancient stone columns, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஆபத்தைக் காத்த ஈசனும் வழிகாட்டிய குருவும்",
+      "spoken_tamil": "ஆலகால நஞ்சிலிருந்து தேவர்களைக் காத்த ஆபத்சகாயேசுவரரும், சுந்தரருக்கு வழிகாட்டிய தட்சிணாமூர்த்தியும் குரு பகவானாக இங்கே அருள்பாலிக்கிறார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient banyan-carved stone alcove inside Chola prakaram lit gently by traditional hanging brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குரு பகவானுக்கு வியாழன் சிறப்பு அபிஷேகம்",
+      "spoken_tamil": "கல்லால மரத்தின் கீழ் சின்முத்திரையுடன் அருளும் குரு பகவானுக்கும் ஆபத்சகாயேசுவரருக்கும் வியாழனன்று பால், தயிர், தேன், இளநீர், மஞ்சள், சந்தன அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic stone Dakshinamurthy Guru Bhagavan seated in chinmudra beneath carved banyan canopy illuminated by warm oil lamps and brass abhishekam pots, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மஞ்சள் பட்டும் முல்லை கொண்டைக்கடலை மாலையும்",
+      "spoken_tamil": "குருவார வழிபாட்டில் தங்கக் கவசம், மஞ்சள் பட்டு, முல்லை மற்றும் கொண்டைக்கடலை மாலை அணிவித்துச் சர்க்கரைப் பொங்கல் அல்லது தயிர் சாதம் படைக்கப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic Guru Bhagavan adorned in gleaming antique gold kavacham, bright turmeric-yellow silk, white mullai jasmine and chickpea malas in warm sanctum glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "இருபத்து நான்கு வலமும் நெய் தீபமும்",
+      "spoken_tamil": "குரு பெயர்ச்சி மற்றும் வியாழக்கிழமைகளில் குரு சந்நிதியை இருபத்து நான்கு முறை வலம் வந்து இருபத்து நான்கு நெய் தீபங்கள் ஏற்றி வழிபடுகின்றனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic shimmering grid of twenty-four traditional clay and brass ghee lamps burning brightly along temple stone wall at twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "சாயரட்சை புஷ்பாங்கி சோடச உபசார தீபாராதனை",
+      "spoken_tamil": "உற்சவர் குரு பகவானுக்குச் சாயரட்சையில் விபூதிக் காப்பு மற்றும் புஷ்பாங்கி அலங்காரத்துடன் சோடச உபசார தீபாராதனை நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ornate bronze Utsavar idol decorated with fragrant floral robe and vibhuti kappu during radiant camphor deeparadhanai, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை மற்றும் மாலை நடை திறப்பு நேரம்",
+      "spoken_tamil": "காலை ஆறு முதல் ஒரு மணி வரையும், மாலை நான்கு முதல் எட்டு முப்பது வரையும் திறந்திருக்கும். வியாழனில் அதிகாலை ஐந்து முதல் இரவு ஒன்பது வரை தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic early dawn sunlight filtering across Alangudi temple entrance courtyard with tall brass lamps glowing warmly, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வியாழக்கிழமை சிறப்பு அபிஷேக நேரம்",
+      "spoken_tamil": "ஆறு மணிக்கு உஷத்காலம், எட்டு முப்பதுக்குக் காலசந்தி நடக்கும். வியாழக்கிழமைகளில் குரு பகவான் சிறப்பு அபிஷேகம் பத்து முப்பது முதல் பதினொரு முப்பது வரை நடைபெறும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene mid-morning temple hall filled with sacred fragrance of sandalwood, turmeric, and jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "உச்சிக்காலம் மற்றும் சாயரட்சை தங்கக் கவசம்",
+      "spoken_tamil": "நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்கால பூஜையும், மாலை ஐந்து முப்பது முதல் ஆறு முப்பது வரை சாயரட்சை தங்கக் கவச தரிசனமும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden evening camphor flame illuminating ancient Chola pillars and yellow silk temple banners, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "இரண்டாம் காலம் மற்றும் அர்த்தஜாம பூஜை",
+      "spoken_tamil": "இரவு ஏழு முப்பது மணிக்கு இரண்டாம் கால பூஜையும், எட்டு முப்பது மணிக்கு அர்த்தஜாம பூஜையும் நிறைவுற்றுத் திருக்கோயில் நடை சாத்தப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic quiet night view of Alangudi temple stone corridor illuminated by warm brass lanterns, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிறப்பு தரிசனம் மற்றும் பரிகார ஹோமப் பதிவு",
+      "spoken_tamil": "பொது தரிசனம் இலவசம். வியாழன் சிறப்பு தரிசனம், சகஸ்ரநாமம், குரு ஹோமம் மற்றும் இலட்சார்ச்சனைச் சீட்டுகளைக் கவுண்டரிலும் அறநிலையத் துறை தளத்திலும் பதியலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic orderly granite temple courtyard with shaded walkways and traditional brass lamp stands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பாதுகாப்பான தீப மேடையும் உடை மரபும்",
+      "spoken_tamil": "இருபத்து நான்கு நெய் தீபங்கள் ஏற்றப் பிரகாரத்தில் ஒதுக்கப்பட்டுள்ள பாதுகாப்பான தீப மேடைகளை மட்டும் பயன்படுத்திப் பாரம்பரிய உடையில் வழிபட வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dedicated stone lamp-lighting mandapam glowing gently with rows of brass ghee lamps inside temple prakaram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "கும்பகோணம் நீடாமங்கலம் இரயில் பேருந்து வழி",
+      "spoken_tamil": "கும்பகோணம் நிலையம் பதினேழு, நீடாமங்கலம் ஏழு கிலோமீட்டரில் உள்ளன. கும்பகோணம், வலங்கைமான், மன்னார்குடியிலிருந்து தொடர் பேருந்து வசதி உள்ளது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic lush green Thanjavur-Tiruvarur country road framed by coconut trees under pleasant morning sun, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருச்சி விமான நிலையத்திலிருந்து பயணம்",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையத்திலிருந்து தஞ்சாவூர் நீடாமங்கலம் வழியாகத் தொண்ணூற்றைந்து கிலோமீட்டரில் இரண்டு மணி நேரத்தில் கோயிலை அடையலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden evening view of Alangudi temple gopuram surrounded by serene delta greenery, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தென்குடித்திட்டை வசிஷ்டேசுவரர் திருக்கோயில்",
+      "spoken_tamil": "தஞ்சாவூர் தென்குடித்திட்டையில் தனி விமான சந்நிதியில் இராஜகுருவாக அருளும் குரு பகவானுக்கு வியாழனன்று மஞ்சள் வஸ்திரம், கொண்டைக்கடலை மாலை சார்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic distinctive separate vimana shrine of Rajaguru Dakshinamurthy inside stone temple courtyard bathed in soft gold light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருச்செந்தூர் சுப்பிரமணிய சுவாமி திருக்கோயில்",
+      "spoken_tamil": "தேவசேனாபதியாக குருவிற்கு அருளிய திருச்செந்தூர் குருத் தலத்திலும் வியாழக்கிழமைகளில் விஸ்வரூப தரிசனமும் சண்முகர் அபிஷேகமும் சிறப்பாக நடக்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic coastal temple gopuram of Tiruchendur overlooking gentle ocean waves at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "நல்வழி காட்டும் குருவின் பேரருள்",
+      "spoken_tamil": "ஆபத்சகாயேசுவரரையும் குரு பகவானையும் வழிபடும்போது வாழ்வின் குழப்பங்கள் நீங்கி நல்ல வழியும் சுப மங்களமும் கைகூடுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene close view of glowing brass ghee lamps, fresh white mullai flowers, and yellow turmeric offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குரு பகவானின் நிறைவான அருளாசி",
+      "spoken_tamil": "ஆலங்குடி ஆபத்சகாயேசுவரர் மற்றும் குரு பகவான் திருவருளால் அனைவருக்கும் ஞானமும் வெற்றியும் நல்வாழ்வும் கிடைக்கட்டும். ஓம் பிரஹஸ்பதயே நமஹ. திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm close devotional scene of gleaming golden oil lamps, yellow silk ribbon, and jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

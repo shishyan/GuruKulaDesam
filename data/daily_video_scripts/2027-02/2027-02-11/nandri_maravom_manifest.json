@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-02-11_panchami_naga_garuda_varahi",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "வாராஹி நாகராஜர் வழிபாடு",
+  "temple_name_ta": "நன்றி மறவோம்! பஞ்சமி அதிபதி நாகராஜர் மற்றும் வாராஹி அம்பிகை வழிபாடு",
+  "temple_name_en": "Nandri Maravom - panchami_naga_garuda_varahi (2027-02-11)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • வாராஹி நாகராஜர் வழிபாடு",
+  "intro_blessing_ta": "வாராஹி அம்பிகையும் நாகராஜரும் உங்கள் இல்லத்தில் அச்சமற்ற நிலைத்தன்மையும் வளமும் அருளட்டும்.",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-02-11)",
+  "wikimedia_search_queries": [
+    "Varahi stone sculpture Chola temple Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பூமித் தாயைக் காத்த வராக சக்தியும் அனந்தனும்!",
+      "callout": "பூமித் தாயைக் காத்த வராக சக்தியும் அனந்தனும்!",
+      "caption": "பூமித் தாயைக் காத்த வராக சக்தியும் அனந்தனும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "மண் சார்ந்த கடனும் குலத் தடையும் நீங்கும் வழி!",
+      "callout": "மண் சார்ந்த கடனும் குலத் தடையும் நீங்கும் வழி!",
+      "caption": "மண் சார்ந்த கடனும் குலத் தடையும் நீங்கும் வழி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அபிராமி பட்டர் பாடிய பயிரவி பஞ்சமி அந்தாதி!",
+      "callout": "அபிராமி பட்டர் பாடிய பயிரவி பஞ்சமி அந்தாதி!",
+      "caption": "அபிராமி பட்டர் பாடிய பயிரவி பஞ்சமி அந்தாதி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "இலுப்பை எண்ணெய் தீபமும் எறும்புகளுக்குப் பச்சரிசியும்!",
+      "callout": "இலுப்பை எண்ணெய் தீபமும் எறும்புகளுக்குப் பச்சரிசியும்!",
+      "caption": "இலுப்பை எண்ணெய் தீபமும் எறும்புகளுக்குப் பச்சரிசியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பஞ்சமி அதிபதி • வாராஹியும் நாகராஜரும்",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், நாகராஜர் மற்றும் வாராஹி அம்பிகைக்கு நன்றி செலுத்தும் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient granite sanctum of Goddess Varahi Ambikai alongside sacred stone Naga relief beneath a temple peepal tree at twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்சாங்கமும் பஞ்சமி நன்றி வழிபாடும்",
+      "spoken_tamil": "இன்று தை இருபத்தி எட்டாம் நாள், வியாழக்கிழமை. வளர்பிறை பஞ்சமி திதியும் ரேவதி நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நாளில் உணவும் உறைவிடமும் தரும் பூமித் தாயின் சக்திகளுக்கு நன்றி சொல்லித் தொடங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, warm flickering brass oil lamps around a sacred stone temple courtyard with crimson hibiscus and turmeric roots, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நிலத்தடி நீரும் மண்ணின் செழிப்பும்",
+      "spoken_tamil": "மண்ணின் செழிப்பு, நிலத்தடி நீர்வளம், உயிர்ச் சமநிலையைக் காப்பவர்கள் நாக தேவதைகளும் வாராஹி அம்பிகையும்தான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, lush green South Indian paddy farmland glistening after gentle rain near an ancient stone temple shrine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குல மரபின் தொடர்ச்சியும் நிலைத்தன்மையும்",
+      "spoken_tamil": "பூமி வளத்திற்கும் குல மரபின் தொடர்ச்சிக்கும் ஆதாரமான இத்தெய்வங்களை வணங்கினால் அச்சமற்ற நிலைத்தன்மை கிட்டும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, sacred peepal courtyard adorned with fresh turmeric paste, kumkumam, and warm glowing clay oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பூமித் தாயைக் காத்த மகா வராக சக்தி",
+      "spoken_tamil": "புராண வரலாற்றில், கடலுக்குள் மறைக்கப்பட்ட பூமித் தாயை மீட்டு மீண்டும் நிலைநிறுத்திய தெய்வீக ஆற்றலே வராகமும் வாராஹி சக்தியுமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, classical carved stone temple relief showing sacred Boar form raising the Earth gracefully above cosmic ocean waves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "லலிதா பரமேசுவரியின் படைத் தலைவி வாராஹி",
+      "spoken_tamil": "அன்னை லலிதா பரமேசுவரியின் படைத் தலைவியாக நின்று தர்மம் காக்கும் வாராஹி அம்பிகை, அடியவர்களின் அச்சத்தையும் எதிர்ப்பையும் போக்குபவள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene dark granite sculpture of Goddess Varahi adorned with red lotus garlands and antique temple gold ornaments, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பூமியைத் தாங்கும் ஆதிசேஷனும் நாகராஜரும்",
+      "spoken_tamil": "பூமண்டலத்தைத் தாங்கும் ஆதிசேஷனும் வாசுகியும் ஈசன் திருமேனியிலும் திருமால் திருவடியிலும் இருந்து உயிர்களின் சமநிலையைக் காக்கின்றனர்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient carved granite Naga stones anointed with turmeric and sandalwood paste beneath a twilight peepal canopy, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவில் துயில் கொள்ளாத காவல் தாய்",
+      "spoken_tamil": "பஞ்சமி நாளில் வாராஹியையும் நாகராஜரையும் நினைத்து நன்றி சொன்னால், இரவும் பகலும் நம் குடும்பத்திற்குத் தெய்வக் காவல் துணை நிற்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, tranquil South Indian Amman temple corridor lit by warm rows of brass lamps at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மண்ணை மாசுபடுத்திய பூமி மற்றும் வேளாண் கடன்",
+      "spoken_tamil": "முதலாவதாக, நிலத்தையும் இயற்கை வளங்களையும் மாசுபடுத்திய பூமி, வேளாண்மைக் கடனும் உயிரினங்களுக்கான பூத தோஷமும் தணிகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, fertile dark earth, golden grain sheaves, and clean brass water pot beside a temple stone plinth, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தலைமுறைத் தொடர்ச்சியும் குலக் கடன்களும்",
+      "spoken_tamil": "இரண்டாவதாக, தலைமுறைத் தொடர்ச்சியின் வம்சாவளிக் குலக் கடன்களும் நாக தோஷத்தால் வரும் குடும்பத் தாமதங்களும் நன்றி வழிபாட்டால் சமனப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, glowing earthen lamps placed respectfully around sacred temple peepal roots at evening, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நில வழக்குகளும் மன அச்சமும் நீங்கும் வழி",
+      "spoken_tamil": "மூன்றாவதாக, காரணமில்லாத மன அச்சம், நிலம் சார்ந்த வழக்குகள், மறைமுகப் பகைமையால் வரும் மன உளைச்சல் நீங்கித் துணிவு பிறக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, peaceful home prayer room with turmeric roots, red hibiscus blossoms, and steady ghee flame, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உழவர்களையும் உணவையும் போற்றும் நன்றி",
+      "spoken_tamil": "உழவர்களின் உழைப்பைப் போற்றி உணவைத் துளியும் வீணாக்காமல் உண்டாலே, வாராஹி அன்னையின் அருள் இல்லத்தில் நிலைத்திருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, clean traditional brass plate with warm steamed rice and fresh plantain leaf in soft evening lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வாராஹி நாகராஜர் நன்றி மூல மந்திரம்",
+      "spoken_tamil": "இன்று அமைதியாகச் சொல்ல வேண்டிய நன்றி மந்திரம்... ஓம் அனந்தாய நாகராஜாய நமஹ... ஓம் ஐம் கிளௌம் மஹாவாராஹ்யை நமஹ.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of glowing mahua-oil lamp beside red hibiscus, turmeric root, and kumkumam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அபிராமி பட்டரின் பஞ்சமி அந்தாதித் துதி",
+      "spoken_tamil": "இதோடு, அபிராமி பட்டர் அபிராமி அந்தாதியின் எழுபத்தேழாவது பாடலாக வாராஹியைப் போற்றிப் பாடிய துதியைச் சேர்ந்து சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient palm-leaf manuscript resting neatly beside warm brass oil lamps and crimson flower petals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பயிரவி பஞ்சமி பாசாங்குசை பஞ்ச பாணி",
+      "spoken_tamil": "பயிரவி பஞ்சமி பாசாங்குசை பஞ்ச பாணி வஞ்சர், உயிர்அவி உண்ணும் உயர்சண்டி காளி ஒளிரும் கலா, வயிரவி மண்டலி மாலினி சூலி வராகி என்றே, செயிர்அவி நான்மறை சேர்திரு நாமங்கள் செப்புவரே.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, radiant sacred sanctum presence of Goddess Varahi Ambikai adorned in golden silk and red floral garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நான்மறை போற்றும் அன்னையின் திருநாமப் பொருள்",
+      "spoken_tamil": "நான்கு வேதங்களும் போற்றும் அம்பிகையின் திருநாமங்களை ஓதுபவர்களின் வம்சத் தடைகளும் பூமி சார்ந்த கடன்களும் நீங்கும் என்பதே பொருள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene temple hall illuminated by warm brass kuthuvilakku lamps and fragrant camphor smoke, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பஞ்சமி மாலை இலுப்பை எண்ணெய் தீபம்",
+      "spoken_tamil": "பஞ்சமி மாலை வேளையில் இலுப்பை எண்ணெய் அல்லது நெய் தீபம் ஏற்றி, செம்மலரும் மஞ்சள் கிழங்கும் வைத்து வாராஹி அன்னையைப் போற்றுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional twilight household altar with glowing mahua-oil brass lamp, whole turmeric roots, and red hibiscus, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நாகர் சந்நிதிப் பேணலும் ஒன்பது முறை பாராயணமும்",
+      "spoken_tamil": "அரசமரத்தடி நாகர் சந்நிதியையோ வீட்டின் பூஜை இடத்தையோ தூய்மையாகப் பேணி, அபிராமி அந்தாதிப் பாடலை ஒன்பது முறை ஓதுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, clean serene peepal courtyard and stone shrine lit softly by golden evening lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உணவு வீணாக்காமையும் எறும்புகளுக்கு மாவும்",
+      "spoken_tamil": "உணவைச் சிறிதும் வீணாக்காமல் உண்டு, மண்ணில் வாழும் எறும்பு உள்ளிட்ட சிறு உயிர்களுக்குப் பச்சரிசி மாவு இடுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, delicate traditional raw rice flour kolam drawn cleanly on courtyard earth with tiny ants beside morning dew, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வாராஹி நாகராஜர் காப்பு ஆசி",
+      "spoken_tamil": "நாகராஜர் மற்றும் வாராஹி அம்பிகையின் அருளால் உங்கள் குடும்பத்தில் துணிவும் வளமும் நிறையட்டும். வாழ்க வளமுடன். ஓம் சக்தி.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, majestic South Indian Devi temple gopuram glowing peacefully beneath twilight stars, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

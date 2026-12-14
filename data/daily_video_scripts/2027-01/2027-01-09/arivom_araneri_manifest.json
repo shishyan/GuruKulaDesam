@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-09",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "அப்பூதி அடிகளின் குருபக்தி",
+  "temple_name_ta": "அப்பூதி அடிகளின் குருபக்தி",
+  "temple_name_en": "Arivom Araneri (2027-01-09)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • அப்பூதி அடிகளின் குருபக்தி",
+  "intro_blessing_ta": "திருநாவுக்கரசர் அருளும் திருவடி நிழலும் போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "அப்பூதி அடிகளின் குருபக்தி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-09)",
+  "wikimedia_search_queries": [
+    "Thingalur Kailasanathar Temple Chandran Sthalam"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திங்களூர் அப்பூதி அடிகளின் குருபக்தி",
+      "callout": "திங்களூர் அப்பூதி அடிகளின் குருபக்தி",
+      "caption": "திங்களூர் அப்பூதி அடிகளின் குருபக்தி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "நிறைந்த விருந்தோம்பலும் வந்த சோதனையும்",
+      "callout": "நிறைந்த விருந்தோம்பலும் வந்த சோதனையும்",
+      "caption": "நிறைந்த விருந்தோம்பலும் வந்த சோதனையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருப்பதிகத்தின் வலிமையும் உயிர் மீட்சியும்",
+      "callout": "திருப்பதிகத்தின் வலிமையும் உயிர் மீட்சியும்",
+      "caption": "திருப்பதிகத்தின் வலிமையும் உயிர் மீட்சியும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நல்லோரைப் போற்றும் குடும்பப் பண்பாடு",
+      "callout": "நல்லோரைப் போற்றும் குடும்பப் பண்பாடு",
+      "caption": "நல்லோரைப் போற்றும் குடும்பப் பண்பாடு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அப்பூதி அடிகளின் குருபக்தி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், அப்பூதி அடிகளின் குருபக்தி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic moonlight and early dawn meeting over Thingalur Kailasanathar Temple tower in Cauvery delta, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஐந்துஆம் நாள், சனிக்கிழமை. வளர்பிறை துவிதியை திதியும் உத்திராடம் நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian temple entrance with fresh earthen water pots resting on cool shaded stone benches, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "காணாமலே கொண்ட ஆழ்ந்த குருபக்தி",
+      "spoken_tamil": "திருநாவுக்கரசர் திருவடி போற்றி! நேரில் ஒருமுறை கூடக் காணாமலே, பெருமைகளைக் கேட்டு ஒருவர் மீது கொண்ட குருபக்திக்குச் சிகரம் அப்பூதி அடிகள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene Chola temple corridor with carved stone pillars and an earthen water charity kiosk glowing in morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "எங்கும் திருநாவுக்கரசு என்ற பெயர்",
+      "spoken_tamil": "திங்களூரில் வாழ்ந்த அப்பூதி அடிகள், தாம் அமைத்த தண்ணீர்ப்பந்தல், சத்திரம், குளம், பிள்ளைகளுக்குக் கூட திருநாவுக்கரசு என்றே பெயர் சூட்டினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic cool thatched South Indian roadside shade pavilion with terracotta water pots ready to quench travelers thirst, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திங்களூருக்கு வந்த அப்பர் பெருமான்",
+      "spoken_tamil": "ஒருநாள் திருநாவுக்கரசரே திங்களூர் வழியாக வந்தபோது, தன் பெயரில் தண்ணீர்ப்பந்தல் இருப்பதைக் கண்டு வியந்து அப்பூதி அடிகள் இல்லத்திற்கு எழுந்தருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic revered elderly Saivite saint holding a traditional wooden uzhavarappadai hoe walking along a palm-lined village lane, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அப்பூதி அடிகளின் ஆனந்தக் கண்ணீர்",
+      "spoken_tamil": "வாசலில் நின்றவர் தம் குருநாதர் எனத் தெரிந்ததும் அப்பூதி அடிகளும் குடும்பத்தினரும் தரையில் விழுந்து வணங்கி, திருவமுது அருந்த வேண்டினர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic joyous South Indian family welcoming an honoured saint at their traditional wooden threshold with brass vessels of water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "வாழைத் தோட்டத்தில் நேர்ந்த துயரம்",
+      "spoken_tamil": "குருநாதருக்குப் படைக்க வாழை இலை அறுத்து வர மூத்த மகன் திருநாவுக்கரசை அனுப்பினர். அங்குத் தோட்டத்தில் இருந்த நச்சுப் பாம்பு பாலகனைக் கடித்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic lush green South Indian plantain banana grove swaying gently under bright morning sunbeams, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "துயரை மறைத்த தியாக விருந்தோம்பல்",
+      "spoken_tamil": "மகன் உயிரிழந்ததைக் கண்ட பெற்றோர், குருநாதர் உணவுண்பதற்குத் தடையாக இருக்கக் கூடாது எனத் துயரத்தை மறைத்து உடலைப் பாயில் மூடி வைத்தனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic solemn dimly lit inner courtyard where serene parents quietly hold back tears with utmost devotion and composure, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இறைவன் உணர்த்திய உண்மை",
+      "spoken_tamil": "மகனையும் அழைக்குமாறு திருநாவுக்கரசர் கேட்டபோது அப்பூதி அடிகள் தயங்கினார். குருநாதர் ஞானத்தால் உண்மை அறிந்து பாலகன் கிடந்த இடத்திற்கு ஓடினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic compassionate elderly saint kneeling thoughtfully in a calm courtyard beside a clean traditional reed mat, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஒன்று கொலாம் திருப்பதிகம்",
+      "spoken_tamil": "அன்பனின் குருபக்தி கண்டு உருகிய திருநாவுக்கரசர், ஒன்று கொலாம் எனத் திருப்பதிகம் பாடிச் சிவபெருமானிடம் இறைஞ்சித் திருநீறு பூசினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic saintly hands applying pure white sacred ash vibhuti while radiant golden spiritual aura illuminates the courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தூங்கி எழுந்தது போல் எழுந்த பாலகன்",
+      "spoken_tamil": "திருப்பதிகத்தின் அருளால் விஷம் நீங்கி, இறந்த பாலகன் தூக்கத்திலிருந்து விழிப்பது போல எழுந்து நின்று அனைவரையும் வணங்கினான். ஊரே மகிழ்ந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic joyful young South Indian boy waking up healthy with bright eyes surrounded by relieved tearful parents and saint, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருநாவுக்கரசர் செய்த குரு அருள்",
+      "spoken_tamil": "தன் பெயரால் பொதுநலத் தொண்டு செய்த அப்பூதி அடிகள் இல்லத்தில் அமுதுண்டு, அக்குடும்பத்திற்கு அழியாத சிவானந்தப் பேற்றை அருளினார் அப்பர் பெருமான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene traditional South Indian dining hall illuminated by soft oil lamps as a revered guest blesses the household, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நல்லோரைப் போற்றும் குருபக்தி",
+      "spoken_tamil": "இக்கதை சொல்லும் உயர்ந்த பாடம் இதுதான். நல்ல குருநாதர்களையும் சான்றோர்களையும் மதிக்கவும் போற்றவும் தெரிந்த குடும்பம் ஒருபோதும் கெடாது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic neatly arranged sacred Tamil spiritual books beside brass oil lamps and fresh jasmine flowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குழந்தைகளுக்குச் சொல்லும் நல்ல பெயரும் பண்பும்",
+      "spoken_tamil": "வீட்டில் பெரியவர்களின் நற்பண்புகளை நினைவுகூர்ந்து குழந்தைகளுக்குக் கதைகளாகச் சொல்லும்போது, அடுத்த தலைமுறையிலும் நல்லொழுக்கம் தானாகத் தழைக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic grandfather sitting on a traditional wooden porch swing narrating devotional stories to attentive young grandchildren, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நன்றி மறவாத விருந்தோம்பல்",
+      "spoken_tamil": "நமது வீட்டிற்கு வரும் விருந்தினர்களிடம் மனக்கவலைகளைக் காட்டி முகம் சுளிக்காமல், இன்முகத்தோடு நீர் கொடுத்து உபசரிப்பதே தமிழ் மரபாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm brass tumbler of cool drinking water and cardamom tea placed courteously on a carved wooden tray, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சமுதாயத் தொண்டில் சுயநலமின்மை",
+      "spoken_tamil": "தண்ணீர்ப்பந்தல் அமைத்தது போல, நம் பெயர் வர வேண்டும் என்ற ஆசை இல்லாமல் பிறருக்குப் பயன்படும் பொதுநல உதவிகள் செய்வதே மனத்திற்குப் பெருமை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean stone rest bench beneath a sprawling shady tree along a peaceful South Indian temple village path, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய இன்முக உபசரிப்புப் பயிற்சி",
+      "spoken_tamil": "இன்று நம் வீட்டிற்கு வருபவர்களையோ தாகத்தோடு வரும் உழைப்பாளிகளையோ சிரித்த முகத்துடன் வரவேற்றுத் தண்ணீரும் சிற்றுண்டியும் கொடுத்து உபசரிப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic smiling South Indian host offering cool earthen-pot water in a clean brass cup at a sunlit doorway, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆசிரியருக்கும் பெற்றோருக்கும் நன்றி",
+      "spoken_tamil": "அதோடு நமக்குப் பாடம் கற்றுக் கொடுத்த ஆசிரியர்கள் மற்றும் நல்வழி காட்டிய பெரியோர்களை இன்று மனதார நினைத்து நன்றி செலுத்துவோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional garland of fragrant tulsi and white jasmine flowers resting gently on a carved stone pedestal, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திங்களூர் கைலாசநாதர் திருக்கோவில்",
+      "spoken_tamil": "கும்பகோணம் அருகிலுள்ள திங்களூர் கைலாசநாதர் திருக்கோவிலுக்குச் சென்று, அங்கு அப்பூதி அடிகள் பெருமையைப் போற்றி வழிபட்டு வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene view of Thingalur Kailasanathar Temple gopuram framed by lush green fields and glowing sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "நல்லோரைப் போற்றும் குருபக்தியும் இன்முக விருந்தோம்பலும் நம் இல்லத்தைக் காக்கும் கேடயமாகும். அனைவரும் நலமும் வளமும் பெற்று வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic glowing evening temple lamps reflected in calm sacred tank waters beneath a luminous crescent moon, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

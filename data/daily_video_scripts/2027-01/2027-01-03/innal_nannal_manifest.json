@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-03_mannargudi_rajagopalaswamy",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "மன்னார்குடி இராஜகோபாலசுவாமி",
+  "temple_name_ta": "மன்னார்குடி அருள்மிகு இராஜகோபாலசுவாமி திருக்கோயில்",
+  "temple_name_en": "Rajagopalaswamy Temple, Mannargudi",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • மன்னார்குடி இராஜகோபாலசுவாமி",
+  "intro_blessing_ta": "ஓம் நமோ பகவதே வாசுதேவாய! தட்சிண துவாரகை இராஜகோபாலன் அருளால் வாழ்வில் இனிமையும் செல்வமும் பெருகட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "மன்னார்குடி இராஜகோபாலசுவாமி திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-03)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Rajagopalaswamy_temple,_Mannargudi",
+  "wikimedia_search_queries": [
+    "Rajagopalaswamy Temple Mannargudi Haridra Nadhi"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வித்யா இராஜகோபாலன் வெண்ணெய் அலங்கார தரிசனம்!",
+      "callout": "வித்யா இராஜகோபாலன் வெண்ணெய் அலங்கார தரிசனம்!",
+      "caption": "வித்யா இராஜகோபாலன் வெண்ணெய் அலங்கார தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "மன்னார்குடி ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "callout": "மன்னார்குடி ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "caption": "மன்னார்குடி ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தரிசன வழிகாட்டி & ஹரித்ரா நதிப் பயணத் தடம்!",
+      "callout": "தரிசன வழிகாட்டி & ஹரித்ரா நதிப் பயணத் தடம்!",
+      "caption": "தரிசன வழிகாட்டி & ஹரித்ரா நதிப் பயணத் தடம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "வடுவூர் கோதண்டராமர் & திருவாரூர் துணைத் தலங்கள்!",
+      "callout": "வடுவூர் கோதண்டராமர் & திருவாரூர் துணைத் தலங்கள்!",
+      "caption": "வடுவூர் கோதண்டராமர் & திருவாரூர் துணைத் தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மன்னார்குடி • தட்சிண துவாரகை திருத்தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், மன்னார்குடி அருள்மிகு இராஜகோபாலசுவாமி திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, towering colorful sixteen-gopuram temple skyline of Rajagopalaswamy Temple Mannargudi rising above lush palms in soft golden morning rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பங்குனி, ரோகிணி & கிருஷ்ண ஜெயந்திப் பெருமை!",
+      "spoken_tamil": "இன்று மார்கழி பத்தொன்பதுஆம் நாள், ஞாயிற்றுக்கிழமை. தேய்பிறை ஏகாதசி திதியும் விசாகம் நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். பங்குனி, ரோகிணி, கிருஷ்ண ஜெயந்தி மற்றும் ஏகாதசி நாட்களில் தட்சிண துவாரகையான மன்னார்குடி பெருமாளை வணங்குவது குடும்ப ஒற்றுமை தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, expansive Haridra Nadhi temple tank at Mannargudi with central stone mandapam reflecting golden morning clouds in calm sacred water, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஆயர் கோலத்தில் அருளும் வித்யா இராஜகோபாலன்!",
+      "spoken_tamil": "சண்டபத்ர, பிருகு முனிவர்களின் தவத்திற்கு இரங்கி மகாவிஷ்ணு கோபால கிருஷ்ணனாகத் தோன்றிய தலம் இது. குலோத்துங்க சோழனும் நாயக்கர்களும் போற்றிய ஆலயம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornate granite pillared hall inside Rajagopalaswamy temple lit by warm rows of brass lamps and fresh flower festoons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஹரித்ரா நதித் திருக்குளமும் செங்கமலத்தாயாரும்!",
+      "spoken_tamil": "இருபத்து மூன்று ஏக்கர் பரப்பளவிலான பிரம்மாண்ட ஹரித்ரா நதித் திருக்குளமும், செங்கமலத்தாயார் சந்நிதியும் இக்கோயிலின் தனிச்சிறப்பாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient stone steps descending into the vast glassy reflective Haridra Nadhi tank surrounded by carved pillared pavilions, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பரவாசுதேவர் & வித்யா இராஜகோபாலன் திருமஞ்சனம்!",
+      "spoken_tamil": "மூலவர் பரவாசுதேவருக்கும் உற்சவர் வித்யா இராஜகோபாலனுக்கும் நாள்தோறும் பால், தயிர், தேன் மற்றும் சந்தனத்தால் திருமஞ்சனம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ceremonial bronze vessels holding fresh milk, honey, and sandalwood paste arranged beside lotus buds in granite mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மனதைக் கவரும் வெண்ணெய் தாழி அலங்காரம்!",
+      "spoken_tamil": "வித்யா இராஜகோபாலசுவாமிக்குச் சமர்ப்பிக்கப்படும் வெண்ணெய் தாழி அலங்கார தரிசனம் காண்போரின் மனதைப் பக்தியில் ஆழ்த்தும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden brass pot filled with pure white churned butter crowned with tulsi leaves and jasmine garland before warm sanctum light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "செங்கமலத்தாயார் வெள்ளித் திருமஞ்சனச் சிறப்பு!",
+      "spoken_tamil": "செங்கமலத்தாயாருக்குப் பட்டுப் புடவை, தங்க ஆபரணங்கள், தாமரை மலர் மாலைகள் சாத்தி வெள்ளிக்கிழமைகளில் சிறப்புப் பூஜை நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, glowing Devi shrine draped in crimson and gold silk garments with fresh pink lotus blossoms and brass kuthuvilakku, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பங்குனிப் பிரம்மோற்சவம் & தெப்பத் திருவிழா!",
+      "spoken_tamil": "பங்குனிப் பிரம்மோற்சவத்தில் பதினெட்டு நாட்கள் வெண்ணெய்த்தாழி உற்சவம், கருட சேவை, ஹரித்ரா நதித் தெப்ப விழா வெகு சிறப்பாக நடைபெறும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, illuminated traditional wooden float mandapam on calm temple waters surrounded by glowing ghee lamps at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் பன்னிரண்டு முப்பது • மாலை நான்கு முப்பது முதல் எட்டு முப்பது!",
+      "spoken_tamil": "திருக்கோயில் நடை காலை ஆறு மணியிலிருந்து பன்னிரண்டு முப்பது வரையும், மாலை நான்கு முப்பதிலிருந்து இரவு எட்டு முப்பது வரையும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sunlit grand stone doorway and towering rajagopuram of Mannargudi temple welcoming morning devotees, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "விஸ்வரூப தரிசனமும் உச்சிக்கால பூஜையும்!",
+      "spoken_tamil": "காலை ஆறு மணிக்கு விஸ்வரூப தரிசனமும், எட்டு முப்பதுக்குக் காலசந்தி பூஜையும், நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்கால பூஜையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm daylight streaming across sculpted Nayak period stone columns and golden flagstaff inside temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சை & அர்த்தஜாம ஏகாந்த சேவை!",
+      "spoken_tamil": "மாலை ஐந்து முப்பதுக்குச் சாயரட்சை பூஜையும், இரவு எட்டு பதினைந்துக்கு அர்த்தஜாம பூஜையும் ஏகாந்த சேவையும் நடத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil evening corridor glowing with rows of oil lamps and soft incense smoke under carved granite ceilings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பக்தர்கள் வழிபடும் ஆயிரங்கால் மண்டப தரிசனம்!",
+      "spoken_tamil": "பிரம்மாண்டப் பிரகாரங்களையும் ஆயிரங்கால் மண்டப சிற்பங்களையும் கண்டு தரிசிப்பதே கண்களுக்குப் பெருவிருந்தாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, expansive sculpted granite thousand-pillared hall of Mannargudi temple illuminated by warm amber lantern glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கட்டணமில்லாத் தரிசனமும் உபயப் பதிவும்!",
+      "spoken_tamil": "பக்தர்கள் கட்டணமின்றிப் பொது வரிசையில் தரிசிக்கலாம். வெண்ணெய்த்தாழி உபயம், சகஸ்ரநாம அர்ச்சனைகளைக் கோயில் அலுவலகத்தில் பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional carved wooden temple administrative mandapam adorned with mango leaf toranam and brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மன்னார்குடி இரயில் & பேருந்து நிலையத் தொடர்பு!",
+      "spoken_tamil": "மன்னார்குடி இரயில் நிலையம் இரண்டு கிலோமீட்டரிலும், பேருந்து நிலையம் ஒரு கிலோமீட்டரிலும் அமைந்துள்ளன. தஞ்சாவூர், திருவாரூரிலிருந்து தொடர் பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful Cauvery delta road lined with green paddy fields and coconut palms leading toward Mannargudi temple spire, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருச்சி விமான நிலையப் பயண வழிகாட்டி!",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையத்திலிருந்து தொண்ணூற்றைந்து கிலோமீட்டர் தொலைவில் மன்னார்குடி அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, golden morning sunlight shimmering over rural Tamil Nadu canal and green fields along the Thanjavur Mannargudi route, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வெண்ணெய் பிரசாதமும் பாரம்பரிய உடை மரபும்!",
+      "spoken_tamil": "ஆலயத்திற்குள் வேட்டி, புடவை உள்ளிட்ட பாரம்பரிய உடையில் சென்று, கருட ஸ்தம்பம் வணங்கித் தரிசிப்பது சிறப்பு.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tall gilded Garuda Stambha pillar standing proudly in front of ornate stone pavilion against clear morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வடுவூர் அருள்மிகு கோதண்டராமர் திருக்கோயில்!",
+      "spoken_tamil": "பதினான்கு கிலோமீட்டரில் உள்ள வடுவூர் கோயிலில் தட்சிண அயோத்தி இராமபிரான், சீதை, இலக்குவன், அனுமன் சிற்ப அழகு வியக்க வைக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, graceful South Indian temple tower and serene stone mandapam of Vaduvur Kothandaramar temple amidst lush greenery, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருவாரூர் அருள்மிகு தியாகராஜசுவாமி திருக்கோயில்!",
+      "spoken_tamil": "இருபத்தெட்டு கிலோமீட்டரில் உள்ள திருவாரூரில் ஆழித்தேர் பெருமையும் கமலாலயத் திருக்குளமும் தியாகேசர் அஜபா நடனமும் பிரசித்தி பெற்றவை.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand brick and granite temple tower of Thiruvarur overlooking vast sacred Kamalalayam tank at sunset, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலசந்தி நேர தரிசனப் பரிந்துரை!",
+      "spoken_tamil": "காலை எட்டு முதல் பத்து மணிக்குள் சென்றால் காலசந்தி பூஜையையும் செங்கமலத்தாயார் மற்றும் ஹரித்ரா நதி தரிசனத்தையும் அமைதியாகப் பெறலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful morning sunlight filtering across sculpted stone courtyard of Mannargudi temple with blooming lotus pond, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "இராஜகோபாலன் அருளால் வாழ்வில் வளம்!",
+      "spoken_tamil": "வித்யா இராஜகோபாலசுவாமியும் செங்கமலத்தாயாரும் உங்கள் குடும்பத்தில் மகிழ்ச்சியும் வளமும் அருளட்டும். கோவிந்தா, கோவிந்தா.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, radiant evening twilight sky above Mannargudi Rajagopalaswamy temple spires glowing with sacred oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

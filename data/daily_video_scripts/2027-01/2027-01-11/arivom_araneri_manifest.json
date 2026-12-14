@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-11",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "இயற்பகை நாயனாரின் நம்பிக்கை",
+  "temple_name_ta": "இயற்பகை நாயனாரின் நம்பிக்கை",
+  "temple_name_en": "Arivom Araneri (2027-01-11)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • இயற்பகை நாயனாரின் நம்பிக்கை",
+  "intro_blessing_ta": "காவிரிப்பூம்பட்டினம் சாயாவனப் பெருமான் திருவடி போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "இயற்பகை நாயனாரின் நம்பிக்கை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-11)",
+  "wikimedia_search_queries": [
+    "Poompuhar Sayavaneswarar Temple Chayavanam Mayiladuthurai"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பூம்புகார் இயற்பகையாரின் கொடைத்திறம்",
+      "callout": "பூம்புகார் இயற்பகையாரின் கொடைத்திறம்",
+      "caption": "பூம்புகார் இயற்பகையாரின் கொடைத்திறம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "வந்த முதிய அடியாரும் வியத்தகு சோதனையும்",
+      "callout": "வந்த முதிய அடியாரும் வியத்தகு சோதனையும்",
+      "caption": "வந்த முதிய அடியாரும் வியத்தகு சோதனையும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பற்று நீங்கிய நம்பிக்கையும் இறை தரிசனமும்",
+      "callout": "பற்று நீங்கிய நம்பிக்கையும் இறை தரிசனமும்",
+      "caption": "பற்று நீங்கிய நம்பிக்கையும் இறை தரிசனமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "பற்றற்ற உதவியும் மன அமைதியும்",
+      "callout": "பற்றற்ற உதவியும் மன அமைதியும்",
+      "caption": "பற்றற்ற உதவியும் மன அமைதியும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இயற்பகை நாயனாரின் நம்பிக்கை",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், இயற்பகை நாயனாரின் நம்பிக்கை என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden sunrise over the historic coastal temple of Sayavaneswarar near Poompuhar framed by palm trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஏழுஆம் நாள், திங்கட்கிழமை. வளர்பிறை திருதியை திதியும் அவிட்டம் நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic river Cauvery meeting the peaceful sea at Poompuhar dawn with soft golden reflections on gentle waves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "உலக இயல்புக்கு மாறான பெருங்கொடை",
+      "spoken_tamil": "சாயாவனப் பெருமான் திருவடி போற்றி! காவிரிப்பூம்பட்டினத்தில் வணிகம் செய்த நாயனார், உலக வழக்கத்திற்கு மாறான பெருங்கொடை கொண்டதால் இயற்பகையார் எனப் போற்றப்பட்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic bustling ancient maritime Tamil port town courtyard in warm morning light with spice sacks and brass balance scales, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இல்லை எனச் சொல்லாத நல்வாழ்வு",
+      "spoken_tamil": "சிவனடியார்கள் எதைக் கேட்டாலும் இல்லை என்று சொல்லாமல் மனமகிழ்ச்சியோடு கொடுக்கும் விரதம் பூண்டிருந்தார். மனைவியும் அந்தத் தொண்டில் முழுத் துணை நின்றார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene merchant couple offering silk garments and brass vessels cheerfully to wandering Shaivite pilgrims, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முதிய அந்தணர் வடிவில் வந்த சிவன்",
+      "spoken_tamil": "இவர்களது ஆழ்ந்த நம்பிக்கையை உலகுக்குக் காட்டத் திருவுளம் கொண்ட சிவபெருமான், முதிய அந்தணர் வேடம் பூண்டு இயற்பகையாரின் மாளிகை வாயிலில் வந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic elderly radiant Brahmin pilgrim carrying a wooden staff and sacred water kamandalu standing at an ornate doorway, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "எவரும் கேட்கத் துணியாத கோரிக்கை",
+      "spoken_tamil": "உங்கள் மனைவியையே எனக்குத் துணைக்குத் தர வேண்டும் என முதிய அடியார் கேட்டதும், அருகில் இருந்தவர்கள் அனைவரும் அதிர்ச்சியில் உறைந்தனர்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sunlit ancient wooden pillared hall where guests look astonished while a calm devotee listens with steady devotion, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சிறிதும் கலங்காத நம்பிக்கை",
+      "spoken_tamil": "இயற்பகையார் இமைப்பொழுதும் தயங்கவில்லை. அடியாரின் விருப்பமே சிவனின் ஆணை எனக் கருதி, கலங்காமல் சம்மதித்து மனைவியையும் உடன் அனுப்பினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm South Indian noble devotee bowing peacefully with folded hands as sunlight beams softly across the courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உறவினர்களின் எதிர்ப்பும் வீரப் பாதுகாப்பும்",
+      "spoken_tamil": "உறவினர்கள் கோபத்தோடு வழிமறித்தபோது, அடியாருக்குப் பாதுகாப்பாக வாள் ஏந்திச் சென்ற இயற்பகையார் அனைவரையும் விலக்கி வழிவிட்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic dusty village forest path near Sayavanam shaded by ancient banyan trees with a calm protector standing firm, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மறைந்த அடியாரும் தோன்றிய பேரருளும்",
+      "spoken_tamil": "ஊர் எல்லையைக் கடந்ததும் அடியார் இயற்பகையாரைத் திரும்பிப் போகச் சொன்னார். திரும்பி நடந்த நொடியில் முதியவர் இயற்பகையாரே வா என அழைத்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden sunset light filtering through tall temple grove trees as a soft divine glow spreads across the path, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இடப வாகனத்தில் எழுந்தருளிய சிவன்",
+      "spoken_tamil": "பதறித் திரும்பி ஓடிவந்த இயற்பகையார், அங்கே வெண்ணிற இடப வாகனத்தில் உமாதேவியுடன் சிவபெருமான் காட்சியளிப்பதைக் கண்டு ஆனந்தக் கண்ணீர் வடித்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic celestial vision of Lord Shiva and Goddess Parvati seated on radiant white Nandi bull shining in golden sky clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அகங்காரம் வென்ற ஆன்மிகப் பேறு",
+      "spoken_tamil": "எனது என்னுடையது என்ற அகங்காரப் பற்றை முற்றிலும் களைந்து இறைவனை நம்பிய இயற்பகையாருக்கும் துணைவியாருக்கும் அழியாத முக்திப் பேறு கிட்டியது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene flower-covered temple steps illuminated by dozens of flickering brass lamps at peaceful twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இறை நம்பிக்கையின் வலிமை",
+      "spoken_tamil": "இயற்பகையாரின் மனைவியும் கலங்காமல் இறைவன் மேல் நம்பிக்கை வைத்ததாலேயே, உலக வரலாற்றில் நிகரற்ற தியாகத் தம்பதியராகப் போற்றப்படுகிறார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred stone shrine of Sayavaneswarar garlanded with fragrant jasmine and red hibiscus flowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பற்றுகளைக் குறைக்கும் மனப் பயிற்சி",
+      "spoken_tamil": "இக்கதை சொல்லும் ஆழமான அறம் இதுதான். பொருட்களின் மீதும் உறவுகளின் மீதும் நாம் வைத்திருக்கும் இறுக்கமான பிடிப்பைச் சற்றுத் தளர்த்த வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic minimalist clean South Indian meditation room with a single woven mat and warm golden lamp light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அன்பும் நம்பிக்கையும் நிறைந்த இல்லம்",
+      "spoken_tamil": "சுற்றியுள்ளவர்களை உடைமையாகப் பார்க்காமல், அவர்களின் நலனுக்காக விட்டுக்கொடுக்கும் மனப்பக்குவம் இருந்தால் குடும்பத்தில் சண்டைகள் குறையும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil home veranda overlooking a sunny courtyard garden where two brass lamps glow gently, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இல்லை என்று சொல்லாத உதவும் குணம்",
+      "spoken_tamil": "பணியிலோ அண்டை வீட்டிலோ யாராவது உதவி கேட்டு வந்தால், தட்டிக்கழிக்காமல் நம்மால் முடிந்த சிறிய உதவியாவது செய்ய முன்வர வேண்டும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic neighborly South Indian courtyard scene with fresh fruits and home staples gifted respectfully in woven baskets, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கவலைகளை இறைவனிடம் ஒப்படைத்தல்",
+      "spoken_tamil": "எதிர்காலப் பயம் வரும்போது, என் கடமையைச் சரியாகச் செய்கிறேன் பலனை இறைவன் பார்த்துக்கொள்வான் என்ற நம்பிக்கையே மன அழுத்தத்தை நீக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm ocean waves gently touching smooth sandy shores at Poompuhar under clear dawn sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய தான தர்மப் பயிற்சி",
+      "spoken_tamil": "இன்று நாம் எடுக்க வேண்டிய எளிய நல்ல பழக்கம் இதுதான். நம் வீட்டில் பயன்படுத்தாத நல்ல உடைகளையோ தேவையற்ற ஒரு பொருளையோ தானம் செய்வோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic neatly folded clean cotton clothes and fresh provisions placed in a cane basket ready for charitable giving, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மனதை இலகுவாக்கும் நன்றி உணர்வு",
+      "spoken_tamil": "தேவைக்கு அதிகமாகச் சேர்த்து வைப்பதை விட, பிறருக்குக் கொடுத்துப் பார்க்கும்போது நம் மனம் இலகுவாகி ஆழ்ந்த அமைதியை அடையும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic gentle white temple doves resting near an ancient carved granite pond railing at golden hour, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பூம்புகார் சாயாவனேசுவரர் திருக்கோவில்",
+      "spoken_tamil": "மயிலாடுதுறை பூம்புகார் அருகே உள்ள சாயாவனேசுவரர் திருக்கோவிலுக்குச் சென்று, இயற்பகை நாயனார் சந்நிதியை மனமுருகித் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic detailed daytime view of Poompuhar Sayavaneswarar Temple gopuram and lush green coconut groves, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "பற்றுகளைக் குறைத்துப் பிறருக்கு உதவும் மனமும் இறை நம்பிக்கையும் இருந்தால் வாழ்வில் என்றுமே அமைதி நிறைந்திருக்கும். அனைவரும் வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden temple tank shimmering under evening twilight sky with peaceful lotus blooms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

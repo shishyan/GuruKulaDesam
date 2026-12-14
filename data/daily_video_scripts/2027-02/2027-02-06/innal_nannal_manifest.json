@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-02-06_oppiliappan_thiruvinnagar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவிண்ணகர் ஒப்பிலியப்பன் கோயில்",
+  "temple_name_ta": "கும்பகோணம் திருவிண்ணகர் அருள்மிகு ஒப்பிலியப்பன் திருக்கோயில்",
+  "temple_name_en": "Sri Oppiliappan Venkatachalapathy Temple, Thirunageswaram, Kumbakonam",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருவிண்ணகர் ஒப்பிலியப்பன் கோயில்",
+  "intro_blessing_ta": "ஓம் நமோ வெங்கடேசாய! ஒப்பிலியப்பன் திருவடிகளே சரணம்!",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருவிண்ணகர் ஒப்பிலியப்பன் கோயில் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-02-06)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Oppiliappan_Temple",
+  "wikimedia_search_queries": [
+    "Oppiliappan Temple Kumbakonam Gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரமும் உப்பில்லா நைவேத்தியமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "உப்பில்லாத் திருவமுதும் திருவோண நட்சத்திர சிறப்புத் திருமஞ்சனமும்!",
+      "callout": "உப்பில்லாத் திருவமுதும் திருவோண நட்சத்திர சிறப்புத் திருமஞ்சனமும்!",
+      "caption": "உப்பில்லாத் திருவமுதும் திருவோண நட்சத்திர சிறப்புத் திருமஞ்சனமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தரிசன நேரமும் பூஜைகளும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "தென் திருப்பதி ஒப்பிலியப்பன் திருக்கோயில் தரிசன நேரங்கள்!",
+      "callout": "தென் திருப்பதி ஒப்பிலியப்பன் திருக்கோயில் தரிசன நேரங்கள்!",
+      "caption": "தென் திருப்பதி ஒப்பிலியப்பன் திருக்கோயில் தரிசன நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பயண வழிகாட்டியும் நியதிகளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திருவிண்ணகர் திருக்கோயில் பயண மற்றும் வழிபாட்டு விதிகள்!",
+      "callout": "திருவிண்ணகர் திருக்கோயில் பயண மற்றும் வழிபாட்டு விதிகள்!",
+      "caption": "திருவிண்ணகர் திருக்கோயில் பயண மற்றும் வழிபாட்டு விதிகள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இணைத் திருத்தலங்களும் நிறைவும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நாச்சியார்கோவில் கல்கருடரும் திருச்சேறை சாரநாதப் பெருமாளும்!",
+      "callout": "நாச்சியார்கோவில் கல்கருடரும் திருச்சேறை சாரநாதப் பெருமாளும்!",
+      "caption": "நாச்சியார்கோவில் கல்கருடரும் திருச்சேறை சாரநாதப் பெருமாளும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவிண்ணகர் ஒப்பிலியப்பன் சிறப்பு வழிகாட்டி!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், கும்பகோணம் திருவிண்ணகர் அருள்மிகு ஒப்பிலியப்பன் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tall sculpted Chola gopuram of Oppiliappan temple near Kumbakonam rising above green coconut groves at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கத் திருநாள் சிறப்பு!",
+      "spoken_tamil": "இன்று தை இருபத்தி மூன்றுஆம் நாள், சனிக்கிழமை. தேய்பிறை அமாவாசை திதியும் திருவோணம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புண்ணிய நாளில், தென் திருப்பதி எனப் போற்றப்படும் கும்பகோணம் திருவிண்ணகர் ஒப்பிலியப்பன் திவ்விய தேசத்தை நாம் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, serene lotus-filled Ahoratra Pushkarini temple tank reflecting the golden morning sky at Thiruvinnagar, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நான்கு ஆழ்வார்களால் பாடப்பெற்ற சோழ நாட்டுத் தலம்!",
+      "spoken_tamil": "பொய்கையாழ்வார், பேயாழ்வார், நம்மாழ்வார் மற்றும் திருமங்கையாழ்வார் ஆகிய நால்வரால் மங்களாசாசனம் செய்யப்பட்ட இத்தலம் காவிரி டெல்டாவின் ஒப்பற்ற திவ்விய தேசமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, ancient Chola granite mandapam pillars illuminated by warm morning light and hanging brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மார்க்கண்டேயர் தவமும் பூமிதேவித் தாயார் திருமணமும்!",
+      "spoken_tamil": "மார்க்கண்டேய முனிவரின் தவத்திற்கிணங்கித் துளசி வனத்தில் தோன்றிய பூமிதேவித் தாயாரை மணந்து, இளங்குமரிக்கு உப்பு சேர்த்துச் சமைக்கத் தெரியாது என்பதால் உப்பில்லாத் திருவமுதை மட்டுமே ஏற்கும் ஒப்பிலியப்பன் இங்கு அருள்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, sacred green tulasi garden shrine within a Chola granite courtyard lit by traditional clay oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாம் ஏகம் சரணம் வ்ரஜ முத்திரை மூலவர்!",
+      "spoken_tamil": "திருமலை வேங்கடவனின் அண்ணனாகப் போற்றப்படும் மூலவர் ஒப்பிலியப்பன், வலது கரத்தில் சரணாகதி வாசகம் பொறித்த அபய முத்திரையுடன் பூமிதேவித் தாயார், மார்க்கண்டேய முனிவர் சமேதராகக் காட்சியளிக்கிறார்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tall standing Venkateswara form deity flanked by Bhudevi and sage Markandeya in golden kavacham and lush tulasi garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருவோணம் மற்றும் ஏகாதசி சிறப்புத் திருமஞ்சனம்!",
+      "spoken_tamil": "மாதந்தோறும் வரும் திருவோண நட்சத்திரம் மற்றும் ஏகாதசி நாட்களில் உற்சவர் பொன்னப்பன் மற்றும் தாயாருக்குப் பால், தயிர், தேன், இளநீர், அஹோராத்ர தீர்த்தம் கொண்டு திருமஞ்சனமும் கருட சேவையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, golden Garuda vahana procession illuminated by flickering torches inside the grand stone prakaram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஒரு சிட்டிகை உப்புமின்றிப் படைக்கப்படும் பிரசாதம்!",
+      "spoken_tamil": "தல வரலாற்று நியதிப்படி இக்கோயிலில் பெருமாளுக்கு நிவேதிக்கப்படும் பொங்கல், அப்பம், தோசை, புளியோதரை எதிலும் ஒரு சிட்டிகை உப்புக்கூடச் சேர்க்கப்படுவதில்லை.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, gleaming brass uruli filled with pure unsalted ghee appam and sweet pongal offerings beside glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நான்கு திருக்கோல சேவையும் தங்கக் கவசமும்!",
+      "spoken_tamil": "நின்றான், இருந்தான், கிடந்தான், நடந்தான் என்ற நான்கு திருக்கோலங்களிலும் நம்மாழ்வாருக்குக் காட்சியளித்த வைபவத்தைப் போற்றித் தங்கக் கவச அலங்காரமும் துளசி மாலை சாத்துப்படியும் நிகழ்த்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, luminous inner sanctum adorned with radiant emerald-ruby jewels, golden crown, and sacred tulasi garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை ஆறு மணிக்கு விஸ்வரூப தரிசனம்!",
+      "spoken_tamil": "இத்திருக்கோயிலில் காலை ஆறு மணிக்கு நடை திறக்கப்பட்டு விஸ்வரூப தரிசனமும் வைகானச ஆகமக் காலசந்தி பூஜையும் முறைப்படி நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, dawn sunlight touching the golden kalasam atop the sanctum vimana of Oppiliappan temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நண்பகல் ஒரு மணி வரை காலைத் தரிசனம்!",
+      "spoken_tamil": "காலை ஏழு மணியிலிருந்து நண்பகல் ஒரு மணி வரை பக்தர்கள் தரிசனம் செய்யலாம். உப்பில்லாத் திருவமுது நிவேதனத்துடன் மதிய நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, quiet sunlit stone corridor of Oppiliappan temple with devotees waiting peacefully in line, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு மணிக்கு நடை திறப்பும் சாயரட்சையும்!",
+      "spoken_tamil": "மாலை நான்கு மணிக்கு மீண்டும் நடை திறக்கப்பட்டு, மாலை ஆறு மணியளவில் சாயரட்சை தீபாராதனையும் திருவோண நாட்களில் சிறப்பு தீப சேவையும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, evening lamps illuminating the carved granite pillars and golden dwajasthambam at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு ஒன்பது மணிக்கு அர்த்தஜாமத் திருக்காப்பு!",
+      "spoken_tamil": "இரவு எட்டு முப்பது மணி வரை தரிசனம் நடைபெற்று, இரவு ஒன்பது மணியளவில் ஏகாந்த நிவேதனத்துடன் திருக்காப்பு இடப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, warm golden oil lamp glow inside the silent stone courtyard under a deep twilight sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பொது தரிசனம், உப்பில்லாப் பிரசாதம் மற்றும் முன்பதிவு!",
+      "spoken_tamil": "இலவசப் பொது தரிசன வரிசையுடன், விரைவு தரிசனம் மற்றும் உப்பில்லா நெய் அப்பம், பொங்கல் பிரசாதச் சீட்டுகள் வளாக கவுண்டரில் கிடைக்கின்றன. அகண்ட தீபம் மற்றும் திருமஞ்சனத்தை இந்து சமய அறநிலையத் துறை இணையதளத்தில் முன்பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, traditional stone mandapam counter displaying brass lamps and pure flower offerings in a serene courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆலய வளாகத்தில் உப்பு உணவு தவிர்க்கும் நியதி!",
+      "spoken_tamil": "திருப்பதிக்குச் செலுத்த வேண்டிய பிரார்த்தனைகளை இத்தலத்திலேயே நிறைவேற்றும் மரபு உள்ளதால், பக்தர்கள் உப்பு கலந்த தின்பண்டங்களைக் கோயிலுக்குள் கொண்டு செல்லாமல் புனித நியதியைக் கடைப்பிடிக்க வேண்டும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, devotees in traditional silk dhotis and sarees walking reverently across clean granite temple flagstones, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருநாகேஸ்வரம் மற்றும் கும்பகோணம் இரயில் நிலையங்கள்!",
+      "spoken_tamil": "திருநாகேஸ்வரம் இரயில் நிலையம் ஒன்றரை கிலோமீட்டர் தொலைவிலும், கும்பகோணம் சந்திப்பு இரயில் நிலையம் ஏழு கிலோமீட்டர் தொலைவிலும் அமைந்துள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian heritage view, emerald paddy fields and swaying coconut palms of Kumbakonam delta leading to the temple gopuram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பேருந்து மற்றும் திருச்சி விமான நிலைய வழி!",
+      "spoken_tamil": "கும்பகோணம் பேருந்து நிலையத்திலிருந்து காரைக்கால் மற்றும் திருநாகேஸ்வரம் பேருந்துகளில் இருபது நிமிடத்தில் அடையலாம். திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையம் நூறு கிலோமீட்டர் தொலைவில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tranquil rural delta road bordered by lush green trees and morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நாச்சியார்கோவில் கல்கருட பகவான் தரிசனம்!",
+      "spoken_tamil": "கும்பகோணத்திலிருந்து பத்து கிலோமீட்டர் தொலைவிலுள்ள நாச்சியார்கோவில் சீனிவாசப் பெருமாள் கோயிலில் வியாழன் மற்றும் திருவோண நாட்களில் கல்கருட பகவானுக்குச் சிறப்பு அபிஷேகம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, majestic carved stone Garuda shrine at Nachiyarkoil illuminated by warm brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஐந்து தாயார்களுடன் அருளும் திருச்சேறை சாரநாதர்!",
+      "spoken_tamil": "காவிரித் தாய்க்குப் பெருமாள் காட்சியளித்த திருச்சேறை சாரநாதப் பெருமாள் கோயிலில், சனிக்கிழமை மற்றும் பூசம் நாட்களில் ஐந்து தாயார்களுடன் பெருமாளுக்குச் சிறப்புத் திருமஞ்சனம் நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, serene Chola Vishnu temple and lotus tank at Thirucherai glowing in soft afternoon light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தென் திருப்பதி யாத்திரையின் முழுப் பலன்!",
+      "spoken_tamil": "திருவிண்ணகர், நாச்சியார்கோவில் மற்றும் திருச்சேறை ஆகிய மூன்று சோழ நாட்டு திவ்விய தேசங்களையும் தரிசிப்பது மன அமைதியையும் குடும்ப ஒற்றுமையையும் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, glowing rows of clay oil lamps lining a sacred Chola granite courtyard at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஒப்பிலியப்பன் பூமிதேவித் தாயார் திருவடிகளே சரணம்!",
+      "spoken_tamil": "மார்க்கண்டேய முனிவர் போற்றிய ஒப்பிலியப்பனும் பூமிதேவித் தாயாரும் நம் அனைவரது வேண்டுதல்களையும் நிறைவேற்றி அருள்பாலிக்கட்டும். ஒப்பிலியப்பன் திருவடிகளே சரணம்!",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, peaceful starry evening above the illuminated rajagopuram of Oppiliappan temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

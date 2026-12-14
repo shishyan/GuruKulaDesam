@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-02-13_thirukoshtiyur_sowmyanarayana",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருக்கோஷ்டியூர் சௌமியநாராயணர்",
+  "temple_name_ta": "திருக்கோஷ்டியூர் அருள்மிகு சௌமியநாராயணப் பெருமாள் திருக்கோயில்",
+  "temple_name_en": "Sri Sowmyanarayana Perumal Temple, Thirukoshtiyur, Sivaganga",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருக்கோஷ்டியூர் சௌமியநாராயணர்",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய! எம்பெருமானார் இராமானுஜர் திருவடிகளே சரணம்!",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருக்கோஷ்டியூர் சௌமியநாராயணர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-02-13)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Sowmya_Narayana_Perumal_temple",
+  "wikimedia_search_queries": [
+    "Sowmya Narayana Perumal Temple Thirukoshtiyur Ashtanga Vimanam"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அஷ்டாங்க விமானத் தரிசனம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மூன்று தள அஷ்டாங்க விமானமும் மார்கழித் திருமந்திர சேவையும்!",
+      "callout": "மூன்று தள அஷ்டாங்க விமானமும் மார்கழித் திருமந்திர சேவையும்!",
+      "caption": "மூன்று தள அஷ்டாங்க விமானமும் மார்கழித் திருமந்திர சேவையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தரிசன நேரமும் பூஜைகளும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருக்கோஷ்டியூர் சௌமியநாராயணப் பெருமாள் பூஜை நேரங்கள்!",
+      "callout": "திருக்கோஷ்டியூர் சௌமியநாராயணப் பெருமாள் பூஜை நேரங்கள்!",
+      "caption": "திருக்கோஷ்டியூர் சௌமியநாராயணப் பெருமாள் பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பயண வழிகாட்டியும் விதிகளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அஷ்டாங்க விமான தரிசனமும் திருக்கோஷ்டியூர் பயண வழிகாட்டியும்!",
+      "callout": "அஷ்டாங்க விமான தரிசனமும் திருக்கோஷ்டியூர் பயண வழிகாட்டியும்!",
+      "caption": "அஷ்டாங்க விமான தரிசனமும் திருக்கோஷ்டியூர் பயண வழிகாட்டியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "இணைத் திருத்தலங்களும் நிறைவும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருமெய்யம் சத்தியமூர்த்தி மற்றும் திருப்புல்லாணி இராமர் கோயில்கள்!",
+      "callout": "திருமெய்யம் சத்தியமூர்த்தி மற்றும் திருப்புல்லாணி இராமர் கோயில்கள்!",
+      "caption": "திருமெய்யம் சத்தியமூர்த்தி மற்றும் திருப்புல்லாணி இராமர் கோயில்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருக்கோஷ்டியூர் சௌமியநாராயணர் வழிகாட்டி!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருக்கோஷ்டியூர் அருள்மிகு சௌமியநாராயணப் பெருமாள் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, Pandya-era three-tiered Ashtanga Vimanam of Thirukoshtiyur Sowmyanarayana Perumal temple glowing at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கத் திருநாள் சிறப்பு!",
+      "spoken_tamil": "இன்று மாசி முதலாம் நாள், சனிக்கிழமை. வளர்பிறை சப்தமி திதியும் பரணி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். இந்தப் புண்ணிய நாளில், எம்பெருமானார் இராமானுஜர் உலகோருக்குத் திருமந்திரம் உபதேசித்த திருக்கோஷ்டியூர் திவ்விய தேசத்தை நாம் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, golden vimana kalasam atop the three-storeyed shrine rising above ancient granite prakaram walls, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஐந்து ஆழ்வார்கள் பாடிய பாண்டிய நாட்டுத் தலம்!",
+      "spoken_tamil": "தேவர்கள் இரணிய வதத்திற்காகக் கோஷ்டியாகக் கூடிய திருக்கோஷ்டியூர், பெரியாழ்வார், திருமழிசையாழ்வார், திருமங்கையாழ்வார், பூதத்தாழ்வார், பேயாழ்வார் ஆகிய ஐவரால் பாடப்பெற்ற பாண்டிய நாட்டுத் திவ்விய தேசமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, historic Pandya stone mandapam illuminated by rows of warm brass oil lamps in Shivaganga, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "அறிமுகம்",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பதினெட்டு முறை நடந்து இராமானுஜர் பெற்ற மந்திரம்!",
+      "spoken_tamil": "திருக்கோஷ்டியூர் நம்பிகளிடம் பதினெட்டு முறை நடந்து உபதேசம் பெற்ற இராமானுஜர், அனைவரும் உய்ய அஷ்டாங்க விமான மேல்தளத்திலிருந்து ஓம் நமோ நாராயணாய எனும் எட்டெழுத்துத் திருமந்திரத்தை முழங்கிய சமத்துவத் தலமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, upper stone balcony of the Ashtanga Vimanam bathed in warm golden light with carved Vaishnava emblems, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மூன்று தளங்களிலும் பெருமாளின் மூன்று திருக்கோலங்கள்!",
+      "spoken_tamil": "பூலோகம், திருப்பாற்கடல், வைகுண்டம் குறிக்கும் மூன்று தள அஷ்டாங்க விமானத்தில் கீழ்த்தளத்தில் நர்த்தன கிருஷ்ணன், நடுத்தளத்தில் அனந்த சயனப் பெருமாள், மேல்தளத்தில் நின்ற கோல உபேந்திர நாராயணர் அருள்கின்றனர்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, lamp-lit inner sanctum showing reclining and standing Vishnu iconography adorned with rich tulasi and lotus garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஏகாதசி மற்றும் திருவாதிரை சிறப்புத் திருமஞ்சனம்!",
+      "spoken_tamil": "ஏகாதசி, சனிக்கிழமை மற்றும் திருவாதிரை நட்சத்திர நாட்களில் உற்சவர் சௌமியநாராயணப் பெருமாளுக்கும் திருமாமகள் தாயாருக்கும் பால், தயிர், தேன், இளநீர், சந்தனம் கொண்டு சிறப்புத் திருமஞ்சனம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, priests performing traditional milk and sandalwood thirumanjanam on bronze Vaishnava deities, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உபதேச முத்திரை இராமானுஜரும் மார்கழி சேவையும்!",
+      "spoken_tamil": "அஷ்டாங்க விமானத் தென்புறத்தில் உபதேச முத்திரையுடன் இராமானுஜர் திருமேனி அமைந்துள்ளதால், மார்கழி மற்றும் வைகுண்ட ஏகாதசியில் தங்கக் கவச அலங்காரத்துடன் திருப்பாவை திருமந்திர சேவை நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, sacred stone sculpture of Acharya Ramanuja in preaching mudra adorned with white flower garlands and oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "அலங்காரம்",
+      "act_ta": "அலங்காரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாசி மகத் தெப்பமும் குளக்கரை அகல் தீபங்களும்!",
+      "spoken_tamil": "மாசி மகத் தெப்பத் திருவிழாவின்போது பிரார்த்தனை நிறைவேறிய பக்தர்கள் மகாமகக் குளக்கரையில் அகல் விளக்குகளை ஏற்றிப் பெருமாளின் தெப்ப உலாவைத் தரிசிப்பது இத்தலத்தின் புகழ்பெற்ற மரபாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, thousands of glowing earthen clay lamps lining the stepped stone tank reflecting the temple towers at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை ஏழு மணிக்கு விஸ்வரூபமும் காலசந்தியும்!",
+      "spoken_tamil": "இத்திருக்கோயிலில் காலை ஏழு மணிக்கு நடை திறக்கப்பட்டு விஸ்வரூப தரிசனமும், காலை எட்டு மணியளவில் காலசந்தி பூஜையும் முறைப்படி நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, early morning sunlight illuminating the carved granite entrance and dwajasthambam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "நண்பகல் பன்னிரண்டு மணி வரை மூன்று தள தரிசனம்!",
+      "spoken_tamil": "காலை எட்டு முப்பது மணியிலிருந்து நண்பகல் பன்னிரண்டு மணி வரை மூன்று தள அஷ்டாங்க விமானச் சந்நிதிகள் மற்றும் தாயார் சந்நிதி தரிசனம் நடைபெற்று உச்சிக்கால பூஜையுடன் மதிய நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, sunlit carved stone stairway leading upward to the middle and upper tiers of the Ashtanga Vimanam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை நான்கு மணிக்கு நடை திறப்பும் சாயரட்சையும்!",
+      "spoken_tamil": "மாலை நான்கு மணிக்கு மீண்டும் நடை திறக்கப்பட்டு, மாலை ஆறு மணியளவில் சாயரட்சை தீபாராதனை மிகச் சிறப்பாக நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, golden camphor flame lighting up the ancient granite mandapam and brass lamp pillars at sunset, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "பூஜை நேரம்",
+      "act_ta": "பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு எட்டு மணிக்குப் பள்ளியறை நடை சாத்துதல்!",
+      "spoken_tamil": "இரவு ஏழு முப்பது மணிக்கு அர்த்தஜாம பூஜையும், இரவு எட்டு மணியளவில் பள்ளியறை வழிபாட்டுடன் நடை சாத்துதலும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, tranquil indigo twilight sky over the illuminated Ashtanga Vimanam of Thirukoshtiyur, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அஷ்டாங்க விமானப் படிக்கட்டுச் சீட்டும் கட்டளைகளும்!",
+      "spoken_tamil": "இலவசப் பொது தரிசன வரிசையுடன், மூன்று தள அஷ்டாங்க விமானப் படிகளில் ஏறித் தரிசிப்பதற்கான சிறு பராமரிப்புச் சீட்டு அலுவலகக் கவுண்டரில் கிடைக்கும். திருமஞ்சன உபயங்களை அலுவலகத்தில் முன்பதிவு செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, traditional granite courtyard of Sivaganga Devastanam temple with brass lamps and floral offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குறுகலான கற்படிகளில் பாரம்பரிய ஒழுங்கு!",
+      "spoken_tamil": "அஷ்டாங்க விமானத்தின் குறுகலான கற்படிகளில் ஏறி மூன்று தளப் பெருமாள்களைத் தரிசிக்க வேண்டியிருப்பதால் பாரம்பரிய உடை அணிந்து வரிசைக் கட்டுப்பாட்டுடன் செல்வது அவசியமாகும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, devotees in traditional silk dhotis and sarees carefully ascending carved heritage granite steps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிவகங்கை மற்றும் காரைக்குடி இரயில் நிலையங்கள்!",
+      "spoken_tamil": "சிவகங்கை இரயில் நிலையம் இருபத்திரண்டு கிலோமீட்டர் தொலைவிலும், காரைக்குடி சந்திப்பு இரயில் நிலையம் இருபத்தெட்டு கிலோமீட்டர் தொலைவிலும் அமைந்துள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian heritage view, serene red-earth countryside road in Sivaganga district flanked by green neem and palm trees, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "தரிசன வழிகாட்டி",
+      "act_ta": "தரிசன வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருப்பத்தூர் பேருந்து மற்றும் மதுரை விமான வழி!",
+      "spoken_tamil": "திருப்பத்தூரிலிருந்து ஒன்பது கிலோமீட்டரில் உள்ள இத்தலத்திற்கு மதுரை, காரைக்குடி, சிவகங்கையிலிருந்து அடிக்கடி பேருந்துகள் உள்ளன. மதுரை விமான நிலையம் எழுபத்திரண்டு கிலோமீட்டர் தொலைவில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, sunny rural Tamil Nadu highway leading cleanly toward the traditional temple towers, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆதிசேஷன் குடைபிடிக்கும் திருமெய்யம் பெருமாள்!",
+      "spoken_tamil": "அருகிலுள்ள பல்லவர் காலக் குடைவரைத் திவ்விய தேசமான திருமெய்யம் சத்தியகிரிநாதப் பெருமாள் கோயிலில் ஏகாதசி மற்றும் சனிக்கிழமைகளில் ஆதிசேஷன் குடைபிடிக்கும் சத்தியமூர்த்திக்குச் சிறப்புத் திருமஞ்சனம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, monumental rock-cut reclining Vishnu inside Thirumeyyam Pallava cave shrine bathed in brass lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தர்பசயன இராமர் அருளும் திருப்புல்லாணி!",
+      "spoken_tamil": "இராமபிரான் தர்ப்பைப்புல் மீது சயனித்த திருப்புல்லாணி ஆதிஜெகந்நாதப் பெருமாள் கோயிலில் அமாவாசை மற்றும் ஏகாதசி நாட்களில் தர்பசயன இராமருக்கும் பட்டாபிஷேக இராமருக்கும் விசேஷ அபிஷேகம் நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, ancient Pandya stone temple of Thirupullani with lush sacred trees and glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சமத்துவத் திருமந்திரத்தின் ஆன்மிக நிறைவு!",
+      "spoken_tamil": "திருக்கோஷ்டியூர், திருமெய்யம் மற்றும் திருப்புல்லாணி தலங்களை இணைத்துத் தரிசிக்கும்போது எட்டெழுத்து மந்திரத்தின் கருணையும் ஆழ்வார்களின் அருளும் நிறைவாகக் கிட்டும்.",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, warm golden camphor glow radiating inside a carved Pandya stone mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "துணைத் தலங்கள்",
+      "act_ta": "துணைத் தலங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சௌமியநாராயணப் பெருமாள் திருவடிகளே சரணம்!",
+      "spoken_tamil": "திருமாமகள் தாயார் சமேத சௌமியநாராயணப் பெருமாளும் உடையவர் இராமானுஜரும் உலக மக்கள் அனைவருக்கும் நல்வாழ்வும் ஞானமும் அருளப் பிரார்த்திப்போம். ஓம் நமோ நாராயணாய!",
+      "gflow_prompt": "Widescreen cinema still, photorealistic South Indian sacred realism, peaceful starlit night over the three-tiered Ashtanga Vimanam of Thirukoshtiyur, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

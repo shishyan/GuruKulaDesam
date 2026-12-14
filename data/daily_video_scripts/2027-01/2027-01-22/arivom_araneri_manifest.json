@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-22",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "தருமிக்குப் பொற்கிழி அளித்தது",
+  "temple_name_ta": "தருமிக்குப் பொற்கிழி அளித்தது",
+  "temple_name_en": "Arivom Araneri (2027-01-22)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • தருமிக்குப் பொற்கிழி அளித்தது",
+  "intro_blessing_ta": "தகுதியுள்ள எளியவர்களின் திறமை மதிக்கப்பட்டு நல்வாய்ப்புகள் பெருகட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "தருமிக்குப் பொற்கிழி அளித்தது • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-22)",
+  "wikimedia_search_queries": [
+    "Porthamarai Kulam Golden Lotus Pond Madurai"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மதுரைச் சங்கமும் தருமியின் வறுமையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "ஆயிரம் பொற்காசுப் போட்டியும் ஏழைப் புலவனின் கண்ணீரும்",
+      "callout": "ஆயிரம் பொற்காசுப் போட்டியும் ஏழைப் புலவனின் கண்ணீரும்",
+      "caption": "ஆயிரம் பொற்காசுப் போட்டியும் ஏழைப் புலவனின் கண்ணீரும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கொங்குதேர் வாழ்க்கை எனும் அருட்பாடல்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஈசனே ஓலையில் எழுதித் தந்து ஏழையைக் காத்த திருவிளையாடல்",
+      "callout": "ஈசனே ஓலையில் எழுதித் தந்து ஏழையைக் காத்த திருவிளையாடல்",
+      "caption": "ஈசனே ஓலையில் எழுதித் தந்து ஏழையைக் காத்த திருவிளையாடல்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "திறமையை மதித்து ஊக்குவிக்கும் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சிறு திறமைசாலிகளுக்கும் கைகொடுக்கும் பெருந்தன்மை",
+      "callout": "சிறு திறமைசாலிகளுக்கும் கைகொடுக்கும் பெருந்தன்மை",
+      "caption": "சிறு திறமைசாலிகளுக்கும் கைகொடுக்கும் பெருந்தன்மை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பொற்றாமரைக் குளமும் வாழ்த்து மனமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மதுரை பொற்றாமரைக் குளக்கரை ஆலய தரிசனம்",
+      "callout": "மதுரை பொற்றாமரைக் குளக்கரை ஆலய தரிசனம்",
+      "caption": "மதுரை பொற்றாமரைக் குளக்கரை ஆலய தரிசனம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தருமிக்குப் பொற்கிழி அளித்த திருவிளையாடல்!",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், தருமிக்குப் பொற்கிழி அளித்தது என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic Golden Lotus Pond Porthamarai Kulam inside Madurai Meenakshi Temple with ancient granite corridors bathed in warm dawn sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய திருநாள் பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று தை எட்டாம் நாள், வெள்ளிக்கிழமை. வளர்பிறை பௌர்ணமி திதியும் புனர்பூசம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Photorealistic traditional Tamil palm leaf manuscript tied with yellow thread resting beside a silver oil lamp and fresh lotus flower, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சங்கம் வைத்துத் தமிழ் வளர்த்த மதுரை",
+      "spoken_tamil": "தமிழ்ச் சுவையும் ஈசன் கருணையும் கலந்த அழகிய கதை தருமியின் வரலாறு. செண்பக பாண்டியன் காலத்தில் மதுரையில் தமிழ்ச் சங்கம் சிறப்போடு இயங்கியது.",
+      "gflow_prompt": "Widescreen photorealistic historic stone assembly hall in Madurai where Tamil scholar poets sit on reed mats reading palm leaf scrolls in sunlit serenity, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அரசவையில் எழுந்த நறுமணச் சந்தேகம்",
+      "spoken_tamil": "பெண்களின் கூந்தலுக்கு இயற்கை மணம் உண்டா என்ற தன் சந்தேகத்தைத் தீர்க்கும் பாடலுக்கு ஆயிரம் பொற்காசு பொற்கிழி தருவதாக மன்னன் அறிவித்தான்.",
+      "gflow_prompt": "Photorealistic ornate Pandya palace courtyard garden filled with blooming jasmine and champaka flowers at dusk, a silk golden coin pouch suspended on a carved pillar, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஏழ்மையில் வாடிய அன்பர் தருமி",
+      "spoken_tamil": "அதே மதுரையில் தருமி என்ற ஏழை அன்பர் வாழ்ந்து வந்தார். பக்தி நிறைந்த அவருக்குத் திருமணம் செய்யக் கூடப் போதிய பொருள் இல்லாமல் இருந்தது.",
+      "gflow_prompt": "Widescreen photorealistic humble modest scholar standing barefoot inside a quiet temple corridor wearing simple worn cotton cloth, deep worry on his kind face, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆலய அர்ச்சகரின் கனிவான முறையீடு",
+      "spoken_tamil": "பெரிய புலவர்களே விடை தெரியாமல் தவித்தபோது, தருமி சொக்கநாதரின் முன் நின்று இந்தப் பொற்கிழி கிடைத்தால் என் வாழ்வு விடியுமே எனக் கதறினார்.",
+      "gflow_prompt": "Photorealistic serene devotee kneeling on smooth granite floor before warm sanctum lamp light inside Madurai temple, hands folded in heartfelt prayer, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பக்தனின் துயர் துடைக்க எழுந்த ஈசன்",
+      "spoken_tamil": "ஏழைத் தருமியைக் கைவிட விரும்பாத ஈசன், ஓலைச்சுவடியில் அழகிய தமிழ்ப் பாடலைத் தாமே எழுதித் தருமியின் கையில் கொடுத்து அருளினார்.",
+      "gflow_prompt": "Widescreen photorealistic golden sunrise illumination over a neatly cut palm leaf etched with elegant Tamil letters resting atop soft yellow silk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அவையில் ஒலித்த கொங்குதேர் வாழ்க்கை",
+      "spoken_tamil": "சங்கப் புலவர் அவைக்குச் சென்ற தருமி, கொங்குதேர் வாழ்க்கை அஞ்சிறைத் தும்பி எனத் தொடங்கும் பாடலைப் படித்தார். மன்னனும் புலவர்களும் மெய்மறந்தனர்.",
+      "gflow_prompt": "Photorealistic dramatic sunlit royal assembly where a humble youth holds up a palm leaf scroll while seated Tamil poets lean forward in deep admiration, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நக்கீரரின் தடையும் தருமியின் கலக்கமும்",
+      "spoken_tamil": "பொற்கிழி கிடைக்க இருந்த நேரத்தில் தலைமைப் புலவர் நக்கீரர் பாடலில் குற்றம் உள்ளதாகத் தடுத்தார். தருமி கலங்கி ஈசனிடம் ஓடி முறையிட்டார்.",
+      "gflow_prompt": "Widescreen photorealistic moment of tension in the stone hall as a senior bearded poet raises a calm hand while the anxious youth clutches the scroll, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "புலவர் வடிவில் வந்த சொக்கநாதர்",
+      "spoken_tamil": "பக்தனின் வாழ்வாதாரத்தைக் காக்கச் சிவனே புலவராக வந்து நக்கீரரோடு வாதாடினார். பாடலின் ஆழத்தை அவைக்கு உணர்த்தி உண்மையை நிலைநாட்டினார்.",
+      "gflow_prompt": "Photorealistic luminous majestic figure standing gracefully amidst ancient stone columns bathed in golden rays, speaking calmly to the assembled scholars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஏழைப் புலவனுக்குக் கிடைத்த பொற்கிழி",
+      "spoken_tamil": "சொக்கநாதரின் அருளால் தருமியின் தகுதி நிரூபிக்கப்பட்டது. மன்னன் செண்பக பாண்டியன் மகிழ்ச்சியோடு ஆயிரம் பொற்காசுப் பொற்கிழியைத் தருமிக்கு வழங்கினான்.",
+      "gflow_prompt": "Photorealistic joyful scene of the Pandya king presenting an ornate silk pouch of gold coins to the grateful smiling youth, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நெஞ்சில் நிறைந்த நன்றியுணர்வு",
+      "spoken_tamil": "வறுமை நீங்கியதும் தருமி ஆணவம் கொள்ளாமல், இறைவனையும் புலவர்களையும் பணிந்து வணங்கித் தன் எளிய இல்லற வாழ்வை நன்றியோடு தொடங்கினார்.",
+      "gflow_prompt": "Photorealistic radiant evening lamp festival around Porthamarai Kulam with golden reflections shimmering across calm sacred temple water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திறமையுள்ள எளியவர்களுக்குக் கைகொடுப்போம்",
+      "spoken_tamil": "இன்றைய சமூகத்தில் பல இளைஞர்கள் திறமை இருந்தும் வழிகாட்டுதல் இன்றித் தயங்கி நிற்கிறார்கள். அவர்களை அடையாளம் கண்டு உதவுவதே உயர்ந்த அறம்.",
+      "gflow_prompt": "Widescreen photorealistic senior mentor reviewing sketches and notebooks with a bright hopeful young student under a shaded campus courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "குடும்பத்திலும் பணியிடத்திலும் பாராட்டின் வலிமை",
+      "spoken_tamil": "வீட்டில் குழந்தைகள் நல்ல செயல் செய்தாலோ, அலுவலகத்தில் ஊழியர் சிறப்பாக உழைத்தாலோ மனதாரப் பாராட்டுங்கள். அந்த வார்த்தை நம்பிக்கையை வளர்க்கும்.",
+      "gflow_prompt": "Photorealistic proud Tamil parents smiling warmly while looking at a school notebook held by their happy young daughter at a sunlit dining table, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பொறாமையற்ற பெருந்தன்மை",
+      "spoken_tamil": "பிறர் உயரும்போது பொறாமைப்படாமல், தகுதியானவர்களுக்குரிய அங்கீகாரம் கிடைக்கத் துணை நின்றால் நம் மனமும் சமூகமும் வளமடையும்.",
+      "gflow_prompt": "Widescreen photorealistic peaceful South Indian craftsman workshop where experienced elders teach younger apprentices carefully in warm morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உழைப்போடு கூடிய இறையருள்",
+      "spoken_tamil": "நேர்மையாக முயற்சி செய்து இறைவனிடம் நம்பிக்கை வைத்தால் நமக்குரிய வாய்ப்புகள் சரியான நேரத்தில் நிச்சயம் நம் கதவைத் தட்டும்.",
+      "gflow_prompt": "Photorealistic warm golden morning sunbeams falling onto a clean wooden doorway adorned with fresh mango leaves and kolam patterns, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்று ஒருவரின் திறமையைப் பாராட்டுங்கள்",
+      "spoken_tamil": "தருமியின் நினைவாக இன்று ஒரு நல்ல செயல் செய்யுங்கள். உங்கள் அருகிலுள்ள ஒருவரின் திறமையை இன்று மனதாரப் பாராட்டி ஊக்குவியுங்கள்.",
+      "gflow_prompt": "Widescreen photorealistic gentle smiling conversation between two colleagues holding warm cups of tea in a bright friendly workplace veranda, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மதுரை பொற்றாமரைக் குளமும் மீனாட்சி ஆலயமும்",
+      "spoken_tamil": "மதுரை மீனாட்சி ஆலயத்தில் உள்ள பொற்றாமரைக் குளக்கரையில் அமர்ந்து தியானியுங்கள். சங்கப் புலவர்கள் நடந்த புனித இடம் அறிவுத் தெளிவைத் தரும்.",
+      "gflow_prompt": "Photorealistic wide view of Porthamarai Kulam golden lotus water pond framed by sculpted colonnades and vibrant temple towers in serene afternoon light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அறிவும் அன்பும் செழிக்கும் வாழ்வு",
+      "spoken_tamil": "கல்வியும் கலையும் எளியவர்களின் துயரைப் போக்கிப் புது வாழ்வு அளிக்க வேண்டும் என்பதே இந்தத் திருவிளையாடல் வழங்கும் அழியாத செய்தி.",
+      "gflow_prompt": "Widescreen photorealistic brass temple lamps lining ancient stone corridors beside fresh lotus flowers floating in calm water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்!",
+      "spoken_tamil": "உங்கள் திறமைகளும் முயற்சிகளும் சரியான நேரத்தில் மதிக்கப்பட்டு, சொக்கநாதரின் அருளால் மகிழ்ச்சி பெருகட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Photorealistic golden sunset glow over the sacred Madurai skyline with gentle flocks of doves flying peacefully homeward, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

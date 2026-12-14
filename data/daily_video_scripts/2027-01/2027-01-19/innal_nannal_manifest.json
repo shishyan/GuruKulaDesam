@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-19_marudhamalai_subramaniyaswamy",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "மருதமலை சுப்பிரமணிய சுவாமி திருக்கோயில்",
+  "temple_name_ta": "கோயம்புத்தூர் மருதமலை அருள்மிகு சுப்பிரமணிய சுவாமி திருக்கோயில்",
+  "temple_name_en": "Arulmigu Subramaniya Swamy Temple, Marudhamalai, Coimbatore",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • மருதமலை சுப்பிரமணிய சுவாமி திருக்கோயில்",
+  "intro_blessing_ta": "வெற்றிவேல் முருகனுக்கு அரோகரா.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "மருதமலை சுப்பிரமணிய சுவாமி திருக்கோயில் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-19)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Maruthamalai_Marudhachalamurthy_Temple",
+  "wikimedia_search_queries": [
+    "Marudhamalai Murugan Temple Rajagopuram Coimbatore"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மருதாசலமூர்த்தி அபிஷேகமும் பாம்பாட்டிச் சித்தர் தவமும்",
+      "callout": "மருதாசலமூர்த்தி அபிஷேகமும் பாம்பாட்டிச் சித்தர் தவமும்",
+      "caption": "மருதாசலமூர்த்தி அபிஷேகமும் பாம்பாட்டிச் சித்தர் தவமும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "மலைக்கோயில் ஆறுகால பூஜை நேரங்கள்",
+      "callout": "மலைக்கோயில் ஆறுகால பூஜை நேரங்கள்",
+      "caption": "மலைக்கோயில் ஆறுகால பூஜை நேரங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கட்டண விவரம் மற்றும் மருதமலை பயண வழிகாட்டி",
+      "callout": "கட்டண விவரம் மற்றும் மருதமலை பயண வழிகாட்டி",
+      "caption": "கட்டண விவரம் மற்றும் மருதமலை பயண வழிகாட்டி",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "பேரூர் மற்றும் அனுவாவி திருத்தல தரிசனம்",
+      "callout": "பேரூர் மற்றும் அனுவாவி திருத்தல தரிசனம்",
+      "caption": "பேரூர் மற்றும் அனுவாவி திருத்தல தரிசனம்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மருதமலை அருள்மிகு சுப்பிரமணிய சுவாமி திருக்கோயில்",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், கோயம்புத்தூர் மருதமலை அருள்மிகு சுப்பிரமணிய சுவாமி திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, panoramic sunrise view of Marudhamalai hill temple rajagopuram nestled on the lush green eastern slope of the Western Ghats in Coimbatore, golden morning mist drifting through medicinal marudham trees, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கமும் முருகன் அருளும்",
+      "spoken_tamil": "இன்று தை ஐந்தாம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை துவாதசி திதியும் ரோகிணி நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நன்னாளில், மருதாசலமூர்த்தியின் பால் பஞ்சாமிர்த அபிஷேகத்தையும் பாம்பாட்டிச் சித்தர் குகை வழிபாட்டையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian temple courtyard at dawn, glowing brass kuthuvilakku oil lamps arranged on granite steps leading toward a towering Dravidian gopuram bathed in soft amber light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "கொங்கு நாட்டின் ஏழாம் படைவீடு",
+      "spoken_tamil": "மேற்குத் தொடர்ச்சி மலைச் சரிவில் மருத மரங்கள் சூழ அமைந்துள்ள மருதமலை, கொங்கு நாட்டின் ஏழாம் படைவீடாகப் போற்றப்படும் பன்னிரண்டாம் நூற்றாண்டுத் தலமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone mandapam atop a forested mountain ridge in Tamil Nadu, carved granite pillars illuminated by gentle sunbeams, lush green hills stretching into the distance, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "பாம்பாட்டிச் சித்தர் தவம் செய்த புண்ணிய மலை",
+      "spoken_tamil": "பாம்பாட்டிச் சித்தர் இங்குத் தவம் செய்து நாக வடிவில் முருகனைத் தரிசித்தார். கிழக்கு நோக்கிய மருதாசலமூர்த்தியின் தீர்த்தம் பிணி தீர்க்கும் அருமருந்தாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene rock cave shrine carved into a granite hillside surrounded by medicinal herbs, brass lamps flickering softly beside stone carvings in warm devotional light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மருதாசலமூர்த்திக்கு எண்வகை அபிஷேகம்",
+      "spoken_tamil": "முதலில் தான்தோன்றி விநாயகரை வணங்கி, பின் மருதாசலமூர்த்திக்குப் பால், தயிர், பஞ்சாமிர்தம், இளநீர், தேன், பன்னீர், சந்தனம், விபூதி அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sanctum interior, sacred bronze and silver kalasam vessels filled with milk, honey, and tender coconut water arranged before a glowing granite sanctum lit by brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "விபூதி சந்தனக் காப்பு மற்றும் இராஜ அலங்காரம்",
+      "spoken_tamil": "காலசந்தி, உச்சிக்காலம் மற்றும் சாயரட்சை வேளைகளில் பெருமானுக்கு விபூதிக் காப்பு, சந்தனக் காப்பு மற்றும் இராஜ அலங்காரம் சிறப்பாக நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, Lord Dhandayuthapani deity in granite sanctum adorned in fragrant sandalwood paste kappu, sacred vibhuti ash, golden crown, and bright red rose garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "பாம்பாட்டிச் சித்தர் குகை வழிபாடு",
+      "spoken_tamil": "தென்கிழக்குப் பாறைப் படிகளின் கீழே உள்ள பாம்பாட்டிச் சித்தர் குகையில் செவ்வாய், சஷ்டி, கார்த்திகையில் பால் அபிஷேகமும் மலர் வழிபாடும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred Siddhar cave shrine below stone temple steps, fresh jasmine and marikozhunthu garlands, glowing camphor flame and brass milk vessel on granite pedestal, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "தங்கக் கவசமும் தங்கரத உலாவும்",
+      "spoken_tamil": "விசேஷ நாட்களில் மூலவருக்குத் தங்கக் கவசம் சாத்தி, மாலையில் வள்ளி தெய்வானை சமேத சுப்பிரமணியர் தங்கரதத்தில் வலம் வந்து அருள் புரிகிறார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic intricately carved gleaming golden temple chariot carrying Murugan with Valli and Deivanai adorned in silk and flower garlands inside a lamp-lit stone prakaram at dusk, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை நடை திறப்பும் காலசந்தி பூஜையும்",
+      "spoken_tamil": "காலை ஐந்து முப்பதுக்கு நடை திறந்து ஆறு மணிக்கு விஸ்வரூபம், ஆறு நாற்பத்தைந்துக்கு விளாபூஜை, எட்டு முப்பதுக்குக் காலசந்தி ஆராதனை நடைபெறும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic early morning temple opening in Tamil Nadu hills, temple priest opening tall brass-studded wooden doors as warm golden sunrise light enters the stone courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உச்சிக்கால அபிஷேகமும் மதிய நடை சாத்தலும்",
+      "spoken_tamil": "முற்பகல் பதினொரு முப்பது மணிக்கு உச்சிக்கால அபிஷேகமும் நண்பகல் பன்னிரண்டு மணிக்கு மகா தீபாராதனையும் முடிந்து, மதியம் ஒரு மணிக்கு நடை சாத்தப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic grand noon Maha Deeparadhana inside a granite pillared mandapam, swirling camphor multi-tiered brass lamp illuminating fragrant floral offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "மாலை சாயரட்சை மற்றும் இராக்கால பூஜை",
+      "spoken_tamil": "மாலை நான்கு மணிக்கு நடை திறந்து ஐந்திற்குச் சாயரட்சையும், இரவு ஏழு முப்பதுக்கு இராக்கால பள்ளியறை பூஜையும் முடிந்து எட்டு முப்பதுக்குச் சாத்தப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic twilight temple courtyard at Marudhamalai, hundreds of glowing clay and brass oil lamps lighting carved stone corridors against deep indigo evening mountain sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அதிகாலை மற்றும் மாலை தரிசனச் சிறப்பு",
+      "spoken_tamil": "மூலிகைக் காற்று வீசும் இத்திருமலையில் அதிகாலை விஸ்வரூபத்திலும் மாலை சாயரட்சையிலும் அமைதியாக இறைவனைத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful pilgrims walking barefoot across cool polished granite courtyard overlooking green Coimbatore valley mist at sunset, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தரிசனச் சீட்டும் மலைமேல் செல்லும் வசதியும்",
+      "spoken_tamil": "பொது தரிசனம் இலவசம். விரைவு தரிசனத்திற்கு ஐம்பது, நூறு ரூபாய் சீட்டுகளும், அறநிலையத் துறை இணையதளத்தில் அபிஷேக தங்கரத முன்பதிவும் உள்ளன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic clean South Indian temple pathway with shaded stone mandapam queue railings and traditional brass lamp posts under bright morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "எண்ணூற்று முப்பத்தேழு படிகளும் சிற்றுந்தும்",
+      "spoken_tamil": "அடிவாரத்திலிருந்து எண்ணூற்று முப்பத்தேழு படிகள் ஏறலாம். திருக்கோயில் சிற்றுந்துகளும் மலைமேல் மூத்த குடிமக்களுக்கு மின்தூக்கி வசதியும் உள்ளன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic grand curved granite temple stairway ascending a verdant hillside with shaded stone resting mandapams and flowering trees along the path, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "இரயில் மற்றும் பேருந்து பயண வழிகள்",
+      "spoken_tamil": "கோயம்புத்தூர் சந்திப்பு பதினைந்து கிலோமீட்டர் தொலைவில் உள்ளது. காந்திபுரம் மற்றும் உக்கடம் பேருந்து நிலையங்களிலிருந்து தொடர் நகரப் பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic scenic tree-lined South Indian road approaching forested hills at morning golden hour with gentle sunlight filtering through leaves, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "விமான நிலையத்திலிருந்து மருதமலை பயணம்",
+      "spoken_tamil": "கோயம்புத்தூர் பன்னாட்டு விமான நிலையம் இருபத்தைந்து கிலோமீட்டர் தொலைவில் உள்ளது. வாடகை ஊர்திகளில் நாற்பத்தைந்து நிமிடங்களில் அடிவாரத்தை அடையலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic tranquil foothills of Marudhamalai at dawn with stone archway entrance framed by lush coconut palms and green mountain peaks, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பேரூர் அருள்மிகு பட்டீசுவரர் திருக்கோயில்",
+      "spoken_tamil": "பன்னிரண்டு கிலோமீட்டர் தொலைவில் நொய்யல் கரையிலுள்ள பேரூர் பட்டீசுவரர் கோயிலில் செவ்வாய், பிரதோஷ நாட்களில் சிறப்பு அபிஷேகம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone gopuram and carved Kanaka Sabhai hall of a historic Kongu Shiva temple near riverbanks illuminated by warm golden afternoon sun, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அனுவாவி சுப்பிரமணிய சுவாமி திருக்கோயில்",
+      "spoken_tamil": "பெரிய தடாகம் அனுவாவி சுப்பிரமணியர் கோயிலிலும் கார்த்திகை, சஷ்டியில் அனுமன் தீர்த்த அபிஷேகமும் சந்தனக் காப்பு அலங்காரமும் சிறப்பாக நடக்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene hill Murugan shrine surrounded by rocky mountain slopes and green forest foliage, brass oil lamps glowing softly inside stone mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "சித்தர் வழியில் முருகன் அருள்",
+      "spoken_tamil": "மருதமலையின் மூலிகைக் காற்றும் பாம்பாட்டிச் சித்தர் தவமும் மருதாசலமூர்த்தியின் அருளும் மனக் கவலைகளைப் போக்கி நலம் தருகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic spiritual panorama of Western Ghats peaks glowing beneath golden sunbeams, gentle incense smoke rising from stone temple mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மருதாசலமூர்த்தியின் நிறைவான அருளாசி",
+      "spoken_tamil": "மருதமலை சுப்பிரமணிய சுவாமியின் கருணையால் உங்கள் இல்லத்தில் உடல் நலமும் அமைதியும் செல்வமும் பெருகட்டும். வெற்றிவேல் முருகனுக்கு அரோகரா.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic close devotional view of shimmering brass kuthuvilakku lamps, fresh red hibiscus and jasmine garlands, and golden sacred radiance inside a temple sanctum, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

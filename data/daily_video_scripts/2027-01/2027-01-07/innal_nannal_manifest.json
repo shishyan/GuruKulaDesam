@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-01-07_thirukkadaiyur_amirthakadeswarar_abhirami",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருக்கடையூர் அபிராமி அமிர்தகடேசுவரர்",
+  "temple_name_ta": "திருக்கடையூர் அருள்மிகு அபிராமி உடனுறை அமிர்தகடேசுவரர் திருக்கோயில்",
+  "temple_name_en": "Amritaghateswarar-Abirami Temple, Thirukkadaiyur",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருக்கடையூர் அபிராமி அமிர்தகடேசுவரர்",
+  "intro_blessing_ta": "ஓம் சக்தி அபிராமித் தாயே துணை. திருச்சிற்றம்பலம்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருக்கடையூர் அபிராமி அமிர்தகடேசுவரர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-01-07)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Amritaghateswarar-Abirami_Temple",
+  "wikimedia_search_queries": [
+    "Amritaghateswarar Abirami Temple Thirukkadaiyur gopuram prakaram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "நூற்றெட்டு சங்காபிஷேகமும் அபிராமி அந்தாதி வழிபாடும்",
+      "callout": "நூற்றெட்டு சங்காபிஷேகமும் அபிராமி அந்தாதி வழிபாடும்",
+      "caption": "நூற்றெட்டு சங்காபிஷேகமும் அபிராமி அந்தாதி வழிபாடும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருக்கடையூர் ஆயுள் ஹோம மற்றும் பூஜை நேரங்கள்",
+      "callout": "திருக்கடையூர் ஆயுள் ஹோம மற்றும் பூஜை நேரங்கள்",
+      "caption": "திருக்கடையூர் ஆயுள் ஹோம மற்றும் பூஜை நேரங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தருமபுரம் ஆதீன தரிசன முறையும் பயண வழியும்",
+      "callout": "தருமபுரம் ஆதீன தரிசன முறையும் பயண வழியும்",
+      "caption": "தருமபுரம் ஆதீன தரிசன முறையும் பயண வழியும்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "திருப்பைஞ்ஞீலி மற்றும் ஸ்ரீவாஞ்சியம் தலங்கள்",
+      "callout": "திருப்பைஞ்ஞீலி மற்றும் ஸ்ரீவாஞ்சியம் தலங்கள்",
+      "caption": "திருப்பைஞ்ஞீலி மற்றும் ஸ்ரீவாஞ்சியம் தலங்கள்",
+      "subtitle_ta": "இந்நாள், நன்னாள்! • குரு குல தேசம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருக்கடையூர் அமிர்தகடேசுவரர் அபிராமி கோயில்",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருக்கடையூர் அருள்மிகு அபிராமி உடனுறை அமிர்தகடேசுவரர் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic South Indian sacred realism, ancient towering Chola rajagopuram and lush stone prakarams of Thirukkadaiyur temple bathed in golden dawn sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாளும் நீண்ட ஆயுள் அருளும்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி மூன்றுஆம் நாள், வியாழக்கிழமை. தேய்பிறை அமாவாசை திதியும் பூராடம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நன்னாளில், அபிராமி அந்தாதி வழிபாட்டையும் நூற்றெட்டு சங்காபிஷேக ஆயுள் ஹோமச் சிறப்பையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic 108 sacred white conch shells arranged symmetrically with green bilva leaves and brass kalasams on a granite temple mandapam floor lit by warm lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "எமதருமனை வென்ற அட்டவீரட்டானத் தலம்",
+      "spoken_tamil": "மார்க்கண்டேயரைக் காக்கச் சிவபெருமான் காலசம்ஹார மூர்த்தியாக எமனை அடக்கிய அட்டவீரட்டானத் தலமும் தேவார மூவரும் பாடிய சோழர் கோயிலுமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient Chola stone shrine hall with sculpted granite reliefs and flickering tall brass lamps casting warm shadows, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "தல அறிமுகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "விண்ணில் முழு நிலவாய் ஒளிர்ந்த அன்னை தாடங்கம்",
+      "spoken_tamil": "தை அமாவாசையில் அபிராமி பட்டர் அந்தாதி பாட, அன்னை தன் தாடங்கத்தை விண்ணில் வீசி முழு நிலவாக ஒளிரச் செய்த அதிசயம் இங்கே நிகழ்ந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene night view of temple courtyard illuminated by a luminous full moon above Chola stone gopuram and glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நூற்றெட்டு வலம்புரி இடம்புரிச் சங்காபிஷேகம்",
+      "spoken_tamil": "சுயம்பு அமிர்தகடேசுவரருக்கும் காலசம்ஹார மூர்த்திக்கும் பசும்பால், தேன், இளநீர், பஞ்சாமிர்தம், வில்வ தீர்த்தத்துடன் நூற்றெட்டு சங்காபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient swayambhu stone Shiva Lingam adorned with bilva leaves and shimmering sacred water beside rows of consecrated white conch shells, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அபிராமி அம்மனுக்கு மஞ்சள் குங்கும அலங்காரம்",
+      "spoken_tamil": "அன்னை அபிராமிக்கு அமாவாசை, பௌர்ணமி, வெள்ளிக்கிழமைகளில் மஞ்சள், சந்தனம், குங்கும அபிஷேகமும் மாதுளம் செந்தாமரை மாலை, தங்கக் கவசமும் அணிவிக்கப்படுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic radiant Goddess Abhirami adorned in rich crimson silk, gleaming gold armor, diamond earrings, pomegranate blossom and red lotus garlands in warm lamp light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "சஷ்டியப்தபூர்த்தி மற்றும் ஆயுள் விருத்தி ஹோமம்",
+      "spoken_tamil": "சஷ்டியப்தபூர்த்தி, பீமரத சாந்தி, சதாபிஷேக ஆயுள் ஹோமங்களின் நிறைவில் மிருத்யுஞ்ஜய மந்திரத்துடன் கலசத் தீர்த்த அபிஷேகம் நடைபெறுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred copper kalasams wrapped in red threads and mango leaves around a glowing Vedic homam fire inside granite mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "அலங்காரம் மற்றும் அபிஷேகம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அபிராமி அந்தாதி நூறு பாடல்கள் பாராயணம்",
+      "spoken_tamil": "பௌர்ணமி மற்றும் அமாவாசை மாலைகளில் அபிராமி அந்தாதி நூறு பாடல்களும் ஓதப்பட்டு நெய் தீப ஆராதனையும் பிரகார உற்சவமும் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic stone prakaram glowing with rows of ghee lamps and fresh lotus garlands during tranquil evening devotion, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை மற்றும் மாலை நடை திறப்பு நேரம்",
+      "spoken_tamil": "காலை ஆறு மணி முதல் பிற்பகல் ஒரு மணி வரையும், மாலை நான்கு மணி முதல் இரவு ஒன்பது மணி வரையும் திருக்கோயில் நடை திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic morning sunlight streaming across Thirukkadaiyur temple entrance and ancient Chola pillared corridor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆயுள் ஹோமம் மற்றும் உச்சிக்கால பூஜை நேரம்",
+      "spoken_tamil": "ஆறு முப்பதுக்கு உஷத்காலம், எட்டு முப்பது முதல் பதினொரு மணி வரை ஆயுள் ஹோம கலசாபிஷேகம், நண்பகல் பன்னிரண்டு மணிக்கு உச்சிக்காலம் நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic bright noon camphor lamp ritual illuminating copper water vessels and floral offerings inside Chola temple hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "சாயரட்சை அபிராமி அம்மன் சிறப்பு தரிசனம்",
+      "spoken_tamil": "மாலை ஐந்து முப்பது மணி முதல் ஆறு முப்பது மணி வரை சாயரட்சை அபிஷேகமும் அபிராமி அம்மன் சிறப்பு அலங்கார தரிசனமும் சிறப்பாக நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm twilight inside Thirukkadaiyur shrine with glowing brass kuthuvilakku lamps and fragrant jasmine garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு மற்றும் பூஜை நேரம்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "இரண்டாம் காலம் மற்றும் அர்த்தஜாம பூஜை",
+      "spoken_tamil": "இரவு ஏழு முப்பது மணிக்கு இரண்டாம் காலமும், இரவு எட்டு முப்பது மணிக்கு அர்த்தஜாம மற்றும் பள்ளியறை தீபாராதனையும் நிறைவுற்று நடை சாத்தப்படும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful night view of lamp-lit Chola stone mandapam arches and calm temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தருமபுரம் ஆதீன ஆலய தரிசன முறை",
+      "spoken_tamil": "தருமபுரம் ஆதீன நிர்வாகத்திற்கு உட்பட்ட இக்கோயிலில் பொது தரிசனம் இலவசம். அர்ச்சனை, அபிஷேகச் சீட்டுகள் தேவஸ்தான அலுவலகக் கவுண்டரில் கிடைக்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic spotless granite temple pathway with traditional stone pillars and serene morning ambience, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆயுள் ஹோம முன்பதிவும் பாரம்பரிய உடையும்",
+      "spoken_tamil": "ஆயுள் ஹோமம் மற்றும் நூற்றெட்டு சங்காபிஷேகத்திற்குத் தேவஸ்தானத்தில் முன் பதிவு அவசியம். ஹோம மண்டபத்தில் பட்டு அல்லது பருத்தி வேட்டி சேலை கட்டாயமாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic wide Vedic homam mandapam with carved stone pillars and neatly arranged brass ritual lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "இரயில் மற்றும் கிழக்கு கடற்கரைப் பேருந்து வழி",
+      "spoken_tamil": "மயிலாடுதுறை இருபத்திரண்டு, காரைக்கால் இருபத்து மூன்று கிலோமீட்டரில் உள்ளன. மயிலாடுதுறை, சீர்காழி, காரைக்காலிலிருந்து அடிக்கடி பேருந்துகள் உள்ளன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic scenic coastal delta road lined with coconut groves and green paddy fields near Thirukkadaiyur, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு மற்றும் பயண வழி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருச்சி மற்றும் புதுச்சேரி விமான நிலையங்கள்",
+      "spoken_tamil": "திருச்சிராப்பள்ளி பன்னாட்டு விமான நிலையம் நூற்றைம்பது கிலோமீட்டர் தொலைவிலும், புதுச்சேரி விமான நிலையம் நூற்றுப் பதினைந்து கிலோமீட்டரிலும் உள்ளன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden sunset light illuminating Thirukkadaiyur temple gopuram against tranquil sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருப்பைஞ்ஞீலி நீலிவனேசுவரர் திருக்கோயில்",
+      "spoken_tamil": "திருச்சி திருப்பைஞ்ஞீலி தலத்தில் எமனுக்குச் சிவன் மீண்டும் அதிகாரம் அருளினார். திங்கள், பௌர்ணமியில் ஆயுள் தோஷ நிவர்த்தி அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient stone Shiva temple surrounded by lush green plantain trees and quiet stone courtyard in Tamil Nadu, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஸ்ரீவாஞ்சியம் வாஞ்சிநாதசுவாமி திருக்கோயில்",
+      "spoken_tamil": "நன்னிலம் ஸ்ரீவாஞ்சியத்தில் எமதருமனே வாகனமாக அருள்கிறார். குப்த கங்கைத் தீர்த்த நீராடலும் ஆயுள் விருத்திச் சங்காபிஷேகமும் சிறப்பாக நடக்கின்றன.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm sacred temple tank Gupta Ganga beside carved Chola stone gopuram at sunrise, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "pull_out_soft",
+      "on_screen_callout_ta": "பயம் நீக்கும் அபிராமி அந்தாதி அருள்",
+      "spoken_tamil": "காலனை வென்ற ஈசனையும் அன்னையையும் வணங்கி அபிராமி அந்தாதியை நினைத்தாலே மரண பயமும் கவலைகளும் அகன்று மனதில் நிம்மதி பிறக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic close view of glowing ghee lamps, red lotus blossoms, and ancient brass temple bells, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "பிற தலங்கள் மற்றும் அருளாசி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அமிர்தகடேசுவரர் அபிராமி நிறைவான அருளாசி",
+      "spoken_tamil": "திருக்கடையூர் அமிர்தகடேசுவரர், அபிராமி அருளால் அனைவருக்கும் தீர்க்காயுளும் நலமும் மங்களமும் பெருகட்டும். ஓம் சக்தி அபிராமித் தாயே துணை. திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm close devotional still of 24K golden lamp glow, bilva leaves, and crimson flower offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2026-12-20",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "கூடி இருந்து குளிர்ந்த பாவை நோன்பு",
+  "temple_name_ta": "பாவை நோன்பு – கூடி இருந்து குளிர்ந்து",
+  "temple_name_en": "Arivom Araneri (2026-12-20)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • கூடி இருந்து குளிர்ந்த பாவை நோன்பு",
+  "intro_blessing_ta": "ஓம் நமோ நாராயணாய!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "கூடி இருந்து குளிர்ந்த பாவை நோன்பு • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2026-12-20)",
+  "wikimedia_search_queries": [
+    "South Indian Temple Praharam Lamps Festival Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "கூட்டு வழிபாடு",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தனிமையை வெல்லும் மார்கழிச் சத்சங்கம்!",
+      "callout": "தனிமையை வெல்லும் மார்கழிச் சத்சங்கம்!",
+      "caption": "தனிமையை வெல்லும் மார்கழிச் சத்சங்கம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கூடாரை வல்லி",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "நெய் வழியும் பாற்சோறும் தோழிகள் மகிழ்ச்சியும்!",
+      "callout": "நெய் வழியும் பாற்சோறும் தோழிகள் மகிழ்ச்சியும்!",
+      "caption": "நெய் வழியும் பாற்சோறும் தோழிகள் மகிழ்ச்சியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "குடும்ப ஒற்றுமையும் பகிர்ந்துண்ணும் இன்பமும்!",
+      "callout": "குடும்ப ஒற்றுமையும் பகிர்ந்துண்ணும் இன்பமும்!",
+      "caption": "குடும்ப ஒற்றுமையும் பகிர்ந்துண்ணும் இன்பமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அனைவரும் இணைந்த ஆலயத் தரிசனம்!",
+      "callout": "அனைவரும் இணைந்த ஆலயத் தரிசனம்!",
+      "caption": "அனைவரும் இணைந்த ஆலயத் தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கூடி இருந்து குளிர்ந்து",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், பாவை நோன்பு, கூடி இருந்து குளிர்ந்து என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, warm illuminated South Indian stone temple mandapam at dawn with brass lamps and floral garlands prepared for festival, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஒற்றுமையின் நன்னாள்",
+      "spoken_tamil": "இன்று மார்கழி ஐந்தாம் நாள், ஞாயிற்றுக்கிழமை. வளர்பிறை ஏகாதசி திதியும் அசுவினி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, serene arrangement of multiple glowing brass kuthuvilakku lamps lined gracefully along a temple courtyard, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "சத்சங்க மரபு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இணைந்து பாடும் மரபு",
+      "spoken_tamil": "நமது தமிழ் ஆன்மீக மரபு எப்போதுமே தனிமனித வழிபாட்டை விட, ஊரும் உறவும் சேர்ந்து கொண்டாடும் கூட்டு வழிபாட்டுக்கே மிகப்பெரிய முக்கியத்துவம் கொடுத்து வந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, wide traditional South Indian temple corridor decorated with mango leaf festoons and glowing brass chimes in golden morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "திருப்பாவையின் மையம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கூடாரை வெல்லும் கோவிந்தன்",
+      "spoken_tamil": "திருப்பாவையின் இருபத்தேழாவது பாசுரமான கூடாரை வெல்லும் சீர் கோவிந்தா பாடலில், நோன்பின் நிறைவாக அனைவரும் ஒன்றுசேர்ந்து மகிழும் அந்த அழகான தருணத்தை ஆண்டாள் பாடுகிறாள்.",
+      "gflow_prompt": "Widescreen cinema still, ornate traditional silver and brass vessels overflowing with fragrant milk rice and cashews beside oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "தோழிகளை இணைத்தல்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "எல்லோரும் வாருங்கள்",
+      "spoken_tamil": "தனித்தனியாகக் கோயிலுக்குப் போய்விடாமல், வீடு வீடாகச் சென்று தூங்கும் தோழிகளை அன்போடு தட்டி எழுப்பி அனைவரையும் ஒரு அணியாக அழைத்துச் செல்வதே பாவை நோன்பின் முதல் அழகு.",
+      "gflow_prompt": "Widescreen cinema still, peaceful ancient Tamil village street at dawn with vibrant rangoli kolams and warm glowing porch lamps along carved doors, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறு மனக்கசப்பு நீக்கம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இணையும் உள்ளங்கள்",
+      "spoken_tamil": "பிரிந்திருந்தவர்கள் கூடக் கண்ணனின் பெயரைப் பாடும்போது பழைய வருத்தங்களை மறந்து ஒன்றாகக் கைகோர்த்துக் கொள்கிறார்கள். அதுவே பகைவர்களையும் அன்பால் வெல்லும் கோவிந்தனின் குணம்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil temple tank reflecting soft saffron dawn light with twin lotus flowers blooming side by side, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "நெய் வழியும் பாற்சோறு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "முழங்கை வழி வார",
+      "spoken_tamil": "நோன்பு முடிந்ததும் நெய்யை மூடி ஊற்றிய பாற்சோற்றை முழங்கையில் வழியும் அளவிற்கு உண்டு, புதிய ஆடையும் வளையல்களும் அணிந்து அனைவரும் சேர்ந்து மனம் குளிர்கிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, rich traditional South Indian sweet akkaravadisal milk pudding in a shining brass bowl topped with saffron and almonds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "மனம் குளிர்தல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "குளிர்ந்தேலோர் எம்பாவாய்",
+      "spoken_tamil": "உடம்பால் மட்டுமல்ல, எல்லோரும் ஒன்றாக அமர்ந்து இறைவனைப் பாடிப் பிரசாதம் பகிர்ந்துகொள்ளும்போது மனமும் ஆன்மாவும் ஒருசேரக் குளிர்ச்சியும் நிறைவும் பெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, warm festive glow of brass lamps illuminating fresh banana leaf prasad offerings in a stone temple hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "குழுப் பிரார்த்தனை சக்தி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கூட்டு மன அலை",
+      "spoken_tamil": "பலர் சேர்ந்து ஒரே நல்ல நோக்கத்தோடு இறைவனை நினைக்கும்போது அந்த இடத்தில் உருவாகும் நேர்மறை ஆற்றல், தனிமனிதனின் கவலைகளையும் பயத்தையும் எளிதில் கரைத்துவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, golden sunbeams pouring into a serene granite temple hall full of glowing brass chimes and fragrant incense mist, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "பயணியின் உவமை",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "துணையாகும் பக்தி",
+      "spoken_tamil": "தனிமையில் நடக்கும்போது சின்ன மேடும் மலை போலத் தெரியும். ஆனால் நல்ல தோழர்கள் உடன் நடக்கும்போது கடினமான பாதையும் இனிமையான பயணமாக மாறிவிடும்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful sunlit tree-lined avenue leading toward an ancient South Indian stone temple gopuram, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "அகந்தை அழிதல்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நான் என்பது மறைதல்",
+      "spoken_tamil": "நான் பெரியவன், என் வழிபாடு சிறந்தது என்ற அகந்தையை உடைத்து, நாம் எல்லோரும் இறைவனின் பிள்ளைகள் என்ற சமத்துவ உணர்வை இந்தப் பாவை நோன்பு விதைக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, circle of lit brass clay lamps arranged harmoniously around a fragrant floral rangoli on temple floor, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "மங்கல வாழ்த்து",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "எங்கும் இன்பம்",
+      "spoken_tamil": "கூடி இருந்து குளிர்ந்தால் துன்பங்கள் விலகி எல்லா நன்மைகளும் இல்லத்தில் வந்து சேரும் என்ற ஆண்டாளின் வாக்கு இன்றைய தலைமுறைக்கு மிகப் பொருத்தமான வழிகாட்டியாகும்.",
+      "gflow_prompt": "Widescreen cinema still, radiant sunrise casting golden glow over fresh jasmine garlands and bronze temple kalasham, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குடும்ப ஒற்றுமைப் பலம்",
+      "spoken_tamil": "கூட்டுப் பிரார்த்தனையும் குடும்ப ஒற்றுமையும் நமக்கு மிகப்பெரிய மன பலம் தரும். இன்று பல வீடுகளில் ஒரே கூரையின் கீழ் இருந்தாலும் எல்லோரும் தனித்தனித் திரைகளில் மூழ்கிவிடுகிறோம்.",
+      "gflow_prompt": "Widescreen cinema still, warm serene traditional South Indian living courtyard with woven grass mats, brass lamp, and peaceful afternoon light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "சேர்ந்து அமர்தல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஒன்றாக உண்போம்",
+      "spoken_tamil": "தினமும் ஒரு வேளையாவது குடும்பத்தில் உள்ள அனைவரும் கைபேசிகளை ஓரமாக வைத்துவிட்டு ஒன்றாக அமர்ந்து உணவருந்தி, அன்போடு உரையாடுவது குடும்பப் பிணைப்பை வலுவாக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, neatly arranged traditional South Indian dining veranda with brass tumblers and fresh green plantain leaves in warm light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "உறவுகளை மன்னித்தல்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பழைய கோபம் மறப்போம்",
+      "spoken_tamil": "உறவினர்களுக்கோ நண்பர்களுக்கோ இடையே சிறிய கருத்து வேறுபாடு இருந்தால், ஈகோ பார்க்காமல் நாமே முதலில் அன்போடு நலம் விசாரித்து மனதைக் குளிர வைப்போம்.",
+      "gflow_prompt": "Widescreen cinema still, gentle morning light resting upon fragrant rose blossoms and sandalwood bowl in a peaceful home veranda, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "நல்லோர் கூட்டு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இனிய உரையாடல்",
+      "spoken_tamil": "நல்ல சிந்தனைகளும் பக்தியும் கொண்ட நண்பர்களோடு இணைந்து நேரத்தைச் செலவிடும்போது, தேவையற்ற மன அழுத்தமும் தனிமை உணர்வும் நம்மை நெருங்கவே நெருங்காது.",
+      "gflow_prompt": "Widescreen cinema still, tranquil stone mandapam shaded by an ancient sacred peepal tree glowing with warm morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "இன்றைய பயிற்சி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குடும்ப வழிபாடு",
+      "spoken_tamil": "இன்று மாலை வீட்டில் விளக்கேற்றியதும், குடும்பத்தில் உள்ள அனைவரும் ஐந்து நிமிடம் ஒன்றாக அமர்ந்து இறைவனை வணங்கி இனிமையான பஜனையோ பாடலோ சேர்ந்து பாடுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, warm household pooja corner illuminated by five-wick brass kuthuvilakku and fresh lotus flowers, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய தரிசனம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அருகிலுள்ள திருக்கோவில்",
+      "spoken_tamil": "வாய்ப்புக் கிடைக்கும்போது குடும்பத்தோடு சேர்ந்து உங்கள் அருகிலுள்ள பெருமாள் அல்லது சிவன் கோவிலுக்குச் சென்று மனநிறைவோடு தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, serene twilight view of a classic South Indian village stone temple entrance aglow with traditional oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்பின் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குளிர்ந்த மனநிலை",
+      "spoken_tamil": "பகிர்ந்துண்ணும் பிரசாதமும், கூடிப் பாடும் பாடலும் நம் வீட்டின் மூலை முடுக்கெல்லாம் நல்ல அதிர்வலைகளைப் பரப்பி நிம்மதியான உறக்கத்தைத் தரும்.",
+      "gflow_prompt": "Widescreen cinema still, quiet night view of glowing temple lamps reflecting gently across calm courtyard water under clear stars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "உங்கள் இல்லத்திலும் உறவுகளிலும் கூடி இருந்து குளிரும் ஒற்றுமையும் நீங்காத இறையருளும் நிலைத்திருக்கட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen cinema still, golden warm radiance framing a peaceful granite sanctum filled with blooming flowers and steady lamp flames, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

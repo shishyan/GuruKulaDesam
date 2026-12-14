@@ -206,10 +206,11 @@ def plan_daily_temples(
                 if any(c["temple_id"] == tid for c in chosen_today):
                     continue
                 score = 0.0
-                # Cooldown penalty so no temple repeats within ~18 days
-                if tid in recent_ids[-34:]:
-                    dist = len(recent_ids[-34:]) - recent_ids[-34:].index(tid)
-                    score -= (40.0 - dist) * 5.0
+                # Cooldown penalty so no temple repeats across a ~2-month rotation window
+                cooldown_win = recent_ids[-54:]
+                if tid in cooldown_win:
+                    dist = len(cooldown_win) - cooldown_win.index(tid)
+                    score -= (58.0 - dist) * 5.0
 
                 # Auspicious trigger match bonus
                 t_triggers = t.get("auspicious_triggers") or []

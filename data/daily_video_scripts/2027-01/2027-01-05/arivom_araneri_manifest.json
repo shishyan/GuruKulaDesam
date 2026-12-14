@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-05",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "மாணிக்கவாசகர் நரி பரியான லீலை",
+  "temple_name_ta": "மாணிக்கவாசகரின் நரி பரியான லீலை",
+  "temple_name_en": "Arivom Araneri (2027-01-05)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • மாணிக்கவாசகர் நரி பரியான லீலை",
+  "intro_blessing_ta": "நல்ல நோக்கத்திற்குத் தெய்வத் துணை தானாக வரும்",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "மாணிக்கவாசகர் நரி பரியான லீலை • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-05)",
+  "wikimedia_search_queries": [
+    "Avudaiyarkoil Athmanathaswamy Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மதுரை அமைச்சரும் குதிரைப் பயணமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அரிமர்த்தன பாண்டியனின் நம்பிக்கை",
+      "callout": "அரிமர்த்தன பாண்டியனின் நம்பிக்கை",
+      "caption": "அரிமர்த்தன பாண்டியனின் நம்பிக்கை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்பெருந்துறை குருந்த மர ஆட்கொள்ளல்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "குருந்த மரத்தடியில் ஞான உபதேசம்",
+      "callout": "குருந்த மரத்தடியில் ஞான உபதேசம்",
+      "caption": "குருந்த மரத்தடியில் ஞான உபதேசம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "நரிகள் குதிரையான மதுரைத் திருவிளையாடல்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "வைகையில் நரிகள் பரியான அதிசயம்",
+      "callout": "வைகையில் நரிகள் பரியான அதிசயம்",
+      "caption": "வைகையில் நரிகள் பரியான அதிசயம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நல்ல நோக்கமும் பயமற்ற செயலும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "அறவழிச் செயலுக்குத் தெய்வத் துணை",
+      "callout": "அறவழிச் செயலுக்குத் தெய்வத் துணை",
+      "caption": "அறவழிச் செயலுக்குத் தெய்வத் துணை",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "மதுரை அமைச்சரும் குதிரைப் பயணமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நரி பரியான திருவிளையாடல்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், மாணிக்கவாசகரின் நரி பரியான லீலை என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Morning sunlight illuminating intricately carved stone eaves and vast pillared mandapam of Avudaiyarkoil Athmanathaswamy temple, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "மதுரை அமைச்சரும் குதிரைப் பயணமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி ஒன்றுஆம் நாள், செவ்வாய்க்கிழமை. தேய்பிறை திரயோதசி திதியும் கேட்டை நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Sacred Thiruvasagam palm-leaf book tied with yellow silk cord resting beside glowing brass oil lamp and fresh jasmine buds, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "மதுரை அமைச்சரும் குதிரைப் பயணமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பாண்டிய நாட்டின் முதன்மை அமைச்சர்",
+      "spoken_tamil": "திருவாதவூரில் பிறந்து தமது அறிவாலும் நேர்மையாலும் பாண்டிய மன்னனிடம் முதன்மை அமைச்சராக உயர்ந்தவர் தென்னவன் பிரம்மராயர் என்கிற மாணிக்கவாசகர்.",
+      "gflow_prompt": "Majestic ancient Pandya royal stone hall in Madurai lit by warm morning sunbeams and tall brass oil lamp stands, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "மதுரை அமைச்சரும் குதிரைப் பயணமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "குதிரை வாங்கச் சென்ற பயணம்",
+      "spoken_tamil": "ஒரு நாள் அரிமர்த்தன பாண்டியன் பெருஞ்செல்வம் கொடுத்து, கடற்கரையில் வந்திருக்கும் உயர்ந்த குதிரைகளை வாங்கி வரச் சொல்லி வாதவூராரை அனுப்பி வைத்தார்.",
+      "gflow_prompt": "Ministerial entourage traveling peacefully along tree-lined ancient Tamil highway at dawn with wooden chest carts, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்பெருந்துறை குருந்த மர ஆட்கொள்ளல்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குருந்த மரத்தடி ஞான குரு",
+      "spoken_tamil": "வழியில் திருப்பெருந்துறை என்கிற ஆவுடையார்கோவில் வந்தடைந்தபோது, ஒரு குருந்த மரத்தின் கீழ் ஞான ஆசிரியராக வீற்றிருந்த சிவபெருமானைக் கண்டார்.",
+      "gflow_prompt": "Ancient shady kurunthai tree outside quiet village shrine with luminous saffron-robed sage figure seated in serene stillness, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்பெருந்துறை குருந்த மர ஆட்கொள்ளல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அறப்பணிக்குச் செலவிட்ட செல்வம்",
+      "spoken_tamil": "குருவின் திருநோக்கத்தால் உலகப் பற்று நீங்கிய மாணிக்கவாசகர், மன்னர் கொடுத்த பொன்னைக் கோவில் திருப்பணிக்காகவும் அடியார் அன்னதானத்திற்காகவும் மகிழ்வோடு செலவிட்டார்.",
+      "gflow_prompt": "Devotees humbly distributing warm rice meals and helping artisans carve sacred temple granite pillars in bright sunlight, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்பெருந்துறை குருந்த மர ஆட்கொள்ளல்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "மன்னனின் சினமும் சோதனையும்",
+      "spoken_tamil": "குதிரைகளும் வரவில்லை, பணமும் தீர்ந்துவிட்டது என்ற செய்தியைக் கேட்ட பாண்டிய மன்னன் சினம் கொண்டு வாதவூராரை உடனே மதுரைக்கு அழைத்து வருமாறு ஆணையிட்டார்.",
+      "gflow_prompt": "Thoughtful minister sitting calmly inside sunlit stone courtyard hall writing letter on palm leaf without trace of fear, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்பெருந்துறை குருந்த மர ஆட்கொள்ளல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆவணி மூலத்து வாக்கும் பிரார்த்தனையும்",
+      "spoken_tamil": "ஆவணி மூலத்தன்று குதிரைகள் நிச்சயம் வரும் என வாக்களித்த மாணிக்கவாசகர், தன் உள்ளத்தில் இருந்த இறைவனிடம் ஐயனே என் உண்மையைக் காத்தருள் என வேண்டினார்.",
+      "gflow_prompt": "Devoted saint looking quietly toward evening sky with folded hands outside granite shrine illuminated by warm earthen lamps, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நரிகள் குதிரையான மதுரைத் திருவிளையாடல்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நரிகளைக் குதிரையாக்கிய குதிரைச் சேவகன்",
+      "spoken_tamil": "பக்தனின் தூய வாக்கைக் காக்க, சிவபெருமானே காட்டிலிருந்த நரிகளை எல்லாம் அழகிய குதிரைகளாக மாற்றி, தானே குதிரைச் சேவகனாக மதுரைக்கு ஓட்டி வந்தார்.",
+      "gflow_prompt": "Magnificent herd of gleaming white and chestnut steeds galloping gracefully across sunlit sandy plains raising golden dust, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நரிகள் குதிரையான மதுரைத் திருவிளையாடல்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மதுரையில் நிகழ்ந்த திருவிளையாடல்",
+      "spoken_tamil": "பாண்டிய மன்னனும் மக்களும் அந்தக் குதிரைகளின் அழகில் மயங்கி வியந்தனர், அன்றிரவே அவை மீண்டும் நரிகளாக மாறி ஓடியதைக் கண்டு இறைவனின் லீலையை உணர்ந்தனர்.",
+      "gflow_prompt": "Dramatic starlit courtyard of Madurai palace as wise king gazes upward in humble realization at sudden divine wonder, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நரிகள் குதிரையான மதுரைத் திருவிளையாடல்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அடியார்க்கு எளிய இறைவன்",
+      "spoken_tamil": "பின்னர் வைகை ஆற்றில் வெள்ளம் வந்தபோதும் சிவபெருமான் வாதவூராருக்காகப் பிட்டுக்கு மண் சுமந்து, அவரது பக்தியின் பெருமையை உலகிற்குக் காட்டியருளினார்.",
+      "gflow_prompt": "Tranquil Vaigai river flowing smoothly beside ancient stone embankment bathed in serene golden sunset hues, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நரிகள் குதிரையான மதுரைத் திருவிளையாடல்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "தூய நோக்கத்திற்குத் தெய்வப் பொறுப்பு",
+      "spoken_tamil": "திருவாசகத்தை அருளிய மாணிக்கவாசகருக்குத் துணை நின்றதன் மூலம், நல்ல நோக்கத்திற்கான அறச் செயலுக்குத் தெய்வமே துணை நிற்கும் எனப் புராணம் காட்டுகிறது.",
+      "gflow_prompt": "Intricately sculpted stone granite roof eaves of Avudaiyarkoil casting delicate geometric shadows across sunlit temple floor, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "நல்ல நோக்கமும் பயமற்ற செயலும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "நற்காரியத்தில் அச்சம் வேண்டாம்",
+      "spoken_tamil": "நம் வாழ்விலும் ஒரு நல்ல காரியத்தைத் தொடங்கும்போது, எதிர்காலத்தைப் பற்றிய தேவையற்ற அச்சம் நம்மைத் தடுத்து நிறுத்தக்கூடாது.",
+      "gflow_prompt": "Calm Tamil artisan stepping confidently out of sunlit home doorway with tools to begin fresh morning work, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "நல்ல நோக்கமும் பயமற்ற செயலும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தன்னலமற்ற நோக்கத்திற்குத் துணை",
+      "spoken_tamil": "நம்முடைய நோக்கம் சுயநலமில்லாமல் மற்றவர்களுக்கும் குடும்பத்திற்கும் நன்மை செய்வதாக இருந்தால், எதிர்பாராத வழிகளிலிருந்து உதவிகள் தானாக வந்து சேரும்.",
+      "gflow_prompt": "Friendly neighbors cooperatively lifting water pots and sharing fresh produce at bright community well, warm mutual trust, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "நல்ல நோக்கமும் பயமற்ற செயலும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "நேர்மையை நிரூபிக்கும் காலம்",
+      "spoken_tamil": "சில நேரங்களில் நம் நல்ல செயல்களைச் சுற்றியுள்ளவர்கள் தவறாகப் புரிந்துகொண்டு விமர்சித்தாலும், சத்தியம் காலப்போக்கில் நம் நேர்மையை நிரூபித்துக் காட்டும்.",
+      "gflow_prompt": "Quiet sunlit granite pillar inside ancient mandapam standing strong and steady through changing morning shadows, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "நல்ல நோக்கமும் பயமற்ற செயலும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "நெருக்கடியிலும் மனசாட்சிக்கு உண்மை",
+      "spoken_tamil": "பணியிடத்திலோ குடும்பத்திலோ ஒரு நெருக்கடி வந்தால், பதற்றப்பட்டுத் தவறான குறுக்குவழிகளைத் தேடாமல், மனசாட்சிக்குப் பயந்து உண்மையோடு நிற்க வேண்டும்.",
+      "gflow_prompt": "Young office leader smiling peacefully while signing honest transparent ledger at sunlit wooden office table, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நற்பணித் தொடக்கமும் ஆவுடையார்கோவில் தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தயக்கம் நீங்கித் தொடங்கும் நாள்",
+      "spoken_tamil": "இன்றைய எளிய பயிற்சியாக, நீண்ட நாட்களாகத் தயங்கிக்கொண்டிருந்த ஒரு நல்ல காரியத்தைப் பயமின்றி இன்று முதல் அடியெடுத்து வைத்துத் தொடங்குங்கள்.",
+      "gflow_prompt": "Fresh green sprout emerging brightly from dark fertile soil in warm morning sunrays, quiet symbol of new beginning, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நற்பணித் தொடக்கமும் ஆவுடையார்கோவில் தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருவாசக நினைவு தரும் தெளிவு",
+      "spoken_tamil": "அந்தச் செயலைத் தொடங்கும் முன்பு, சிவபுராணம் அல்லது திருவாசகத்தின் எளிய வரிகளை நினைத்து மனதில் தெளிவை வரவழைத்துக்கொள்ளுங்கள்.",
+      "gflow_prompt": "Clean brass oil lamp burning brightly beside open Tamil devotional book on simple woven straw mat in quiet room, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நற்பணித் தொடக்கமும் ஆவுடையார்கோவில் தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஆவுடையார்கோவில் திருக்கோவில் தரிசனம்",
+      "spoken_tamil": "புதுக்கோட்டை மாவட்டம் அறந்தாங்கி அருகிலுள்ள ஆவுடையார்கோவில் அருள்மிகு ஆத்மநாதசுவாமி திருக்கோவிலுக்குச் சென்று, மாணிக்கவாசகர் அருள் பெற்ற குருந்த மரத் தலத்தைத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Serene wide dusk view of Avudaiyarkoil temple ancient mandapam entrance and sacred shady kurunthai tree glowing with oil lamps, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நற்பணித் தொடக்கமும் ஆவுடையார்கோவில் தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "தூய உள்ளத்தோடும் நல்ல நோக்கத்தோடும் செய்யும் எல்லாச் செயல்களுக்கும் இறைத் துணை எப்போதும் உடன் நிற்கட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Soft golden twilight illuminating timeless granite sculptures and quiet oil lamps inside peaceful South Indian temple corridor, photorealistic 16:9, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

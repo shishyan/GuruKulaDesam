@@ -1,0 +1,287 @@
+{
+  "episode_id": "NM_2027-01-30_saturday_sani_neeladevi_venkateswara",
+  "series_key": "nandri_maravom",
+  "series_name_ta": "நன்றி மறவோம்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவேங்கடமுடையான் நன்றி வழிபாடு",
+  "temple_name_ta": "நன்றி மறவோம்! சனி அதிபதி திருவேங்கடமுடையான் மற்றும் சனீசுவர பகவான் வழிபாடு",
+  "temple_name_en": "Nandri Maravom - saturday_sani_neeladevi_venkateswara (2027-01-30)",
+  "notch_pill_title_ta": "நன்றி மறவோம்! • திருவேங்கடமுடையான் நன்றி வழிபாடு",
+  "intro_blessing_ta": "திருவேங்கடமுடையானின் பேரருளால் உங்கள் இல்லத்தில் பொறுமையும் நிலைத்த அமைதியும் நிறையட்டும்.",
+  "outro_act_ta": "தெய்வத் துதி",
+  "outro_02_callout": "திருமுறைத் தேவாரப் பதிகம்",
+  "district": "Panchangam Daily Series (2027-01-30)",
+  "wikimedia_search_queries": [
+    "Venkateswara Vishnu Balaji stone bronze sculpture South India temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B05",
+    "B09",
+    "B14"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B14",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கலியுக வரதன் திருவேங்கடமுடையானும் நீதிமான் சனீசுவரரும்!",
+      "callout": "கலியுக வரதன் திருவேங்கடமுடையானும் நீதிமான் சனீசுவரரும்!",
+      "caption": "கலியுக வரதன் திருவேங்கடமுடையானும் நீதிமான் சனீசுவரரும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "உழைப்பாளிகளைப் போற்றும் சனிக்கிழமை கர்ம நிவர்த்தி!",
+      "callout": "உழைப்பாளிகளைப் போற்றும் சனிக்கிழமை கர்ம நிவர்த்தி!",
+      "caption": "உழைப்பாளிகளைப் போற்றும் சனிக்கிழமை கர்ம நிவர்த்தி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பொய்கையாழ்வார் அருளிய முதல் திருவந்தாதிப் பாசுரம்!",
+      "callout": "பொய்கையாழ்வார் அருளிய முதல் திருவந்தாதிப் பாசுரம்!",
+      "caption": "பொய்கையாழ்வார் அருளிய முதல் திருவந்தாதிப் பாசுரம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "நல்லெண்ணெய் தீபமும் எளியோருக்கு மரியாதையும்!",
+      "callout": "நல்லெண்ணெய் தீபமும் எளியோருக்கு மரியாதையும்!",
+      "caption": "நல்லெண்ணெய் தீபமும் எளியோருக்கு மரியாதையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சனி அதிபதி • திருவேங்கடமுடையான்",
+      "spoken_tamil": "நன்றி மறவோம்! தொடரில் இன்று நாம், திருவேங்கடமுடையான் மற்றும் சனீசுவர பகவானுக்கு நன்றி செலுத்தும் வழிபாட்டைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, majestic dark granite sanctum deity of Lord Venkateswara adorned with fragrant green tulsi, white jasmine, and golden ornaments, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பஞ்சாங்கமும் சனிக்கிழமை நன்றி வழிபாடும்",
+      "spoken_tamil": "இன்று தை பதினாறுஆம் நாள், சனிக்கிழமை. தேய்பிறை நவமி திதியும் விசாகம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள். இந்த நாளில் நேர்மையான உழைப்பிற்கும் பொறுமைக்கும் துணை நிற்கும் பெருமானுக்கு நன்றி சொல்லித் தொடங்குவோம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, misty sacred seven-hills temple sunrise visible through carved stone arches beside glowing sesame-oil clay lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறநீதி வழங்கும் சனீசுவர பகவான்",
+      "spoken_tamil": "நல்வினை தீவினைகளைத் துலாக்கோலாய் எடைபோட்டுப் பொறுமையையும் பணிவையும் ஆயுளையும் தருபவர் சனீசுவர பகவான்தான்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, tranquil Tirunallar style granite shrine with blue shankupushpam flowers and steady brass sesame-oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தெய்வ ஆட்சியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வினைச்சுமை தாங்கும் திருவேங்கடமுடையான்",
+      "spoken_tamil": "சரணடைந்த அடியார்களின் வினைச்சுமையைத் தாங்கிக் காக்கும் திருவேங்கடமுடையானுக்கு நன்றி சொல்வது கர்ம பயத்தைப் போக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, sacred Tirumala style temple corridor bathed in golden dawn rays with fresh tulsi garlands and brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருமலையில் எழுந்தருளிய ஸ்ரீனிவாசன்",
+      "spoken_tamil": "புராண வரலாற்றில், கலியுக மனிதர்கள் உய்யத் திருமால் ஏழுமலையில் ஸ்ரீனிவாசனாய் எழுந்தருளிப் பக்தர்களுக்கு அருள்பாலிக்கிறார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, scenic mist-draped seven sacred hills surrounding a majestic South Indian granite temple tower at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆழ்வார்கள் போற்றிய ஏழுமலையான் கருணை",
+      "spoken_tamil": "ஏழுமலையான் தன்னை நம்பியவர்களை எக்காலத்திலும் கைவிடாதவர் எனப் பன்னிரு ஆழ்வார்களும் தங்கள் பாசுரங்களில் போற்றிப் பாடியுள்ளனர்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient carved granite pillars of a South Indian Vishnu temple illuminated warmly by hanging brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஈசனால் ஈஸ்வர பட்டம் பெற்ற சனி பகவான்",
+      "spoken_tamil": "சூரியனின் மைந்தன் சனி பகவான் சிவ தவம் செய்ததால், சிவபெருமானே ஈஸ்வர பட்டம் வழங்கிக் கர்ம நீதிபதியாக அருள் செய்தார்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene ancient stone shrine featuring sacred black sesame offerings, blue lotus blossoms, and glowing iron-brass lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "புராண வரலாறும் கருணையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பணிவும் பொறுமையும் தரும் சரணாகதி",
+      "spoken_tamil": "சனிக்கிழமையில் பெருமாளையும் சனீசுவரரையும் நினைத்து நன்றி சொன்னால், எத்தகைய சோதனையிலும் தடுமாறாத மன உறுதி கிடைக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, peaceful temple stone pond reflecting dawn clouds and sacred neem and peepal trees, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உழைப்பாளிகளுக்குச் செய்ய வேண்டிய கடமை",
+      "spoken_tamil": "முதலாவதாக, உடல் உழைப்பாளிகள், பணியாளர்கள், முதியோர், மாற்றுத்திறனாளிகளுக்குச் செய்யத் தவறிய கடமைகளின் கர்மக் கடனை இத்தெய்வ வழிபாடு தீர்க்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, clean humble stone courtyard where fresh food and drinking water are respectfully set out in brass vessels, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சோம்பலும் ஏழரைச் சனித் தடைகளும்",
+      "spoken_tamil": "இரண்டாவதாக, சோம்பல், பொறுப்பின்மை, பிறர் துயர் கண்டு பாராமுகமாய் இருந்ததால் வரும் ஏழரைச் சனி, அஷ்டமச் சனி அழுத்தமும் தணியும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, quiet prayer corner with a single earthen sesame-oil lamp burning steadily against dark granite stone, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முன்வினைத் தளைகளும் குலதெய்வக் குறையும்",
+      "spoken_tamil": "மூன்றாவதாக, நீண்ட காலப் பிணிகள், தொழில் முடக்கம், குலதெய்வக் குறைபாடுகளால் தொடரும் முன்வினைத் தளைகளையும் இத்தெய்வம் அறுத்தருளும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, sacred green tulsi leaves and white jasmine arranged neatly on a brass tray before glowing temple lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "கடன் நிவர்த்தி ரகசியங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உரிய ஊதியமும் பணிவான கடமை உணர்வும்",
+      "spoken_tamil": "உழைப்பிற்கு உரிய ஊதியத்தைத் தாமதமின்றி வழங்கிப் பணிவோடும் பொறுமையோடும் நடந்தாலே, சனீசுவரரின் நல் ஆசி நம் பக்கம் நிற்கும்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene morning sunlight illuminating an ancient South Indian temple stone corridor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவேங்கடமுடையான் நன்றி மூல மந்திரம்",
+      "spoken_tamil": "இன்று அமைதியாகச் சொல்ல வேண்டிய நன்றி மந்திரம்... ஓம் நமோ வேங்கடேசாய... ஓம் சனீசுவராய நமஹ.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, close view of sacred green tulsi garland, sesame-oil earthen lamp, and white flower offerings, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பொய்கையாழ்வாரின் முதல் திருவந்தாதி",
+      "spoken_tamil": "இதோடு, பொய்கையாழ்வார் முதல் திருவந்தாதியில் இருபத்தாறாவது பாசுரமாகப் பாடிய திருவேங்கடப் பாசுரத்தைச் சேர்ந்து சொல்லலாம்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, ancient palm-leaf Divya Prabandham manuscript resting beside a brass deepam and fresh tulsi sprigs, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "எழுவார் விடைகொள்வார் ஈன்துழா யானை",
+      "spoken_tamil": "எழுவார் விடைகொள்வார் ஈன்துழா யானை, வழுவா வகைநினைந்து வைகல் தொழுவார், வினைச்சுடரை நந்துவிக்கும் வேங்கடமே வானோர், மனச்சுடரைத் தூண்டும் மலை.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, golden Tirumala temple vimana glowing majestically against mist-kissed green hills and morning sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "மந்திரமும் அருட்பதிகமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வினை நெருப்பை அணைக்கும் திருவேங்கடம்",
+      "spoken_tamil": "துளசி மாலை அணிந்த பெருமானைத் தினமும் தொழுவார்க்குக் கொடிய வினை நெருப்பை அணைத்து ஞானச் சுடரை ஏற்றும் மலை திருவேங்கடமே என்பதே பொருள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, radiant sanctum presence of Lord Perumal lit by steady brass oil lamps and fragrant camphor smoke, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காலை ஆறு மணியில் நல்லெண்ணெய் தீபம்",
+      "spoken_tamil": "காலை ஆறு மணியிலிருந்து எட்டு மணிக்குள் நல்லெண்ணெய் தீபம் ஏற்றிப் பெருமாளையும் சனீசுவரரையும் வணங்கிப் பாசுரத்தை ஒன்பது முறை ஓதுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, traditional earthen lamp burning with pure sesame oil beside fresh tulsi and blue flowers at morning, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "காகத்திற்கு எள் அன்னமும் எளியோருக்கு உதவியும்",
+      "spoken_tamil": "காகத்திற்கு எள் அன்னம் வையுங்கள். முதியோர், மாற்றுத்திறனாளிகள், தூய்மைப் பணியாளர்களுக்கு உணவோ நீரோ கொடுத்து மரியாதையோடு நன்றி கூறுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, black crow perched peacefully on a clean courtyard stone ledge beside a bowl of sesame rice and water, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பணிவான சொற்களும் நேர்மையான உழைப்பும்",
+      "spoken_tamil": "பிறர் உழைப்பிற்கு உரிய கூலியை உடனே வழங்கி, எளியோரை ஏளனம் செய்யாமல் பணிவோடும் பொறுமையோடும் கடமைகளைச் செய்யுங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, serene morning courtyard with traditional brass water pitcher and peaceful stone steps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நன்றி வழிபாடும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திருவேங்கடமுடையான் அருள் ஆசி",
+      "spoken_tamil": "திருவேங்கடமுடையானின் பேரருளால் உங்கள் இல்லத்தில் அமைதியும் ஆரோக்கியமும் நிறையட்டும். வாழ்க வளமுடன். கோவிந்தா நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen 16:9 cinema still, photorealistic South Indian sacred realism, majestic hilltop temple tower glowing warmly in clear dawn sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

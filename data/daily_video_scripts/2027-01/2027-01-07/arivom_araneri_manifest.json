@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-07",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "காரைக்கால் அம்மையாரின் மாங்கனி",
+  "temple_name_ta": "காரைக்கால் அம்மையாரின் மாங்கனி",
+  "temple_name_en": "Arivom Araneri (2027-01-07)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • காரைக்கால் அம்மையாரின் மாங்கனி",
+  "intro_blessing_ta": "ஓம் நம சிவாய! அன்பே சிவம் என்ற அருள்நெறி போற்றி!",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "காரைக்கால் அம்மையாரின் மாங்கனி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-07)",
+  "wikimedia_search_queries": [
+    "Karaikal Ammaiyar Temple Kailasanathar Karaikal"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "காரைக்கால் வணிகர் குலமும் புனிதவதியாரும்",
+      "callout": "காரைக்கால் வணிகர் குலமும் புனிதவதியாரும்",
+      "caption": "காரைக்கால் வணிகர் குலமும் புனிதவதியாரும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "சிவனடியாரும் அன்பின் மாங்கனியும்",
+      "callout": "சிவனடியாரும் அன்பின் மாங்கனியும்",
+      "caption": "சிவனடியாரும் அன்பின் மாங்கனியும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "இறையருள் கனியும் கயிலாயப் பயணமும்",
+      "callout": "இறையருள் கனியும் கயிலாயப் பயணமும்",
+      "caption": "இறையருள் கனியும் கயிலாயப் பயணமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "இல்லறத்தில் ஈகையும் அன்னதானமும்",
+      "callout": "இல்லறத்தில் ஈகையும் அன்னதானமும்",
+      "caption": "இல்லறத்தில் ஈகையும் அன்னதானமும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "காரைக்கால் அம்மையாரின் மாங்கனி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், காரைக்கால் அம்மையாரின் மாங்கனி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic coastal sunrise over Karaikal Kailasanathar Temple gopuram framed by swaying coconut palms and sacred hanging bronze ghantas, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று மார்கழி இருபத்தி மூன்றுஆம் நாள், வியாழக்கிழமை. தேய்பிறை அமாவாசை திதியும் பூராடம் நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional South Indian home threshold decorated with marigold garlands, fresh mango leaves, and two glowing brass lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அம்மையார் என சிவபெருமான் அழைத்த பேறு",
+      "spoken_tamil": "ஓம் நம சிவாய! பெரியபுராண நாயன்மார்களில், சிவபெருமானாலேயே அம்மையே என அன்போடு அழைக்கப்பட்ட தனிப்பெரும் பேறு பெற்றவர் காரைக்கால் அம்மையார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene Chola-style bronze idol of Karaikal Ammaiyar playing brass cymbals amidst golden temple lamp illumination, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "நூல் அறிமுகமும் திருத்தலச் சிறப்பும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காரைக்கால் புனிதவதியாரின் இல்லறம்",
+      "spoken_tamil": "காரைக்காலில் தனதத்தன் மகளாகப் பிறந்த புனிதவதியார், இளமையிலிருந்தே சிவநாமம் போற்றி, பரமதத்தன் என்பவரை மணந்து அன்பான இல்லறம் நடத்தினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional ancient Tamil merchant home courtyard in coastal Karaikal with carved wooden pillars and brass vessels, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "வீடு தேடி வந்த இரண்டு மாங்கனிகள்",
+      "spoken_tamil": "ஒருநாள் கடைவீதியில் இருந்த பரமதத்தன், தமக்குக் கிடைத்த இரண்டு அழகிய செங்கனி மாங்கனிகளை மதிய உணவுக்கு வைக்கச் சொல்லி வீட்டிற்கு அனுப்பினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic two ripe golden-crimson mangoes resting inside a traditional handwoven palm-leaf basket in a sunlit Tamil home, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பசியோடு வந்த சிவனடியார்",
+      "spoken_tamil": "அந்நேரத்தில் முதிய சிவனடியார் ஒருவர் பசியோடு வாசலில் நின்றார். சமையல் முடியாத நிலையிலும் விருந்தினரைக் காக்க வைக்கக் கூடாது என புனிதவதியார் கருதினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic humble elderly Shaivite devotee with sacred ash vibhuti on forehead standing respectfully at an ancient carved wooden doorway, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தயக்கமின்றி அளித்த மாங்கனி",
+      "spoken_tamil": "கணவர் அனுப்பிய மாங்கனிகளில் ஒன்றை எடுத்து, சுடச்சுடச் சோற்றுடன் அடியாருக்குப் பரிமாறினார். பசியாறிய சிவனடியார் மனம் குளிர்ந்து ஆசி கூறிச் சென்றார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional green banana leaf meal with steamed rice and a freshly sliced golden mango served in warm morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "திருப்புமுனையும் அறச் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கணவரின் இரண்டாம் மாங்கனி கேள்வி",
+      "spoken_tamil": "மதியம் வீடு திரும்பிய பரமதத்தன் முதல் மாங்கனியின் சுவையில் மயங்கி, இரண்டாவது மாங்கனியையும் எடுத்து வா எனக் கேட்டபோது புனிதவதியார் திகைத்தார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional South Indian dining room with brass water tumbler, banana leaf, and soft daylight streaming through wooden lattice windows, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சிவனருளால் கைவந்த மாங்கனி",
+      "spoken_tamil": "உள்ளறைக்குச் சென்று சிவபெருமானிடம் மனமுருக வேண்டிய கணமே, இறைவன் திருவருளால் ஒப்பற்ற சுவை கொண்ட ஒரு தெய்வீக மாங்கனி அவரது உள்ளங்கையில் தோன்றியது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic miraculous golden mango glowing softly in traditional cupped palms inside a peaceful candlelit home pooja shrine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தெய்வீகச் சுவையும் உண்மை உணர்தலும்",
+      "spoken_tamil": "அக்கனியை உண்ட பரமதத்தன் இது உலகக் கனி அல்ல என வியந்து உண்மையை அறிந்ததும், மனைவியை மனிதப் பிறவியாக அல்ல தெய்வமாகக் கண்டு வணங்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic amazed merchant bowing humbly with folded hands before his serene wife in a sunlit antique Tamil house, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கயிலை மலையில் தலையால் நடந்த பக்தி",
+      "spoken_tamil": "இல்லறப் பந்தம் விலகிய பின், புனிதவதியார் திருக்கயிலாயம் சென்று, புனித மலை மீது கால் படக் கூடாது எனத் தலையால் நடந்து சிவபெருமானின் தரிசனம் பெற்றார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic snow-covered sacred Mount Kailash glowing under golden dawn clouds with ethereal divine light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சகட்டத் தியாகமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவாலங்காட்டு ஆனந்தத் தாண்டவம்",
+      "spoken_tamil": "சிவன் அவரை அம்மையே என வரவேற்க, உன் ஆனந்தத் தாண்டவத்தின் கீழ் அமர்ந்து பாடும் வரம் பெற்றுத் திருவாலங்காட்டில் நிலைத்தார்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic historic Thiruvalangadu Vadaranyeswarar temple sanctum lamp light illuminating ancient stone Nataraja carvings, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஈகை குணத்தின் ஆழமான தத்துவம்",
+      "spoken_tamil": "காரைக்கால் அம்மையாரின் வரலாறு உணர்த்தும் பேருண்மை இதுதான். நம்மிடம் இருப்பதில் சிறந்ததைப் பசித்தவர்களுக்குக் கொடுக்கும்போது இறைவன் கைவிட மாட்டார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic gleaming brass temple plate filled with ripe mangoes, bilva leaves, and glowing camphor flame, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "விருந்தோம்பலும் குடும்பப் புண்ணியமும்",
+      "spoken_tamil": "வீட்டில் சமைக்கும் உணவை நம் குடும்பத்திற்கு மட்டும் என எண்ணாமல், தேடி வருவோருக்கும் அன்புடன் பரிமாறி அளிப்பதே இல்லறத்தைக் கோவிலாக்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic joyful South Indian family kitchen hearth with steaming brass pots and warm morning sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தொழிலிலும் ஈகையிலும் வளம்",
+      "spoken_tamil": "நாம் சம்பாதிக்கும் வருமானத்தில் சிறிய பகுதியையாவது ஏழை எளியோரின் பசி தீர்க்கச் செலவிட்டால், நம் வாழ்வில் என்றும் குறை இருக்காது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic traditional Tamil cloth-wrapped palm ledger and brass coins resting peacefully beside a small sandalwood bowl, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "குடும்பமும் பணியிடமும் காக்கும் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பொருள் சேர்ப்பதை விடக் கொடுக்கும் மகிழ்ச்சி",
+      "spoken_tamil": "நமக்கே போதாதோ எனப் பயந்து பதுக்குவதை விட, அன்போடு கொடுத்துப் பார்க்கும்போது கிடைக்கும் மனநிறைவும் தெய்வ பலமும் அளவற்றது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic serene golden twilight over a calm South Indian temple tank reflecting glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய அன்னதான அறப்பயிற்சி",
+      "spoken_tamil": "இன்று நாம் செய்ய வேண்டிய எளிய புண்ணியச் செயல் இதுதான். பசியோடு இருக்கும் ஒருவருக்கு ஒரு வேளை உணவோ பழமோ அன்புடன் வாங்கிக் கொடுப்போம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic caring hands offering a neat parcel of warm home-cooked food and a ripe mango with sincere respect, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சொல்லிலும் செயலிலும் மென்மை",
+      "spoken_tamil": "உணவு அளிக்கும்போது முகமலர்ச்சியோடும் இன்சொல்லோடும் கொடுப்பதே காரைக்கால் அம்மையார் காட்டிய உண்மையான அன்பின் வழிபாடாகும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful South Indian temple corridor bathed in golden afternoon sunbeams and jasmine fragrance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "காரைக்கால் கைலாசநாதர் திருக்கோவில்",
+      "spoken_tamil": "காரைக்கால் செல்லும்போது காரைக்கால் கைலாசநாதர் திருக்கோவிலுக்கும் அருகிலுள்ள அம்மையார் சந்நிதிக்கும் சென்று மனமுருகி தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic detailed architectural exterior of Karaikal Kailasanathar and Ammaiyar Temple bathed in warm evening light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "அன்றாடப் பயிற்சியும் ஆலய தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "அன்போடு தர்மம் செய்தால் கை ஒருபோதும் குறையாது, இறைவன் அதைப் பன்மடங்கு அருளாகத் தருவார். அனைவரும் நலமுடன் வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic peaceful temple sanctum threshold with rows of glowing clay diyas and lotus petals, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-19",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "குலச்சிறை நாயனாரின் பணிவு",
+  "temple_name_ta": "குலச்சிறை நாயனாரின் பணிவு",
+  "temple_name_en": "Arivom Araneri (2027-01-19)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • குலச்சிறை நாயனாரின் பணிவு",
+  "intro_blessing_ta": "உயர்ந்த நிலை வரும்போது பணிவும் அன்பும் இன்னும் மெருகேறட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "குலச்சிறை நாயனாரின் பணிவு • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-19)",
+  "wikimedia_search_queries": [
+    "Meenakshi Amman Temple Madurai"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "மதுரை அமைச்சரின் எளிய உள்ளம்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பாண்டிய நாட்டு முதலமைச்சராக இருந்த குலச்சிறையாரின் பக்தி",
+      "callout": "பாண்டிய நாட்டு முதலமைச்சராக இருந்த குலச்சிறையாரின் பக்தி",
+      "caption": "பாண்டிய நாட்டு முதலமைச்சராக இருந்த குலச்சிறையாரின் பக்தி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "பதவி ஆணவமற்ற திருநீற்றுத் தொண்டு",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "எளிய அடியார்களின் பாதம் பணிந்து சைவம் காத்த வரலாறு",
+      "callout": "எளிய அடியார்களின் பாதம் பணிந்து சைவம் காத்த வரலாறு",
+      "caption": "எளிய அடியார்களின் பாதம் பணிந்து சைவம் காத்த வரலாறு",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பணிவு தரும் சமூக மரியாதை",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "உயர் பதவியில் இருந்தாலும் கீழ் உள்ளவர்களிடம் அன்பு காட்டுதல்",
+      "callout": "உயர் பதவியில் இருந்தாலும் கீழ் உள்ளவர்களிடம் அன்பு காட்டுதல்",
+      "caption": "உயர் பதவியில் இருந்தாலும் கீழ் உள்ளவர்களிடம் அன்பு காட்டுதல்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "மதுரை மீனாட்சி தரிசனமும் பயிற்சியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மதுரை திருவாலவாய் கோபுரமும் இனிமையான சொல்லும்",
+      "callout": "மதுரை திருவாலவாய் கோபுரமும் இனிமையான சொல்லும்",
+      "caption": "மதுரை திருவாலவாய் கோபுரமும் இனிமையான சொல்லும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "குலச்சிறை நாயனாரின் பணிவு!",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், குலச்சிறை நாயனாரின் பணிவு என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden towers of Madurai Meenakshi Sundareswarar Temple rising against warm early morning sky with soft mist over the Vaigai town, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய திருநாள் பஞ்சாங்கம்",
+      "spoken_tamil": "இன்று தை ஐந்தாம் நாள், செவ்வாய்க்கிழமை. வளர்பிறை துவாதசி திதியும் ரோகிணி நட்சத்திரமும் அமிர்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Photorealistic antique Tamil palm manuscript beside a glowing brass oil lamp, fragrant Madurai malli jasmine strands, and silver sacred ash bowl, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பாண்டிய நாட்டு மணிமகுடம் குலச்சிறையார்",
+      "spoken_tamil": "பதவியும் பணிவும் எவ்வளவு அழகாக இணையும் என்பதற்குச் சான்று குலச்சிறை நாயனார். பாண்டிய நாட்டு மணமேல்குடியில் இவர் அவதரித்தார்.",
+      "gflow_prompt": "Widescreen photorealistic ancient Pandya stone palace courtyard in Madurai with sculpted granite pillars, royal banners, and warm dawn lantern light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அறிவும் ஆளுமையும் நிறைந்த முதலமைச்சர்",
+      "spoken_tamil": "நுண்ணிய அறிவாலும் நேர்மையாலும் பாண்டிய மன்னன் நின்றசீர் நெடுமாறனின் முதன்மை அமைச்சரானார். நாட்டு நிர்வாகமே அவர் கையில் இருந்தது.",
+      "gflow_prompt": "Photorealistic dignified Tamil minister in fine white silk robes holding palm leaf state scrolls inside a sunlit stone royal hall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மதுரையில் சைவம் தளர்ந்த சோதனைக் காலம்",
+      "spoken_tamil": "அப்போது பாண்டிய மன்னன் மாற்றுச் சமயம் தழுவியதால் மதுரையில் சைவ நெறி மங்கியிருந்தது. கோவில் வழிபாடுகள் குறைந்து பக்தர்கள் தயங்கி நின்றனர்.",
+      "gflow_prompt": "Widescreen photorealistic quiet twilight lane in ancient Madurai with dim stone shrines and calm evening shadows over carved pillars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "அரசவை அழுத்தத்திற்கு இடையேயான உறுதி",
+      "spoken_tamil": "அரசனின் உற்ற அமைச்சராக இருந்தாலும் சொக்கநாதர் மேல் கொண்ட பக்தி குறையவில்லை. பதவிக்கு அஞ்சாமல் தன் சைவ நெறியைக் காத்தார்.",
+      "gflow_prompt": "Photorealistic minister seated alone in a quiet palace chamber at midnight gently applying sacred white ash onto his forehead by brass lamp glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருநீறு கண்டால் தரையில் விழுந்த அமைச்சர்",
+      "spoken_tamil": "மதுரை வீதியில் எளிய சிவனடியார் திருநீறு அணிந்து வந்தாலும், அமைச்சர் என்ற நிலை மறந்து தரையில் விழுந்து பாதம் பணிந்து உபசரிப்பார்.",
+      "gflow_prompt": "Widescreen photorealistic grand stone street in ancient Madurai where a richly robed minister bows humbly before a barefoot wandering mendicant saint, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "கதைத் தொடக்கமும் சோதனையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "மங்கையர்க்கரசியாருடன் இணைந்த அறத்தொண்டு",
+      "spoken_tamil": "அரசி மங்கையர்க்கரசியாருடன் சேர்ந்து அடியார்களுக்கு அன்னமும் பாதுகாப்பும் அளித்தார். ஆனாலும் மன்னன் மனம் மாற வழி தேடினார்.",
+      "gflow_prompt": "Photorealistic South Indian royal queen and elderly wise minister conversing respectfully inside a tranquil inner temple courtyard shaded by flowering trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சம்பந்தரை மதுரைக்கு அழைத்த மாமனிதர்",
+      "spoken_tamil": "மன்னனை நல்வழிப்படுத்தத் திருஞானசம்பந்தரே தகுதியானவர் என உணர்ந்து, சோழ நாட்டிற்குத் தூது அனுப்பி அவரை மதுரைக்கு அழைத்து வந்தார்.",
+      "gflow_prompt": "Widescreen photorealistic ceremonial royal procession with silver lamp bearers and festive floral arches welcoming a young radiant Tamil saint at Madurai gates, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மதுரையில் மீண்டும் மலர்ந்த சைவ ஒளி",
+      "spoken_tamil": "சம்பந்தர் மதுரை வந்ததும் அனல் வாதம் புனல் வாதம் போன்ற சோதனைகள் வந்தன. அத்தனை நேரத்திலும் நிழல் போல் துணை நின்றார் குலச்சிறையார்.",
+      "gflow_prompt": "Photorealistic radiant sacred fire and overflowing clear river waters along ancient Madurai temple walls illuminated by golden dawn light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அப்பரும் சம்பந்தரும் போற்றிய தொண்டர்",
+      "spoken_tamil": "உயர்ந்த சிம்மாசனத்தில் இருந்தாலும் தன்னை அடியார்களின் அடியானாக எண்ணியதால், அப்பரும் சம்பந்தரும் இவரைப் பதிகங்களில் போற்றினர்.",
+      "gflow_prompt": "Photorealistic carved granite hall of Madurai temple illuminated by golden morning rays, brass lamps shining peacefully before ancient sculptures, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "உச்சக்கட்டமும் திருவருளும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பதவி மறைந்தாலும் அழியாத பணிவுப் புகழ்",
+      "spoken_tamil": "பழைய அரசர்களின் புகழ் காலத்தில் மறைந்தாலும் குலச்சிறை நாயனாரின் பணிவு இன்றும் பெரியபுராணத்தில் நறுமணம் வீசுகிறது.",
+      "gflow_prompt": "Photorealistic fragrant white Madurai jasmine garlands hanging gracefully across dark sculpted stone pillars in serene temple morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உயர்வு வரும்போது காக்க வேண்டிய பணிவு",
+      "spoken_tamil": "நாம் படித்துப் பெரிய பதவிக்கோ செல்வத்திற்கோ உயரும்போது ஆணவம் தலைதூக்க வாய்ப்புண்டு. அதைத் தடுக்கும் கேடயம் பணிவு மட்டுமே.",
+      "gflow_prompt": "Widescreen photorealistic calm South Indian office veranda where an experienced senior leader listens attentively with a warm smile to a young assistant, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "உதவியாளர்களிடம் காட்டும் மரியாதை",
+      "spoken_tamil": "வீட்டு உதவியாளர்கள், அலுவலகத்தில் கீழ் பணிபுரிபவர்கள், காவலாளிகள் என எல்லோரையும் மதிப்போடு நடத்தும்போது தான் நம் பதவிக்குப் பெருமை.",
+      "gflow_prompt": "Photorealistic warm morning scene at an office gate where a well-dressed professional greets an elderly security guard politely with folded hands, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "குடும்பத்திலும் பணிவு தரும் இனிமை",
+      "spoken_tamil": "வீட்டில் பெரியவர் முதல் சிறியவர் வரை நல்லதைச் சொன்னால் பிடிவாதமின்றி ஏற்கும் பணிவு இருந்தால் இல்லத்தில் மகிழ்ச்சி நிறைந்திருக்கும்.",
+      "gflow_prompt": "Widescreen photorealistic multigenerational Tamil family seated comfortably in a sunlit veranda enjoying pleasant conversation and traditional snacks, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "அன்றாட வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "ஆணவமற்ற தலைமைப் பண்பு",
+      "spoken_tamil": "உயர்ந்த இடத்தில் இருக்கும்போது தலை தாழ்த்திப் பிறரைத் தூக்கிவிட்டால் உண்மையான மரியாதை தேடாமலே நம்மைத் தேடி வரும்.",
+      "gflow_prompt": "Photorealistic banyan tree branches heavy with foliage bowing gracefully toward serene calm temple tank waters at sunset, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்று அனைவரிடமும் அன்பான பேச்சு",
+      "spoken_tamil": "குலச்சிறையாரை நினைத்து இன்று ஒரு எளிய பழக்கத்தைத் தொடங்கலாம். உங்களுக்குக் கீழ் வேலை செய்பவர்களிடம் இன்று மிகவும் அன்பாகப் பேசுங்கள்.",
+      "gflow_prompt": "Widescreen photorealistic gentle close view of two hands exchanging a warm cup of filter coffee in stainless steel tumbler and dabarah on a sunlit porch, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மதுரை மீனாட்சி சுந்தரேஸ்வரர் ஆலயம்",
+      "spoken_tamil": "மதுரை மீனாட்சி சுந்தரேஸ்வரர் திருக்கோவிலுக்குச் சென்று அறுபத்து மூவர் வரிசையில் குலச்சிறை நாயனாரையும் மனமாரத் தரிசித்து வாருங்கள்.",
+      "gflow_prompt": "Photorealistic grand golden lotus tank Porthamarai Kulam inside Madurai Meenakshi Temple reflecting towering colorful southern gopuram at morning, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பணிவே மனிதனைத் தெய்வமாக்கும்",
+      "spoken_tamil": "பதவிகள் நிலையற்றவை, ஆனால் நாம் பிறரிடம் காட்டும் பணிவும் அன்பும் காலம் கடந்தும் மற்றவர் நெஞ்சில் வாழும் என்பதை நினைவில் கொள்வோம்.",
+      "gflow_prompt": "Widescreen photorealistic glowing brass oil lamps in long peaceful lines across a granite temple mandapam bathed in serene evening atmosphere, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "எளிய பயிற்சியும் தல தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்!",
+      "spoken_tamil": "குலச்சிறை நாயனாரின் உயர்ந்த பணிவும் இறையருளும் உங்கள் வாழ்க்கையில் என்றும் துணை நிற்கட்டும். நிம்மதி பெருகட்டும், வாழ்க வளமுடன்.",
+      "gflow_prompt": "Photorealistic radiant saffron sunrise over Madurai skyline with temple towers silhouetted against gentle golden clouds, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

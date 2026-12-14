@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-01",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "கஜேந்திர மோட்சம்",
+  "temple_name_ta": "கஜேந்திர மோட்சம்",
+  "temple_name_en": "Arivom Araneri (2027-02-01)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • கஜேந்திர மோட்சம்",
+  "intro_blessing_ta": "ஆதிமூலமே என மனம் உருகி அழைக்கும் அடியார்க்குக் கருட வாகனத்தில் விரைந்து காத்தருளும் ஸ்ரீ மகாவிஷ்ணுவின் திருவருள் உங்கள் இல்லத்தில் என்றும் நிலைத்திருக்கட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "கஜேந்திர மோட்சம் • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-01)",
+  "wikimedia_search_queries": [
+    "Kabisthalam Gajendra Varadaraja Perumal Temple"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "புராணப் பின்னணி",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "திரிகூட மலையும் தாமரைப் பொய்கையும்!",
+      "callout": "திரிகூட மலையும் தாமரைப் பொய்கையும்!",
+      "caption": "திரிகூட மலையும் தாமரைப் பொய்கையும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "சரணாகதி தத்துவம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆதிமூலமே என்ற மனமுருகிய அழைப்பு!",
+      "callout": "ஆதிமூலமே என்ற மனமுருகிய அழைப்பு!",
+      "caption": "ஆதிமூலமே என்ற மனமுருகிய அழைப்பு!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "சரணாகதியும் மன அமைதியும்!",
+      "callout": "சரணாகதியும் மன அமைதியும்!",
+      "caption": "சரணாகதியும் மன அமைதியும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிபாடு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "கபிஸ்தலம் கஜேந்திர வரதராஜ பெருமாள் தரிசனம்!",
+      "callout": "கபிஸ்தலம் கஜேந்திர வரதராஜ பெருமாள் தரிசனம்!",
+      "caption": "கபிஸ்தலம் கஜேந்திர வரதராஜ பெருமாள் தரிசனம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "நேரடித் தொடக்கம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கஜேந்திர மோட்சம்",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், கஜேந்திர மோட்சம் என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, majestic temple rajagopuram of Kabisthalam glowing in early dawn golden sunlight beside lush green paddy fields and coconut palms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "நன்னாள் குறிப்பு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை பதினெட்டுஆம் நாள், திங்கட்கிழமை. தேய்பிறை தசமி திதியும் கேட்டை நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, traditional brass vilakku oil lamp burning softly beside fresh pink lotus blooms and tulsi leaves on carved granite temple mandapam steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திரிகூட மலைச் சோலை",
+      "spoken_tamil": "பாற்கடலின் நடுவே உயர்ந்து நின்ற திரிகூட மலை, பசுமையான மரங்களும் அருவிகளும் நிறைந்த பேரழகான புண்ணிய பூமியாக விளங்கியது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, mist-draped emerald mountain peaks of Trikuta rising above a serene turquoise ocean with cascading waterfalls and flowering forest trees, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கஜேந்திரனின் வருகை",
+      "spoken_tamil": "அந்த வனத்தில் வாழ்ந்த யானைகளின் தலைவனான கஜேந்திரன், வெயிலின் தாகத்தைத் தணிக்கக் கூட்டத்தோடு குளிர்ந்த தாமரைப் பொய்கைக்கு வந்தது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, a noble majestic Indian elephant herd walking peacefully through sunlit tropical bamboo groves toward a sparkling sacred lotus pond, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனைத் தருணம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தாமரைப் பொய்கை",
+      "spoken_tamil": "தெளிந்த நீரை அருந்தி மகிழ்ந்த கஜேந்திரன், தன் தும்பிக்கையால் அழகிய செந்தாமரை மலர்களைப் பறித்து மனமகிழ்வோடு நின்றது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, close cinematic view of a majestic elephant lifting a fresh glowing pink lotus flower from crystal-clear pond waters amidst floating green pads, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனைத் தருணம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "முதலையின் பிடி",
+      "spoken_tamil": "அப்போது நீருக்குள் மறைந்திருந்த வலிமையான முதலை ஒன்று, எதிர்பாராத விதமாகக் கஜேந்திரனின் காலை இறுக்கமாகக் கவ்வி இழுத்தது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, dramatic rippling water surface in a shaded forest lake as dark powerful currents swirl beneath golden afternoon sunbeams, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனைத் தருணம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஆயிரம் ஆண்டுப் போராட்டம்",
+      "spoken_tamil": "கூட வந்த யானைகள் எல்லாம் கஜேந்திரனைக் கரைக்கு இழுக்க முயன்றன. ஆனால் தண்ணீருக்குள் இருந்த முதலையின் பலம் ஆயிரம் ஆண்டுகள் கடந்தும் குறையவில்லை.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, a dramatic atmospheric dusk over a vast lotus lake with mist rising and agitated concentric water rings reflecting amber sky light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனைத் தருணம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உடல் வலிமை ஓய்ந்தது",
+      "spoken_tamil": "தன் உடல் வலிமையும் உறவுகளின் உதவியும் கைவிட, கஜேந்திரனின் அகந்தை முழுவதுமாகக் கரைந்து நின்றது. இனி தெய்வமே கதி என உணர்ந்தது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, lone weary majestic elephant standing knee-deep in calm deep blue twilight waters looking upward toward starry heavens, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஆதிமூலமே என அழைப்பு",
+      "spoken_tamil": "பூர்வ ஜன்ம பக்தி உள்ளத்தில் ஒளிர, தும்பிக்கையில் பிடித்திருந்த தாமரையை வானம் நோக்கி உயர்த்தி, ஆதிமூலமே என மனம் உருகி அலறியது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, elephant trunk raised gracefully toward dark cosmic clouds holding a radiant pink lotus illuminated by a single divine golden beam, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கருட வாகனத்தில் விரைவு",
+      "spoken_tamil": "அடியவனின் உண்மையான சரணாகதிக் குரல் கேட்டதும், ஸ்ரீ மகாவிஷ்ணு ஒரு கணம் கூடத் தாமதிக்காமல் கருட வாகனத்தில் மின்னல் வேகத்தில் விரைந்து வந்தார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, celestial golden light parting dramatic indigo clouds above the sacred mountain lake with radiant Garuda wings silhouetted in glory, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருள்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சுதர்சன சக்கர ரட்சை",
+      "spoken_tamil": "ஆழ்கடல் போன்ற கருணையுடன் தம் கையில் இருந்த சுதர்சன சக்கரத்தை ஏவி, முதலையின் பிடியைத் துண்டித்து கஜேந்திரனைக் காத்தருளினார்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, luminous golden Sudarshana Chakra radiance shining over peaceful sacred waters dispersing dark shadows with divine brilliance, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "கஜேந்திர மோட்சம்",
+      "spoken_tamil": "சாபத்தால் முதலையாக இருந்த கந்தர்வனும் விடுதலை பெற்றான். பெருமாளின் திருக்கர ஸ்பரிசத்தால் கஜேந்திரனும் பிறவிப் பெருங்கடல் தாண்டி மோட்சம் அடைந்தது.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, serene golden lotus garden bathed in heavenly soft warm glow with floating flower petals and tranquil still reflective temple tank water, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "உள் அர்த்தம்",
+      "spoken_tamil": "இந்தப் புராணக் கதையில் பொய்கை என்பது நம் வாழ்க்கை, நம்மைப் பிடிக்கும் முதலை என்பது நம்மை அழுத்தும் கவலையும் அகந்தையும் ஆகும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, tranquil temple pushkarani water reflecting ancient carved stone pillars and morning saffron sunlight without a single ripple, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "சரணாகதியின் பொருள்",
+      "spoken_tamil": "சரணாகதி என்றால் முயற்சியைக் கைவிடுவது அல்ல. நம் கடமையைச் சரியாகச் செய்துவிட்டு, பலனைப் பற்றிய பயத்தை இறைவனிடம் ஒப்படைப்பதே உண்மையான சரணாகதி.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, devotional hands gently placing fresh jasmine and lotus blossoms at carved granite sanctum threshold illuminated by brass oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இன்றைய நற்செயல்",
+      "spoken_tamil": "சரணாகதி அடைந்தால் எத்தகைய ஆபத்திலிருந்தும் இறைவன் காப்பாற்றுவார். இன்று உங்கள் கவலைகளை எல்லாம் இறைவனிடம் ஒப்படைத்துவிட்டு நிம்மதியாக இருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, peaceful traditional courtyard with glowing clay diyas, sacred tulsi madam, and warm morning rays bringing serene calmness, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அமைதியின் வலிமை",
+      "spoken_tamil": "மனதில் பாரம் குறையும்போது தான் தெளிவான சிந்தனை பிறக்கும். நம்பிக்கையோடு எடுக்கும் ஒவ்வொரு அடியும் குடும்பத்திற்குப் பெரும் நிம்மதியைத் தரும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, calm South Indian temple corridor filled with tall granite pillars and warm incense mist drifting across golden light rays, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கபிஸ்தலம் திருத்தலம்",
+      "spoken_tamil": "இந்தப் புண்ணிய வரலாற்றுடன் தொடர்புடைய தலம் தஞ்சாவூர் மாவட்டத்தில் காவிரிக்கரையில் அமைந்துள்ள கபிஸ்தலம் கஜேந்திர வரதராஜ பெருமாள் கோவில் ஆகும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, authentic Dravidian temple architecture of Kabisthalam with vibrant carved gopuram and stone prakaram under clear blue sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தரிசன சிறப்பு",
+      "spoken_tamil": "பஞ்ச கிருஷ்ண தலங்களில் ஒன்றான இக்கோவிலுக்குச் சென்று, பெருமாளுக்குத் தாமரை மலரும் துளசியும் சமர்ப்பித்து மனமுருக வழிபடுவது மிகுந்த பலன் தரும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, ornate brass platter filled with fresh pink lotuses, green tulsi garlands, and glowing camphor flame inside a sacred Vaishnava shrine, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "ஆலய வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இறையருள் காவல்",
+      "spoken_tamil": "பயம் சூழும் தருணங்களில் கூட, தூய உள்ளத்துடன் ஆதிமூலமே என நினைக்கும் ஒவ்வொரு இல்லத்தையும் பெருமாளின் திருக்கரம் என்றும் காத்தருளும்.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, sacred Vaishnava sanctum entrance framed by brass oil lamps and fragrant garland hangings radiating warm golden tranquility, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நிறைவு ஆசி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "கஜேந்திர வரதராஜ பெருமாளின் அருளால் உங்கள் வாழ்வில் உள்ள அத்தனை தடைகளும் நீங்கி, அமைதியும் நலமும் பெருகட்டும். வாழ்க வளமுடன், ஓம் நமோ நாராயணாய.",
+      "gflow_prompt": "Widescreen 16:9 South Indian sacred photorealistic cinema still, serene sunrise reflection over calm sacred Kaveri river waters beside ancient temple steps adorned with marigold petals, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

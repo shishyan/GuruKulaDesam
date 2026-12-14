@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-01-28",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "முருகனின் மாம்பழப் போட்டி",
+  "temple_name_ta": "முருகனின் மாம்பழப் போட்டி",
+  "temple_name_en": "Arivom Araneri (2027-01-28)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • முருகனின் மாம்பழப் போட்டி",
+  "intro_blessing_ta": "தாய் தந்தையரைப் போற்றும் பண்பும் தண்டாயுதபாணியின் ஞான அருளும் நம் வாழ்வில் ஒளிரட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "முருகனின் மாம்பழப் போட்டி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-01-28)",
+  "wikimedia_search_queries": [
+    "Palani Dhandayuthapani Swamy Temple hilltop Tamil Nadu"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "ஞானப்பழமும் உலகப் பயணமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "மயில் மீது பறந்த முருகனும் அம்மையப்பரைச் சுற்றிய விநாயகரும்",
+      "callout": "மயில் மீது பறந்த முருகனும் அம்மையப்பரைச் சுற்றிய விநாயகரும்",
+      "caption": "மயில் மீது பறந்த முருகனும் அம்மையப்பரைச் சுற்றிய விநாயகரும்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "பழம் நீயப்பா ஞானக்கோலம்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "சினம் கொண்டு பழனி மலை ஏறிய ஆண்டித் திருக்கோலம்",
+      "callout": "சினம் கொண்டு பழனி மலை ஏறிய ஆண்டித் திருக்கோலம்",
+      "caption": "சினம் கொண்டு பழனி மலை ஏறிய ஆண்டித் திருக்கோலம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "பெற்றோரே உலகம் என்ற அறம்",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தாய் தந்தையின் பெருமையை உணர்த்தும் உயர்ந்த ஞானம்",
+      "callout": "தாய் தந்தையின் பெருமையை உணர்த்தும் உயர்ந்த ஞானம்",
+      "caption": "தாய் தந்தையின் பெருமையை உணர்த்தும் உயர்ந்த ஞானம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "பாத வணக்கமும் பழனித் தரிசனமும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "பழனி தண்டாயுதபாணி திருக்கோவில் ஆசி",
+      "callout": "பழனி தண்டாயுதபாணி திருக்கோவில் ஆசி",
+      "caption": "பழனி தண்டாயுதபாணி திருக்கோவில் ஆசி",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "முருகனின் மாம்பழப் போட்டி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், முருகனின் மாம்பழப் போட்டி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, sacred Palani hill Dhandayuthapani temple gopuram rising majestically above misty emerald foothills under warm golden morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள் குறிப்பு",
+      "spoken_tamil": "இன்று தை பதிநான்குஆம் நாள், வியாழக்கிழமை. தேய்பிறை சப்தமி திதியும் சித்திரை நட்சத்திரமும் சித்த யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen cinema still, traditional brass vel spear emblem gleaming gently beside fragrant sandalwood paste and golden marigold petals on granite platform, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கைலாயத்தில் நாரதர் வருகை",
+      "spoken_tamil": "ஒரு சுபநாளில், பனிபடர்ந்த திருக்கைலாயம் வந்த நாரத முனிவர், அதிசய மணம் வீசும் ஞான மாம்பழம் ஒன்றைச் சிவபெருமானிடம் வழங்கினார்.",
+      "gflow_prompt": "Widescreen cinema still, serene snow-crowned Himalayan mountain peaks glowing with golden aurora light above ancient stone courtyard terraces, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அண்ணன் தம்பி ஆசை",
+      "spoken_tamil": "பழம் ஒன்றே ஒன்று, ஆனால் பிள்ளைகள் இருவர். விநாயகரும் முருகப்பெருமானும் அந்த அரிய ஞானப்பழத்தைத் தாமே பெற வேண்டும் என்று ஆவலோடு கேட்டார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, single radiant golden-orange ripe mango resting gracefully upon a gleaming silver lotus platter surrounded by glowing oil lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "ஞானப்பழமும் உலகப் பயணமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "ஈசன் வைத்த அன்புப் போட்டி",
+      "spoken_tamil": "சிவபெருமான் புன்னகையுடன், உங்களில் யார் முதலில் உலகத்தைச் சுற்றி வருகிறீர்களோ, அவர்களுக்கே இந்தப் பழம் என்று நிபந்தனை விதித்தார்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil celestial stone pavilion high in the mountains bathed in soft sapphire twilight and flickering golden lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "ஞானப்பழமும் உலகப் பயணமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மயில் ஏறிய முருகப்பெருமான்",
+      "spoken_tamil": "நொடியும் தாமதிக்காத முருகப்பெருமான், தன் அழகிய மயில் வாகனத்தில் ஏறி, கடல்களையும் மலைகளையும் தாண்டி விண்ணில் மின்னல் வேகத்தில் பறக்கத் தொடங்கினார்.",
+      "gflow_prompt": "Widescreen cinema still, magnificent iridescent peacock with spread tail feathers gliding swiftly through sunlit clouds above rolling emerald mountain ranges, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "ஞானப்பழமும் உலகப் பயணமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அம்மையப்பரை வலம் வந்த கணபதி",
+      "spoken_tamil": "ஆனால் விநாயகப் பெருமானோ எங்கேயும் ஓடவில்லை. அமைதியாக எழுந்து, தன் தாயும் தந்தையுமான பார்வதி பரமேஸ்வரரைப் பக்தியோடு சுற்றி வந்து வணங்கி நின்றார்.",
+      "gflow_prompt": "Widescreen cinema still, serene ancient stone shrine altar illuminated by warm brass deepam lamps and fragrant white flower garlands in peaceful harmony, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "ஞானப்பழமும் உலகப் பயணமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பெற்றோரே முழு உலகம்",
+      "spoken_tamil": "அம்மையப்பரே முழு உலகமும் ஆனவர்கள், ஆகவே உங்களைச் சுற்றி வந்ததால் நானே உலகைச் சுற்றிவிட்டேன் என்ற கணபதியின் ஞானத்தைக் கண்டு ஈசன் மகிழ்ந்து பழத்தைத் தந்தார்.",
+      "gflow_prompt": "Widescreen cinema still, warm celestial golden light radiating softly over a silver platter with sacred mango fruit and blooming red lotus petals, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "பழம் நீயப்பா ஞானக்கோலம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திரும்பி வந்த கந்தனின் கோபம்",
+      "spoken_tamil": "உலகம் முழுவதையும் வலம் வந்து களைப்போடு திரும்பிய முருகனுக்குப் பழம் அண்ணனுக்குப் போய்விட்டதை அறிந்ததும் மனதில் ஒரு சிறு செல்லக் கோபம் எழுந்தது.",
+      "gflow_prompt": "Widescreen cinema still, dramatic golden sunset clouds parting over rugged mountain ridges as evening winds sweep across distant sacred peaks, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "பழம் நீயப்பா ஞானக்கோலம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஆண்டி கோலம் பூண்ட கந்தன்",
+      "spoken_tamil": "அரச ஆபரணங்களை எல்லாம் களைந்துவிட்டு, ஒரு தண்டத்தை மட்டும் கையில் ஏந்தி, தென்னாட்டின் பழனி மலை உச்சியில் ஆண்டி கோலத்தில் வந்து நின்றார் முருகன்.",
+      "gflow_prompt": "Widescreen cinema still, tranquil hilltop stone mandapam at Palani mountain summit overlooking serene green plains in soft dusk amber glow, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "பழம் நீயப்பா ஞானக்கோலம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பழம் நீ என்ற பெயர்க் காரணம்",
+      "spoken_tamil": "மகனைத் தேடி வந்த அன்னை பார்வதியும் ஈசனும், மகனே ஞானப் பழம் நீயப்பா என்று அழைத்ததால் அந்தத் தலமே பழனி என்றானது.",
+      "gflow_prompt": "Widescreen cinema still, breathtaking aerial view of Palani hill winding stone stairway lit by hundreds of traditional oil lamps at twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "பழம் நீயப்பா ஞானக்கோலம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உலகம் போற்றும் ஞான நீதி",
+      "spoken_tamil": "இந்த நிகழ்வின் மூலம் விநாயகர் அறிவால் வென்றார் என்றால், முருகனோ துறவுக் கோலம் கொண்டு நமக்கு ஒப்பற்ற தண்டாயுதபாணித் திருக்கோலத்தை அருளினார்.",
+      "gflow_prompt": "Widescreen cinema still, glowing South Indian sanctum doorway adorned with golden panchamirtham offering vessel, sandalwood, and sacred vibhuti lamps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "பெற்றோரே உலகம் என்ற அறம்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கண்கண்ட தெய்வங்கள்",
+      "spoken_tamil": "இந்தக் கதை இன்றைய தலைமுறைக்கு மிக ஆழமான பாடத்தைச் சொல்கிறது. நாம் தேடும் கோவில்களும் புண்ணியத் தலங்களும் நம் வீட்டுக்குள் இருக்கும் பெற்றோரிடமே உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, warm serene South Indian traditional home courtyard bathed in soft golden morning light with brass lamp and fresh tulsi pot, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "பெற்றோரே உலகம் என்ற அறம்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "வேகத்தை விட விவேகம்",
+      "spoken_tamil": "முருகன் மயில் மீது உலகம் சுற்றியதைப் போல நாம் வேகமாக ஓடிக்கொண்டே இருக்கிறோம். ஆனால் கணபதி போலப் பெற்றோரை மதித்து நிற்கும் விவேகமும் அவசியம்.",
+      "gflow_prompt": "Widescreen cinema still, peaceful sunlit veranda with carved wooden pillars, blooming hibiscus flowers, and calm morning breeze drifting softly, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "பெற்றோரே உலகம் என்ற அறம்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பெற்றோர் மகிழும் வாழ்த்து",
+      "spoken_tamil": "தாய் தந்தையின் மனம் குளிரும்படி ஒரு சொல் பேசி, அவர்களுக்குத் துணையாக நிற்பவர்களை எந்தத் தோல்வியும் நெருங்க முடியாது என்பது பெரியோர் வாக்கு.",
+      "gflow_prompt": "Widescreen cinema still, warm earthen courtyard bench under a flowering mango tree with dappled golden sunshine and gentle fallen blossoms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "பெற்றோரே உலகம் என்ற அறம்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "உலகம் சுற்றும் புண்ணியம்",
+      "spoken_tamil": "வேலைப்பளுவுக்கிடையில் பெற்றோரின் தேவையை அறிந்து அன்போடு கனிவு காட்டுவது, கோடிக் கணக்கான புண்ணிய நதிகளில் நீராடுவதற்குச் சமமானது.",
+      "gflow_prompt": "Widescreen cinema still, crystal clear South Indian temple river ghat shimmering in warm sunrise rays beside ancient stone steps and palms, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "பாத வணக்கமும் பழனித் தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "இன்றைய நன்றிக் கடன்",
+      "spoken_tamil": "இன்று மறக்காமல் உங்கள் தாய் தந்தையின் கால்களில் விழுந்து மனதார வணங்கி ஆசி பெறுங்கள். தொலைவில் இருந்தால் அன்போடு தொலைபேசியில் நலம் விசாரியுங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, warm serene living room doorway with a glowing brass oil lamp, fresh jasmine garland, and tranquil morning light, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "பாத வணக்கமும் பழனித் தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மனதை நிறைக்கும் ஆசி",
+      "spoken_tamil": "அவர்களின் கரங்கள் உங்கள் தலையில் பட்டு ஆசி கூறும்போது கிடைக்கும் அந்த நிம்மதியும் பலமும் வேறு எங்கேயும் கிடைக்காத ஞானப்பழம் போன்றது.",
+      "gflow_prompt": "Widescreen cinema still, gentle twilight sky painted in warm coral and indigo over peaceful coconut groves and distant temple gopuram silhouettes, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "பாத வணக்கமும் பழனித் தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பழனி தண்டாயுதபாணி சுவாமி",
+      "spoken_tamil": "நல்ல சந்தர்ப்பம் அமையும்போது பழனி தண்டாயுதபாணி சுவாமி திருக்கோவிலுக்குச் சென்று, மலையுச்சியில் அருளும் கந்தப்பெருமானை வணங்கி வாருங்கள்.",
+      "gflow_prompt": "Widescreen cinema still, majestic Palani Dhandayuthapani Swamy hilltop temple illuminated warmly at dusk surrounded by calm twilight hills, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "பாத வணக்கமும் பழனித் தரிசனமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "பெற்றோரின் நல்லாசியும் பழனி ஆண்டவரின் ஞான அருளும் உங்கள் குடும்பத்தில் என்றும் அன்பையும் வெற்றியையும் பெருக்கட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen cinema still, radiant golden sanctuary threshold adorned with fresh flower garlands and glowing brass deepam lamps in serene peace, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

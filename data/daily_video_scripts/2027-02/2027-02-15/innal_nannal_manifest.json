@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-02-15_kumbakonam_adi_kumbeswarar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "கும்பகோணம் ஆதிகும்பேசுவரர்",
+  "temple_name_ta": "கும்பகோணம் அருள்மிகு ஆதிகும்பேசுவரர் திருக்கோயில்",
+  "temple_name_en": "Adi Kumbeswarar Temple, Kumbakonam",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • கும்பகோணம் ஆதிகும்பேசுவரர்",
+  "intro_blessing_ta": "திருச்சிற்றம்பலம்! ஆதிகும்பேசுவரரும் மங்களாம்பிகையும் மங்களகரமான வாழ்வை அருளட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "கும்பகோணம் ஆதிகும்பேசுவரர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-02-15)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Adi_Kumbeswarar_Temple,_Kumbakonam",
+  "wikimedia_search_queries": [
+    "Adi Kumbeswarar Temple Kumbakonam Mahamaham gopuram"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "அமுத மணல் லிங்க வழிபாடும் மங்களாம்பிகை தரிசனமும்!",
+      "callout": "அமுத மணல் லிங்க வழிபாடும் மங்களாம்பிகை தரிசனமும்!",
+      "caption": "அமுத மணல் லிங்க வழிபாடும் மங்களாம்பிகை தரிசனமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆதிகும்பேசுவரர் ஆலயப் பூஜை & நடை திறப்பு நேரங்கள்!",
+      "callout": "ஆதிகும்பேசுவரர் ஆலயப் பூஜை & நடை திறப்பு நேரங்கள்!",
+      "caption": "ஆதிகும்பேசுவரர் ஆலயப் பூஜை & நடை திறப்பு நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கும்பகோணம் தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "callout": "கும்பகோணம் தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "caption": "கும்பகோணம் தரிசன வழிகாட்டியும் பயணத் தடமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "சாரங்கபாணி & சுவாமிமலை துணைத் திருத்தலங்கள்!",
+      "callout": "சாரங்கபாணி & சுவாமிமலை துணைத் திருத்தலங்கள்!",
+      "caption": "சாரங்கபாணி & சுவாமிமலை துணைத் திருத்தலங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "கும்பகோணம் • அமுதக் கலசம் இறங்கிய மகாமகத் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், கும்பகோணம் அருள்மிகு ஆதிகும்பேசுவரர் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, magnificent eleven-tiered Rajagopuram of Adi Kumbeswarar temple in Kumbakonam bathed in golden sunrise light above bustling temple bazaar street, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாசி மகம், மகாமகம் & பிரதோஷ வழிபாடு!",
+      "spoken_tamil": "இன்று மாசி மூன்றாம் நாள், திங்கட்கிழமை. வளர்பிறை நவமி திதியும் ரோகிணி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள். மாசி மகம், மகாமகப் பெருவிழா, நவராத்திரி மற்றும் திங்கட்கிழமைகளில் ஆதிகும்பேசுவரரைத் தியானிப்பது இல்லத்தில் மங்களம் பெருகச் செய்யும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred stepped Mahamaham temple tank in Kumbakonam surrounded by sixteen stone pavilions glowing softly in morning mist, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "அமுதக் கலசமும் வேடன் அம்பால் மலர்ந்த பொற்றாமரைக் குளமும்!",
+      "spoken_tamil": "பிரளயத்தில் மிதந்து வந்த அமுதக் கலசத்தை ஈசன் வேடன் வடிவில் அம்பெய்து உடைத்தபோது, அமுதம் சிந்திப் பொற்றாமரை மற்றும் மகாமகக் குளங்கள் தோன்றியதாகப் புராணம் கூறுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil Pottramarai sacred lotus tank inside Kumbeswarar temple complex dotted with blooming pink lotuses at dawn, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "இருபத்தேழு நட்சத்திர மண்டபமும் கல் நாதஸ்வரமும்!",
+      "spoken_tamil": "மந்திரிணி பீடத்து மங்களாம்பிகை சந்நிதியும், இருபத்தேழு நட்சத்திரங்கள், பன்னிரண்டு ராசிகள் செதுக்கப்பட்ட விதான மண்டபமும், கல் நாதஸ்வர மரபும் இத்தலத்தின் தனிப் பெருமைகளாகும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sculpted granite ceiling relief depicting circular zodiac wheel and sacred stone Nadaswaram instrument inside Kumbeswarar hall, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "மணல் மற்றும் அமுத லிங்கத்திற்குச் சிறப்புக் காப்பு வழிபாடு!",
+      "spoken_tamil": "மணலும் அமுதமும் கலந்து உருவான சுயம்பு லிங்கம் என்பதால் நேரடியாக நீர் ஊற்றாமல், ஆவுடையார் மற்றும் வெள்ளி கவசத்தின் மீது பால், எண்ணெய், சந்தனக் காப்பு வழிபாடு நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, revered Adi Kumbeswarar Shiva Lingam covered in gleaming silver kavacham and golden sandalwood paste surrounded by fragrant bilva garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மங்களாம்பிகை அம்மன் மஞ்சள் காப்பு அலங்காரம்!",
+      "spoken_tamil": "மங்களாம்பிகை அம்மனுக்குப் பட்டுப் புடவை, மல்லிகை, செவ்வரளி மாலைகளுடன் நவராத்திரி மற்றும் வெள்ளிக்கிழமைகளில் மஞ்சள் காப்பு தீபாராதனை மிகச் சிறப்பாக நிகழ்த்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, radiant Goddess Mangalambikai idol dressed in auspicious turmeric-gold silk saree and thick red hibiscus garlands under oil lamp glow, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "மாசி மகமும் மகாமக வெள்ளி ரிஷப தீர்த்தவாரியும்!",
+      "spoken_tamil": "மாசி மகத்திலும் பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை வரும் மகாமகத்திலும் வெள்ளி ரிஷப வாகனத்தில் சுவாமியும் அம்மனும் மகாமகக் குளத்தில் தீர்த்தவாரி அருளுகிறார்கள்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gleaming silver Rishaba vahana mounted with decorated festival bronzes beside water steps illuminated by evening temple torches, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கார்த்திகை சோமவார ஆயிரத்தெட்டு சங்காபிஷேகம்!",
+      "spoken_tamil": "கார்த்திகை திங்கட்கிழமைகளில் ஆயிரத்தெட்டு வலம்புரிச் சங்குகளில் புனித நீர் நிரப்பிச் சிறப்பு மந்திர வழிபாடும் மகா தீபாராதனையும் சிறப்பாக நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, hundreds of pure white conch shells filled with sacred water and flowers arranged symmetrically on lotus platform in golden candlelight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஆறு முதல் பன்னிரண்டு முப்பது • மாலை நான்கு முதல் ஒன்பது!",
+      "spoken_tamil": "திருக்கோயில் நடை காலை ஆறு மணியிலிருந்து நண்பகல் பன்னிரண்டு முப்பது வரையிலும், மாலை நான்கு மணியிலிருந்து இரவு ஒன்பது மணி வரையிலும் திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, long carved granite pillared entrance corridor of Adi Kumbeswarar temple with sunlit stone floor and brass lamp columns, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "காலை ஆறு பதினைந்து திருப்பள்ளி & எட்டு முப்பது காலசந்தி!",
+      "spoken_tamil": "காலை ஆறு பதினைந்துக்குத் திருப்பள்ளி எழுச்சியும், எட்டு முப்பதுக்குக் காலசந்தி பூஜையும், நண்பகல் பதினொன்று முப்பதுக்கு உச்சிக்கால தீபாராதனையும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, traditional brass trays holding sandalwood paste, sacred ash, flowers, and milk vessels arranged inside inner mandapam, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மாலை ஐந்து முப்பது சாயரட்சை & ஏழு முப்பது பூஜை!",
+      "spoken_tamil": "மாலை ஐந்து முப்பது மணிக்குச் சாயரட்சையும், இரவு ஏழு முப்பது மணிக்கு இரண்டாம் கால சிறப்பு வழிபாடும் பக்தர்கள் சூழ நடைபெறுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm dusk sky above the ornate temple towers of Kumbakonam as glowing brass lamps illuminate the stone pradakshina pathway, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு எட்டு நாற்பத்தைந்து அர்த்தஜாமப் பூஜை!",
+      "spoken_tamil": "இரவு எட்டு நாற்பத்தைந்து மணிக்கு அர்த்தஜாமப் பூஜையும் பள்ளியறை வழிபாடும் நிறைவடைந்ததும், இரவு ஒன்பது மணிக்கு ஆலய நடை சாத்தப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful night sanctum doorway glowing softly with warm ghee lamp flames and lingering jasmine fragrance, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "கட்டணமில்லாப் பொது தரிசனம் & நட்சத்திர மண்டப வழிபாடு!",
+      "spoken_tamil": "பக்தர்கள் அனைவரும் கட்டணமின்றிப் பொது வரிசையில் சென்று ஆதிகும்பேசுவரர், மங்களாம்பிகை மற்றும் நட்சத்திர மண்டபச் சந்நிதிகளைத் தரிசிக்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, quiet sunlit stone corridor lined with sculpted pillars leading smoothly toward the golden sanctum entrance, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அர்ச்சனைச் சீட்டு & பாரம்பரிய உடை மரபு!",
+      "spoken_tamil": "அர்ச்சனை மற்றும் வெள்ளி கவச அலங்கார உபயச் சீட்டுகளை இருபது முதல் ஐம்பது ரூபாய்க்குள் பெறலாம், வேட்டி, புடவை அணிந்து வழிபடுவது மரபு.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornate teakwood temple office archway trimmed with marigold blossoms and mango leaves in bright morning sun, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "கும்பகோணம் இரயில் & பேருந்து நிலையத் தொடர்பு!",
+      "spoken_tamil": "கும்பகோணம் இரயில் நிலையத்திலிருந்து இரண்டு கிலோமீட்டரிலும், மத்தியப் பேருந்து நிலையத்திலிருந்து ஒன்றரை கிலோமீட்டரிலும் கோயில் அமைந்துள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, morning street vista of historic Kumbakonam town where fresh flower garlands hang along market stalls facing temple tower, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தொடர் பேருந்துகள் & திருச்சி விமான நிலையத் தடம்!",
+      "spoken_tamil": "சென்னை, திருச்சி, தஞ்சாவூரிலிருந்து தொடர் பேருந்து வசதிகள் உள்ளன, திருச்சிராப்பள்ளி விமான நிலையம் தொண்ணூற்றைந்து கிலோமீட்டர் தொலைவில் உள்ளது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, lush green Kaveri delta road framed by tall coconut trees leading toward ancient temple towns under clear blue sky, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கும்பகோணம் அருள்மிகு சாரங்கபாணி திருக்கோயில்!",
+      "spoken_tamil": "ஒரு கிலோமீட்டர் தொலைவிலுள்ள சாரங்கபாணி பெருமாள் கோயிலில் ஏகாதசி மற்றும் சனிக்கிழமைகளில் சிறப்புச் சேவையும் துளசி தீர்த்தமும் வழங்கப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, monumental twelve-tiered stone Rajagopuram of Kumbakonam Sarangapani temple glowing warmly in golden afternoon rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சுவாமிமலை அருள்மிகு சுவாமிநாதசுவாமி திருக்கோயில்!",
+      "spoken_tamil": "எட்டு கிலோமீட்டரில் உள்ள சுவாமிமலை முருகன் கோயிலில் வியாழக்கிழமைகளில் தங்கக் கவச அலங்கார தரிசனமும் சஷ்டி வழிபாடும் சிறப்பாக நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, elevated temple shrine of Swamimalai Murugan atop granite steps framed by lush greenery and warm temple lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை எட்டு முப்பது பூஜையும் பொற்றாமரைத் தரிசனமும்!",
+      "spoken_tamil": "காலை எட்டு மணி முதல் பத்து மணிக்குள் சென்றால் காலசந்தி பூஜை தரிசனத்துடன் பொற்றாமரைக் குளத்தையும் இருபத்தேழு நட்சத்திர சிற்பங்களையும் கண்டு வரலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, morning sunlight sparkling across Pottramarai tank waters beside carved granite temple colonnade, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "ஆதிகும்பேசுவரர் & மங்களாம்பிகை அருள்!",
+      "spoken_tamil": "அமுதக் கலச நாதரான ஆதிகும்பேசுவரரும் மங்களாம்பிகையும் உங்கள் இல்லத்தில் குறைவற்ற அமுத வளத்தை அருளட்டும், தென்னாடுடைய சிவனே போற்றி, திருச்சிற்றம்பலம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, radiant twilight glow above Adi Kumbeswarar gopuram and temple tank illuminated by flickering ghee lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

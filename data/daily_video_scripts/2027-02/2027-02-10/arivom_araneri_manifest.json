@@ -1,0 +1,286 @@
+{
+  "episode_id": "AA_2027-02-10",
+  "series_key": "arivom_araneri",
+  "series_name_ta": "அறிவோம், அறநெறி!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "பகீரதனின் கங்கைப் பெருமுயற்சி",
+  "temple_name_ta": "பகீரதனின் கங்கை முயற்சி",
+  "temple_name_en": "Arivom Araneri (2027-02-10)",
+  "notch_pill_title_ta": "அறிவோம், அறநெறி! • பகீரதனின் கங்கைப் பெருமுயற்சி",
+  "intro_blessing_ta": "தளராத விடாமுயற்சியால் நம் குடும்பத் தலைமுறைகள் எல்லாம் நலமும் வளமும் பெறட்டும்.",
+  "outro_act_ta": "திருமுறைத் துதி",
+  "outro_02_callout": "பகீரதனின் கங்கைப் பெருமுயற்சி • வாழ்வியல் அறம்",
+  "district": "Purana Dharma Series (2027-02-10)",
+  "wikimedia_search_queries": [
+    "Gangotri Temple Uttarakhand Himalayas"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B09",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B08",
+    "B10",
+    "B13",
+    "B16",
+    "B18",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "முன்னோர்களுக்காகப் புறப்பட்ட மன்னன்",
+      "callout": "முன்னோர்களுக்காகப் புறப்பட்ட மன்னன்",
+      "caption": "முன்னோர்களுக்காகப் புறப்பட்ட மன்னன்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "சடைமுடியில் கங்கையைத் தாங்கிய சிவன்",
+      "callout": "சடைமுடியில் கங்கையைத் தாங்கிய சிவன்",
+      "caption": "சடைமுடியில் கங்கையைத் தாங்கிய சிவன்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "தோல்வியில் துவளாத பகீரதப் பிரயத்தனம்",
+      "callout": "தோல்வியில் துவளாத பகீரதப் பிரயத்தனம்",
+      "caption": "தோல்வியில் துவளாத பகீரதப் பிரயத்தனம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "மீண்டும் முயற்சிக்கும் மனத்திடம்",
+      "callout": "மீண்டும் முயற்சிக்கும் மனத்திடம்",
+      "caption": "மீண்டும் முயற்சிக்கும் மனத்திடம்",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "அறிவோம் அறநெறி",
+      "spoken_tamil": "அறிவோம், அறநெறி! தொடரில் இன்று நாம், பகீரதனின் கங்கை முயற்சி என்கிற தெய்வீக வரலாற்றையும் அதன் வாழ்வியல் அறத்தையும் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred silver river emerging from snow-covered Gangotri Himalayan glacier under radiant morning golden sun, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இன்றைய நன்னாள்",
+      "spoken_tamil": "இன்று தை இருபத்தி ஏழுஆம் நாள், புதன்கிழமை. வளர்பிறை சதுர்த்தி திதியும் உத்திரட்டாதி நட்சத்திரமும் சித்த யோகம் மற்றும் சுப யோகமும் இணைந்த மிக அழகான நன்னாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic brass kalasha filled with sacred Ganga water, tulsi leaves, and glowing morning oil lamp on wooden pedestal, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இதிகாசப் பெருங்கதை",
+      "spoken_tamil": "ராமாயணத்திலும் பாகவதத்திலும் இடம்பெறும் பகீரதனின் கதை, உலகில் விடாமுயற்சிக்கு இணையற்ற உதாரணமாக இன்றும் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic ancient temple courtyard stone carvings bathed in serene dawn light beside sacred river steps, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "புராணப் பின்னணி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சகர மன்னனின் புதல்வர்கள்",
+      "spoken_tamil": "சூரிய குலத்து மன்னன் சகரனின் அறுபதாயிரம் புதல்வர்கள் கபில முனிவரின் கோபப் பார்வையால் சாம்பலாகியதால், அவர்களுக்கு நற்கதி கிடைக்காமல் போனது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic vast ancient riverside cave sanctuary with calm meditative sage seated near sacred glowing fire, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "தலைமுறை தாண்டிய தேடல்",
+      "spoken_tamil": "விண்ணுலகக் கங்கை அந்தச் சாம்பலை நனைத்தால் மட்டுமே முன்னோருக்கு முக்தி கிட்டும் என்ற நிலையில், பல தலைமுறைகளாக அரசர்கள் முயன்றும் பலனில்லை.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic royal descendant looking skyward from ancient stone palace terrace toward distant celestial Milky Way stars, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பகீரதனின் தவப் பயணம்",
+      "spoken_tamil": "அரச பதவியை அமைச்சர்களிடம் ஒப்படைத்த இளம் மன்னன் பகீரதன், தன் முன்னோருக்காக ஆகாய கங்கையைப் பூமிக்குக் கொண்டுவரக் கடுந்தவம் தொடங்கினான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic determined young king dressed in simple saffron robes meditating silently on icy Himalayan rock, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பிரம்மனின் வரமும் நிபந்தனையும்",
+      "spoken_tamil": "பகீரதனின் தவத்தில் மகிழ்ந்த பிரம்மதேவன், கங்கையைப் பூமிக்கு அனுப்பச் சம்மதித்தார். ஆனால் அந்த வேகத்தைப் பூமி தாங்காது, சிவனால்தான் தாங்க முடியும் என்றார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic golden celestial light pouring through high mountain clouds upon steadfast king bowing in deep reverence, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சோதனையும் தொடக்கமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "சடைமுடியில் இறங்கிய கங்கை",
+      "spoken_tamil": "மனம் தளராத பகீரதன் அடுத்துச் சிவபெருமானை நோக்கித் தவம் செய்தான். கருணையோடு எழுந்தருளிய ஈசன், ஆர்ப்பரித்து இறங்கிய கங்கையைத் தன் சடைமுடியில் தாங்கினார்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic majestic white waterfall cascading smoothly from golden sunlit clouds onto ancient sacred rock silhouette of Shiva, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மென்மையாகப் பாய்ந்த புனித நதி",
+      "spoken_tamil": "தன் பெருவேகம் அடங்கிச் சிவனின் ஜடாமுடியில் இருந்து மென்மையான அருவியாக வெளிவந்த கங்கை, பகீரதனின் தேருக்குப் பின்னால் பூமியில் ஓடத் தொடங்கினாள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sparkling turquoise mountain river winding gracefully through green Himalayan valleys under bright sunlit sky, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "ஜஹ்னு முனிவரின் சோதனை",
+      "spoken_tamil": "வழியில் கங்கை நீர் ஜஹ்னு முனிவரின் யாகசாலையை நனைத்ததால் முனிவர் நதியையே குடித்துவிட்டார். அப்போதும் பகீரதன் சினம் கொள்ளாமல் பணிவோடு வேண்டினான்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic riverside forest hermitage where serene king folds hands humbly before seated sage near tranquil riverbed, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஜாஹ்னவியாகத் தொடர்ந்த பயணம்",
+      "spoken_tamil": "பகீரதனின் பொறுமையில் மகிழ்ந்த முனிவர் தன் காது வழியாகக் கங்கையை வெளியேற்ற, ஜாஹ்னவி என்ற பெயருடன் நதி மீண்டும் கடலை நோக்கிப் பாய்ந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic wide crystal-clear river flowing smoothly across plains shimmering with golden late-afternoon sunlight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "தெய்வீக அருளும் உச்சமும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "முன்னோருக்குக் கிடைத்த முக்தி",
+      "spoken_tamil": "இறுதியில் கங்கை சாகரத்தை அடைந்து சகரனின் புதல்வர்களுக்கு முக்தி அளித்தாள். அதனாலேயே கடின முயற்சிக்கு பகீரதப் பிரயத்தனம் என்று பெயர் வந்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic sacred confluence of river and vast ocean under radiant peaceful sunset sky bathed in saffron gold, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பாதியிலேயே நிற்கும் முயற்சிகள்",
+      "spoken_tamil": "நம்மில் பலர் ஒரு நல்ல காரியத்தைத் தொடங்கியதும் முதல் தடையைப் பார்த்தவுடன், இது நமக்குச் சரிப்படாது என்று பாதியிலேயே கைவிட்டு விடுகிறோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic quiet South Indian workshop where artisan stares at unfinished brass lamp mould beside sunlit window, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "தடைகள் முடிவுகள் அல்ல",
+      "spoken_tamil": "பகீரதன் ஒரு முறை தவம் செய்து முடித்தவுடன் கங்கை வீட்டுக்கு வரவில்லை. பிரம்மன், சிவன், ஜஹ்னு முனிவர் எனப் பல படிகளைத் தாண்டியே வெற்றி கிடைத்தது.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic steep carved stone steps climbing up sacred South Indian hill temple bathed in warm morning clarity, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "சுயநலமற்ற நோக்கத்தின் வலிமை",
+      "spoken_tamil": "நம் முயற்சி நமக்கு மட்டுமின்றி நம் குடும்பத்திற்கும், அடுத்த தலைமுறைக்கும் நன்மை பயக்கும் நல்ல நோக்கமாக இருந்தால் இயற்கையும் நமக்குத் துணை நிற்கும்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic warm South Indian family planting young banyan sapling together in clean morning courtyard soil, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "வாழ்வியல் அறநெறி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பொறுமையுடன் கூடிய தொடர்ச்சி",
+      "spoken_tamil": "பெரிய இலக்குகளை ஒரே நாளில் அடைய முடியாது. ஆனால் ஒவ்வொரு நாளும் சிறிதளவாவது தொடர்ந்து உழைத்தால் எவ்வளவு பெரிய கல்லையும் துளையிடலாம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic gentle water stream smoothing river pebbles over time in serene sunlit forest brook, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "மீண்டும் தொடங்குங்கள்",
+      "spoken_tamil": "முன்பு தோல்வியடைந்ததால் நீங்கள் ஒதுக்கி வைத்த ஒரு நல்ல முயற்சியையோ கற்றலையோ, இன்று சோர்வின்றிப் புதிய நம்பிக்கையோடு மீண்டும் தொடங்குங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic fresh open palm-leaf book and clean modern notebook beside glowing morning brass lamp on desk, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கங்கோத்ரி மற்றும் ராமேஸ்வரம்",
+      "spoken_tamil": "கங்கோத்ரியின் புனித கங்கை நீரையும், ராமேஸ்வரத்தின் புண்ணிய தீர்த்தத்தையும் தரிசிக்கும்போது பகீரதனின் தவ வலிமையை நினைத்து வணங்கி வாருங்கள்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic iconic Rameswaram temple corridor stretching toward sparkling coastal sky alongside sacred Himalayan stream vista, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "தளராத உள்ளம்",
+      "spoken_tamil": "தோல்வி என்பது முயற்சியை நிறுத்தச் சொல்லும் எல்லை அல்ல. நம் பாதையைச் சரிசெய்து முன்னேறச் சொல்லும் வழிகாட்டி என்பதை உணர்வோம்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic calm lotus pond rippling softly under bright morning sunlight beside granite temple wall, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "நடைமுறைப் பயிற்சியும் ஆசியும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "வாழ்க வளமுடன்",
+      "spoken_tamil": "கங்கா தேவியின் தூய அருளாலும் பகீரதனின் ஊக்கத்தாலும் உங்கள் நன்முயற்சிகள் எல்லாம் நிறைவடையட்டும். வாழ்க வளமுடன்.",
+      "gflow_prompt": "Widescreen 16:9 photorealistic floating earthen diya lamps drifting peacefully on sacred river waters at twilight, pure visual scene without any text, letters, watermarks, or UI icons, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "episode_id": "IN_2027-02-14_thiruvannamalai_arunachaleswarar",
+  "series_key": "innal_nannal",
+  "series_name_ta": "இந்நாள், நன்னாள்!",
+  "target_channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+  "channel": "@guru-kula-desam",
+  "temple_place_ta": "திருவண்ணாமலை அருணாசலேசுவரர்",
+  "temple_name_ta": "திருவண்ணாமலை அருள்மிகு அருணாசலேசுவரர் திருக்கோயில்",
+  "temple_name_en": "Arunachalesvara Temple, Tiruvannamalai",
+  "notch_pill_title_ta": "இந்நாள், நன்னாள்! • திருவண்ணாமலை அருணாசலேசுவரர்",
+  "intro_blessing_ta": "அண்ணாமலையாருக்கு அரோகரா! அக்னித் தலப் பெருமான் அருளால் இந்நாள் நன்னாளாகத் திகழட்டும்.",
+  "outro_act_ta": "தேவாரப் பதிகம்",
+  "outro_02_callout": "திருவண்ணாமலை அருணாசலேசுவரர் திருவருள் தரிசனம்",
+  "district": "Daily Temple Guide (2027-02-14)",
+  "canonical_source_url": "https://en.wikipedia.org/wiki/Arunachalesvara_Temple",
+  "wikimedia_search_queries": [
+    "Arunachalesvara Temple Annamalaiyar Tiruvannamalai gopuram hill"
+  ],
+  "real_photo_beat_ids": [
+    "B01",
+    "B02",
+    "B05",
+    "B09",
+    "B13",
+    "B17"
+  ],
+  "outro_assets": [
+    "B01",
+    "B03",
+    "B05",
+    "B07",
+    "B09",
+    "B12",
+    "B15",
+    "B17",
+    "B20"
+  ],
+  "interludes": [
+    {
+      "after_beat_id": "B04",
+      "beat_id": "INT_01",
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "asset_source_id": "B05",
+      "camera_motion": "push_in_soft",
+      "title_ta": "கோ பூஜையும் சுயம்பு அண்ணாமலையார் ஆறுகால அபிஷேகமும்!",
+      "callout": "கோ பூஜையும் சுயம்பு அண்ணாமலையார் ஆறுகால அபிஷேகமும்!",
+      "caption": "கோ பூஜையும் சுயம்பு அண்ணாமலையார் ஆறுகால அபிஷேகமும்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B08",
+      "beat_id": "INT_02",
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "asset_source_id": "B09",
+      "camera_motion": "pan_lr",
+      "title_ta": "அண்ணாமலையார் ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "callout": "அண்ணாமலையார் ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "caption": "அண்ணாமலையார் ஆலய நடை திறப்பு & பூஜை நேரங்கள்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B12",
+      "beat_id": "INT_03",
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "asset_source_id": "B13",
+      "camera_motion": "push_in_soft",
+      "title_ta": "பொது தரிசனம், சிறப்புச் சீட்டு & கிரிவலப் பயண வழிகாட்டி!",
+      "callout": "பொது தரிசனம், சிறப்புச் சீட்டு & கிரிவலப் பயண வழிகாட்டி!",
+      "caption": "பொது தரிசனம், சிறப்புச் சீட்டு & கிரிவலப் பயண வழிகாட்டி!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    },
+    {
+      "after_beat_id": "B16",
+      "beat_id": "INT_04",
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "asset_source_id": "B17",
+      "camera_motion": "pan_lr",
+      "title_ta": "ஆதி அண்ணாமலையார் & திருக்கோவிலூர் வீரட்டேசுவரர் தலம்!",
+      "callout": "ஆதி அண்ணாமலையார் & திருக்கோவிலூர் வீரட்டேசுவரர் தலம்!",
+      "caption": "ஆதி அண்ணாமலையார் & திருக்கோவிலூர் வீரட்டேசுவரர் தலம்!",
+      "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்"
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": "B01",
+      "index": 1,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "திருவண்ணாமலை • நினைத்தாலே முக்தி தரும் அக்னித் தலம்!",
+      "spoken_tamil": "இந்நாள், நன்னாள்! தொடரில் இன்று நாம், திருவண்ணாமலை அருள்மிகு அருணாசலேசுவரர் திருக்கோயில் ஆலயத்தில் நடைபெறும் சிறப்பு அபிஷேக அலங்காரங்கள் மற்றும் தரிசன வழிகாட்டியைப் பார்க்கலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, majestic Arunachala sacred mountain silhouetted in golden sunrise glow behind towering white Dravidian gopurams of Tiruvannamalai temple, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B02",
+      "index": 2,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "பௌர்ணமி, கார்த்திகை & பிரதோஷப் பெருமை!",
+      "spoken_tamil": "இன்று மாசி இரண்டாம் நாள், ஞாயிற்றுக்கிழமை. வளர்பிறை அஷ்டமி திதியும் கார்த்திகை நட்சத்திரமும் மரண யோகமும் இணைந்த மிக அழகான நன்னாள். பௌர்ணமி, கார்த்திகை, பிரதோஷம் மற்றும் திங்கட்கிழமைகளில் அக்னித் தலமான திருவண்ணாமலையை நினைப்பதே மனதில் ஒளி தரும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sacred golden deepam flame glowing serenely against twilight Arunachala hillock surrounded by distant temple spires, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B03",
+      "index": 3,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "ஜோதிப் பிழம்பும் மலையே சிவலிங்கமான திருவடிவும்!",
+      "spoken_tamil": "பிரம்மனும் திருமாலும் அடிமுடி தேடியபோது இறைவன் ஜோதிப் பிழம்பாகத் தோன்றிய இங்கு, மலையே சிவலிங்க சொரூபமாகப் போற்றப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient dark granite sanctum illuminating sacred Annamalaiyar Shiva Lingam adorned with vibhuti ash stripes and bilva leaf garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B04",
+      "index": 4,
+      "act": "Act 1",
+      "act_ta": "அறிமுகமும் தலப் பெருமையும்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "திருவெம்பாவையும் இருபத்தைந்து ஏக்கர் சிற்ப வளாகமும்!",
+      "spoken_tamil": "தேவார மூவர், மாணிக்கவாசகரின் திருவெம்பாவை, திருப்புகழ் பாடிய இக்கோயில், இருபத்தைந்து ஏக்கரில் நான்கு வானளாவிய இராஜகோபுரங்களுடன் திகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, sweeping architectural view of vast twenty-five acre stone courtyard and four soaring carved gopurams bathed in amber dawn light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B05",
+      "index": 5,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "கோ பூஜையும் ஆறுகால மகா அபிஷேகமும்!",
+      "spoken_tamil": "வைகறை கோ பூஜைக்குப் பின் அண்ணாமலையார், உண்ணாமுலை அம்மனுக்கு நல்லெண்ணெய், பஞ்சகவ்யம், பால், தயிர், இளநீர், கரும்புச்சாறால் ஆறுகால அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ceremonial sacred cow adorned with turmeric and marigold garlands near stone pillared hall during peaceful morning temple rituals, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B06",
+      "index": 6,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "பிரதோஷ பெரிய நந்தி மகா அபிஷேகம்!",
+      "spoken_tamil": "பிரதோஷ நாட்களில் மாலை நான்கு முப்பதுக்குப் பெரிய நந்திக்குப் பழங்கள், பால், தேன் மகா அபிஷேகமும் அருகம்புல் மாலையும் சாத்தப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, massive carved granite Nandi bull in stone mandapam decorated with fresh green arugampul grass and marigold flower garlands, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B07",
+      "index": 7,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "திங்கட்கிழமை தங்கக் கவசம் & சந்தனக் காப்பு அலங்காரம்!",
+      "spoken_tamil": "விசேஷ நாட்கள், திங்கட்கிழமைகளில் மூலவருக்குத் தங்கக் கவசம், நாகாபரணம், வில்வ மாலையும், அம்மனுக்குச் சந்தனக் காப்பும் அணிவிக்கப்படுகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, gleaming embossed gold kavacham and serpent hood adorning sacred Shiva Lingam framed by glowing brass oil lamps and fragrant jasmine, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B08",
+      "index": 8,
+      "act": "Act 2",
+      "act_ta": "சிறப்பு அபிஷேகமும் அலங்கார தரிசனமும்",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "பதினான்கு கிலோமீட்டர் கிரிவல அஷ்ட லிங்க வழிபாடு!",
+      "spoken_tamil": "பௌர்ணமி நாளில் பதினான்கு கிலோமீட்டர் சுற்றளவு கொண்ட அண்ணாமலை கிரிவலப் பாதையில் உள்ள அஷ்ட லிங்க சந்நிதிகளிலும் சிறப்பு பூஜைகள் நிகழ்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, peaceful stone shrine along tree-lined Girivalam pathway at foot of sacred Arunachala mountain lit by evening clay lamps, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B09",
+      "index": 9,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "காலை ஐந்து முதல் பன்னிரண்டு முப்பது • மாலை மூன்று முப்பது முதல் ஒன்பது முப்பது!",
+      "spoken_tamil": "காலை ஐந்து மணியிலிருந்து நண்பகல் பன்னிரண்டு முப்பது வரையிலும், மாலை மூன்று முப்பது முதல் இரவு ஒன்பது முப்பது வரையிலும் நடை திறந்திருக்கும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ornate granite doorway of Raja Gopuram open to warm morning sunbeams streaming across polished stone courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B10",
+      "index": 10,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "கோ பூஜை, காலசந்தி & உச்சிக்கால காலை பூஜைகள்!",
+      "spoken_tamil": "காலையில் ஐந்து முப்பதுக்குக் கோ பூஜை மற்றும் உஷத்கால அபிஷேகமும், எட்டு மணிக்குக் காலசந்தியும், பத்து மணிக்கு உச்சிக்காலமும் நடக்கின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, bronze and brass pooja lamps arranged beside sacred vibhuti bowls and fresh hibiscus flowers in sunlit sanctum corridor, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B11",
+      "index": 11,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "சாயரட்சை ஆறு மணி & இரண்டாம் கால எட்டு மணி பூஜை!",
+      "spoken_tamil": "மாலை ஆறு மணிக்குச் சாயரட்சையும், இரவு எட்டு மணிக்கு இரண்டாம் காலமும் நடந்து, பௌர்ணமி கார்த்திகை தீப நாட்களில் நேரம் நீட்டிக்கப்படும்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, warm golden evening glow across towering sculpted gopurams as dozens of brass lamps illuminate the third prakaram, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B12",
+      "index": 12,
+      "act": "Act 3",
+      "act_ta": "நடை திறப்பு & பூஜை நேரங்கள்",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "இரவு ஒன்பது மணி அர்த்தஜாமமும் பள்ளியறைத் தீபாராதனையும்!",
+      "spoken_tamil": "நாள்தோறும் இரவு ஒன்பது மணிக்கு அர்த்தஜாம பூஜையும் பள்ளியறை தீபாராதனையும் நிறைவுற்றுத் திருக்காப்பு இடப்படுகிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, serene night view of lamp-lit granite mandapam corridor reflecting peaceful camphor glow against ancient carved pillars, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B13",
+      "index": 13,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "இலவச தரிசனமும் ஐம்பது ரூபாய் சிறப்பு வரிசையும்!",
+      "spoken_tamil": "இராஜகோபுரம், அம்மணி அம்மன் கோபுரங்கள் வழியாக இலவச பொது தரிசனமும், விரைவு தரிசனத்திற்கு ஐம்பது ரூபாய் சிறப்புச் சீட்டு வரிசையும் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, grand white and ochre sculpted Ammani Amman Gopuram rising under soft morning clouds beside quiet stone entrance courtyard, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B14",
+      "index": 14,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "அறநிலையத் துறை முன்பதிவும் பாரம்பரிய உடை மரபும்!",
+      "spoken_tamil": "தமிழ்நாடு இந்து சமய அறநிலையத் துறை இணையதளம், கோயில் அலுவலகக் கவுண்டர்களில் அபிஷேகக் கட்டளைகளைப் பதிவு செய்யலாம், பாரம்பரிய உடை அணிவது சிறந்தது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, ancient carved temple corridor with traditional brass lamp posts and peaceful devotional ambiance in soft morning light, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B15",
+      "index": 15,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "திருவண்ணாமலை இரயில் மற்றும் பேருந்து நிலைய இணைப்பு!",
+      "spoken_tamil": "திருவண்ணாமலை இரயில் நிலையம் இரண்டு, மத்தியப் பேருந்து நிலையம் இரண்டரை கிலோமீட்டரில் உள்ளன, பௌர்ணமியில் ஒன்பது புறநகர் நிலையங்கள் இயங்குகின்றன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, panoramic dawn view of Tiruvannamalai town roads flanked by sacred trees leading toward the majestic temple towers and hill, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B16",
+      "index": 16,
+      "act": "Act 4",
+      "act_ta": "தரிசனச் சீட்டு, உடை மரபு & பயண வழிகாட்டி",
+      "camera_motion": "push_in_soft",
+      "on_screen_callout_ta": "புதுச்சேரி மற்றும் சென்னை விமான நிலைய வழிகள்!",
+      "spoken_tamil": "விழுப்புரம் காட்பாடி இரயில் தடத்தில் வரலாம், புதுச்சேரி விமான நிலையம் நூற்று ஐந்து, சென்னை விமான நிலையம் நூற்று எழுபத்தைந்து கிலோமீட்டரில் உள்ளன.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, scenic sunlit Tamil Nadu highway winding past palmyra trees and rocky hills with Arunachala peak visible on the horizon, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B17",
+      "index": 17,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_lr",
+      "on_screen_callout_ta": "கிரிவலப் பாதை ஆதி அண்ணாமலையார் திருக்கோயில்!",
+      "spoken_tamil": "கிரிவலப் பாதையின் மேற்கில் ஆறு கிலோமீட்டரில் உள்ள ஆதி அண்ணாமலையார் கோயிலில் பௌர்ணமி, பிரதோஷங்களில் காலை ஆறு மணிக்குச் சிறப்பு அபிஷேகம் நடக்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, tranquil ancient stone shrine of Adi Annamalaiyar nestled quietly beside lush green trees on the western Girivalam path, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B18",
+      "index": 18,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "tilt_up",
+      "on_screen_callout_ta": "திருக்கோவிலூர் அருள்மிகு வீரட்டேசுவரர் திருக்கோயில்!",
+      "spoken_tamil": "முப்பத்தைந்து கிலோமீட்டரில் உள்ள அட்ட வீரட்டானமான திருக்கோவிலூர் வீரட்டேசுவரர் கோயிலில் பிரதோஷம், கார்த்திகை மாலை ஐந்து மணிக்கு வழிபாடு நிகழ்கிறது.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, historic granite Shiva temple courtyard of Thirukovilur Veeratteswarar glowing warmly in late afternoon sunlight, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B19",
+      "index": 19,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pull_back",
+      "on_screen_callout_ta": "பௌர்ணமி கிரிவலம் & அதிகாலை தரிசன ஆலோசனை!",
+      "spoken_tamil": "பௌர்ணமி மற்றும் மார்கழி திருவெம்பாவை நாட்களில் அதிகாலை வேளையிலேயே சென்றால் அமைதியாக அண்ணாமலையாரை தரிசனம் செய்யலாம்.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, misty early morning footpath skirting the base of Arunachala mountain bathed in soft pink and gold sunrise rays, pure visual scene without any text, letters, watermarks, or UI icons."
+    },
+    {
+      "beat_id": "B20",
+      "index": 20,
+      "act": "Act 5",
+      "act_ta": "துணைத் திருத்தலங்கள் & இறையருள் நிறைவு",
+      "camera_motion": "pan_rl",
+      "on_screen_callout_ta": "அண்ணாமலையார் அருளால் வாழ்வில் ஒளி பெருகட்டும்!",
+      "spoken_tamil": "நினைத்தாலே முக்தி தரும் அண்ணாமலையாரும் உண்ணாமுலை அம்மனும் உங்கள் குடும்பத்தில் நல்வழியும் ஆனந்தமும் அருளட்டும், அண்ணாமலையாருக்கு அரோகரா.",
+      "gflow_prompt": "Widescreen cinema still, 16:9 photorealistic South Indian sacred realism, ARRI Alexa lens, glowing golden sunset flame cresting above the sacred Arunachala peak and majestic temple gopurams in serene twilight, pure visual scene without any text, letters, watermarks, or UI icons."
+    }
+  ]
+}
