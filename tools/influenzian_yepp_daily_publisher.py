@@ -920,6 +920,14 @@ def main() -> None:
                         except Exception as te:
                             print(f"[OAuth Thumbnail Warn] {te}")
                 except Exception as exc:
+                    err_s = str(exc)
+                    if "uploadLimitExceeded" in err_s or "exceeded the number of videos they may upload" in err_s:
+                        reg["lastDailyLimitHitAt"] = dt.datetime.now(dt.timezone.utc).isoformat()
+                        reg.setdefault("episodes", {}).setdefault(ep_id, {})["status"] = "queued_for_rolling_24h_window"
+                        reg_path.write_text(json.dumps(reg, indent=2, ensure_ascii=False), encoding="utf-8")
+                        subprocess.run(["rclone", "copyto", str(reg_path), f"{DRIVE_ROOT}/schedule_registry.json"], check=False)
+                        print(f"[YEPP Cloud] Channel rolling-24h YouTube upload cap active at {ep_id} (uploadLimitExceeded); next 4h GitHub Actions tick will schedule automatically.", flush=True)
+                        break
                     print(f"[OAuth Upload Fallback -> Playwright Studio] {ep_id}: {exc}", flush=True)
                     yt = None
 

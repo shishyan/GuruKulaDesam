@@ -3,21 +3,23 @@ name: Deploy Site to GitHub Pages
 on:
   push:
     branches: ["main", "master"]
-    paths-ignore:
-      - 'production/**'
-      - 'tools/**'
-      - 'data/**'
-      - '.github/workflows/influenzian-*'
-      - '.github/workflows/tamildailylife-*'
-      - '.github/workflows/margazhi-*'
-      - '.github/workflows/daily-community-*'
-      - '.github/workflows/monthly-*'
+    paths:
+      - 'site/**'
+      - 'Site/**'
+      - 'docs/**'
+      - 'assets/**'
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - 'sw.js'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: "pages"
@@ -53,3 +55,11 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Prune Temporary 80MB Pages Artifact After Deploy (Keep Actions Storage Near 0 MB)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for aid in $(gh api "/repos/${{ github.repository }}/actions/artifacts" --jq '.artifacts[] | select(.name=="github-pages") | .id' 2>/dev/null || true); do
+            gh api -X DELETE "/repos/${{ github.repository }}/actions/artifacts/$aid" 2>/dev/null || true
+          done
