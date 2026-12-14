@@ -40,7 +40,20 @@ CHANNEL_CONFIGS = {
         "secret_name": "KARMICGENIE_OAUTH_TOKEN",
         "filename": "token_karmicgenie.json",
     },
+    "gurukuladesam": {
+        "channel_id": "UCPqB1A_WzpLJec6q69BOO3Q",
+        "label": "@guru-kula-desam",
+        "secret_name": "GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN",
+        "filename": "token_472322435541.json",
+    },
+    "gurukuladesam2": {
+        "channel_id": "UCGUmNzaV_OUFbsNdHJQtaNQ",
+        "label": "@GuruKulaDesam2",
+        "secret_name": "GURUKULADESAM2_OAUTH_TOKEN",
+        "filename": "token_gurukuladesam2.json",
+    },
 }
+BY_CHANNEL_ID = {cfg["channel_id"]: cfg for cfg in CHANNEL_CONFIGS.values()}
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube",
@@ -55,13 +68,19 @@ REPO_CREDS_DIR = Path("/home/shishyan/GitHub/GuruKulaDesam/data/credentials")
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Authorize a GuruKulaDesam network YouTube channel using a long-lived OAuth client and sync GitHub Secrets."
+        description="Authorize one or more GuruKulaDesam network YouTube channels and auto-route tokens to GitHub Secrets."
     )
     parser.add_argument(
         "--channel",
-        choices=sorted(CHANNEL_CONFIGS.keys()),
-        default="tamildailylife",
-        help="Target channel key (default: tamildailylife)",
+        choices=["auto", *sorted(CHANNEL_CONFIGS.keys())],
+        default="auto",
+        help="Optional channel hint or 'auto' to auto-route by authorized YouTube channel ID (default: auto)",
+    )
+    parser.add_argument(
+        "--count",
+        type=int,
+        default=1,
+        help="Number of channels to authorize sequentially in one run (e.g. --count 2)",
     )
     parser.add_argument(
         "--client-secret",
@@ -72,7 +91,7 @@ def main() -> int:
     parser.add_argument(
         "--secret-name",
         default="",
-        help="GitHub Actions secret name to update (defaults to channel primary secret)",
+        help="Explicit GitHub Actions secret name (only allowed when --channel matches the authorized channel or for single-channel *_2 tokens)",
     )
     parser.add_argument(
         "--repo",
@@ -92,63 +111,83 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    cfg = CHANNEL_CONFIGS[args.channel]
-    target_channel_id = cfg["channel_id"]
-    target_label = cfg["label"]
-    secret_name = args.secret_name.strip() or cfg["secret_name"]
-
     if not args.client_secret.exists():
         print(f"FATAL: Missing client secret JSON: {args.client_secret}", file=sys.stderr)
         return 1
 
-    flow = InstalledAppFlow.from_client_secrets_file(str(args.client_secret), SCOPES)
-    print(
-        f"[OAuth] Opening browser for YouTube consent — IMPORTANT: choose '{target_label}' ({target_channel_id}) when prompted...",
-        flush=True,
-    )
-    creds = flow.run_local_server(
-        host="localhost",
-        port=args.port,
-        access_type="offline",
-        prompt="consent",
-    )
+    forced_secret = args.secret_name.strip()
+    total = max(1, args.count)
 
-    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
-    items = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
-    if not items:
-        print("FATAL: No YouTube channel returned by authorized token.", file=sys.stderr)
-        return 1
-    ch_id = items[0]["id"]
-    ch_title = items[0]["snippet"]["title"]
-    if ch_id != target_channel_id:
-        print(
-            f"FATAL: Wrong channel selected: {ch_title} ({ch_id}). Expected {target_label} ({target_channel_id}). Aborting without saving.",
-            file=sys.stderr,
+    for idx in range(1, total + 1):
+        flow = InstalledAppFlow.from_client_secrets_file(str(args.client_secret), SCOPES)
+        if args.channel != "auto" and total == 1:
+            hint = CHANNEL_CONFIGS[args.channel]
+            print(
+                f"[OAuth {idx}/{total}] Opening browser — pick whichever channel you want to authorize (auto-routed by Channel ID; suggested: {hint['label']})...",
+                flush=True,
+            )
+        else:
+            print(
+                f"[OAuth {idx}/{total}] Opening browser — choose ANY GuruKulaDesam network Brand Account to authorize & auto-save...",
+                flush=True,
+            )
+        creds = flow.run_local_server(
+            host="localhost",
+            port=args.port,
+            access_type="offline",
+            prompt="consent",
         )
-        return 2
 
-    token_json = creds.to_json()
-    base_name = cfg["filename"]
-    out_name = base_name.replace(".json", "_2.json") if secret_name.endswith("_2") else base_name
-    drive_out = DRIVE_CREDS_DIR / out_name
-    repo_out = REPO_CREDS_DIR / out_name
+        yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+        items = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
+        if not items:
+            print("FATAL: No YouTube channel returned by authorized token.", file=sys.stderr)
+            return 1
+        ch_id = items[0]["id"]
+        ch_title = items[0]["snippet"]["title"]
 
-    for out_path in (drive_out, repo_out):
-        if out_path.parent.exists():
-            out_path.write_text(token_json, encoding="utf-8")
-            os.chmod(out_path, 0o600)
-            print(f"[Saved] {out_path}", flush=True)
+        matched_cfg = BY_CHANNEL_ID.get(ch_id)
+        if not matched_cfg:
+            print(
+                f"FATAL: Unrecognized YouTube channel '{ch_title}' ({ch_id}). Expected one of: {', '.join(BY_CHANNEL_ID)}. Aborting.",
+                file=sys.stderr,
+            )
+            return 2
 
-    if not args.no_github:
-        subprocess.run(
-            ["gh", "secret", "set", secret_name, "-R", args.repo],
-            input=token_json,
-            text=True,
-            check=True,
-        )
-        print(f"[GitHub Secret Updated] {secret_name} -> {args.repo}", flush=True)
+        if forced_secret and args.channel != "auto" and ch_id != CHANNEL_CONFIGS[args.channel]["channel_id"]:
+            print(
+                f"FATAL: --secret-name {forced_secret} was explicitly set for {args.channel}, but you authorized {ch_title} ({ch_id}). Aborting without overwriting the wrong secret.",
+                file=sys.stderr,
+            )
+            return 2
 
-    print(f"[OK] Authorized {target_label}: {ch_title} ({ch_id})", flush=True)
+        secret_name = forced_secret if forced_secret else matched_cfg["secret_name"]
+        base_name = matched_cfg["filename"]
+        out_name = base_name.replace(".json", "_2.json") if secret_name.endswith("_2") else base_name
+        token_json = creds.to_json()
+
+        if args.channel != "auto" and ch_id != CHANNEL_CONFIGS[args.channel]["channel_id"]:
+            print(
+                f"[Auto-Routed] Authorized {ch_title} ({ch_id}) -> routing cleanly to {matched_cfg['label']} ({secret_name})",
+                flush=True,
+            )
+
+        for out_path in (DRIVE_CREDS_DIR / out_name, REPO_CREDS_DIR / out_name):
+            if out_path.parent.exists():
+                out_path.write_text(token_json, encoding="utf-8")
+                os.chmod(out_path, 0o600)
+                print(f"[Saved] {out_path}", flush=True)
+
+        if not args.no_github:
+            subprocess.run(
+                ["gh", "secret", "set", secret_name, "-R", args.repo],
+                input=token_json,
+                text=True,
+                check=True,
+            )
+            print(f"[GitHub Secret Updated] {secret_name} -> {args.repo}", flush=True)
+
+        print(f"[OK {idx}/{total}] Authorized {matched_cfg['label']}: {ch_title} ({ch_id})", flush=True)
     return 0
 
 
