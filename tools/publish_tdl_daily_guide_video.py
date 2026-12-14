@@ -628,13 +628,22 @@ def publish_tdl_daily_guide_episode(
                 while resp is None:
                     _, resp = req.next_chunk()
                 video_id = resp["id"]
-                yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumb_path), mimetype="image/jpeg")).execute()
-                pl_id = _ensure_playlist(clients, meta.get("playlist_title", ""), meta.get("series_name_ta", ""))
-                if pl_id:
-                    yt.playlistItems().insert(
-                        part="snippet",
-                        body={"snippet": {"playlistId": pl_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}},
-                    ).execute()
+                try:
+                    yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumb_path), mimetype="image/jpeg")).execute()
+                except HttpError as the:
+                    print(f"[TDL Thumbnail Warn] video_id={video_id}: {str(the)[:160]}", flush=True)
+                try:
+                    pl_id = _ensure_playlist(clients, meta.get("playlist_title", ""), meta.get("series_name_ta", ""))
+                    if pl_id:
+                        yt.playlistItems().insert(
+                            part="snippet",
+                            body={"snippet": {"playlistId": pl_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}},
+                        ).execute()
+                except HttpError as pe:
+                    if pe.resp is not None and pe.resp.status == 409:
+                        print(f"[TDL Playlist Note] video_id={video_id} already in playlist {pl_id}", flush=True)
+                    else:
+                        print(f"[TDL Playlist Warn] video_id={video_id}: {str(pe)[:160]}", flush=True)
                 break
             except HttpError as he:
                 if "quotaExceeded" in str(he):
