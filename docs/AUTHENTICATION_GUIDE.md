@@ -6,16 +6,29 @@
 
 ---
 
-## 1. Quick Resolution: Active Working OAuth Token
+## 1. Quick Resolution: Multi-Channel Cloud OAuth & Active Production Tokens
 
-The active and tested OAuth 2.0 token for `@guru-kula-desam` is backed by GCP Project `472322435541` (`home-manager-2026`).
+### 1.0 One-Command Multi-Channel Long-Lived OAuth Auto-Router (`tools/refresh_tamildailylife_oauth_secret.py`)
+All unattended GitHub Actions workflows publish via **YouTube Data API v3 OAuth 2.0** using **long-lived production GCP OAuth clients** (`472322435541` `home-manager-2026` or `839236964216` `guru-kula-desam`). Never mint cloud tokens under Testing-mode `942198183044` (refresh tokens expire after 7 days with `invalid_grant`) or retired `440375337189` (`deleted_client`), and never rely on `studio.youtube.com` Playwright fallback from GitHub Actions IPs (Google triggers a `"Verify it's you"` challenge).
 
-### 1.1 Local Path (Git-Ignored)
-Always place the active token at:
+Refresh any channel token (`@guru-kula-desam`, `@TamilDailyLife`, `@influenzian`, `@karmicgenie`, `@GuruKulaDesam2`) locally and push directly to `shishyan/GuruKulaDesam` GitHub Secrets in any Brand Account selection order:
 ```bash
-/home/antigravity/shishyan/GuruKulaDesam/data/credentials/token.json
+# Authorize 1 channel (auto-routed by Channel ID returned after consent)
+python3 /home/shishyan/GitHub/GuruKulaDesam/tools/refresh_tamildailylife_oauth_secret.py
+
+# Authorize N channels sequentially (e.g. @influenzian + @karmicgenie in any order)
+python3 /home/shishyan/GitHub/GuruKulaDesam/tools/refresh_tamildailylife_oauth_secret.py --count 2
 ```
-*(Directory `/data/*` is explicitly excluded in `GuruKulaDesam/.gitignore` to prevent credential leaks).*
+
+- **Playwright Community Post Storage State (`GKD_YT_STORAGE_STATE_B64` & `TAMILDAILYLIFE_YT_STORAGE_STATE_B64`)**: Used strictly for YouTube Community Post cloud scheduling (`aalaya-vishesham-daily-posts.yml`, `daily-community-posts-cloud.yml`, `thirukkural-1330-batches.yml`), checked automatically via `tools/refresh_yt_community_secrets.py --check-cloud`, and refreshed locally via `tools/refresh_yt_community_secrets.py --refresh-local --channel ALL`.
+- **Cloud Compute & Drive Secrets**: `COLAB_ADC_JSON` (Colab GPU CLI via `colab --auth adc`), `GURUKULADESAM_RCLONE_CONF` (`gdrive:` remote access), and `ELEVENLABS_API_KEY` / `ELEVENLABS_FALLBACK_API_KEY`.
+
+### 1.1 Active Token & Local Credential Path (Git-Ignored)
+The primary production OAuth client is GCP Project `472322435541` (`home-manager-2026`). Always place local credential JSONs under:
+```bash
+/home/shishyan/GitHub/GuruKulaDesam/data/credentials/token.json
+```
+*(Backed up under `/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials/` and explicitly excluded in `GuruKulaDesam/.gitignore`).*
 
 ### 1.2 Google Drive Cloud Backup
 If running on a fresh VM or Google Colab instance without local credentials, download the verified token directly:
@@ -23,8 +36,8 @@ If running on a fresh VM or Google Colab instance without local credentials, dow
 - **File Name**: `token.json`
 - **Restore Command**:
   ```bash
-  mkdir -p /home/antigravity/shishyan/GuruKulaDesam/data/credentials
-  gdrive readonly download 1Bt8F9nbr4oJw3d9t7VJ2VvG2GqWaIu7M --out /home/antigravity/shishyan/GuruKulaDesam/data/credentials/token.json
+  mkdir -p /home/shishyan/GitHub/GuruKulaDesam/data/credentials
+  gdrive readonly download 1Bt8F9nbr4oJw3d9t7VJ2VvG2GqWaIu7M --out /home/shishyan/GitHub/GuruKulaDesam/data/credentials/token.json
   ```
 
 ---
@@ -45,7 +58,7 @@ In containerized or remote environments without `google-api-python-client` insta
 import urllib.request, urllib.parse, json
 from pathlib import Path
 
-TOKEN_PATH = Path("/home/antigravity/shishyan/GuruKulaDesam/data/credentials/token.json")
+TOKEN_PATH = Path("/home/shishyan/GitHub/GuruKulaDesam/data/credentials/token.json")
 
 def verify_youtube_token():
     with open(TOKEN_PATH) as f:

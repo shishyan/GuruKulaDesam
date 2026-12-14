@@ -91,8 +91,21 @@ python tools/sync/sync_trifolder.py --dry-run
 
 ---
 
+## ☁️ 100% Cloud-Autonomous GitHub Actions Pipelines (`20` Active Schedules)
+
+All recurring script generation, ElevenLabs TTS + 4-stem mixing, Colab GPU rendering, `3.0s` muted logo overlay, YouTube OAuth video scheduling, 31-day Community Post buffering, playlist synchronization, and monthly YPP email reporting run autonomously in `.github/workflows/`:
+
+- **Daily 4-Series Casual Spoken Video Pipeline** (`gkd-daily-series-videos-cloud.yml`, every 6h): End-to-end cloud pipeline (`tools/autonomous_daily_series_pipeline.py`) across `nandri_maravom`, `innal_nannal`, `arivom_araneri` (`@guru-kula-desam`), and `tdl_daily_guide` (`@TamilDailyLife`).
+- **Monthly 2-Month Video Scripts Refill** (`monthly-video-scripts-refill.yml`, `15 1 1 * *`): Generates 62 days forward (`tools/refill_monthly_video_scripts.py`) and syncs scripts to Google Drive.
+- **31-Day Cloud Community Post Schedulers**: `aalaya-vishesham-daily-posts.yml` (`@Guru-Kula-Desam` 3 series), `daily-community-posts-cloud.yml` (`@TamilDailyLife` 3 categories), `thirukkural-1330-batches.yml`, and `south-indian-recipes-1008-batches.yml`.
+- **Channel Series Publishers & Backfill Syncs**: `margazhi-30day-autonomous-resume.yml`, `tamildailylife-daily.yml`, `tamildailylife-women-3pillars-cloud.yml`, `karmicgenie-vedic-stickman-3x-daily.yml`, `influenzian-yepp-daily-mastery.yml`, `influenzian-daily-3category.yml`, `influenzian-chess-series.yml`, `intelligentian-daily-auto.yml`, `multi-channel-auto-shorts.yml`, `sync-master-playlists.yml`, `sync-verified-thumbnails.yml`, `sync-youtube.yml`, and `monthly-ypp-channel-audit.yml`.
+
+---
+
 ## 🤖 Guide for AI Agents
 
+- **Canonical Production Runbook**: See [GEMINI.md](GEMINI.md).
+- **Multi-Channel OAuth & Secrets Setup**: See [docs/AUTHENTICATION_GUIDE.md](docs/AUTHENTICATION_GUIDE.md).
 - **Architectural Principles & Front-End Guidelines**: See [ARCHITECTURE.md](ARCHITECTURE.md).
 - **YouTube Automation, Quota Management & Scripture Invariants**: See [AI_AGENT_INTEGRATION_MANUAL.md](AI_AGENT_INTEGRATION_MANUAL.md).
 
