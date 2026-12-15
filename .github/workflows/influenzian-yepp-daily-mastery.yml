@@ -2,10 +2,8 @@ name: Influenzian Autonomous Nano3 3DGS Cloud Renderer & YPP-Safe Publisher
 
 on:
   schedule:
-    # Runs every 4 hours in GitHub Cloud (zero local workstation dependency!) to:
-    # 1. Auto-upgrade pending queue episodes to Brisk 10-Shot Nano3 -> Apple SHARP 3DGS 1080p30 via Colab GPU (COLAB_ADC_JSON)
-    # 2. Schedule ready 3DGS episodes onto @influenzian (1/day @ 5:30 PM IST) via OAuth + Headless Playwright Studio fallback
-    - cron: '15 */4 * * *'
+    # Runs every 4 hours staggered by 2h from shishyan/YEPP (03:15, 07:15, 11:15, 15:15, 19:15, 23:15 UTC)
+    - cron: '15 3-23/4 * * *'
   workflow_dispatch:
     inputs:
       max_per_day:
@@ -13,10 +11,25 @@ on:
         required: false
         default: '2'
         type: string
+      max_renders_per_run:
+        description: 'Max queued episodes to pre-render to Nano3 3DGS 1080p on Colab GPU per run'
+        required: false
+        default: '1'
+        type: string
       auto_render_3dgs:
-        description: 'Auto-upgrade legacy slide-deck episodes to Brisk Nano3 3DGS via Colab GPU (true/false)'
+        description: 'Pre-render pending slide/placeholder episodes to Nano3 3DGS via Colab GPU (true/false)'
         required: false
         default: 'true'
+        type: string
+      auto_refill_queue:
+        description: 'Auto-author & synthesize next alternating episode when buffer drops below 5 (true/false)'
+        required: false
+        default: 'true'
+        type: string
+      min_queue_buffer:
+        description: 'Minimum pending unscheduled episode buffer in Google Drive'
+        required: false
+        default: '5'
         type: string
       require_3dgs:
         description: 'Only publish episodes upgraded to >=50MB Nano3 3DGS masters (true/false)'
@@ -52,10 +65,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install rclone, FFmpeg, Colab CLI, Google GenAI & Headless Playwright Chromium
+      - name: Install rclone, FFmpeg, Fonts, Colab CLI, Google GenAI & Headless Playwright Chromium
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq rclone ffmpeg
+          sudo apt-get install -y -qq rclone ffmpeg fonts-dejavu-core
           python -m pip install --upgrade pip
           pip install -q \
             google-colab-cli \
@@ -64,6 +77,8 @@ jobs:
             google-auth-oauthlib \
             google-auth-httplib2 \
             Pillow \
+            numpy \
+            requests \
             playwright
           playwright install --with-deps chromium
 
@@ -101,21 +116,28 @@ jobs:
             chmod 600 ~/.config/colab-cli/adc.json
           fi
 
-      - name: Run Autonomous Brisk Nano3 3DGS Cloud Upgrade & Daily 5:30 PM IST YouTube Scheduler
+      - name: Run 3-Phase Future Video Queue (Refill -> 3DGS Pre-Render -> 5:30 PM IST Scheduler)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
           GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
           YPP_AUDIT_EMAIL_TO: ${{ secrets.YPP_AUDIT_EMAIL_TO }}
           YPP_AUDIT_EMAIL_FROM: ${{ secrets.YPP_AUDIT_EMAIL_FROM }}
-          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_SMTP_HOST }}
+          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_EMAIL_HOST || secrets.YPP_AUDIT_SMTP_HOST }}
           YPP_AUDIT_SMTP_PORT: ${{ secrets.YPP_AUDIT_SMTP_PORT }}
           YPP_AUDIT_SMTP_USER: ${{ secrets.YPP_AUDIT_SMTP_USER }}
           YPP_AUDIT_SMTP_PASSWORD: ${{ secrets.YPP_AUDIT_SMTP_PASSWORD }}
         run: |
           MAX_PER="${{ github.event.inputs.max_per_day || '2' }}"
+          MAX_RENDERS="${{ github.event.inputs.max_renders_per_run || '1' }}"
+          MIN_BUF="${{ github.event.inputs.min_queue_buffer || '5' }}"
           EXTRA_FLAGS=""
           if [ "${{ github.event.inputs.auto_render_3dgs || 'true' }}" = "true" ]; then
             EXTRA_FLAGS="$EXTRA_FLAGS --auto-render-3dgs"
+          fi
+          if [ "${{ github.event.inputs.auto_refill_queue || 'true' }}" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --auto-refill-queue"
           fi
           if [ "${{ github.event.inputs.require_3dgs || 'true' }}" = "true" ]; then
             EXTRA_FLAGS="$EXTRA_FLAGS --require-3dgs"
@@ -125,10 +147,12 @@ jobs:
           fi
           python tools/influenzian_yepp_daily_publisher.py \
             --max-per-day "$MAX_PER" \
+            --max-renders-per-run "$MAX_RENDERS" \
+            --min-queue-buffer "$MIN_BUF" \
             --storage-state /tmp/inf_storage_state.json \
             $EXTRA_FLAGS
 
-      - name: Commit & Push Updated @influenzian Registry (Zero Artifact Bloat via [skip ci])
+      - name: Commit & Push Updated @influenzian Registry
         run: |
           git config --global user.name "Influenzian Autonomous Publisher"
           git config --global user.email "bot@gurukuladesam.org"
