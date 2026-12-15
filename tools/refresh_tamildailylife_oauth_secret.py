@@ -52,6 +52,12 @@ CHANNEL_CONFIGS = {
         "secret_name": "GURUKULADESAM2_OAUTH_TOKEN",
         "filename": "token_gurukuladesam2.json",
     },
+    "lotusnaga": {
+        "channel_id": "UCYBmbzfDMh2xmV5Z-Ms59AQ",
+        "label": "@lotusnaga",
+        "secret_name": "LOTUSNAGA_OAUTH_TOKEN",
+        "filename": "token_lotusnaga.json",
+    },
 }
 BY_CHANNEL_ID = {cfg["channel_id"]: cfg for cfg in CHANNEL_CONFIGS.values()}
 SCOPES = [

@@ -1,0 +1,104 @@
+name: LotusNaga (@lotusnaga) Margazhi 30-Day Cloud Scheduler
+
+on:
+  schedule:
+    # Runs every 6 hours to build & schedule upcoming Margazhi episodes (Thiruppavai 02-30, Thiruvembavai 02-20, Thiruppalliyezhuchchi 02-10)
+    - cron: '25 1,7,13,19 * * *'
+  workflow_dispatch:
+    inputs:
+      max_episodes:
+        description: 'Max upcoming episodes to render & schedule per run'
+        required: false
+        default: '4'
+        type: string
+      days_ahead:
+        description: 'Lookahead window in days'
+        required: false
+        default: '30'
+        type: string
+      dry_run:
+        description: 'Dry run queue check (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lotusnaga-margazhi-30day-cloud
+  cancel-in-progress: false
+
+jobs:
+  lotusnaga_margazhi_cloud:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout GuruKulaDesam
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install rclone, FFmpeg, Audio DSP & Colab CLI
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone ffmpeg libsndfile1 libraqm0
+          python -m pip install --upgrade pip
+          pip install -q google-colab-cli google-api-python-client google-auth-oauthlib google-auth-httplib2 librosa soundfile scipy numpy Pillow
+
+      - name: Restore @lotusnaga OAuth, rclone & Colab ADC
+        env:
+          LOTUSNAGA_OAUTH_TOKEN: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN }}
+          LOTUSNAGA_OAUTH_TOKEN_2: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN_2 }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
+        run: |
+          mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli
+          if [ -n "$LOTUSNAGA_OAUTH_TOKEN" ]; then
+            printf "%s" "$LOTUSNAGA_OAUTH_TOKEN" > data/credentials/token_lotusnaga.json
+          fi
+          if [ -n "$LOTUSNAGA_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$LOTUSNAGA_OAUTH_TOKEN_2" > data/credentials/token_lotusnaga_2.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$COLAB_ADC_JSON" ]; then
+            printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
+            chmod 600 ~/.config/colab-cli/adc.json
+          fi
+
+      - name: Build & Schedule Upcoming @lotusnaga Margazhi Episodes
+        env:
+          ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
+          GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
+          COLAB_CLI_AUTH: adc
+          TAMIL_LYRIC_STUDIO_DIR: ${{ github.workspace }}/tamil-lyric-studio
+          GKD_LOGO_GDRIVE_REMOTE: "gdrive:Logo Videos"
+        run: |
+          DRY=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            DRY="--dry-run"
+          fi
+          python tools/lotusnaga_margazhi_cloud_runner.py \
+            --max-episodes "${{ github.event.inputs.max_episodes || '4' }}" \
+            --days-ahead "${{ github.event.inputs.days_ahead || '30' }}" \
+            $DRY
+
+      - name: Commit & Push Updated Registry
+        run: |
+          git config --global user.name "Guru Kula Desam Autonomous Publisher"
+          git config --global user.email "bot@gurukuladesam.org"
+          if [ -f production/lotusnaga_margazhi_published_registry.json ]; then
+            git add production/lotusnaga_margazhi_published_registry.json
+            if [ -n "$(git status --porcelain production/lotusnaga_margazhi_published_registry.json)" ]; then
+              git commit -m "chore(lotusnaga): update Margazhi 30-day scheduled registry [skip ci]"
+              git pull --rebase --autostash origin HEAD || true
+              git push origin HEAD:master || git push origin HEAD:main || true
+            fi
+          fi
