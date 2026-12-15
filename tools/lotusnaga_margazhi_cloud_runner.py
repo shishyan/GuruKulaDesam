@@ -531,8 +531,16 @@ print("BOOT_AND_WHISPER_OK", flush=True)
             encoding="utf-8",
         )
         res_b = _run_colab(["exec", "-s", sid, "-f", str(boot_py), "--timeout", "900"], 940)
+        print(res_b.stdout[-800:], flush=True)
         assert "BOOT_AND_WHISPER_OK" in res_b.stdout, res_b.stdout[-800:]
-        _run_colab(["download", "-s", sid, "/content/aligned_captions_out.json", str(work_root / "aligned_captions_out.json")], 90)
+        time.sleep(2)
+        dl_cap = None
+        for _ in range(3):
+            dl_cap = _run_colab(["download", "-s", sid, "/content/aligned_captions_out.json", str(work_root / "aligned_captions_out.json")], 90)
+            if dl_cap.returncode == 0 and (work_root / "aligned_captions_out.json").exists():
+                break
+            time.sleep(3)
+        assert (work_root / "aligned_captions_out.json").exists(), f"Download aligned_captions_out.json failed: {dl_cap.stdout if dl_cap else ''}"
         aligned_all = json.loads((work_root / "aligned_captions_out.json").read_text(encoding="utf-8"))
 
         published_recs = []
