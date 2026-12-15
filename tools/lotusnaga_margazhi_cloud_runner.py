@@ -528,7 +528,10 @@ run("apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq
 run("DEBIAN_FRONTEND=noninteractive apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpangocairo-1.0-0 libxshmfence1 libasound2t64")
 run("mkdir -p /content/studio && cd /content/studio && tar -xzf /content/studio_code.tar.gz && (npm ci --prefer-offline || npm install)")
 run("mkdir -p /content && tar -xzf /content/stems_in.tar.gz -C /content && pip install -q faster-whisper nvidia-cublas-cu12 nvidia-cudnn-cu12")
-run("SITE=$(python3 -c 'import site; print(site.getsitepackages()[0])'); export LD_LIBRARY_PATH=\"$SITE/nvidia/cublas/lib:$SITE/nvidia/cudnn/lib:$LD_LIBRARY_PATH\"; python3 /content/remote_whisper.py")
+import site as _site
+_sp = _site.getsitepackages()[0]
+os.environ["LD_LIBRARY_PATH"] = f"{_sp}/nvidia/cublas/lib:{_sp}/nvidia/cudnn/lib:" + os.environ.get("LD_LIBRARY_PATH", "")
+subprocess.run([sys.executable, "/content/remote_whisper.py"], check=True)
 print("BOOT_AND_WHISPER_OK", flush=True)
 """,
             encoding="utf-8",
