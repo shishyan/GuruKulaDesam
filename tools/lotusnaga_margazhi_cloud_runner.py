@@ -487,9 +487,12 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
     existing = _parse_sessions(_run_colab(["sessions"], 60).stdout)
     sid = "lotusnaga_m30_gpu"
     for gpu_args in (["new", "--gpu", "l4", "-s", sid], ["new", "--gpu", "t4", "--high-mem", "-s", sid], ["new", "--gpu", "t4", "-s", sid]):
-        r = _run_colab(gpu_args, 180)
-        if r.returncode == 0 or "already exists" in r.stdout:
-            break
+        try:
+            r = _run_colab(gpu_args, 180)
+            if r.returncode == 0 or "already exists" in r.stdout:
+                break
+        except subprocess.TimeoutExpired:
+            continue
     try:
         code_tar = work_root / "studio_code.tar.gz"
         with tarfile.open(code_tar, "w:gz") as tf:
@@ -525,13 +528,13 @@ run("apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq
 run("DEBIAN_FRONTEND=noninteractive apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpangocairo-1.0-0 libxshmfence1 libasound2t64")
 run("mkdir -p /content/studio && cd /content/studio && tar -xzf /content/studio_code.tar.gz && (npm ci --prefer-offline || npm install)")
 run("mkdir -p /content && tar -xzf /content/stems_in.tar.gz -C /content && pip install -q faster-whisper nvidia-cublas-cu12 nvidia-cudnn-cu12")
-subprocess.run([sys.executable, "/content/remote_whisper.py"], check=True)
+run("SITE=$(python3 -c 'import site; print(site.getsitepackages()[0])'); export LD_LIBRARY_PATH=\"$SITE/nvidia/cublas/lib:$SITE/nvidia/cudnn/lib:$LD_LIBRARY_PATH\"; python3 /content/remote_whisper.py")
 print("BOOT_AND_WHISPER_OK", flush=True)
 """,
             encoding="utf-8",
         )
         res_b = _run_colab(["exec", "-s", sid, "-f", str(boot_py), "--timeout", "1800"], 1840)
-        print(res_b.stdout[-800:], flush=True)
+        print(res_b.stdout[-2500:], flush=True)
         assert "BOOT_AND_WHISPER_OK" in res_b.stdout, res_b.stdout[-800:]
         time.sleep(2)
         dl_cap = None
