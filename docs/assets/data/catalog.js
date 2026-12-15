@@ -6938,6 +6938,30 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "3-vP9NbI7vA",
+      "title": "காலமெனும் முதலையிடமிருந்து காக்கும் கண்ணனின் திருவடி | கஜேந்திர மோட்சம்",
+      "type": "film",
+      "is_short": false,
+      "duration": 344,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "காலமெனும் முதலையிடமிருந்து காக்கும் கண்ணனின் திருவடி | கஜேந்திர மோட்சம்\n\nOfficial YouTube: https://www.youtube.com/watch?v=3-vP9NbI7vA\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "fRoTy3NdaLo",
       "title": "கொன்றை வேந்தன் (ஔவையார்) | Konrai Vendhan Cinematic Educational Film",
       "type": "film",
@@ -7094,6 +7118,54 @@ window.GKD_SITE_CATALOG = {
       "category": "dharma_ethics",
       "home_page": "virtues.html",
       "description": "தீபாவளி திருநாளின் புராணப் பின்னணியும் ஆன்மீக ஒளியும் | பக்தி வரலாறு\n\nOfficial YouTube: https://www.youtube.com/watch?v=RnMcTyqMISI\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "v1xHg59SJbY",
+      "title": "நம்மாழ்வார், புளியமரத்தடி ஞானம்! | அறிவோம் அறநெறி",
+      "type": "film",
+      "is_short": false,
+      "duration": 415,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "நம்மாழ்வார், புளியமரத்தடி ஞானம்! | அறிவோம் அறநெறி\n\nOfficial YouTube: https://www.youtube.com/watch?v=v1xHg59SJbY\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "wUcAzs7bQwE",
+      "title": "பழநி தண்டாயுதபாணி சுவாமி சிறப்பு பூஜை, நேரங்கள் & வழிகாட்டி! | இந்நாள் நன்னாள்",
+      "type": "film",
+      "is_short": false,
+      "duration": 485,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "பழநி தண்டாயுதபாணி சுவாமி சிறப்பு பூஜை, நேரங்கள் & வழிகாட்டி! | இந்நாள் நன்னாள்\n\nOfficial YouTube: https://www.youtube.com/watch?v=wUcAzs7bQwE\n#GuruKulaDesam",
       "author": "குரு குல தேசம் ஆசிரமம்",
       "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
       "lyrics": "",
@@ -7344,6 +7416,30 @@ window.GKD_SITE_CATALOG = {
       "sub_neri_ta": "2.5 ஈகை, ஒப்புரவு & சமூக உழவாரத் தொண்டு",
       "age_band": "6-9",
       "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "a-B2IbVdSPA",
+      "title": "காக்கைச் சிறகினிலே | பாரதியார் பாடல்",
+      "type": "film",
+      "is_short": false,
+      "duration": 213,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "காக்கைச் சிறகினிலே | பாரதியார் பாடல்\n\nOfficial YouTube: https://www.youtube.com/watch?v=a-B2IbVdSPA\n#GuruKulaDesam",
+      "author": "மகாகவி சுப்பிரமணிய பாரதியார் / இரவீந்திரநாத் தாகூர்",
+      "source": "பாரத தர்ம & தேசபக்திப் பாடல்கள்",
+      "lyrics": "",
+      "meaning": "வாய்மை, மன உறுதி, செந்தமிழ்ப் பற்று, சமூக ஈகை மற்றும் தர்ம வாழ்வியலை வளர்க்கும் அறநெறிப் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.6",
+      "sub_neri_ta": "2.6 அறப் பொருளியல், நீதி ஆட்சி & தற்காப்பு வீரம்",
+      "age_band": "10-13",
+      "age_label": "10–13 வயது • இளம்"
     },
     {
       "id": "eK--J196v_c",
@@ -7623,6 +7719,31 @@ window.GKD_SITE_CATALOG = {
       "category": "dharma_ethics",
       "home_page": "virtues.html",
       "description": "Saranam Ayyappa | சரணம் ஐயப்பா! | Harivarasanam\n\nOfficial YouTube: https://www.youtube.com/watch?v=dQ35zuhvFOw\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "tR5xpWvWNuM",
+      "title": "திருப்பள்ளியெழுச்சி | போற்றி! என் வாழ்முதல் | Potri En Vazhmuthal",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics",
+        "YouTube Shorts"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "திருப்பள்ளியெழுச்சி | போற்றி! என் வாழ்முதல் | Potri En Vazhmuthal\n\nOfficial YouTube: https://www.youtube.com/watch?v=tR5xpWvWNuM\n#GuruKulaDesam",
       "author": "குரு குல தேசம் ஆசிரமம்",
       "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
       "lyrics": "",
@@ -12250,6 +12371,30 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "9lHl9BHOJQQ",
+      "title": "சண்முகர் சஷ்டி நன்றி வழிபாடும் மந்திரமும்! | நன்றி மறவோம் • செவ்வாய்க்கிழமை",
+      "type": "film",
+      "is_short": false,
+      "duration": 410,
+      "playlists": [
+        "Discography",
+        "Lord Murugar Songs"
+      ],
+      "category": "murugan",
+      "home_page": "murugan.html",
+      "description": "சண்முகர் சஷ்டி நன்றி வழிபாடும் மந்திரமும்! | நன்றி மறவோம் • செவ்வாய்க்கிழமை\n\nOfficial YouTube: https://www.youtube.com/watch?v=9lHl9BHOJQQ\n#GuruKulaDesam",
+      "author": "அருணகிரிநாதர் / நக்கீரர் / கச்சியப்ப சிவாச்சாரியார் / பாம்பன் சுவாமிகள்",
+      "source": "திருப்புகழ், கந்தர் அநுபூதி & கௌமாரத் திருமுறை",
+      "lyrics": "",
+      "meaning": "தமிழ்க் கடவுள் முருகப்பெருமானின் ஞானவேல் அருளையும் கௌமார நெறியையும் போற்றும் தெய்வீகப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.3",
+      "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "XzTh3n_VGnY",
       "title": "திருப்புகழ் 566 (இரத்னகிரி II) | அருணகிரிநாதர் | Rathinagiri Thiruppugazh II [Murugan]",
       "type": "film",
@@ -14373,6 +14518,31 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "ZHLT4cB_osQ",
+      "title": "திருப்பாவை | முதல் பாசுரம் | மார்கழி திங்கள்",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "Lord Vishnu & Krishna Songs",
+        "YouTube Shorts"
+      ],
+      "category": "vishnu_krishna",
+      "home_page": "vaishnava.html",
+      "description": "திருப்பாவை | முதல் பாசுரம் | மார்கழி திங்கள்\n\nOfficial YouTube: https://www.youtube.com/watch?v=ZHLT4cB_osQ\n#GuruKulaDesam",
+      "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+      "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
+      "lyrics": "",
+      "meaning": "ஸ்ரீமந் நாராயணன், ஸ்ரீ ராமபிரான் மற்றும் ஸ்ரீ கிருஷ்ணரின் சரணாகதி தத்துவத்தைப் போற்றும் வைணவப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.4",
+      "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "-PknXcsFrNs",
       "title": "புள்ளும் சிலம்பினகாண் | திருப்பாவை 06 | Thiruppavai 06",
       "type": "short",
@@ -15154,6 +15324,30 @@ window.GKD_SITE_CATALOG = {
       "age_label": "14–15 வயது • உயர்நிலை"
     },
     {
+      "id": "7aWau5k8r_o",
+      "title": "7-ஆம் நூற்றாண்டு பல்லவர் குடைவரைச் சிறப்பு! | குரங்கணில்முட்டம் தல வரலாறு | Kuranganilmuttam",
+      "type": "film",
+      "is_short": false,
+      "duration": 440,
+      "playlists": [
+        "Discography",
+        "தல வரலாறு | Temple History"
+      ],
+      "category": "thala_varalaru",
+      "home_page": "thala-varalaru.html",
+      "description": "7-ஆம் நூற்றாண்டு பல்லவர் குடைவரைச் சிறப்பு! | குரங்கணில்முட்டம் தல வரலாறு | Kuranganilmuttam\n\nOfficial YouTube: https://www.youtube.com/watch?v=7aWau5k8r_o\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் — ஆகம & திருத்தல வரலாற்று ஆய்வுக் குழு",
+      "source": "தென்னிந்தியத் திருக்கோயில் தல வரலாறு & ஆகமச் சிற்ப மரபு",
+      "lyrics": "",
+      "meaning": "பாடல் பெற்ற திருத்தலத்தின் ஆகம அமைப்பு, கல்வெட்டுச் சிறப்பு, தல விருட்சம் மற்றும் புராண வரலாற்றை விளக்கும் ஆவணப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.7",
+      "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
+      "age_band": "14-15",
+      "age_label": "14–15 வயது • உயர்நிலை"
+    },
+    {
       "id": "Bzww8Jdfus0",
       "title": "அட்டவீரட்டத் திருத்தலம்! | திருக்கண்டியூர் தல வரலாறு | Thirukandiyur",
       "type": "film",
@@ -15458,6 +15652,30 @@ window.GKD_SITE_CATALOG = {
       "source": "தென்னிந்தியத் திருக்கோயில் தல வரலாறு & ஆகமச் சிற்ப மரபு",
       "lyrics": "",
       "meaning": "பன்னிரு திருமுறைப் பண்ணிசை மற்றும் தொன்மை வாய்ந்த பாடல் பெற்ற சிவத்தலங்களின் தத்துவ வரலாறு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.7",
+      "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
+      "age_band": "14-15",
+      "age_label": "14–15 வயது • உயர்நிலை"
+    },
+    {
+      "id": "sZrxf76Px7E",
+      "title": "பிரளயம் காத்த அதிசயம்! | திருப்புறம்பியம் தல வரலாறு | Thiruppurambiyam",
+      "type": "film",
+      "is_short": false,
+      "duration": 414,
+      "playlists": [
+        "Discography",
+        "தல வரலாறு | Temple History"
+      ],
+      "category": "thala_varalaru",
+      "home_page": "thala-varalaru.html",
+      "description": "பிரளயம் காத்த அதிசயம்! | திருப்புறம்பியம் தல வரலாறு | Thiruppurambiyam\n\nOfficial YouTube: https://www.youtube.com/watch?v=sZrxf76Px7E\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் — ஆகம & திருத்தல வரலாற்று ஆய்வுக் குழு",
+      "source": "தென்னிந்தியத் திருக்கோயில் தல வரலாறு & ஆகமச் சிற்ப மரபு",
+      "lyrics": "",
+      "meaning": "பாடல் பெற்ற திருத்தலத்தின் ஆகம அமைப்பு, கல்வெட்டுச் சிறப்பு, தல விருட்சம் மற்றும் புராண வரலாற்றை விளக்கும் ஆவணப் படைப்பு.",
       "neri": "bhakti_neri",
       "neri_ta": "பக்தி நெறி",
       "sub_neri": "3.7",
