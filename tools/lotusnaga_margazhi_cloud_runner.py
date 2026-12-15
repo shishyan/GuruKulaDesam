@@ -530,7 +530,7 @@ print("BOOT_AND_WHISPER_OK", flush=True)
 """,
             encoding="utf-8",
         )
-        res_b = _run_colab(["exec", "-s", sid, "-f", str(boot_py), "--timeout", "900"], 940)
+        res_b = _run_colab(["exec", "-s", sid, "-f", str(boot_py), "--timeout", "1800"], 1840)
         print(res_b.stdout[-800:], flush=True)
         assert "BOOT_AND_WHISPER_OK" in res_b.stdout, res_b.stdout[-800:]
         time.sleep(2)
