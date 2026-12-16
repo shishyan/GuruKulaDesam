@@ -77,7 +77,7 @@ from lotusnaga_margazhi_pipeline import (  # noqa: E402
 PROTECTED_SESSIONS = {
     "74420e", "4cd4a0", "cnbc85", "cnbcnvenc", "cnbcbatch1", "cnbcbatch2",
     "gkdexec1", "gkdexec2", "tdlw1", "tdlw2", "tdlw3", "infpb01", "infpb02",
-    "chessv2", "chessv3", "bloom1", "a90cb1", "paasam_render_gpu",
+    "chessv2", "chessv3", "bloom1", "a90cb1", "paasam_render_gpu", "paasam_l4",
 }
 
 REMOTE_WHISPER_SCRIPT = r"""#!/usr/bin/env python3
@@ -426,13 +426,15 @@ def _repair_incomplete_published_entries(
     gkd_clients: list[tuple[str, Any]],
     dawn_root: Path,
     work_root: Path,
+    excluded_series: set[str] | None = None,
 ) -> None:
+    excl = excluded_series or set()
     pub = reg.get("published", {})
     for ep_key, rec in list(pub.items()):
         if rec.get("channel_id") != GKD_CHANNEL_ID:
             continue
         cat_item = catalog_by_key.get(ep_key)
-        if not cat_item:
+        if not cat_item or cat_item.get("series") in excl:
             continue
         vid = rec.get("video_id")
         if not vid:
@@ -524,17 +526,24 @@ def build_and_schedule_batch(
     dry_run: bool = False,
     target_keys: list[str] | None = None,
     repair_only: bool = False,
+    upload_archived_only: bool = False,
+    exclude_series: set[str] | None = None,
+    colab_sid: str = "gkd_margazhi_2line_gpu",
+    work_dir: str = "/tmp/lotusnaga_batch_work",
 ) -> list[dict[str, Any]]:
     reg = load_registry()
     published = reg.get("published", {})
     today_ist = datetime.datetime.now(IST).date()
     cutoff = today_ist + datetime.timedelta(days=days_ahead)
+    excl = exclude_series if exclude_series is not None else {"thiruppalliyezhuchchi"}
 
     catalog = load_all_60_catalog()
     catalog_by_key = {x["key"]: x for x in catalog}
     key_set = {k.strip() for k in (target_keys or []) if k.strip()}
     pending = []
     for item in catalog:
+        if item["series"] in excl:
+            continue
         if item["key"] in published:
             continue
         if key_set:
@@ -548,17 +557,17 @@ def build_and_schedule_batch(
     pending.sort(key=lambda x: (x["date"], 0 if x["series"] == "thiruppavai" else 1, int(x["verse_num"])))
     if dry_run:
         batch = pending[:max_episodes]
-        print(f"[Queue] Total pending <= {cutoff}: {len(pending)} | Selected batch: {[x['key'] for x in batch]}")
+        print(f"[Queue] Total pending <= {cutoff} (excl={sorted(excl)}): {len(pending)} | Selected batch: {[x['key'] for x in batch]}")
         return []
 
     gkd_clients = get_gkd_clients(allow_empty=True)
     quota_exhausted = not bool(gkd_clients)
 
-    work_root = Path("/tmp/lotusnaga_batch_work")
+    work_root = Path(work_dir)
     work_root.mkdir(parents=True, exist_ok=True)
     dawn_root = _sync_sacred_dawn_visuals()
     if not quota_exhausted:
-        _repair_incomplete_published_entries(reg, catalog_by_key, gkd_clients, dawn_root, work_root)
+        _repair_incomplete_published_entries(reg, catalog_by_key, gkd_clients, dawn_root, work_root, excluded_series=excl)
     if repair_only or not pending:
         return []
 
@@ -591,8 +600,10 @@ def build_and_schedule_batch(
         rec["key"] = ep_key
         rec["series"] = item["series"]
         rec["date"] = item["date"]
+        latest_reg = load_registry()
+        latest_reg.setdefault("published", {})[ep_key] = rec
+        save_registry(latest_reg)
         reg.setdefault("published", {})[ep_key] = rec
-        save_registry(reg)
         return rec
 
     lsf_res = subprocess.run(
@@ -630,6 +641,14 @@ def build_and_schedule_batch(
                 break
 
     unrendered_pending.sort(key=lambda x: (x["date"], 0 if x["series"] == "thiruppavai" else 1, int(x["verse_num"])))
+    if upload_archived_only:
+        print(
+            f"[Upload-Only Mode] Total pending: {len(pending)} | Pre-archived remaining: {len(archived_pending)} "
+            f"| Unrendered skipped (no scheduled rendering): {len(unrendered_pending)}",
+            flush=True,
+        )
+        return published_recs
+
     render_batch = unrendered_pending if key_set else unrendered_pending[:max_episodes]
     print(
         f"[Queue] Total pending: {len(pending)} | Pre-archived waiting upload: {len(archived_pending)} "
@@ -857,7 +876,7 @@ def build_and_schedule_batch(
         return published_recs
 
     existing = _parse_sessions(_run_colab(["sessions"], 60).stdout)
-    sid = "gkd_margazhi_2line_gpu"
+    sid = colab_sid
     allocated = sid in existing
     for round_idx in range(1, 4):
         if allocated:
@@ -1032,11 +1051,26 @@ def main() -> int:
     ap.add_argument("--max-episodes", type=int, default=6)
     ap.add_argument("--days-ahead", type=int, default=30)
     ap.add_argument("--keys", default="", help="Optional comma-separated episode keys to build/schedule")
+    ap.add_argument("--exclude-series", default="thiruppalliyezhuchchi", help="Comma-separated series to exclude (default: thiruppalliyezhuchchi)")
+    ap.add_argument("--colab-sid", default="gkd_margazhi_2line_gpu", help="Colab session alias")
+    ap.add_argument("--work-dir", default="/tmp/lotusnaga_batch_work", help="Working directory for stems and tarballs")
     ap.add_argument("--repair-only", action="store_true", help="Repair incomplete YouTube metadata/thumbnails/playlists without rendering new episodes")
+    ap.add_argument("--upload-archived-only", action="store_true", help="Only upload pre-rendered MP4s from Google Drive Archive (never trigger rendering)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     keys_list = [k.strip() for k in args.keys.split(",") if k.strip()] if args.keys else None
-    recs = build_and_schedule_batch(max_episodes=args.max_episodes, days_ahead=args.days_ahead, dry_run=args.dry_run, target_keys=keys_list, repair_only=args.repair_only)
+    excl_set = {s.strip() for s in args.exclude_series.split(",") if s.strip()}
+    recs = build_and_schedule_batch(
+        max_episodes=args.max_episodes,
+        days_ahead=args.days_ahead,
+        dry_run=args.dry_run,
+        target_keys=keys_list,
+        repair_only=args.repair_only,
+        upload_archived_only=args.upload_archived_only,
+        exclude_series=excl_set,
+        colab_sid=args.colab_sid,
+        work_dir=args.work_dir,
+    )
     print("BATCH_COMPLETE:", json.dumps(recs, ensure_ascii=False, indent=2))
     return 0
 

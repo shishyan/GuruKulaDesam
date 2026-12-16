@@ -2,19 +2,24 @@ name: Guru Kula Desam (@guru-kula-desam) Margazhi 30-Day Cloud Scheduler
 
 on:
   schedule:
-    # Runs every 6 hours to build & schedule upcoming 2-line Margazhi episodes (All 3 series @ 20:00 IST / 8:00 PM IST evening prior)
+    # Runs every 6 hours ONLY to upload pre-rendered Google Drive MP4s & repair thumbnails/playlists when YouTube quota resets (ZERO scheduled rendering)
     - cron: '25 1,7,13,19 * * *'
   workflow_dispatch:
     inputs:
       max_episodes:
-        description: 'Max upcoming episodes to render & schedule per run'
+        description: 'Max upcoming episodes to schedule/render per run'
         required: false
-        default: '6'
+        default: '20'
         type: string
       days_ahead:
         description: 'Lookahead window in days'
         required: false
         default: '30'
+        type: string
+      allow_render:
+        description: 'Allow on-demand rendering during manual dispatch (true/false)'
+        required: false
+        default: 'false'
         type: string
       dry_run:
         description: 'Dry run queue check (true/false)'
@@ -85,14 +90,18 @@ jobs:
           TAMIL_LYRIC_STUDIO_DIR: ${{ github.workspace }}/tamil-lyric-studio
           GKD_LOGO_GDRIVE_REMOTE: "gdrive:Logo Videos"
         run: |
-          DRY=""
+          EXTRA_FLAGS="--upload-archived-only"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.allow_render }}" = "true" ]; then
+            EXTRA_FLAGS=""
+          fi
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            DRY="--dry-run"
+            EXTRA_FLAGS="--dry-run"
           fi
           python tools/lotusnaga_margazhi_cloud_runner.py \
-            --max-episodes "${{ github.event.inputs.max_episodes || '6' }}" \
+            --max-episodes "${{ github.event.inputs.max_episodes || '20' }}" \
             --days-ahead "${{ github.event.inputs.days_ahead || '30' }}" \
-            $DRY
+            --exclude-series "thiruppalliyezhuchchi" \
+            $EXTRA_FLAGS
 
       - name: Commit & Push Updated Registry
         run: |
