@@ -55,6 +55,7 @@ jobs:
         env:
           LOTUSNAGA_OAUTH_TOKEN: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN }}
           LOTUSNAGA_OAUTH_TOKEN_2: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN_2 }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
           COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
         run: |
@@ -64,6 +65,9 @@ jobs:
           fi
           if [ -n "$LOTUSNAGA_OAUTH_TOKEN_2" ]; then
             printf "%s" "$LOTUSNAGA_OAUTH_TOKEN_2" > data/credentials/token_lotusnaga_2.json
+          fi
+          if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_gurukuladesam_flagship.json
           fi
           if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
             printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf

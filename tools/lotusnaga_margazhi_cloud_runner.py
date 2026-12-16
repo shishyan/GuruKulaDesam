@@ -609,16 +609,30 @@ print("LAUNCHED_OK", conc, flush=True)
             subprocess.run(["ffmpeg", "-nostdin", "-y", "-i", str(raw_mp4), "-i", str(p_obj["master_wav"]), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", str(final_mp4)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
             raw_mp4.unlink(missing_ok=True)
 
-            yt_title = item["yt_title"].replace("@TamilDailyLife", "@lotusnaga").replace("தமிழர் பண்பாடு @lotusnaga", "@lotusnaga")
+            is_thiruppavai = item["series"] == "thiruppavai"
+            if is_thiruppavai:
+                from google.oauth2.credentials import Credentials as _Creds
+                from googleapiclient.discovery import build as _build
+                _gkd_tok = REPO_ROOT / "data" / "credentials" / "token_gurukuladesam_flagship.json"
+                if not _gkd_tok.exists():
+                    _gkd_tok = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials/token.json")
+                _gkd_creds = _Creds.from_authorized_user_file(str(_gkd_tok))
+                target_clients = [("token_gurukuladesam_flagship.json", _build("youtube", "v3", credentials=_gkd_creds))]
+                yt_title = item["yt_title"].replace("@TamilDailyLife", "@guru-kula-desam").replace("@lotusnaga", "@guru-kula-desam")
+                pl_key = None
+            else:
+                target_clients = clients
+                yt_title = item["yt_title"].replace("@TamilDailyLife", "@lotusnaga").replace("தமிழர் பண்பாடு @lotusnaga", "@lotusnaga")
+                pl_key = item["series"]
             desc = build_clean_description(item["series"], item)
             rec = upload_and_schedule_video(
-                clients=clients,
+                clients=target_clients,
                 mp4_path=final_mp4,
                 thumb_path=p_obj["thumb_jpg"],
                 title=yt_title,
                 description=desc,
-                tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "lotusnaga", "Thamarai Nagarajan", item["title"]],
-                playlist_key=item["series"],
+                tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "GuruKulaDesam" if is_thiruppavai else "lotusnaga", "Thamarai Nagarajan", item["title"]],
+                playlist_key=pl_key,
                 publish_at_ist=item["publish_at_ist"],
             )
             rec["key"] = ep_key

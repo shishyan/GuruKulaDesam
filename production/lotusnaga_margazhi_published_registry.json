@@ -2,21 +2,6 @@
   "channel_id": "UCYBmbzfDMh2xmV5Z-Ms59AQ",
   "handle": "@lotusnaga",
   "published": {
-    "thiruppavai_01": {
-      "video_id": "3qUXqP0f88w",
-      "youtube_url": "https://youtu.be/3qUXqP0f88w",
-      "studio_url": "https://studio.youtube.com/video/3qUXqP0f88w/edit",
-      "channel_id": "UCYBmbzfDMh2xmV5Z-Ms59AQ",
-      "title": "மார்கழி நாள் 01 | திருப்பாவை: மார்கழித் திங்கள் — பாசுரமும் எளிய பொருளும் | @lotusnaga",
-      "privacyStatus": "public",
-      "publishAt": null,
-      "playlist_id": "PLX4pFOhpIlIU",
-      "thumbnail_set": true,
-      "uploaded_at_utc": "2026-12-15T11:53:52Z",
-      "key": "thiruppavai_01",
-      "series": "thiruppavai",
-      "date": "2026-12-16"
-    },
     "thiruvembavai_01": {
       "video_id": "lHvLywnPYII",
       "youtube_url": "https://youtu.be/lHvLywnPYII",
@@ -47,21 +32,6 @@
       "series": "thiruppalliyezhuchchi",
       "date": "2027-01-05"
     },
-    "thiruppavai_02": {
-      "video_id": "y0wwC30TVIE",
-      "youtube_url": "https://youtu.be/y0wwC30TVIE",
-      "studio_url": "https://studio.youtube.com/video/y0wwC30TVIE/edit",
-      "channel_id": "UCYBmbzfDMh2xmV5Z-Ms59AQ",
-      "title": "மார்கழி நாள் 02 | திருப்பாவை: வையத்து வாழ்வீர்காள் — பாசுரமும் எளிய பொருளும் | @lotusnaga",
-      "privacyStatus": "private",
-      "publishAt": "2026-12-15T23:30:00Z",
-      "playlist_id": "PLX4pFOhpIlIU",
-      "thumbnail_set": true,
-      "uploaded_at_utc": "2026-12-15T21:44:43Z",
-      "key": "thiruppavai_02",
-      "series": "thiruppavai",
-      "date": "2026-12-17"
-    },
     "thiruvembavai_02": {
       "video_id": "dt0bQwSeMV8",
       "youtube_url": "https://youtu.be/dt0bQwSeMV8",
@@ -75,6 +45,39 @@
       "uploaded_at_utc": "2026-12-15T21:56:51Z",
       "key": "thiruvembavai_02",
       "series": "thiruvembavai",
+      "date": "2026-12-17"
+    }
+  },
+  "updated_at_utc": "2026-12-15T22:09:48Z",
+  "archived_lotusnaga_private": {
+    "thiruppavai_01": {
+      "video_id": "3qUXqP0f88w",
+      "youtube_url": "https://youtu.be/3qUXqP0f88w",
+      "studio_url": "https://studio.youtube.com/video/3qUXqP0f88w/edit",
+      "channel_id": "UCYBmbzfDMh2xmV5Z-Ms59AQ",
+      "title": "மார்கழி நாள் 01 | திருப்பாவை: மார்கழித் திங்கள் — பாசுரமும் எளிய பொருளும் | @lotusnaga",
+      "privacyStatus": "private",
+      "publishAt": null,
+      "playlist_id": "PLX4pFOhpIlIU",
+      "thumbnail_set": true,
+      "uploaded_at_utc": "2026-12-15T11:53:52Z",
+      "key": "thiruppavai_01",
+      "series": "thiruppavai",
+      "date": "2026-12-16"
+    },
+    "thiruppavai_02": {
+      "video_id": "y0wwC30TVIE",
+      "youtube_url": "https://youtu.be/y0wwC30TVIE",
+      "studio_url": "https://studio.youtube.com/video/y0wwC30TVIE/edit",
+      "channel_id": "UCYBmbzfDMh2xmV5Z-Ms59AQ",
+      "title": "மார்கழி நாள் 02 | திருப்பாவை: வையத்து வாழ்வீர்காள் — பாசுரமும் எளிய பொருளும் | @lotusnaga",
+      "privacyStatus": "private",
+      "publishAt": "2026-12-15T23:30:00Z",
+      "playlist_id": "PLX4pFOhpIlIU",
+      "thumbnail_set": true,
+      "uploaded_at_utc": "2026-12-15T21:44:43Z",
+      "key": "thiruppavai_02",
+      "series": "thiruppavai",
       "date": "2026-12-17"
     },
     "thiruppavai_03": {
@@ -92,6 +95,5 @@
       "series": "thiruppavai",
       "date": "2026-12-18"
     }
-  },
-  "updated_at_utc": "2026-12-15T22:09:48Z"
+  }
 }
