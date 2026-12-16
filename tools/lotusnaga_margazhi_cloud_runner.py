@@ -537,6 +537,7 @@ def build_and_schedule_batch(
     exclude_series: set[str] | None = None,
     colab_sid: str = "gkd_margazhi_2line_gpu",
     work_dir: str = "/tmp/lotusnaga_batch_work",
+    colab_rounds: int = 3,
 ) -> list[dict[str, Any]]:
     reg = load_registry()
     published = reg.get("published", {})
@@ -885,7 +886,7 @@ def build_and_schedule_batch(
     existing = _parse_sessions(_run_colab(["sessions"], 60).stdout)
     sid = colab_sid
     allocated = sid in existing
-    for round_idx in range(1, 4):
+    for round_idx in range(1, max(1, colab_rounds) + 1):
         if allocated:
             break
         for gpu_args in (["new", "--gpu", "t4", "--high-mem", "-s", sid], ["new", "--gpu", "t4", "-s", sid], ["new", "--gpu", "l4", "-s", sid]):
@@ -898,8 +899,8 @@ def build_and_schedule_batch(
             if sid in _parse_sessions(sess_out):
                 allocated = True
                 break
-        if not allocated and round_idx < 3:
-            print(f"[Colab Busy] Round {round_idx}/3 failed; waiting 60s before retry...", flush=True)
+        if not allocated and round_idx < max(1, colab_rounds):
+            print(f"[Colab Busy] Round {round_idx}/{colab_rounds} failed; waiting 60s before retry...", flush=True)
             time.sleep(60)
     if not allocated:
         print("[Colab Busy] All 3 Colab account runtimes are currently in use by sibling jobs; deferring render to next cron run.", flush=True)
@@ -1060,6 +1061,7 @@ def main() -> int:
     ap.add_argument("--keys", default="", help="Optional comma-separated episode keys to build/schedule")
     ap.add_argument("--exclude-series", default="", help="Optional comma-separated series to exclude")
     ap.add_argument("--colab-sid", default="gkd_margazhi_2line_gpu", help="Colab session alias")
+    ap.add_argument("--colab-rounds", type=int, default=3, help="Number of 60s retry rounds for Colab GPU provisioning")
     ap.add_argument("--work-dir", default="/tmp/lotusnaga_batch_work", help="Working directory for stems and tarballs")
     ap.add_argument("--repair-only", action="store_true", help="Repair incomplete YouTube metadata/thumbnails/playlists without rendering new episodes")
     ap.add_argument("--upload-archived-only", action="store_true", help="Only upload pre-rendered MP4s from Google Drive Archive (never trigger rendering)")
@@ -1077,6 +1079,7 @@ def main() -> int:
         exclude_series=excl_set,
         colab_sid=args.colab_sid,
         work_dir=args.work_dir,
+        colab_rounds=args.colab_rounds,
     )
     print("BATCH_COMPLETE:", json.dumps(recs, ensure_ascii=False, indent=2))
     return 0

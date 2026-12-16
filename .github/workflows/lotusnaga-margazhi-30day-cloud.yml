@@ -31,6 +31,11 @@ on:
         required: false
         default: 'gkd_margazhi_2line_gpu'
         type: string
+      colab_rounds:
+        description: 'Number of 60s retry rounds for Colab GPU provisioning'
+        required: false
+        default: '45'
+        type: string
       dry_run:
         description: 'Dry run queue check (true/false)'
         required: false
@@ -116,6 +121,7 @@ jobs:
             --max-episodes "${{ github.event.inputs.max_episodes || '20' }}" \
             --days-ahead "${{ github.event.inputs.days_ahead || '30' }}" \
             --colab-sid "$COLAB_SID" \
+            --colab-rounds "${{ github.event.inputs.colab_rounds || '45' }}" \
             "${KEYS_ARG[@]}" \
             $EXTRA_FLAGS
 
