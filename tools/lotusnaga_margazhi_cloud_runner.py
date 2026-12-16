@@ -55,11 +55,12 @@ from lotusnaga_margazhi_pipeline import (  # noqa: E402
     GKD_CHANNEL_ID,
     IST,
     LOCAL_TDL_ASSETS,
+    PLAYLISTS,
+    QuotaExhaustedError,
     STUDIO_DIR,
     VOICE_ID,
     build_clean_description,
     get_gkd_clients,
-    get_lotusnaga_clients,
     load_all_60_catalog,
     load_registry,
     render_v2_poster_from_bg,
@@ -341,67 +342,108 @@ def _ensure_studio_repo() -> Path:
     return STUDIO_DIR
 
 
+def _reconcile_gkd_playlists(
+    gkd_clients: list[tuple[str, Any]],
+    reg: dict[str, Any],
+    catalog: list[dict[str, Any]],
+) -> None:
+    if not gkd_clients:
+        return
+    published = reg.setdefault("published", {})
+    unpublished = [it for it in catalog if it["key"] not in published]
+    if not unpublished:
+        return
+    playlist_titles = {cfg["title"].strip(): series for series, cfg in PLAYLISTS.items()}
+    _, yt = gkd_clients[0]
+    try:
+        matched_playlists: list[tuple[str, str]] = []
+        req = yt.playlists().list(part="snippet", mine=True, maxResults=50)
+        while req is not None:
+            resp = req.execute()
+            for pl in resp.get("items", []):
+                pl_t = pl["snippet"]["title"].strip()
+                if pl_t in playlist_titles:
+                    matched_playlists.append((pl["id"], playlist_titles[pl_t]))
+            req = yt.playlists().list_next(req, resp)
+
+        added = 0
+        for pl_id, series in matched_playlists:
+            series_unpub = [it for it in unpublished if it["series"] == series and it["key"] not in published]
+            if not series_unpub:
+                continue
+            ireq = yt.playlistItems().list(part="snippet", playlistId=pl_id, maxResults=50)
+            while ireq is not None:
+                iresp = ireq.execute()
+                for item in iresp.get("items", []):
+                    sn = item.get("snippet", {})
+                    vid = sn.get("resourceId", {}).get("videoId")
+                    vtitle = sn.get("title", "")
+                    if not vid or not vtitle:
+                        continue
+                    for cat_it in series_unpub:
+                        if cat_it["key"] in published:
+                            continue
+                        prefix = cat_it["yt_title"].split(" | ", 1)[0].strip()
+                        if (cat_it["badge_ta"] in vtitle and cat_it["title"] in vtitle) or (prefix and prefix in vtitle):
+                            published[cat_it["key"]] = {
+                                "video_id": vid,
+                                "youtube_url": f"https://youtu.be/{vid}",
+                                "studio_url": f"https://studio.youtube.com/video/{vid}/edit",
+                                "channel_id": GKD_CHANNEL_ID,
+                                "title": vtitle,
+                                "playlist_id": pl_id,
+                                "key": cat_it["key"],
+                                "series": series,
+                                "date": cat_it["date"],
+                                "reconciled": True,
+                            }
+                            added += 1
+                ireq = yt.playlistItems().list_next(ireq, iresp)
+        if added:
+            save_registry(reg)
+            print(f"[Reconcile] Backfilled {added} episode(s) from @guru-kula-desam playlists into registry.", flush=True)
+    except Exception as exc:
+        print(f"[Reconcile Warn] {str(exc)[:160]}", flush=True)
+
+
 def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_run: bool = False) -> list[dict[str, Any]]:
     reg = load_registry()
-    published = reg.get("published", {})
+    reg["channel_id"] = GKD_CHANNEL_ID
+    reg["handle"] = "@guru-kula-desam"
     today_ist = datetime.datetime.now(IST).date()
     cutoff = today_ist + datetime.timedelta(days=days_ahead)
 
     catalog = load_all_60_catalog()
-    pending = []
-    for item in catalog:
-        if item["key"] in published:
-            continue
-        ep_date = datetime.date.fromisoformat(item["date"])
-        if ep_date <= cutoff:
-            pending.append(item)
 
-    pending.sort(key=lambda x: (x["date"], x["series"], int(x["verse_num"])))
+    def _pending_sorted() -> list[dict[str, Any]]:
+        pub = reg.get("published", {})
+        items = [
+            it for it in catalog
+            if it["key"] not in pub and datetime.date.fromisoformat(it["date"]) <= cutoff
+        ]
+        items.sort(key=lambda x: (x["date"], x["series"], int(x["verse_num"])))
+        return items
+
+    pending = _pending_sorted()
     if dry_run or not pending:
         batch = pending[:max_episodes]
         print(f"[Queue] Total pending <= {cutoff}: {len(pending)} | Selected batch: {[x['key'] for x in batch]}")
         return []
 
     gkd_clients = get_gkd_clients(allow_empty=True)
-    lotus_clients = get_lotusnaga_clients(allow_empty=True)
+    if not gkd_clients:
+        print("[Quota] @guru-kula-desam is currently at daily YouTube quota. Exiting cleanly.", flush=True)
+        return []
 
-    # Catch-up: auto-publish thiruvembavai_02 once @lotusnaga quota resets past 18:00 IST on 2026-12-16
-    tv2_rec = reg.get("published", {}).get("thiruvembavai_02")
-    if (
-        lotus_clients
-        and tv2_rec
-        and tv2_rec.get("privacyStatus") == "private"
-        and datetime.datetime.now(IST) >= datetime.datetime(2026, 12, 16, 18, 0, tzinfo=IST)
-    ):
-        for tname, yt in lotus_clients:
-            try:
-                yt.videos().update(
-                    part="status",
-                    body={
-                        "id": tv2_rec.get("video_id", "dt0bQwSeMV8"),
-                        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
-                    },
-                ).execute()
-                tv2_rec["privacyStatus"] = "public"
-                tv2_rec["publishAt"] = None
-                save_registry(reg)
-                print(f"[Catch-Up] Published thiruvembavai_02 ({tv2_rec.get('video_id')}) via {tname}", flush=True)
-                break
-            except Exception as exc:
-                print(f"[Catch-Up Warn {tname}] {str(exc)[:140]}", flush=True)
-
-    eligible = [
-        it for it in pending
-        if (gkd_clients if it["series"] == "thiruppavai" else lotus_clients)
-    ]
-    batch = eligible[:max_episodes]
+    _reconcile_gkd_playlists(gkd_clients, reg, catalog)
+    pending = _pending_sorted()
+    batch = pending[:max_episodes]
     print(
-        f"[Queue] Total pending <= {cutoff}: {len(pending)} | Eligible (quota-active): {len(eligible)} "
-        f"(GKD={len(gkd_clients)}, Lotus={len(lotus_clients)}) | Selected batch: {[x['key'] for x in batch]}",
+        f"[Queue] Total pending <= {cutoff}: {len(pending)} "
+        f"(GKD_clients={len(gkd_clients)}) | Selected batch: {[x['key'] for x in batch]}",
         flush=True,
     )
     if not batch:
-        print("[Quota] All target channels are currently at daily YouTube quota. Exiting cleanly until next window.", flush=True)
         return []
 
     work_root = Path("/tmp/lotusnaga_batch_work")
@@ -535,10 +577,10 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
             "spectrumFile": spec_name,
             "shotsFolder": ep_key,
             "shots": shots,
-            "openingBadge": "குரு குல தேசம் • @guru-kula-desam" if item["series"] == "thiruppavai" else "மார்கழி திருமுறை • @lotusnaga",
+            "openingBadge": "குரு குல தேசம் • @guru-kula-desam",
             "openingLine1": f"{item['badge_ta']} • {item['title']}",
             "openingLine2": item["recitation"][0],
-            "closingCap": {"startSec": round(total_dur - 9.8, 2), "endSec": round(total_dur - 1.2, 2), "badge": "குரு குல தேசம் • மார்கழி ஆசீர்வாதம்", "isDialogue": False, "line1": "வாழ்க வளமுடன்!", "line2": "ஓம் நமோ நாராயணாய!"},
+            "closingCap": {"startSec": round(total_dur - 9.8, 2), "endSec": round(total_dur - 1.2, 2), "badge": "குரு குல தேசம் • மார்கழி ஆசீர்வாதம்", "isDialogue": False, "line1": "வாழ்க வளமுடன்!", "line2": "ஓம் நமோ நாராயணாய!" if item["series"] == "thiruppavai" else "ஓம் நமசிவாய!"},
             "stem_manifest": stem_manifest,
         }
         timelines_in[ep_key] = tl
@@ -550,26 +592,23 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
             subprocess.run(["rclone", "copyto", str(final_mp4), f"{gdrive_dst}/{final_mp4.name}"], check=False)
             subprocess.run(["rclone", "copyto", str(thumb_jpg), f"{gdrive_dst}/{thumb_jpg.name}"], check=False)
 
-        is_thiruppavai = item["series"] == "thiruppavai"
-        if is_thiruppavai:
-            target_clients = gkd_clients
-            target_channel_id = GKD_CHANNEL_ID
-            yt_title = item["yt_title"].replace("@TamilDailyLife", "@guru-kula-desam").replace("@lotusnaga", "@guru-kula-desam")
-        else:
-            target_clients = lotus_clients
-            target_channel_id = "UCYBmbzfDMh2xmV5Z-Ms59AQ"
-            yt_title = item["yt_title"].replace("@TamilDailyLife", "@lotusnaga").replace("குரு குல தேசம் @lotusnaga", "@lotusnaga")
+        yt_title = (
+            item["yt_title"]
+            .replace("@TamilDailyLife", "@guru-kula-desam")
+            .replace("@lotusnaga", "@guru-kula-desam")
+            .replace("தமிழர் பண்பாடு", "குரு குல தேசம்")
+        )
         desc = build_clean_description(item["series"], item)
         rec = upload_and_schedule_video(
-            clients=target_clients,
+            clients=gkd_clients,
             mp4_path=final_mp4,
             thumb_path=thumb_jpg,
             title=yt_title,
             description=desc,
-            tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "GuruKulaDesam" if is_thiruppavai else "lotusnaga", "Thamarai Nagarajan", item["title"]],
+            tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "GuruKulaDesam", item["title"]],
             playlist_key=item["series"],
             publish_at_ist=item["publish_at_ist"],
-            channel_id=target_channel_id,
+            channel_id=GKD_CHANNEL_ID,
         )
         rec["key"] = ep_key
         rec["series"] = item["series"]
@@ -579,10 +618,16 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
         return rec
 
     published_recs: list[dict[str, Any]] = []
+    quota_hit = False
     for arch in archived_ready:
-        published_recs.append(_publish_episode(arch["item"], arch["ep_key"], arch["final_mp4"], arch["thumb_jpg"], archive_first=False))
+        try:
+            published_recs.append(_publish_episode(arch["item"], arch["ep_key"], arch["final_mp4"], arch["thumb_jpg"], archive_first=False))
+        except QuotaExhaustedError as qe:
+            print(f"[Quota] {qe}; remaining archived episodes stay staged on Drive for next window.", flush=True)
+            quota_hit = True
+            break
 
-    if not prepared:
+    if quota_hit or not prepared:
         return published_recs
 
     # Provision ONE Colab GPU session for Whisper + Remotion renders
@@ -710,7 +755,11 @@ print("LAUNCHED_OK", conc, flush=True)
             subprocess.run(["ffmpeg", "-nostdin", "-y", "-i", str(raw_mp4), "-i", str(p_obj["master_wav"]), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", str(final_mp4)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
             raw_mp4.unlink(missing_ok=True)
 
-            published_recs.append(_publish_episode(item, ep_key, final_mp4, p_obj["thumb_jpg"], archive_first=True))
+            try:
+                published_recs.append(_publish_episode(item, ep_key, final_mp4, p_obj["thumb_jpg"], archive_first=True))
+            except QuotaExhaustedError as qe:
+                print(f"[Quota] {qe}; {ep_key} archived on Drive, stopping further uploads cleanly.", flush=True)
+                break
         return published_recs
     finally:
         if sid not in PROTECTED_SESSIONS and sid not in existing:

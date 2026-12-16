@@ -53,10 +53,14 @@ if str(TOOLS_DIR) not in sys.path:
 from gkd_logo_intro import prepend_random_logo_intro  # noqa: E402
 from publish_gkd_daily_series_video import assert_zero_promo_cta  # noqa: E402
 
-EXPECTED_CHANNEL_ID = "UCYBmbzfDMh2xmV5Z-Ms59AQ"  # @lotusnaga (Thamarai Nagarajan)
-EXPECTED_HANDLE = "@lotusnaga"
 GKD_CHANNEL_ID = "UCPqB1A_WzpLJec6q69BOO3Q"  # @guru-kula-desam
+EXPECTED_CHANNEL_ID = GKD_CHANNEL_ID
+EXPECTED_HANDLE = "@guru-kula-desam"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+
+
+class QuotaExhaustedError(RuntimeError):
+    pass
 
 VOICE_ID = "TK88mIFUXm9kgDIQJdHT"  # LotusNagarajan
 GEN1_MODEL_ID = "eleven_v4_exp_baseref_mu"  # Generation 1 (exact match to user's sample)
@@ -77,12 +81,12 @@ PLAYLISTS = {
     },
     "thiruvembavai": {
         "title": "திருவெம்பாவை 20 பாடல்கள் • மார்கழி சிறப்பு (Thiruvembavai)",
-        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருவெம்பாவை 20 பாடல்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @lotusnaga",
+        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருவெம்பாவை 20 பாடல்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
         "slot_ist": (5, 30),
     },
     "thiruppalliyezhuchchi": {
         "title": "திருப்பள்ளியெழுச்சி 10 பாடல்கள் • மார்கழி சிறப்பு (Thiruppalliyezhuchchi)",
-        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருப்பள்ளியெழுச்சி 10 பாடல்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @lotusnaga",
+        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருப்பள்ளியெழுச்சி 10 பாடல்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
         "slot_ist": (5, 30),
     },
 }
@@ -262,19 +266,17 @@ def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | Non
 
 def build_clean_description(series: str, item: dict[str, Any]) -> str:
     raw_desc = item.get("yt_description") or ""
-    if series == "thiruppavai":
-        raw_desc = (
-            raw_desc.replace("@TamilDailyLife", "@guru-kula-desam")
-            .replace("@lotusnaga", "@guru-kula-desam")
-            .replace("TamilDailyLife", "GuruKulaDesam")
-            .replace("TamilarPanbadu", "GuruKulaDesam")
-        )
-        if "#GuruKulaDesam" not in raw_desc:
-            raw_desc = raw_desc.rstrip() + " #GuruKulaDesam #ThamaraiNagarajan"
-    else:
-        raw_desc = raw_desc.replace("@TamilDailyLife", "@lotusnaga").replace("TamilDailyLife", "lotusnaga")
-        if "#lotusnaga" not in raw_desc:
-            raw_desc = raw_desc.rstrip() + " #lotusnaga #ThamaraiNagarajan"
+    raw_desc = (
+        raw_desc.replace("@TamilDailyLife", "@guru-kula-desam")
+        .replace("@lotusnaga", "@guru-kula-desam")
+        .replace("TamilDailyLife", "GuruKulaDesam")
+        .replace("TamilarPanbadu", "GuruKulaDesam")
+        .replace("lotusnaga", "GuruKulaDesam")
+        .replace("#lotusnaga", "")
+        .replace("#ThamaraiNagarajan", "")
+    )
+    if "#GuruKulaDesam" not in raw_desc:
+        raw_desc = raw_desc.rstrip() + " #GuruKulaDesam"
     return raw_desc.strip()
 
 
@@ -328,9 +330,10 @@ def upload_and_schedule_video(
         "status": status_body,
     }
 
-    print(f"[Upload @lotusnaga] {mp4_path.name} ({mp4_path.stat().st_size/(1024*1024):.1f} MB) | privacy={privacy} | publishAt={publish_at_utc or 'NOW'}", flush=True)
+    print(f"[Upload @guru-kula-desam] {mp4_path.name} ({mp4_path.stat().st_size/(1024*1024):.1f} MB) | privacy={privacy} | publishAt={publish_at_utc or 'NOW'}", flush=True)
     video_id = None
     active_idx = 0
+    any_quota_rot = False
     for idx, (tname, yt) in enumerate(clients):
         media = MediaFileUpload(str(mp4_path), chunksize=16 * 1024 * 1024, resumable=True, mimetype="video/mp4")
         req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
@@ -351,6 +354,7 @@ def upload_and_schedule_video(
                 except HttpError as he:
                     if "quotaExceeded" in str(he):
                         quota_rot = True
+                        any_quota_rot = True
                         chunk_err = None
                         break
                     raise
@@ -370,7 +374,9 @@ def upload_and_schedule_video(
         if not quota_rot:
             break
     if not video_id:
-        raise RuntimeError(f"Failed upload for {mp4_path.name} across all @lotusnaga OAuth tokens")
+        if any_quota_rot:
+            raise QuotaExhaustedError(f"Quota exhausted uploading {mp4_path.name} across all @guru-kula-desam OAuth tokens")
+        raise RuntimeError(f"Failed upload for {mp4_path.name} across all @guru-kula-desam OAuth tokens")
 
     yt_url = f"https://youtu.be/{video_id}"
     print(f"[Published] {video_id} -> {yt_url}", flush=True)

@@ -51,10 +51,8 @@ jobs:
           python -m pip install --upgrade pip
           pip install -q google-colab-cli google-api-python-client google-auth-oauthlib google-auth-httplib2 librosa soundfile scipy numpy Pillow
 
-      - name: Restore @lotusnaga OAuth, rclone & Colab ADC
+      - name: Restore @guru-kula-desam OAuth, rclone & Colab ADC
         env:
-          LOTUSNAGA_OAUTH_TOKEN: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN }}
-          LOTUSNAGA_OAUTH_TOKEN_2: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN_2 }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
@@ -62,12 +60,6 @@ jobs:
           COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
         run: |
           mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli
-          if [ -n "$LOTUSNAGA_OAUTH_TOKEN" ]; then
-            printf "%s" "$LOTUSNAGA_OAUTH_TOKEN" > data/credentials/token_lotusnaga.json
-          fi
-          if [ -n "$LOTUSNAGA_OAUTH_TOKEN_2" ]; then
-            printf "%s" "$LOTUSNAGA_OAUTH_TOKEN_2" > data/credentials/token_lotusnaga_2.json
-          fi
           if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
             printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_gurukuladesam_flagship.json
           fi
@@ -85,7 +77,7 @@ jobs:
             chmod 600 ~/.config/colab-cli/adc.json
           fi
 
-      - name: Build & Schedule Upcoming @lotusnaga Margazhi Episodes
+      - name: Build & Schedule Upcoming @guru-kula-desam Margazhi Episodes
         env:
           ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
           GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
@@ -107,10 +99,27 @@ jobs:
           git config --global user.name "Guru Kula Desam Autonomous Publisher"
           git config --global user.email "bot@gurukuladesam.org"
           if [ -f production/lotusnaga_margazhi_published_registry.json ]; then
+            cp production/lotusnaga_margazhi_published_registry.json /tmp/reg_local.json
+            git fetch origin master || true
+            git reset --hard origin/master || true
+            python - <<'PY'
+import json, pathlib
+local_reg = json.loads(pathlib.Path("/tmp/reg_local.json").read_text(encoding="utf-8"))
+reg_p = pathlib.Path("production/lotusnaga_margazhi_published_registry.json")
+base_reg = json.loads(reg_p.read_text(encoding="utf-8")) if reg_p.exists() else {}
+merged = dict(base_reg)
+merged["channel_id"] = local_reg.get("channel_id", merged.get("channel_id"))
+merged["handle"] = local_reg.get("handle", merged.get("handle"))
+merged["updated_at_utc"] = local_reg.get("updated_at_utc", merged.get("updated_at_utc"))
+merged["published"] = {**base_reg.get("published", {}), **local_reg.get("published", {})}
+for k in set(base_reg.keys()) | set(local_reg.keys()):
+    if k.startswith("archived_") and isinstance(local_reg.get(k) or base_reg.get(k), dict):
+        merged[k] = {**base_reg.get(k, {}), **local_reg.get(k, {})}
+reg_p.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+PY
             git add production/lotusnaga_margazhi_published_registry.json
             if [ -n "$(git status --porcelain production/lotusnaga_margazhi_published_registry.json)" ]; then
-              git commit -m "chore(lotusnaga): update Margazhi 30-day scheduled registry [skip ci]"
-              git pull --rebase --autostash origin HEAD || true
+              git commit -m "chore(gurukuladesam): update Margazhi 30-day scheduled registry [skip ci]"
               git push origin HEAD:master || git push origin HEAD:main || true
             fi
           fi
