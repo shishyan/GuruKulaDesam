@@ -474,10 +474,10 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
             "spectrumFile": spec_name,
             "shotsFolder": ep_key,
             "shots": shots,
-            "openingBadge": "தமிழர் பண்பாடு • @lotusnaga",
+            "openingBadge": "குரு குல தேசம் • @lotusnaga",
             "openingLine1": f"{item['badge_ta']} • {item['title']}",
             "openingLine2": item["recitation"][0],
-            "closingCap": {"startSec": round(total_dur - 9.8, 2), "endSec": round(total_dur - 1.2, 2), "badge": "தமிழர் பண்பாடு • மார்கழி ஆசீர்வாதம்", "isDialogue": False, "line1": "வாழ்க வளமுடன்!", "line2": "ஓம் நமோ நாராயணாய!"},
+            "closingCap": {"startSec": round(total_dur - 9.8, 2), "endSec": round(total_dur - 1.2, 2), "badge": "குரு குல தேசம் • மார்கழி ஆசீர்வாதம்", "isDialogue": False, "line1": "வாழ்க வளமுடன்!", "line2": "ஓம் நமோ நாராயணாய!"},
             "stem_manifest": stem_manifest,
         }
         timelines_in[ep_key] = tl
@@ -622,7 +622,7 @@ print("LAUNCHED_OK", conc, flush=True)
                 pl_key = None
             else:
                 target_clients = clients
-                yt_title = item["yt_title"].replace("@TamilDailyLife", "@lotusnaga").replace("தமிழர் பண்பாடு @lotusnaga", "@lotusnaga")
+                yt_title = item["yt_title"].replace("@TamilDailyLife", "@lotusnaga").replace("குரு குல தேசம் @lotusnaga", "@lotusnaga")
                 pl_key = item["series"]
             desc = build_clean_description(item["series"], item)
             rec = upload_and_schedule_video(
