@@ -243,6 +243,9 @@ def ensure_playlist(clients: list[tuple[str, Any]], playlist_title: str, descrip
                 continue
             print(f"[Playlist Warn] {he}", flush=True)
             return None
+        except OSError as oe:
+            print(f"[Playlist Warn] transient socket error: {oe}", flush=True)
+            continue
     return None
 
 
@@ -267,6 +270,9 @@ def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | Non
                 continue
             print(f"[Playlist Warn] {he}", flush=True)
             return
+        except OSError as oe:
+            print(f"[Playlist Warn] transient socket error: {oe}", flush=True)
+            continue
 
 
 def build_clean_description(series: str, item: dict[str, Any]) -> str:
@@ -425,6 +431,9 @@ def upload_and_schedule_video(
                 continue
             print(f"[Thumbnail Warn {tname}] {he}", flush=True)
             break
+        except OSError as oe:
+            print(f"[Thumbnail Warn {tname}] transient socket error: {oe}", flush=True)
+            continue
 
     pl_id = None
     if playlist_key and playlist_key in PLAYLISTS:
