@@ -224,7 +224,7 @@ def ensure_playlist(clients: list[tuple[str, Any]], playlist_title: str, descrip
         try:
             req = yt.playlists().list(part="snippet", mine=True, maxResults=50)
             while req is not None:
-                resp = req.execute()
+                resp = req.execute(num_retries=3)
                 for it in resp.get("items", []):
                     if it["snippet"]["title"].strip() == playlist_title.strip():
                         return it["id"]
@@ -235,7 +235,7 @@ def ensure_playlist(clients: list[tuple[str, Any]], playlist_title: str, descrip
                     "snippet": {"title": playlist_title.strip(), "description": description.strip()[:500], "defaultLanguage": "ta"},
                     "status": {"privacyStatus": "public"},
                 },
-            ).execute()
+            ).execute(num_retries=3)
             print(f"[Playlist] Created {created['id']}: {playlist_title}", flush=True)
             return created["id"]
         except HttpError as he:
@@ -262,7 +262,7 @@ def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | Non
                         "resourceId": {"kind": "youtube#video", "videoId": video_id},
                     }
                 },
-            ).execute()
+            ).execute(num_retries=3)
             print(f"[Playlist] Added {video_id} -> {playlist_id}", flush=True)
             return True
         except HttpError as he:
@@ -423,7 +423,7 @@ def upload_and_schedule_video(
     for idx in order:
         tname, yt = clients[idx]
         try:
-            yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumb_path), mimetype="image/jpeg")).execute()
+            yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumb_path), mimetype="image/jpeg")).execute(num_retries=3)
             thumb_set = True
             print(f"[Thumbnail] Uploaded v2 poster via {tname}", flush=True)
             break

@@ -78,6 +78,7 @@ PROTECTED_SESSIONS = {
     "74420e", "4cd4a0", "cnbc85", "cnbcnvenc", "cnbcbatch1", "cnbcbatch2",
     "gkdexec1", "gkdexec2", "tdlw1", "tdlw2", "tdlw3", "infpb01", "infpb02",
     "chessv2", "chessv3", "bloom1", "a90cb1", "paasam_render_gpu", "paasam_l4",
+    "spotify_enc", "gkd_m30_gpu_a", "gkd_m30_gpu_b",
 }
 
 REMOTE_WHISPER_SCRIPT = r"""#!/usr/bin/env python3
@@ -477,7 +478,7 @@ def _repair_incomplete_published_entries(
                 }
             for tname, yt in gkd_clients:
                 try:
-                    yt.videos().update(part=update_parts, body=update_body).execute()
+                    yt.videos().update(part=update_parts, body=update_body).execute(num_retries=3)
                     rec["title"] = safe_title
                     if is_private_saiva_wrong_time:
                         rec["publishAt"] = update_body["status"]["publishAt"]
@@ -489,6 +490,9 @@ def _repair_incomplete_published_entries(
                         continue
                     print(f"  [Repair Meta Warn {tname}] {he}", flush=True)
                     break
+                except OSError as oe:
+                    print(f"  [Repair Meta Warn {tname}] transient socket error: {oe}", flush=True)
+                    continue
 
         if needs_thumb:
             shot_idx = 1 if series == "thiruppavai" else 7
@@ -501,7 +505,7 @@ def _repair_incomplete_published_entries(
             if thumb_jpg.exists():
                 for tname, yt in gkd_clients:
                     try:
-                        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb_jpg), mimetype="image/jpeg")).execute()
+                        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb_jpg), mimetype="image/jpeg")).execute(num_retries=3)
                         rec["thumbnail_set"] = True
                         save_registry(reg)
                         print(f"  [Repair Thumb OK] {ep_key} via {tname}", flush=True)
@@ -511,6 +515,9 @@ def _repair_incomplete_published_entries(
                             continue
                         print(f"  [Repair Thumb Warn {tname}] {he}", flush=True)
                         break
+                    except OSError as oe:
+                        print(f"  [Repair Thumb Warn {tname}] transient socket error: {oe}", flush=True)
+                        continue
 
         if needs_playlist and series in PLAYLISTS:
             pl_cfg = PLAYLISTS[series]
@@ -535,7 +542,7 @@ def build_and_schedule_batch(
     published = reg.get("published", {})
     today_ist = datetime.datetime.now(IST).date()
     cutoff = today_ist + datetime.timedelta(days=days_ahead)
-    excl = exclude_series if exclude_series is not None else {"thiruppalliyezhuchchi"}
+    excl = exclude_series if exclude_series is not None else set()
 
     catalog = load_all_60_catalog()
     catalog_by_key = {x["key"]: x for x in catalog}
@@ -1051,7 +1058,7 @@ def main() -> int:
     ap.add_argument("--max-episodes", type=int, default=6)
     ap.add_argument("--days-ahead", type=int, default=30)
     ap.add_argument("--keys", default="", help="Optional comma-separated episode keys to build/schedule")
-    ap.add_argument("--exclude-series", default="thiruppalliyezhuchchi", help="Comma-separated series to exclude (default: thiruppalliyezhuchchi)")
+    ap.add_argument("--exclude-series", default="", help="Optional comma-separated series to exclude")
     ap.add_argument("--colab-sid", default="gkd_margazhi_2line_gpu", help="Colab session alias")
     ap.add_argument("--work-dir", default="/tmp/lotusnaga_batch_work", help="Working directory for stems and tarballs")
     ap.add_argument("--repair-only", action="store_true", help="Repair incomplete YouTube metadata/thumbnails/playlists without rendering new episodes")

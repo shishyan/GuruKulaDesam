@@ -21,6 +21,16 @@ on:
         required: false
         default: 'false'
         type: string
+      keys:
+        description: 'Optional comma-separated episode keys to build/schedule'
+        required: false
+        default: ''
+        type: string
+      colab_sid:
+        description: 'Optional Colab session alias'
+        required: false
+        default: 'gkd_margazhi_2line_gpu'
+        type: string
       dry_run:
         description: 'Dry run queue check (true/false)'
         required: false
@@ -97,10 +107,16 @@ jobs:
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             EXTRA_FLAGS="--dry-run"
           fi
+          KEYS_ARG=()
+          if [ -n "${{ github.event.inputs.keys }}" ]; then
+            KEYS_ARG=(--keys "${{ github.event.inputs.keys }}")
+          fi
+          COLAB_SID="${{ github.event.inputs.colab_sid || 'gkd_margazhi_2line_gpu' }}"
           python tools/lotusnaga_margazhi_cloud_runner.py \
             --max-episodes "${{ github.event.inputs.max_episodes || '20' }}" \
             --days-ahead "${{ github.event.inputs.days_ahead || '30' }}" \
-            --exclude-series "thiruppalliyezhuchchi" \
+            --colab-sid "$COLAB_SID" \
+            "${KEYS_ARG[@]}" \
             $EXTRA_FLAGS
 
       - name: Commit & Push Updated Registry
