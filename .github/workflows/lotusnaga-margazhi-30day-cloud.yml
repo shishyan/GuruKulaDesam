@@ -102,21 +102,7 @@ jobs:
             cp production/lotusnaga_margazhi_published_registry.json /tmp/reg_local.json
             git fetch origin master || true
             git reset --hard origin/master || true
-            python - <<'PY'
-import json, pathlib
-local_reg = json.loads(pathlib.Path("/tmp/reg_local.json").read_text(encoding="utf-8"))
-reg_p = pathlib.Path("production/lotusnaga_margazhi_published_registry.json")
-base_reg = json.loads(reg_p.read_text(encoding="utf-8")) if reg_p.exists() else {}
-merged = dict(base_reg)
-merged["channel_id"] = local_reg.get("channel_id", merged.get("channel_id"))
-merged["handle"] = local_reg.get("handle", merged.get("handle"))
-merged["updated_at_utc"] = local_reg.get("updated_at_utc", merged.get("updated_at_utc"))
-merged["published"] = {**base_reg.get("published", {}), **local_reg.get("published", {})}
-for k in set(base_reg.keys()) | set(local_reg.keys()):
-    if k.startswith("archived_") and isinstance(local_reg.get(k) or base_reg.get(k), dict):
-        merged[k] = {**base_reg.get(k, {}), **local_reg.get(k, {})}
-reg_p.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-PY
+            python -c 'import json, pathlib; l=json.loads(pathlib.Path("/tmp/reg_local.json").read_text(encoding="utf-8")); p=pathlib.Path("production/lotusnaga_margazhi_published_registry.json"); b=json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}; m={**b, "channel_id": l.get("channel_id", b.get("channel_id")), "handle": l.get("handle", b.get("handle")), "updated_at_utc": l.get("updated_at_utc", b.get("updated_at_utc")), "published": {**b.get("published", {}), **l.get("published", {})}}; [m.__setitem__(k, {**b.get(k, {}), **l.get(k, {})}) for k in (set(b)|set(l)) if k.startswith("archived_") and isinstance(l.get(k) or b.get(k), dict)]; p.write_text(json.dumps(m, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")'
             git add production/lotusnaga_margazhi_published_registry.json
             if [ -n "$(git status --porcelain production/lotusnaga_margazhi_published_registry.json)" ]; then
               git commit -m "chore(gurukuladesam): update Margazhi 30-day scheduled registry [skip ci]"
