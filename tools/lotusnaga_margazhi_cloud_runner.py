@@ -155,7 +155,7 @@ for ep_key, tl in timelines.items():
                     t1 = min(dur - 0.1, t0 + max(1.0, (len(cs) / total_s_chars) * dur))
                 prev_end = t1
                 l1, l2 = raw_s.split(" | ", 1) if (is_pasuram and " | " in raw_s) else split_clauses_two_lines(raw_s)
-                aligned_caps.append({"startSec": round(offset + t0, 2), "endSec": round(offset + t1, 2), "badge": sm["badge"], "isDialogue": bool(is_pasuram or "!" in raw_s), "line1": l1.strip(), "line2": l2.strip()})
+                aligned_caps.append({"startSec": round(offset + t0, 2), "endSec": round(offset + t1, 2), "badge": sm["badge"], "isDialogue": False, "line1": l1.strip(), "line2": l2.strip()})
         else:
             aligned_caps.extend(sm["fallback_caps"])
 
@@ -454,7 +454,7 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
             for raw_s in sents:
                 dur_s = max(1.0, (len(raw_s) / tot_c) * (vd - 0.1))
                 l1, l2 = raw_s.split(" | ", 1) if (sec["is_pasuram"] and " | " in raw_s) else (raw_s, "")
-                fb.append({"startSec": round(sec_starts[s_i] + acc_t, 2), "endSec": round(sec_starts[s_i] + min(vd - 0.05, acc_t + dur_s), 2), "badge": sec["badge"], "isDialogue": sec["is_pasuram"], "line1": l1.strip(), "line2": l2.strip()})
+                fb.append({"startSec": round(sec_starts[s_i] + acc_t, 2), "endSec": round(sec_starts[s_i] + min(vd - 0.05, acc_t + dur_s), 2), "badge": sec["badge"], "isDialogue": False, "line1": l1.strip(), "line2": l2.strip()})
                 acc_t += dur_s
             stem_manifest.append({"sec_id": sec["id"], "badge": sec["badge"], "is_pasuram": sec["is_pasuram"], "stem_wav": sw_name, "master_offset": sec_starts[s_i], "stem_dur": vd, "sentences": sents, "fallback_caps": fb})
 
