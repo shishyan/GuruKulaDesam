@@ -55,6 +55,7 @@ from publish_gkd_daily_series_video import assert_zero_promo_cta  # noqa: E402
 
 EXPECTED_CHANNEL_ID = "UCYBmbzfDMh2xmV5Z-Ms59AQ"  # @lotusnaga (Thamarai Nagarajan)
 EXPECTED_HANDLE = "@lotusnaga"
+GKD_CHANNEL_ID = "UCPqB1A_WzpLJec6q69BOO3Q"  # @guru-kula-desam
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
 VOICE_ID = "TK88mIFUXm9kgDIQJdHT"  # LotusNagarajan
@@ -71,7 +72,7 @@ STUDIO_DIR = Path(os.environ.get("TAMIL_LYRIC_STUDIO_DIR") or "/home/shishyan/Gi
 PLAYLISTS = {
     "thiruppavai": {
         "title": "திருப்பாவை 30 பாசுரங்கள் • மார்கழி சிறப்பு (Thiruppavai)",
-        "description": "ஆண்டாள் நாச்சியார் அருளிய திருப்பாவை 30 பாசுரங்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @lotusnaga",
+        "description": "ஆண்டாள் நாச்சியார் அருளிய திருப்பாவை 30 பாசுரங்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
         "slot_ist": (5, 0),
     },
     "thiruvembavai": {
@@ -144,18 +145,12 @@ def save_registry(reg: dict[str, Any]) -> None:
     REGISTRY_PATH.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def get_lotusnaga_clients() -> list[tuple[str, Any]]:
-    candidates = [
-        CREDS_DIR / "token_lotusnaga.json",
-        CREDS_DIR / "token_lotusnaga_2.json",
-        DRIVE_CREDS_DIR / "token_lotusnaga.json",
-        DRIVE_CREDS_DIR / "token_lotusnaga_2.json",
-    ]
-    if (DRIVE_CREDS_DIR / "tokens_lotusnaga").is_dir():
-        candidates.extend(sorted((DRIVE_CREDS_DIR / "tokens_lotusnaga").glob("*.json")))
-    if (CREDS_DIR / "tokens_lotusnaga").is_dir():
-        candidates.extend(sorted((CREDS_DIR / "tokens_lotusnaga").glob("*.json")))
-
+def _load_channel_clients(
+    candidates: list[Path],
+    expected_channel_id: str,
+    label: str,
+    allow_empty: bool = False,
+) -> list[tuple[str, Any]]:
     clients: list[tuple[str, Any]] = []
     seen_rt: set[str] = set()
     for p in candidates:
@@ -172,20 +167,45 @@ def get_lotusnaga_clients() -> list[tuple[str, Any]]:
                 p.write_text(creds.to_json(), encoding="utf-8")
             yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
             items = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
-            if items and items[0]["id"] == EXPECTED_CHANNEL_ID:
+            if items and items[0]["id"] == expected_channel_id:
                 seen_rt.add(rt)
                 clients.append((p.name, yt))
-                print(f"[Auth @lotusnaga] Verified {p.name} -> {items[0]['snippet']['title']} ({items[0]['id']})", flush=True)
+                print(f"[Auth {label}] Verified {p.name} -> {items[0]['snippet']['title']} ({items[0]['id']})", flush=True)
             elif items:
-                print(f"[Auth Skip] {p.name} belongs to {items[0]['id']} ({items[0]['snippet']['title']}), expected {EXPECTED_CHANNEL_ID}", flush=True)
+                print(f"[Auth Skip] {p.name} belongs to {items[0]['id']} ({items[0]['snippet']['title']}), expected {expected_channel_id}", flush=True)
         except Exception as exc:
             print(f"[Auth Skip] {p.name}: {str(exc)[:140]}", flush=True)
-    if not clients:
+    if not clients and not allow_empty:
         raise RuntimeError(
-            f"No valid OAuth token found for {EXPECTED_HANDLE} ({EXPECTED_CHANNEL_ID}). "
-            "Authorize @lotusnaga with `refresh_tamildailylife_oauth_secret.py --channel lotusnaga`."
+            f"No valid OAuth token found for {label} ({expected_channel_id})."
         )
     return clients
+
+
+def get_lotusnaga_clients(allow_empty: bool = False) -> list[tuple[str, Any]]:
+    candidates = [
+        CREDS_DIR / "token_lotusnaga.json",
+        CREDS_DIR / "token_lotusnaga_2.json",
+        DRIVE_CREDS_DIR / "token_lotusnaga.json",
+        DRIVE_CREDS_DIR / "token_lotusnaga_2.json",
+    ]
+    if (DRIVE_CREDS_DIR / "tokens_lotusnaga").is_dir():
+        candidates.extend(sorted((DRIVE_CREDS_DIR / "tokens_lotusnaga").glob("*.json")))
+    if (CREDS_DIR / "tokens_lotusnaga").is_dir():
+        candidates.extend(sorted((CREDS_DIR / "tokens_lotusnaga").glob("*.json")))
+    return _load_channel_clients(candidates, EXPECTED_CHANNEL_ID, EXPECTED_HANDLE, allow_empty=allow_empty)
+
+
+def get_gkd_clients(allow_empty: bool = False) -> list[tuple[str, Any]]:
+    candidates = [
+        CREDS_DIR / "token_gurukuladesam_flagship.json",
+        CREDS_DIR / "token_gurukuladesam_flagship_2.json",
+        CREDS_DIR / "token_gurukuladesam_flagship_3.json",
+        CREDS_DIR / "token_gkd_839236964216.json",
+        CREDS_DIR / "token_472322435541.json",
+        DRIVE_CREDS_DIR / "token.json",
+    ]
+    return _load_channel_clients(candidates, GKD_CHANNEL_ID, "@guru-kula-desam", allow_empty=allow_empty)
 
 
 def ensure_playlist(clients: list[tuple[str, Any]], playlist_title: str, description: str) -> str | None:
@@ -241,9 +261,20 @@ def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | Non
 
 
 def build_clean_description(series: str, item: dict[str, Any]) -> str:
-    raw_desc = (item.get("yt_description") or "").replace("@TamilDailyLife", "@lotusnaga").replace("TamilDailyLife", "lotusnaga")
-    if "#lotusnaga" not in raw_desc:
-        raw_desc = raw_desc.rstrip() + " #lotusnaga #ThamaraiNagarajan"
+    raw_desc = item.get("yt_description") or ""
+    if series == "thiruppavai":
+        raw_desc = (
+            raw_desc.replace("@TamilDailyLife", "@guru-kula-desam")
+            .replace("@lotusnaga", "@guru-kula-desam")
+            .replace("TamilDailyLife", "GuruKulaDesam")
+            .replace("TamilarPanbadu", "GuruKulaDesam")
+        )
+        if "#GuruKulaDesam" not in raw_desc:
+            raw_desc = raw_desc.rstrip() + " #GuruKulaDesam #ThamaraiNagarajan"
+    else:
+        raw_desc = raw_desc.replace("@TamilDailyLife", "@lotusnaga").replace("TamilDailyLife", "lotusnaga")
+        if "#lotusnaga" not in raw_desc:
+            raw_desc = raw_desc.rstrip() + " #lotusnaga #ThamaraiNagarajan"
     return raw_desc.strip()
 
 
@@ -254,8 +285,9 @@ def upload_and_schedule_video(
     title: str,
     description: str,
     tags: list[str],
-    playlist_key: str,
+    playlist_key: str | None,
     publish_at_ist: str | None = None,
+    channel_id: str = EXPECTED_CHANNEL_ID,
 ) -> dict[str, Any]:
     assert mp4_path.exists(), f"Missing MP4: {mp4_path}"
     assert thumb_path.exists() and thumb_path.stat().st_size < 2_000_000, f"Invalid thumb: {thumb_path}"
@@ -306,18 +338,31 @@ def upload_and_schedule_video(
         last_pct = -1
         quota_rot = False
         while resp is None:
-            try:
-                status, resp = req.next_chunk()
-                if status:
-                    pct = int(status.progress() * 100)
-                    if pct >= last_pct + 20 or pct == 100:
-                        print(f"  [Progress {tname}] {pct}%", flush=True)
-                        last_pct = pct
-            except HttpError as he:
-                if "quotaExceeded" in str(he):
-                    quota_rot = True
+            chunk_err: Exception | None = None
+            for attempt in range(1, 5):
+                try:
+                    status, resp = req.next_chunk()
+                    chunk_err = None
                     break
-                raise
+                except (BrokenPipeError, ConnectionResetError, TimeoutError, OSError) as net_exc:
+                    chunk_err = net_exc
+                    print(f"  [Retry {tname}] transient socket error ({attempt}/4): {net_exc}", flush=True)
+                    time.sleep(3 * attempt)
+                except HttpError as he:
+                    if "quotaExceeded" in str(he):
+                        quota_rot = True
+                        chunk_err = None
+                        break
+                    raise
+            if chunk_err is not None:
+                raise chunk_err
+            if quota_rot:
+                break
+            if status:
+                pct = int(status.progress() * 100)
+                if pct >= last_pct + 20 or pct == 100:
+                    print(f"  [Progress {tname}] {pct}%", flush=True)
+                    last_pct = pct
         if resp and resp.get("id"):
             video_id = resp["id"]
             active_idx = idx
@@ -355,7 +400,7 @@ def upload_and_schedule_video(
         "video_id": video_id,
         "youtube_url": yt_url,
         "studio_url": f"https://studio.youtube.com/video/{video_id}/edit",
-        "channel_id": EXPECTED_CHANNEL_ID,
+        "channel_id": channel_id,
         "title": safe_title,
         "privacyStatus": privacy,
         "publishAt": publish_at_utc,

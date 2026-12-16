@@ -52,11 +52,13 @@ if str(TOOLS_DIR) not in sys.path:
 
 from lotusnaga_margazhi_pipeline import (  # noqa: E402
     GEN1_MODEL_ID,
+    GKD_CHANNEL_ID,
     IST,
     LOCAL_TDL_ASSETS,
     STUDIO_DIR,
     VOICE_ID,
     build_clean_description,
+    get_gkd_clients,
     get_lotusnaga_clients,
     load_all_60_catalog,
     load_registry,
@@ -355,28 +357,87 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
             pending.append(item)
 
     pending.sort(key=lambda x: (x["date"], x["series"], int(x["verse_num"])))
-    batch = pending[:max_episodes]
-    print(f"[Queue] Total pending <= {cutoff}: {len(pending)} | Selected batch: {[x['key'] for x in batch]}")
-    if dry_run or not batch:
+    if dry_run or not pending:
+        batch = pending[:max_episodes]
+        print(f"[Queue] Total pending <= {cutoff}: {len(pending)} | Selected batch: {[x['key'] for x in batch]}")
         return []
 
-    clients = get_lotusnaga_clients()
-    api_key = _load_elevenlabs_key()
-    stems_dir = Path(os.environ.get("GKD_STEMS_DIR") or "/tmp/lotusnaga_stems")
-    cues = _ensure_cues(stems_dir)
-    pool_imgs = _sync_scene_pool(Path(os.environ.get("LOTUSNAGA_SCENE_POOL") or "/tmp/lotusnaga_scene_pool"))
-    studio = _ensure_studio_repo()
-    studio_pub = studio / "public"
+    gkd_clients = get_gkd_clients(allow_empty=True)
+    lotus_clients = get_lotusnaga_clients(allow_empty=True)
+
+    # Catch-up: auto-publish thiruvembavai_02 once @lotusnaga quota resets past 18:00 IST on 2026-12-16
+    tv2_rec = reg.get("published", {}).get("thiruvembavai_02")
+    if (
+        lotus_clients
+        and tv2_rec
+        and tv2_rec.get("privacyStatus") == "private"
+        and datetime.datetime.now(IST) >= datetime.datetime(2026, 12, 16, 18, 0, tzinfo=IST)
+    ):
+        for tname, yt in lotus_clients:
+            try:
+                yt.videos().update(
+                    part="status",
+                    body={
+                        "id": tv2_rec.get("video_id", "dt0bQwSeMV8"),
+                        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
+                    },
+                ).execute()
+                tv2_rec["privacyStatus"] = "public"
+                tv2_rec["publishAt"] = None
+                save_registry(reg)
+                print(f"[Catch-Up] Published thiruvembavai_02 ({tv2_rec.get('video_id')}) via {tname}", flush=True)
+                break
+            except Exception as exc:
+                print(f"[Catch-Up Warn {tname}] {str(exc)[:140]}", flush=True)
+
+    eligible = [
+        it for it in pending
+        if (gkd_clients if it["series"] == "thiruppavai" else lotus_clients)
+    ]
+    batch = eligible[:max_episodes]
+    print(
+        f"[Queue] Total pending <= {cutoff}: {len(pending)} | Eligible (quota-active): {len(eligible)} "
+        f"(GKD={len(gkd_clients)}, Lotus={len(lotus_clients)}) | Selected batch: {[x['key'] for x in batch]}",
+        flush=True,
+    )
+    if not batch:
+        print("[Quota] All target channels are currently at daily YouTube quota. Exiting cleanly until next window.", flush=True)
+        return []
 
     work_root = Path("/tmp/lotusnaga_batch_work")
     work_root.mkdir(parents=True, exist_ok=True)
+
+    # Check Drive Archive first so pre-rendered episodes upload directly without re-rendering
+    archived_ready: list[dict[str, Any]] = []
+    render_batch: list[dict[str, Any]] = []
+    for item in batch:
+        ep_key = item["key"]
+        ep_work = work_root / ep_key
+        ep_work.mkdir(parents=True, exist_ok=True)
+        gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
+        subprocess.run(["rclone", "copy", gdrive_dst, str(ep_work)], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        arch_mp4 = ep_work / f"{ep_key}_Master.mp4"
+        arch_thumb = ep_work / f"{ep_key}_Thumbnail_v2.jpg"
+        if arch_mp4.exists() and arch_mp4.stat().st_size > 2_000_000 and arch_thumb.exists():
+            print(f"[Archive Hit] Reusing pre-rendered {arch_mp4.name} from Google Drive.", flush=True)
+            archived_ready.append({"item": item, "ep_key": ep_key, "ep_work": ep_work, "final_mp4": arch_mp4, "thumb_jpg": arch_thumb})
+        else:
+            render_batch.append(item)
 
     prepared: list[dict[str, Any]] = []
     timelines_in: dict[str, Any] = {}
     stems_16k_dir = work_root / "stems_16k"
     stems_16k_dir.mkdir(parents=True, exist_ok=True)
+    studio = _ensure_studio_repo()
+    studio_pub = studio / "public"
 
-    for idx_in_batch, item in enumerate(batch):
+    if render_batch:
+        api_key = _load_elevenlabs_key()
+        stems_dir = Path(os.environ.get("GKD_STEMS_DIR") or "/tmp/lotusnaga_stems")
+        cues = _ensure_cues(stems_dir)
+        pool_imgs = _sync_scene_pool(Path(os.environ.get("LOTUSNAGA_SCENE_POOL") or "/tmp/lotusnaga_scene_pool"))
+
+    for idx_in_batch, item in enumerate(render_batch):
         ep_key = item["key"]
         ep_work = work_root / ep_key
         ep_work.mkdir(parents=True, exist_ok=True)
@@ -474,7 +535,7 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
             "spectrumFile": spec_name,
             "shotsFolder": ep_key,
             "shots": shots,
-            "openingBadge": "குரு குல தேசம் • @lotusnaga",
+            "openingBadge": "குரு குல தேசம் • @guru-kula-desam" if item["series"] == "thiruppavai" else "மார்கழி திருமுறை • @lotusnaga",
             "openingLine1": f"{item['badge_ta']} • {item['title']}",
             "openingLine2": item["recitation"][0],
             "closingCap": {"startSec": round(total_dur - 9.8, 2), "endSec": round(total_dur - 1.2, 2), "badge": "குரு குல தேசம் • மார்கழி ஆசீர்வாதம்", "isDialogue": False, "line1": "வாழ்க வளமுடன்!", "line2": "ஓம் நமோ நாராயணாய!"},
@@ -482,6 +543,47 @@ def build_and_schedule_batch(max_episodes: int = 4, days_ahead: int = 30, dry_ru
         }
         timelines_in[ep_key] = tl
         prepared.append({"item": item, "ep_key": ep_key, "ep_work": ep_work, "master_wav": master_wav, "thumb_jpg": thumb_jpg, "tl": tl})
+
+    def _publish_episode(item: dict[str, Any], ep_key: str, final_mp4: Path, thumb_jpg: Path, archive_first: bool) -> dict[str, Any]:
+        if archive_first:
+            gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
+            subprocess.run(["rclone", "copyto", str(final_mp4), f"{gdrive_dst}/{final_mp4.name}"], check=False)
+            subprocess.run(["rclone", "copyto", str(thumb_jpg), f"{gdrive_dst}/{thumb_jpg.name}"], check=False)
+
+        is_thiruppavai = item["series"] == "thiruppavai"
+        if is_thiruppavai:
+            target_clients = gkd_clients
+            target_channel_id = GKD_CHANNEL_ID
+            yt_title = item["yt_title"].replace("@TamilDailyLife", "@guru-kula-desam").replace("@lotusnaga", "@guru-kula-desam")
+        else:
+            target_clients = lotus_clients
+            target_channel_id = "UCYBmbzfDMh2xmV5Z-Ms59AQ"
+            yt_title = item["yt_title"].replace("@TamilDailyLife", "@lotusnaga").replace("குரு குல தேசம் @lotusnaga", "@lotusnaga")
+        desc = build_clean_description(item["series"], item)
+        rec = upload_and_schedule_video(
+            clients=target_clients,
+            mp4_path=final_mp4,
+            thumb_path=thumb_jpg,
+            title=yt_title,
+            description=desc,
+            tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "GuruKulaDesam" if is_thiruppavai else "lotusnaga", "Thamarai Nagarajan", item["title"]],
+            playlist_key=item["series"],
+            publish_at_ist=item["publish_at_ist"],
+            channel_id=target_channel_id,
+        )
+        rec["key"] = ep_key
+        rec["series"] = item["series"]
+        rec["date"] = item["date"]
+        reg.setdefault("published", {})[ep_key] = rec
+        save_registry(reg)
+        return rec
+
+    published_recs: list[dict[str, Any]] = []
+    for arch in archived_ready:
+        published_recs.append(_publish_episode(arch["item"], arch["ep_key"], arch["final_mp4"], arch["thumb_jpg"], archive_first=False))
+
+    if not prepared:
+        return published_recs
 
     # Provision ONE Colab GPU session for Whisper + Remotion renders
     existing = _parse_sessions(_run_colab(["sessions"], 60).stdout)
@@ -549,7 +651,6 @@ print("BOOT_AND_WHISPER_OK", flush=True)
         assert (work_root / "aligned_captions_out.json").exists(), f"Download aligned_captions_out.json failed: {dl_cap.stdout if dl_cap else ''}"
         aligned_all = json.loads((work_root / "aligned_captions_out.json").read_text(encoding="utf-8"))
 
-        published_recs = []
         for p_obj in prepared:
             ep_key = p_obj["ep_key"]
             item = p_obj["item"]
@@ -609,43 +710,7 @@ print("LAUNCHED_OK", conc, flush=True)
             subprocess.run(["ffmpeg", "-nostdin", "-y", "-i", str(raw_mp4), "-i", str(p_obj["master_wav"]), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", str(final_mp4)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
             raw_mp4.unlink(missing_ok=True)
 
-            is_thiruppavai = item["series"] == "thiruppavai"
-            if is_thiruppavai:
-                from google.oauth2.credentials import Credentials as _Creds
-                from googleapiclient.discovery import build as _build
-                _gkd_tok = REPO_ROOT / "data" / "credentials" / "token_gurukuladesam_flagship.json"
-                if not _gkd_tok.exists():
-                    _gkd_tok = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials/token.json")
-                _gkd_creds = _Creds.from_authorized_user_file(str(_gkd_tok))
-                target_clients = [("token_gurukuladesam_flagship.json", _build("youtube", "v3", credentials=_gkd_creds))]
-                yt_title = item["yt_title"].replace("@TamilDailyLife", "@guru-kula-desam").replace("@lotusnaga", "@guru-kula-desam")
-                pl_key = None
-            else:
-                target_clients = clients
-                yt_title = item["yt_title"].replace("@TamilDailyLife", "@lotusnaga").replace("குரு குல தேசம் @lotusnaga", "@lotusnaga")
-                pl_key = item["series"]
-            desc = build_clean_description(item["series"], item)
-            rec = upload_and_schedule_video(
-                clients=target_clients,
-                mp4_path=final_mp4,
-                thumb_path=p_obj["thumb_jpg"],
-                title=yt_title,
-                description=desc,
-                tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "GuruKulaDesam" if is_thiruppavai else "lotusnaga", "Thamarai Nagarajan", item["title"]],
-                playlist_key=pl_key,
-                publish_at_ist=item["publish_at_ist"],
-            )
-            rec["key"] = ep_key
-            rec["series"] = item["series"]
-            rec["date"] = item["date"]
-            reg.setdefault("published", {})[ep_key] = rec
-            save_registry(reg)
-            published_recs.append(rec)
-
-            # Archive to Google Drive
-            gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
-            subprocess.run(["rclone", "copyto", str(final_mp4), f"{gdrive_dst}/{final_mp4.name}"], check=False)
-            subprocess.run(["rclone", "copyto", str(p_obj["thumb_jpg"]), f"{gdrive_dst}/{p_obj['thumb_jpg'].name}"], check=False)
+            published_recs.append(_publish_episode(item, ep_key, final_mp4, p_obj["thumb_jpg"], archive_first=True))
         return published_recs
     finally:
         if sid not in PROTECTED_SESSIONS and sid not in existing:
