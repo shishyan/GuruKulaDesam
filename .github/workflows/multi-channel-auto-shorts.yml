@@ -14,10 +14,25 @@ on:
       max_per_channel:
         description: 'Max new companion Shorts to create per channel in this run'
         required: false
-        default: '1'
+        default: '2'
+        type: string
+      lookback:
+        description: 'Number of channel uploads to scan (covers full 360+ catalog)'
+        required: false
+        default: '400'
+        type: string
+      margazhi_only:
+        description: 'Only build Shorts for Thiruppavai, Thiruvembavai & Thiruppalliyezhuchchi (true/false)'
+        required: false
+        default: 'false'
+        type: string
+      prestage_only:
+        description: 'Pre-render Shorts on Colab GPU to Google Drive cache without consuming YouTube upload quota (true/false)'
+        required: false
+        default: 'false'
         type: string
       publish_now:
-        description: 'Publish immediately as Public instead of scheduling at next slot (true/false)'
+        description: 'Publish immediately as Public instead of scheduling at next peak slot (true/false)'
         required: false
         default: 'false'
         type: string
@@ -122,12 +137,19 @@ jobs:
           COLAB_CLI_AUTH: adc
         run: |
           CH="${{ github.event.inputs.channel || 'guru-kula-desam,karmicgenie' }}"
-          MAX_PER="${{ github.event.inputs.max_per_channel || '1' }}"
-          PUB_NOW_FLAG=""
+          MAX_PER="${{ github.event.inputs.max_per_channel || '2' }}"
+          LOOKBACK="${{ github.event.inputs.lookback || '400' }}"
+          EXTRA_FLAGS=""
           if [ "${{ github.event.inputs.publish_now }}" = "true" ]; then
-            PUB_NOW_FLAG="--publish-now"
+            EXTRA_FLAGS="$EXTRA_FLAGS --publish-now"
           fi
-          python tools/auto_short_from_full_video_daemon.py --channel "$CH" --max-per-channel "$MAX_PER" $PUB_NOW_FLAG
+          if [ "${{ github.event.inputs.margazhi_only }}" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --margazhi-only"
+          fi
+          if [ "${{ github.event.inputs.prestage_only }}" = "true" ]; then
+            EXTRA_FLAGS="$EXTRA_FLAGS --prestage-only"
+          fi
+          python tools/auto_short_from_full_video_daemon.py --channel "$CH" --max-per-channel "$MAX_PER" --lookback "$LOOKBACK" $EXTRA_FLAGS
 
       - name: Commit & Push Updated Companion Shorts Registry
         run: |

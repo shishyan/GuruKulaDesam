@@ -56,11 +56,28 @@ WORK_DIR.mkdir(parents=True, exist_ok=True)
 GDRIVE_QUEUE_REMOTE = os.environ.get("GKD_COMPANION_SHORTS_REMOTE", "gdrive:GuruKulaDesam/CompanionShorts_Queue")
 
 IST = timezone(timedelta(hours=5, minutes=30))
-DAILY_SLOTS_IST = [(6, 0), (11, 0), (16, 0), (20, 0)]
+DAILY_SLOTS_IST = [(6, 0), (11, 0), (18, 0), (20, 0)]
 CHANNEL_DAILY_SLOTS_IST = {
-    # Strict anti-flood cadence for flagship @guru-kula-desam: max 1 companion Short/day
-    "guru-kula-desam": [(16, 0)],
+    # Primary evening prime-time peak window for general flagship @guru-kula-desam Companion Shorts
+    "guru-kula-desam": [(18, 0)],
 }
+# Dedicated peak devotional viewing windows for Margazhi (Thiruppavai, Thiruvembavai, Thiruppalliyezhuchchi):
+#   - 05:30 AM IST (Brahma-Muhurtham / Margazhi morning temple & kolam devotion peak)
+#   - 06:00 PM IST (18:00 IST evening Sandhya / prime-time family & mobile Shorts feed peak)
+MARGAZHI_PEAK_SLOTS_IST = [(5, 30), (18, 0)]
+
+MARGAZHI_KEYWORDS = (
+    "திருப்பாவை",
+    "திருவெம்பாவை",
+    "திருப்பள்ளியெழுச்சி",
+    "திருப்பள்ளி எழுச்சி",
+    "thiruppavai",
+    "thiruppaavai",
+    "thiruvembavai",
+    "thiruppalliyezhuchchi",
+    "thiruppalli ezhuchchi",
+    "thiruppalli ezuchchi",
+)
 
 CHANNEL_CONFIGS = {
     "guru-kula-desam": {
@@ -124,6 +141,10 @@ CHANNEL_CONFIGS = {
 MUSIC_KEYWORDS = (
     "[chorus]",
     "[verse]",
+    "திருப்பாவை",
+    "திருவெம்பாவை",
+    "திருப்பள்ளியெழுச்சி",
+    "திருப்பள்ளி எழுச்சி",
     "திருப்புகழ்",
     "தேவாரம்",
     "திருவாசகம்",
@@ -140,8 +161,12 @@ MUSIC_KEYWORDS = (
     "திருக்குறள்",
     "அதிகாரம்",
     "பாடல்",
+    "பாசுரம்",
     "song",
     "musical",
+    "thiruppavai",
+    "thiruvembavai",
+    "thiruppalliyezhuchchi",
     "thiruppugazh",
     "thevaram",
     "thiruvasagam",
@@ -177,6 +202,14 @@ def parse_iso8601_duration(dur_str: str) -> int:
     if not m:
         return 0
     return int(m.group(1) or 0) * 3600 + int(m.group(2) or 0) * 60 + int(m.group(3) or 0)
+
+
+def is_margazhi_video_item(v: dict) -> bool:
+    sn = v.get("snippet", {})
+    title = sn.get("title", "")
+    desc = sn.get("description", "")
+    blob = f"{title}\n{desc}".lower()
+    return any(k in blob for k in MARGAZHI_KEYWORDS)
 
 
 def is_music_video_item(v: dict) -> bool:
@@ -271,10 +304,15 @@ def get_channel_clients(channel_key: str) -> list[tuple[str, object, dict]]:
     return clients
 
 
-def compute_next_schedule_slot_utc(occupied_slots_ist: set, channel_key: str = "") -> tuple[str, str]:
+def compute_next_schedule_slot_utc(
+    occupied_slots_ist: set, channel_key: str = "", is_margazhi: bool = False
+) -> tuple[str, str]:
     now_ist = datetime.now(IST)
-    slots_for_ch = CHANNEL_DAILY_SLOTS_IST.get(channel_key, DAILY_SLOTS_IST)
-    for day_offset in range(0, 45):
+    if channel_key == "guru-kula-desam" and is_margazhi:
+        slots_for_ch = MARGAZHI_PEAK_SLOTS_IST
+    else:
+        slots_for_ch = CHANNEL_DAILY_SLOTS_IST.get(channel_key, DAILY_SLOTS_IST)
+    for day_offset in range(0, 60):
         day = (now_ist + timedelta(days=day_offset)).date()
         for hr, mn in slots_for_ch:
             slot_ist = datetime(day.year, day.month, day.day, hr, mn, 0, tzinfo=IST)
@@ -421,10 +459,15 @@ def render_batch_on_colab_gpu(channel_key: str, batch_specs: list[dict]) -> dict
 
     session_name = f"mshort{int(time.time()) % 100000}"
     auth_args = ["--auth", "adc"] if os.environ.get("COLAB_CLI_AUTH") == "adc" else []
-    print(f"  🚀 [Colab GPU] Provisioning isolated T4 session '{session_name}' for {len(batch_specs)} Short(s)...")
-    p_new = subprocess.run([colab_bin, *auth_args, "new", "-s", session_name, "--gpu", "t4"], capture_output=True, text=True)
-    if p_new.returncode != 0:
-        print(f"  ⚠️ Colab T4 provisioning unavailable ({p_new.stderr.strip()[:160]})")
+    provisioned_tier = ""
+    for gpu_tier in ("t4", "l4"):
+        print(f"  🚀 [Colab GPU] Provisioning isolated {gpu_tier.upper()} session '{session_name}' for {len(batch_specs)} Short(s)...")
+        p_new = subprocess.run([colab_bin, *auth_args, "new", "-s", session_name, "--gpu", gpu_tier], capture_output=True, text=True)
+        if p_new.returncode == 0:
+            provisioned_tier = gpu_tier
+            break
+        print(f"  ⚠️ Colab {gpu_tier.upper()} provisioning unavailable ({p_new.stderr.strip()[:160]})")
+    if not provisioned_tier:
         return {}
 
     rendered_map: dict[str, Path] = {}
@@ -838,6 +881,70 @@ Full Video:
 
 #Shorts #Sports #Highlights #Influenzian"""
         base_tags = ["shorts", "youtube shorts", "sports highlights", "influenzian"]
+    elif is_margazhi_video_item({"snippet": {"title": full_title, "description": ""}}):
+        is_spoken_margazhi = ("மார்கழி நாள்" in full_title) or ("பொருளும்" in full_title) or ("[கதை வர்ணனை]" in full_title)
+        if "திருவெம்பாவை" in full_title or "thiruvembavai" in full_title.lower():
+            series_tag_ta = "திருவெம்பாவை"
+            extra_hashes = "#திருவெம்பாவை #திருவாசகம் #Thiruvembavai #Thiruvasagam #மார்கழி #Margazhi"
+            series_tags = ["திருவெம்பாவை", "Thiruvembavai", "திருவாசகம்", "Thiruvasagam", "மார்கழி", "Margazhi"]
+        elif "திருப்பள்ளியெழுச்சி" in full_title or "thiruppalli" in full_title.lower():
+            series_tag_ta = "திருப்பள்ளியெழுச்சி"
+            extra_hashes = "#திருப்பள்ளியெழுச்சி #திருவாசகம் #Thiruppalliyezhuchchi #Thiruvasagam #மார்கழி #Margazhi"
+            series_tags = ["திருப்பள்ளியெழுச்சி", "Thiruppalliyezhuchchi", "திருவாசகம்", "Thiruvasagam", "மார்கழி", "Margazhi"]
+        else:
+            series_tag_ta = "திருப்பாவை"
+            extra_hashes = "#திருப்பாவை #ஆண்டாள் #Thiruppavai #Andal #மார்கழி #Margazhi"
+            series_tags = ["திருப்பாவை", "Thiruppavai", "ஆண்டாள்", "Andal", "மார்கழி", "Margazhi"]
+
+        badge_prefix = "🪔 மார்கழி சிறப்பு" if is_spoken_margazhi else "🎵 மார்கழி இசை"
+        # Build concise title keeping both pasuram name and series clarity under 98 chars (no duplicate titles!)
+        part_suffix = ""
+        m_part = re.search(r"\((பகுதி\s*\d+|Part\s*\d+)\)", full_title, flags=re.I)
+        if m_part:
+            part_suffix = f" ({m_part.group(1)})"
+
+        rhs_clause = ""
+        if len(parts_pipe) >= 2 and "மார்கழி நாள்" in parts_pipe[0]:
+            rhs_clause = _clean_short_clause(parts_pipe[1].split("—")[0].strip(), 40) + part_suffix
+            short_title = f"{badge_prefix} — {rhs_clause} | {parts_pipe[0]} #Shorts"
+        else:
+            # Prefer the Tamil clause if parts_pipe[0] is English-only and parts_pipe[1] has Tamil script
+            has_ta_0 = bool(re.search(r"[\u0B80-\u0BFF]", parts_pipe[0])) if parts_pipe else False
+            has_ta_1 = bool(re.search(r"[\u0B80-\u0BFF]", parts_pipe[1])) if len(parts_pipe) > 1 else False
+            if len(parts_pipe) >= 2 and not has_ta_0 and has_ta_1:
+                clean_lead = _clean_short_clause(parts_pipe[1], 48) + part_suffix
+                short_title = f"{badge_prefix} — {clean_lead} | {series_tag_ta} #Shorts"
+            else:
+                sub_part = _clean_short_clause(parts_pipe[1], 24) if len(parts_pipe) > 1 else series_tag_ta
+                clean_lead = _clean_short_clause(lead, 44) + part_suffix
+                if sub_part.lower() in clean_lead.lower():
+                    short_title = f"{badge_prefix} — {clean_lead} #Shorts"
+                else:
+                    short_title = f"{badge_prefix} — {clean_lead} | {sub_part} #Shorts"
+        if len(short_title) > 98:
+            fallback_core = rhs_clause or (_clean_short_clause(lead, 52) + part_suffix)
+            short_title = f"{badge_prefix} — {fallback_core} #Shorts"[:98]
+
+        video_kind_label = "முழுப் பாசுரம் & எளிய பொருள் காணொளி (Full Video)" if is_spoken_margazhi else "முழுப் பாடல் காணொளி (Full 1080p Music Video)"
+        desc = f"""{short_title}
+
+🎬 {video_kind_label}:
+{full_title}
+{full_url}
+
+குரு குல தேசம் (GuruKulaDesam) — மார்கழித் திருப்பாவை, திருவெம்பாவை & திருப்பள்ளியெழுச்சி தெய்வீகத் தொகுப்பு.
+
+#Shorts #குருகுலதேசம் #gurukuladesam #guru-kula-desam {extra_hashes}"""
+        base_tags = [
+            *series_tags,
+            "குரு குல தேசம்",
+            "குருகுலதேசம்",
+            "GuruKulaDesam",
+            "guru-kula-desam",
+            "பக்தி பாடல்கள்",
+            "Tamil Devotional Songs",
+            "Shorts",
+        ]
     elif is_music:
         sub_part = _clean_short_clause(parts_pipe[1], 24) if len(parts_pipe) > 1 else "குரு குல தேசம்"
         clean_lead = _clean_short_clause(lead, 44)
@@ -911,33 +1018,137 @@ Full Video:
     return short_title, desc, combined_tags
 
 
-def fetch_recent_channel_videos(yt, uploads_playlist: str, max_scan: int = 150) -> list[dict]:
-    vid_ids = []
-    page_token = None
-    while len(vid_ids) < max_scan:
-        resp = yt.playlistItems().list(
-            part="contentDetails",
-            playlistId=uploads_playlist,
-            maxResults=min(50, max_scan - len(vid_ids)),
-            pageToken=page_token,
-        ).execute()
-        for it in resp.get("items", []):
-            v_id = it["contentDetails"]["videoId"]
-            if v_id not in vid_ids:
-                vid_ids.append(v_id)
-        page_token = resp.get("nextPageToken")
-        if not page_token:
-            break
+def _seconds_to_iso8601_duration(sec: int | float | None) -> str:
+    s = int(round(float(sec or 0)))
+    if s <= 0:
+        return "PT0S"
+    h, rem = divmod(s, 3600)
+    m, s = divmod(rem, 60)
+    parts = ["PT"]
+    if h:
+        parts.append(f"{h}H")
+    if m:
+        parts.append(f"{m}M")
+    if s or (not h and not m):
+        parts.append(f"{s}S")
+    return "".join(parts)
 
-    videos = []
-    for i in range(0, len(vid_ids), 50):
-        batch = vid_ids[i : i + 50]
-        vresp = yt.videos().list(
-            part="snippet,contentDetails,status,liveStreamingDetails",
-            id=",".join(batch),
-        ).execute()
-        videos.extend(vresp.get("items", []))
-    return videos
+
+def fetch_channel_videos_zero_quota_ytdlp(handle: str, max_scan: int = 400) -> list[dict]:
+    """Zero-API-quota catalog discovery fallback via `yt-dlp --flat-playlist` when YouTube OAuth quota is exhausted."""
+    if not shutil.which("yt-dlp"):
+        return []
+    items: list[dict] = []
+    seen_ids: set[str] = set()
+    for tab, is_short_tab in (("videos", False), ("shorts", True)):
+        url = f"https://www.youtube.com/{handle}/{tab}"
+        proc = subprocess.run(
+            ["yt-dlp", "--flat-playlist", "--playlist-end", str(max_scan), "--dump-json", url],
+            capture_output=True,
+            text=True,
+            timeout=120,
+        )
+        if proc.returncode != 0 and not proc.stdout.strip():
+            continue
+        for line in proc.stdout.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                d = json.loads(line)
+            except Exception:
+                continue
+            vid_id = d.get("id")
+            if not vid_id or vid_id in seen_ids:
+                continue
+            seen_ids.add(vid_id)
+            dur = d.get("duration")
+            if dur is None and is_short_tab:
+                dur = 60
+            elif dur is None:
+                dur = 180
+            title = d.get("title") or ""
+            if is_short_tab and "#shorts" not in title.lower() and float(dur) > 80:
+                # Ensure Shorts tab entries with 81..180s duration are recognized as existing Shorts
+                title_for_short = title
+                is_short_flag = True
+            else:
+                title_for_short = title
+                is_short_flag = is_short_tab
+            items.append(
+                {
+                    "id": vid_id,
+                    "_from_shorts_tab": is_short_flag,
+                    "snippet": {
+                        "title": title_for_short,
+                        "description": d.get("description") or "",
+                        "tags": d.get("tags") or [],
+                        "categoryId": "",
+                    },
+                    "contentDetails": {
+                        "duration": _seconds_to_iso8601_duration(dur),
+                    },
+                    "status": {
+                        "privacyStatus": "public",
+                    },
+                }
+            )
+    return items
+
+
+def fetch_recent_channel_videos_with_failover(
+    clients: list[tuple[str, object, dict]],
+    handle: str,
+    max_scan: int = 400,
+) -> tuple[list[dict], int]:
+    """
+    Scans up to `max_scan` uploads across the channel's multi-project OAuth pool, automatically rotating
+    to the next OAuth project if `playlistItems.list` or `videos.list` hits `quotaExceeded` (403/429),
+    and falling back to zero-quota `yt-dlp` discovery when all OAuth projects are exhausted.
+    Returns `(videos, active_client_idx)`.
+    """
+    for idx, (cname, yt, ch_info) in enumerate(clients):
+        uploads_playlist = ch_info["contentDetails"]["relatedPlaylists"]["uploads"]
+        try:
+            vid_ids: list[str] = []
+            page_token = None
+            while len(vid_ids) < max_scan:
+                resp = yt.playlistItems().list(
+                    part="contentDetails",
+                    playlistId=uploads_playlist,
+                    maxResults=min(50, max_scan - len(vid_ids)),
+                    pageToken=page_token,
+                ).execute()
+                for it in resp.get("items", []):
+                    v_id = it["contentDetails"]["videoId"]
+                    if v_id not in vid_ids:
+                        vid_ids.append(v_id)
+                page_token = resp.get("nextPageToken")
+                if not page_token:
+                    break
+
+            videos: list[dict] = []
+            for i in range(0, len(vid_ids), 50):
+                batch = vid_ids[i : i + 50]
+                vresp = yt.videos().list(
+                    part="snippet,contentDetails,status,liveStreamingDetails",
+                    id=",".join(batch),
+                ).execute()
+                videos.extend(vresp.get("items", []))
+            return videos, idx
+        except HttpError as err:
+            err_s = str(err)
+            if err.resp.status in (403, 429) and ("quotaExceeded" in err_s or "dailyLimitExceeded" in err_s):
+                print(f"  ⚠️ Read quota exhausted on {cname} during catalog scan; rotating to next OAuth project...")
+                continue
+            print(f"  ⚠️ Read API error on {cname}: {err}; trying next fallback...")
+            continue
+        except Exception as exc:
+            print(f"  ⚠️ Read unexpected error on {cname}: {exc}; trying next fallback...")
+            continue
+
+    print(f"  ☁️ [{handle}] All OAuth projects out of read quota — using zero-quota yt-dlp catalog scan (max={max_scan})...")
+    return fetch_channel_videos_zero_quota_ytdlp(handle, max_scan=max_scan), len(clients)
 
 
 def process_channel(
@@ -945,26 +1156,36 @@ def process_channel(
     reg: dict,
     max_per_channel: int = 2,
     publish_now: bool = False,
-    lookback: int = 150,
+    lookback: int = 400,
     music_only: bool = False,
+    margazhi_only: bool = False,
     prestage_only: bool = False,
 ) -> int:
     cfg = CHANNEL_CONFIGS[channel_key]
     clients = get_channel_clients(channel_key)
-    if not clients:
-        print(f"⏩ [{cfg['handle']}] No active OAuth token available; skipping.")
-        return 0
+    if not clients and not prestage_only:
+        print(f"⏩ [{cfg['handle']}] No active OAuth token available (and --prestage-only not set); pre-staging to Drive cache if needed...")
 
-    client_idx = 0
-    _, yt_read, ch_info = clients[0]
-    uploads_playlist = ch_info["contentDetails"]["relatedPlaylists"]["uploads"]
-    vids_resp = fetch_recent_channel_videos(yt_read, uploads_playlist, max_scan=max(lookback, 150))
+    vids_resp, client_idx = fetch_recent_channel_videos_with_failover(
+        clients, cfg["handle"], max_scan=max(lookback, 400)
+    )
     if not vids_resp:
         print(f"ℹ️ [{cfg['handle']}] No uploads found on channel.")
         return 0
 
     ch_reg = reg.setdefault("channels", {}).setdefault(channel_key, {})
     occupied_slots_ist = set()
+    # Also seed occupied slots from companion_shorts_registry scheduled records (for zero-quota runs)
+    for rec in ch_reg.values():
+        sm = str(rec.get("schedule_mode") or "")
+        m_utc = re.search(r"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z)", sm)
+        if m_utc:
+            try:
+                dt_utc = datetime.fromisoformat(m_utc.group(1).replace("Z", "+00:00"))
+                occupied_slots_ist.add(dt_utc.astimezone(IST).strftime("%Y-%m-%dT%H:%M"))
+            except Exception:
+                pass
+
     existing_linked_full_ids = set(ch_reg.keys())
 
     for v in vids_resp:
@@ -978,15 +1199,19 @@ def process_channel(
                 occupied_slots_ist.add(dt_utc.astimezone(IST).strftime("%Y-%m-%dT%H:%M"))
             except Exception:
                 pass
-        if dur_sec <= 80 or "#shorts" in title.lower():
+        is_existing_short = bool(v.get("_from_shorts_tab")) or dur_sec <= 80 or "#shorts" in title.lower()
+        if is_existing_short:
             for m in re.findall(r"(?:youtube\.com/watch\?v=|youtu\.be/)([A-Za-z0-9_-]{11})", desc):
                 existing_linked_full_ids.add(m)
 
+    margazhi_candidates = []
     music_candidates = []
     other_candidates = []
     for v in vids_resp:
         vid_id = v["id"]
         if vid_id in existing_linked_full_ids:
+            continue
+        if v.get("_from_shorts_tab"):
             continue
         if "liveStreamingDetails" in v:
             continue
@@ -997,8 +1222,14 @@ def process_channel(
         if dur_sec <= 80 or "#shorts" in title.lower() or dur_sec > 1800:
             continue
 
+        is_marg = is_margazhi_video_item(v)
         is_music = is_music_video_item(v)
-        if is_music:
+        if margazhi_only and not is_marg:
+            continue
+
+        if is_marg:
+            margazhi_candidates.append((v, dur_sec, is_music or True))
+        elif is_music:
             music_candidates.append((v, dur_sec, True))
         elif not music_only and channel_key != "guru-kula-desam":
             other_candidates.append((v, dur_sec, False))
@@ -1007,13 +1238,13 @@ def process_channel(
             if not any(k in title for k in SPOKEN_ESSAY_PREFIXES):
                 other_candidates.append((v, dur_sec, False))
 
-    # Always prioritize Music Videos first (newest -> oldest)
-    candidates = music_candidates + other_candidates
+    # Strictly prioritize Margazhi (Thiruppavai, Thiruvembavai, Thiruppalliyezhuchchi) FIRST, then Music Videos, then others
+    candidates = margazhi_candidates + music_candidates + other_candidates
     selected = candidates[:max_per_channel]
 
     print(
         f"🔍 [{cfg['handle']}] Scanned {len(vids_resp)} uploads -> "
-        f"{len(music_candidates)} Music Video(s) + {len(other_candidates)} other video(s) needing Shorts "
+        f"{len(margazhi_candidates)} Margazhi + {len(music_candidates)} Music Video(s) + {len(other_candidates)} other video(s) needing Shorts "
         f"(processing top {len(selected)})."
     )
     if not selected:
@@ -1049,9 +1280,10 @@ def process_channel(
                 if render_cloud_ci_fallback(channel_key, sp, out_p):
                     ready_mp4s[vid_id] = out_p
 
-    if prestage_only:
-        print(f"📦 [{cfg['handle']}] Pre-staged {len(ready_mp4s)}/{len(selected)} Companion Short(s) to Drive queue.")
-        return len(ready_mp4s)
+    if prestage_only or not clients or client_idx >= len(clients):
+        mode_note = "Pre-staged" if prestage_only else "Pre-staged (waiting for YouTube OAuth quota reset)"
+        print(f"📦 [{cfg['handle']}] {mode_note} {len(ready_mp4s)}/{len(selected)} Companion Short(s) to Drive queue.")
+        return len(ready_mp4s) if prestage_only else 0
 
     created_count = 0
     for v, dur_sec, is_music in selected:
@@ -1062,6 +1294,7 @@ def process_channel(
 
         full_title = v["snippet"]["title"]
         full_tags = v["snippet"].get("tags", [])
+        is_marg = is_margazhi_video_item(v)
         short_title, short_desc, short_tags = build_companion_short_metadata(
             channel_key, full_vid_id, full_title, full_tags, is_music=is_music
         )
@@ -1070,7 +1303,9 @@ def process_channel(
             status_body = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
             sched_label = "PUBLIC IMMEDIATELY"
         else:
-            slot_utc, slot_ist_label = compute_next_schedule_slot_utc(occupied_slots_ist, channel_key=channel_key)
+            slot_utc, slot_ist_label = compute_next_schedule_slot_utc(
+                occupied_slots_ist, channel_key=channel_key, is_margazhi=is_marg
+            )
             status_body = {
                 "privacyStatus": "private",
                 "publishAt": slot_utc,
@@ -1167,8 +1402,9 @@ def main():
     parser = argparse.ArgumentParser(description="Multi-Channel Companion Short Auto-Scheduler")
     parser.add_argument("--channel", default="all", help="Channel key (guru-kula-desam, karmicgenie, gurukuladesam, gurukuladesam2, influenzian, or all)")
     parser.add_argument("--max-per-channel", type=int, default=2, help="Max companion Shorts to create per channel per run")
-    parser.add_argument("--lookback", type=int, default=150, help="Number of recent uploads to inspect per channel")
+    parser.add_argument("--lookback", type=int, default=400, help="Number of recent uploads to inspect per channel")
     parser.add_argument("--music-only", action="store_true", help="Only build companion Shorts for Music Videos")
+    parser.add_argument("--margazhi-only", action="store_true", help="Only build companion Shorts for Thiruppavai, Thiruvembavai & Thiruppalliyezhuchchi videos")
     parser.add_argument("--prestage-only", action="store_true", help="Render on Colab GPU & stage to Google Drive without consuming YouTube insert quota")
     parser.add_argument("--publish-now", action="store_true", help="Publish immediately as Public instead of scheduling at next slot")
     args = parser.parse_args()
@@ -1194,6 +1430,7 @@ def main():
             publish_now=args.publish_now,
             lookback=args.lookback,
             music_only=args.music_only,
+            margazhi_only=args.margazhi_only,
             prestage_only=args.prestage_only,
         )
 
