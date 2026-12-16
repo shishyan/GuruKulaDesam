@@ -345,9 +345,11 @@ def upload_and_schedule_video(
             print(f"[Thumbnail Warn {tname}] {he}", flush=True)
             break
 
-    pl_cfg = PLAYLISTS[playlist_key]
-    pl_id = ensure_playlist(clients, pl_cfg["title"], pl_cfg["description"])
-    add_video_to_playlist(clients, pl_id, video_id)
+    pl_id = None
+    if playlist_key and playlist_key in PLAYLISTS:
+        pl_cfg = PLAYLISTS[playlist_key]
+        pl_id = ensure_playlist(clients, pl_cfg["title"], pl_cfg["description"])
+        add_video_to_playlist(clients, pl_id, video_id)
 
     return {
         "video_id": video_id,
