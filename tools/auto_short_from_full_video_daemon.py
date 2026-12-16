@@ -809,7 +809,13 @@ Dialogue: 0,0:00:00.00,0:05:00.00,SongSub,,0,0,0,,{song_line}
     )
     temp_src.unlink(missing_ok=True)
     ass_path.unlink(missing_ok=True)
-    return out_short_mp4.exists() and out_short_mp4.stat().st_size > 1_500_000
+    ok = out_short_mp4.exists() and out_short_mp4.stat().st_size > 1_500_000
+    if ok and shutil.which("rclone"):
+        remote_target = f"{GDRIVE_QUEUE_REMOTE}/{out_short_mp4.name}"
+        r_up = subprocess.run(["rclone", "copyto", str(out_short_mp4), remote_target], capture_output=True, text=True)
+        if r_up.returncode == 0:
+            print(f"  ☁️ [Cloud CI] Cached Companion Short to Google Drive: {remote_target}", flush=True)
+    return ok
 
 
 def assert_zero_cta(title: str, desc: str) -> None:
