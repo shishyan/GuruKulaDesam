@@ -53,14 +53,10 @@ if str(TOOLS_DIR) not in sys.path:
 from gkd_logo_intro import prepend_random_logo_intro  # noqa: E402
 from publish_gkd_daily_series_video import assert_zero_promo_cta  # noqa: E402
 
+EXPECTED_CHANNEL_ID = "UCYBmbzfDMh2xmV5Z-Ms59AQ"  # @lotusnaga (Thamarai Nagarajan)
+EXPECTED_HANDLE = "@lotusnaga"
 GKD_CHANNEL_ID = "UCPqB1A_WzpLJec6q69BOO3Q"  # @guru-kula-desam
-EXPECTED_CHANNEL_ID = GKD_CHANNEL_ID
-EXPECTED_HANDLE = "@guru-kula-desam"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-
-
-class QuotaExhaustedError(RuntimeError):
-    pass
 
 VOICE_ID = "TK88mIFUXm9kgDIQJdHT"  # LotusNagarajan
 GEN1_MODEL_ID = "eleven_v4_exp_baseref_mu"  # Generation 1 (exact match to user's sample)
@@ -76,20 +72,24 @@ STUDIO_DIR = Path(os.environ.get("TAMIL_LYRIC_STUDIO_DIR") or "/home/shishyan/Gi
 PLAYLISTS = {
     "thiruppavai": {
         "title": "திருப்பாவை 30 பாசுரங்கள் • மார்கழி சிறப்பு (Thiruppavai)",
-        "description": "ஆண்டாள் நாச்சியார் அருளிய திருப்பாவை 30 பாசுரங்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
-        "slot_ist": (5, 0),
+        "description": "ஆண்டாள் நாச்சியார் அருளிய திருப்பாவை 30 பாசுரங்களும் 2-வரி எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
+        "slot_ist": (18, 0),
     },
     "thiruvembavai": {
         "title": "திருவெம்பாவை 20 பாடல்கள் • மார்கழி சிறப்பு (Thiruvembavai)",
-        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருவெம்பாவை 20 பாடல்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
-        "slot_ist": (5, 30),
+        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருவெம்பாவை 20 பாடல்களும் 2-வரி எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
+        "slot_ist": (20, 0),
     },
     "thiruppalliyezhuchchi": {
         "title": "திருப்பள்ளியெழுச்சி 10 பாடல்கள் • மார்கழி சிறப்பு (Thiruppalliyezhuchchi)",
-        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருப்பள்ளியெழுச்சி 10 பாடல்களும் எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
-        "slot_ist": (5, 30),
+        "description": "மாணிக்கவாசகர் அருளிய திருவாசகம் திருப்பள்ளியெழுச்சி 10 பாடல்களும் 2-வரி எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
+        "slot_ist": (20, 0),
     },
 }
+
+
+class QuotaExhaustedError(RuntimeError):
+    """Raised when all OAuth tokens for the target channel hit quotaExceeded."""
 
 PILOT_EPISODES = [
     {
@@ -156,14 +156,16 @@ def _load_channel_clients(
     allow_empty: bool = False,
 ) -> list[tuple[str, Any]]:
     clients: list[tuple[str, Any]] = []
-    seen_rt: set[str] = set()
+    seen_keys: set[tuple[str, str]] = set()
     for p in candidates:
         if not p.exists():
             continue
         try:
             raw = json.loads(p.read_text(encoding="utf-8"))
             rt = raw.get("refresh_token", str(p))
-            if rt in seen_rt:
+            cid_prefix = (raw.get("client_id") or "").split("-")[0]
+            dedup_key = (cid_prefix, rt)
+            if dedup_key in seen_keys:
                 continue
             creds = Credentials.from_authorized_user_file(str(p))
             if creds.expired and creds.refresh_token:
@@ -172,9 +174,9 @@ def _load_channel_clients(
             yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
             items = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
             if items and items[0]["id"] == expected_channel_id:
-                seen_rt.add(rt)
+                seen_keys.add(dedup_key)
                 clients.append((p.name, yt))
-                print(f"[Auth {label}] Verified {p.name} -> {items[0]['snippet']['title']} ({items[0]['id']})", flush=True)
+                print(f"[Auth {label}] Verified {p.name} ({cid_prefix}) -> {items[0]['snippet']['title']} ({items[0]['id']})", flush=True)
             elif items:
                 print(f"[Auth Skip] {p.name} belongs to {items[0]['id']} ({items[0]['snippet']['title']}), expected {expected_channel_id}", flush=True)
         except Exception as exc:
@@ -206,7 +208,10 @@ def get_gkd_clients(allow_empty: bool = False) -> list[tuple[str, Any]]:
         CREDS_DIR / "token_gurukuladesam_flagship_2.json",
         CREDS_DIR / "token_gurukuladesam_flagship_3.json",
         CREDS_DIR / "token_gkd_839236964216.json",
+        CREDS_DIR / "tokens" / "token_472322435541.json",
         CREDS_DIR / "token_472322435541.json",
+        CREDS_DIR / "token_gkd_942198183044.json",
+        DRIVE_CREDS_DIR / "tokens" / "token_472322435541.json",
         DRIVE_CREDS_DIR / "token.json",
     ]
     return _load_channel_clients(candidates, GKD_CHANNEL_ID, "@guru-kula-desam", allow_empty=allow_empty)
@@ -267,17 +272,39 @@ def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | Non
 def build_clean_description(series: str, item: dict[str, Any]) -> str:
     raw_desc = item.get("yt_description") or ""
     raw_desc = (
-        raw_desc.replace("@TamilDailyLife", "@guru-kula-desam")
+        raw_desc.replace("தமிழர் பண்பாடு", "குரு குல தேசம்")
+        .replace("@TamilDailyLife", "@guru-kula-desam")
         .replace("@lotusnaga", "@guru-kula-desam")
         .replace("TamilDailyLife", "GuruKulaDesam")
         .replace("TamilarPanbadu", "GuruKulaDesam")
-        .replace("lotusnaga", "GuruKulaDesam")
-        .replace("#lotusnaga", "")
-        .replace("#ThamaraiNagarajan", "")
+        .replace("#lotusnaga", "#GuruKulaDesam")
     )
     if "#GuruKulaDesam" not in raw_desc:
-        raw_desc = raw_desc.rstrip() + " #GuruKulaDesam"
+        raw_desc = raw_desc.rstrip() + " #GuruKulaDesam #ThamaraiNagarajan"
     return raw_desc.strip()
+
+
+def format_safe_yt_title(title: str) -> str:
+    safe_title = " ".join(title.strip().split())
+    if len(safe_title) > 98:
+        for suffix in (
+            " | குரு குல தேசம் @guru-kula-desam",
+            " | @guru-kula-desam",
+            " | தமிழர் பண்பாடு @TamilDailyLife",
+            " | @lotusnaga",
+        ):
+            if safe_title.endswith(suffix):
+                safe_title = safe_title[: -len(suffix)].strip()
+                break
+    if len(safe_title) > 98:
+        safe_title = (
+            safe_title.replace(" — பாடலும் எளிய பொருளும்", " — எளிய பொருள்")
+            .replace(" — பாசுரமும் எளிய பொருளும்", " — எளிய பொருள்")
+        )
+    if len(safe_title) > 98:
+        trimmed = safe_title[:98].rsplit(" ", 1)[0].strip()
+        safe_title = trimmed if len(trimmed) >= 25 else safe_title[:98].strip()
+    return safe_title
 
 
 def upload_and_schedule_video(
@@ -293,9 +320,7 @@ def upload_and_schedule_video(
 ) -> dict[str, Any]:
     assert mp4_path.exists(), f"Missing MP4: {mp4_path}"
     assert thumb_path.exists() and thumb_path.stat().st_size < 2_000_000, f"Invalid thumb: {thumb_path}"
-    safe_title = title.strip()
-    if len(safe_title) > 98:
-        safe_title = safe_title[:98].rsplit(" | ", 1)[0].strip()[:98]
+    safe_title = format_safe_yt_title(title)
     assert_zero_promo_cta(safe_title, description)
 
     prepend_random_logo_intro(mp4_path)
@@ -330,10 +355,10 @@ def upload_and_schedule_video(
         "status": status_body,
     }
 
-    print(f"[Upload @guru-kula-desam] {mp4_path.name} ({mp4_path.stat().st_size/(1024*1024):.1f} MB) | privacy={privacy} | publishAt={publish_at_utc or 'NOW'}", flush=True)
+    print(f"[Upload @lotusnaga] {mp4_path.name} ({mp4_path.stat().st_size/(1024*1024):.1f} MB) | privacy={privacy} | publishAt={publish_at_utc or 'NOW'}", flush=True)
     video_id = None
     active_idx = 0
-    any_quota_rot = False
+    saw_quota_err = False
     for idx, (tname, yt) in enumerate(clients):
         media = MediaFileUpload(str(mp4_path), chunksize=16 * 1024 * 1024, resumable=True, mimetype="video/mp4")
         req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
@@ -350,11 +375,16 @@ def upload_and_schedule_video(
                 except (BrokenPipeError, ConnectionResetError, TimeoutError, OSError) as net_exc:
                     chunk_err = net_exc
                     print(f"  [Retry {tname}] transient socket error ({attempt}/4): {net_exc}", flush=True)
-                    time.sleep(3 * attempt)
+                    time.sleep(2 ** attempt)
                 except HttpError as he:
+                    if he.resp.status in (500, 502, 503, 504):
+                        chunk_err = he
+                        print(f"  [Retry {tname}] HTTP {he.resp.status} ({attempt}/4)", flush=True)
+                        time.sleep(2 ** attempt)
+                        continue
                     if "quotaExceeded" in str(he):
                         quota_rot = True
-                        any_quota_rot = True
+                        saw_quota_err = True
                         chunk_err = None
                         break
                     raise
@@ -374,9 +404,9 @@ def upload_and_schedule_video(
         if not quota_rot:
             break
     if not video_id:
-        if any_quota_rot:
-            raise QuotaExhaustedError(f"Quota exhausted uploading {mp4_path.name} across all @guru-kula-desam OAuth tokens")
-        raise RuntimeError(f"Failed upload for {mp4_path.name} across all @guru-kula-desam OAuth tokens")
+        if saw_quota_err:
+            raise QuotaExhaustedError(f"QUOTA_EXCEEDED_ALL_TOKENS for {mp4_path.name}")
+        raise RuntimeError(f"Failed upload for {mp4_path.name} across all OAuth tokens")
 
     yt_url = f"https://youtu.be/{video_id}"
     print(f"[Published] {video_id} -> {yt_url}", flush=True)
@@ -444,7 +474,7 @@ def load_all_60_catalog() -> list[dict[str, Any]]:
                 "key": f"thiruvembavai_{vnum:02d}",
                 "series": "thiruvembavai",
                 "badge_ta": f"திருவெம்பாவை {vnum:02d}",
-                "publish_at_ist": _one_day_prior_ist(it["date"], 18, 0),
+                "publish_at_ist": _one_day_prior_ist(it["date"], 20, 0),
             })
         else:
             catalog.append({
@@ -452,7 +482,7 @@ def load_all_60_catalog() -> list[dict[str, Any]]:
                 "key": f"thiruppalliyezhuchchi_{vnum:02d}",
                 "series": "thiruppalliyezhuchchi",
                 "badge_ta": f"திருப்பள்ளியெழுச்சி {vnum:02d}",
-                "publish_at_ist": _one_day_prior_ist(it["date"], 18, 0),
+                "publish_at_ist": _one_day_prior_ist(it["date"], 20, 0),
             })
     return catalog
 

@@ -1,15 +1,15 @@
-name: LotusNaga (@lotusnaga) Margazhi 30-Day Cloud Scheduler
+name: Guru Kula Desam (@guru-kula-desam) Margazhi 30-Day Cloud Scheduler
 
 on:
   schedule:
-    # Runs every 6 hours to build & schedule upcoming Margazhi episodes (Thiruppavai 02-30, Thiruvembavai 02-20, Thiruppalliyezhuchchi 02-10)
+    # Runs every 6 hours to build & schedule upcoming 2-line Margazhi episodes (Thiruppavai @ 18:00 IST, Thiruvempavai & Thiruppalliyezhuchchi @ 20:00 IST evening prior)
     - cron: '25 1,7,13,19 * * *'
   workflow_dispatch:
     inputs:
       max_episodes:
         description: 'Max upcoming episodes to render & schedule per run'
         required: false
-        default: '4'
+        default: '6'
         type: string
       days_ahead:
         description: 'Lookahead window in days'
@@ -51,8 +51,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -q google-colab-cli google-api-python-client google-auth-oauthlib google-auth-httplib2 librosa soundfile scipy numpy Pillow
 
-      - name: Restore @guru-kula-desam OAuth, rclone & Colab ADC
+      - name: Restore @lotusnaga OAuth, rclone & Colab ADC
         env:
+          LOTUSNAGA_OAUTH_TOKEN: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN }}
+          LOTUSNAGA_OAUTH_TOKEN_2: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN_2 }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
@@ -60,6 +62,12 @@ jobs:
           COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
         run: |
           mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli
+          if [ -n "$LOTUSNAGA_OAUTH_TOKEN" ]; then
+            printf "%s" "$LOTUSNAGA_OAUTH_TOKEN" > data/credentials/token_lotusnaga.json
+          fi
+          if [ -n "$LOTUSNAGA_OAUTH_TOKEN_2" ]; then
+            printf "%s" "$LOTUSNAGA_OAUTH_TOKEN_2" > data/credentials/token_lotusnaga_2.json
+          fi
           if [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ]; then
             printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_gurukuladesam_flagship.json
           fi
@@ -90,7 +98,7 @@ jobs:
             DRY="--dry-run"
           fi
           python tools/lotusnaga_margazhi_cloud_runner.py \
-            --max-episodes "${{ github.event.inputs.max_episodes || '4' }}" \
+            --max-episodes "${{ github.event.inputs.max_episodes || '6' }}" \
             --days-ahead "${{ github.event.inputs.days_ahead || '30' }}" \
             $DRY
 
@@ -99,13 +107,10 @@ jobs:
           git config --global user.name "Guru Kula Desam Autonomous Publisher"
           git config --global user.email "bot@gurukuladesam.org"
           if [ -f production/lotusnaga_margazhi_published_registry.json ]; then
-            cp production/lotusnaga_margazhi_published_registry.json /tmp/reg_local.json
-            git fetch origin master || true
-            git reset --hard origin/master || true
-            python -c 'import json, pathlib; l=json.loads(pathlib.Path("/tmp/reg_local.json").read_text(encoding="utf-8")); p=pathlib.Path("production/lotusnaga_margazhi_published_registry.json"); b=json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}; m={**b, "channel_id": l.get("channel_id", b.get("channel_id")), "handle": l.get("handle", b.get("handle")), "updated_at_utc": l.get("updated_at_utc", b.get("updated_at_utc")), "published": {**b.get("published", {}), **l.get("published", {})}}; [m.__setitem__(k, {**b.get(k, {}), **l.get(k, {})}) for k in (set(b)|set(l)) if k.startswith("archived_") and isinstance(l.get(k) or b.get(k), dict)]; p.write_text(json.dumps(m, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")'
             git add production/lotusnaga_margazhi_published_registry.json
             if [ -n "$(git status --porcelain production/lotusnaga_margazhi_published_registry.json)" ]; then
-              git commit -m "chore(gurukuladesam): update Margazhi 30-day scheduled registry [skip ci]"
+              git commit -m "chore(lotusnaga): update Margazhi 30-day scheduled registry [skip ci]"
+              git pull --rebase --autostash origin HEAD || true
               git push origin HEAD:master || git push origin HEAD:main || true
             fi
           fi
