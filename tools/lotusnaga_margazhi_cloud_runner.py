@@ -390,8 +390,8 @@ def _run_colab(args: list[str], timeout_s: int = 300) -> subprocess.CompletedPro
 def _parse_sessions(out: str) -> set[str]:
     ids = set()
     for ln in out.splitlines():
-        m = re.match(r"^\s*\[?([A-Za-z0-9_-]{5,18})\]?", ln)
-        if m and m.group(1).lower() not in {"session", "active", "status", "there", "running", "assigned", "runtime"}:
+        m = re.match(r"^\s*\[?([A-Za-z0-9_-]{4,64})\]?", ln)
+        if m and m.group(1).lower() not in {"session", "active", "status", "there", "running", "assigned", "runtime", "colab"}:
             ids.add(m.group(1))
     return ids
 
@@ -441,7 +441,6 @@ def _repair_incomplete_published_entries(
         series = cat_item["series"]
         is_private_saiva_wrong_time = (
             rec.get("privacyStatus") == "private"
-            and series in ("thiruvembavai", "thiruppalliyezhuchchi")
             and "T12:30:00Z" in str(rec.get("publishAt") or "")
         )
         needs_meta = ("title" in rec and len(rec.get("title") or "") < 25) or is_private_saiva_wrong_time
@@ -514,8 +513,7 @@ def _repair_incomplete_published_entries(
         if needs_playlist and series in PLAYLISTS:
             pl_cfg = PLAYLISTS[series]
             pl_id = ensure_playlist(gkd_clients, pl_cfg["title"], pl_cfg["description"])
-            if pl_id:
-                add_video_to_playlist(gkd_clients, pl_id, vid)
+            if pl_id and add_video_to_playlist(gkd_clients, pl_id, vid):
                 rec["playlist_id"] = pl_id
                 save_registry(reg)
 
@@ -554,38 +552,93 @@ def build_and_schedule_batch(
         return []
 
     gkd_clients = get_gkd_clients(allow_empty=True)
-    if not gkd_clients:
-        print("[Quota] All @guru-kula-desam OAuth tokens are currently at daily YouTube quota. Exiting cleanly until next window.", flush=True)
-        return []
+    quota_exhausted = not bool(gkd_clients)
 
     work_root = Path("/tmp/lotusnaga_batch_work")
     work_root.mkdir(parents=True, exist_ok=True)
     dawn_root = _sync_sacred_dawn_visuals()
-    _repair_incomplete_published_entries(reg, catalog_by_key, gkd_clients, dawn_root, work_root)
+    if not quota_exhausted:
+        _repair_incomplete_published_entries(reg, catalog_by_key, gkd_clients, dawn_root, work_root)
     if repair_only or not pending:
         return []
 
-    batch = pending if key_set else pending[:max_episodes]
+    def _publish_episode(item: dict[str, Any], ep_key: str, final_mp4: Path, thumb_jpg: Path, archive_first: bool = False) -> dict[str, Any]:
+        if archive_first:
+            prepend_random_logo_intro(final_mp4)
+            gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
+            subprocess.run(["rclone", "copyto", str(final_mp4), f"{gdrive_dst}/{final_mp4.name}"], check=False)
+            subprocess.run(["rclone", "copyto", str(thumb_jpg), f"{gdrive_dst}/{thumb_jpg.name}"], check=False)
+
+        yt_title = (
+            item["yt_title"]
+            .replace("தமிழர் பண்பாடு", "குரு குல தேசம்")
+            .replace("@TamilDailyLife", "@guru-kula-desam")
+            .replace("@lotusnaga", "@guru-kula-desam")
+        )
+        desc = build_clean_description(item["series"], item)
+        pub_at = None if (int(item["day"]) == 1 and item["series"] in ("thiruppavai", "thiruvembavai")) else item["publish_at_ist"]
+        rec = upload_and_schedule_video(
+            clients=gkd_clients,
+            mp4_path=final_mp4,
+            thumb_path=thumb_jpg,
+            title=yt_title,
+            description=desc,
+            tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "GuruKulaDesam", "Thamarai Nagarajan", item["title"]],
+            playlist_key=item["series"],
+            publish_at_ist=pub_at,
+            channel_id=GKD_CHANNEL_ID,
+        )
+        rec["key"] = ep_key
+        rec["series"] = item["series"]
+        rec["date"] = item["date"]
+        reg.setdefault("published", {})[ep_key] = rec
+        save_registry(reg)
+        return rec
+
+    lsf_res = subprocess.run(
+        ["rclone", "lsf", "-R", "--files-only", "gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive"],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90, check=False,
+    )
+    drive_files = {ln.strip() for ln in lsf_res.stdout.splitlines() if ln.strip()}
+    drive_cached_keys = {
+        it["key"] for it in pending
+        if f"{it['key']}/{it['key']}_2Line_Master.mp4" in drive_files
+        and f"{it['key']}/{it['key']}_2Line_Thumbnail_v2.jpg" in drive_files
+    }
+    archived_pending = [it for it in pending if it["key"] in drive_cached_keys]
+    unrendered_pending = [it for it in pending if it["key"] not in drive_cached_keys]
+
+    published_recs: list[dict[str, Any]] = []
+    if not quota_exhausted and archived_pending:
+        for item in archived_pending[: max_episodes * 2]:
+            ep_key = item["key"]
+            ep_work = work_root / ep_key
+            ep_work.mkdir(parents=True, exist_ok=True)
+            gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
+            subprocess.run(["rclone", "copy", gdrive_dst, str(ep_work)], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            arch_mp4 = ep_work / f"{ep_key}_2Line_Master.mp4"
+            arch_thumb = ep_work / f"{ep_key}_2Line_Thumbnail_v2.jpg"
+            if not (arch_mp4.exists() and arch_mp4.stat().st_size > 2_000_000 and arch_thumb.exists()):
+                unrendered_pending.append(item)
+                continue
+            print(f"[Archive Hit] Uploading pre-rendered {arch_mp4.name} from Google Drive.", flush=True)
+            try:
+                published_recs.append(_publish_episode(item, ep_key, arch_mp4, arch_thumb, archive_first=False))
+            except QuotaExhaustedError:
+                print("[Quota] Daily YouTube upload quota reached; pre-archived MP4s stay queued on Drive for next window.", flush=True)
+                quota_exhausted = True
+                break
+
+    unrendered_pending.sort(key=lambda x: (x["date"], 0 if x["series"] == "thiruppavai" else 1, int(x["verse_num"])))
+    render_batch = unrendered_pending if key_set else unrendered_pending[:max_episodes]
     print(
-        f"[Queue] Total pending: {len(pending)} | GKD tokens active: {len(gkd_clients)} | Selected batch: {[x['key'] for x in batch]}",
+        f"[Queue] Total pending: {len(pending)} | Pre-archived waiting upload: {len(archived_pending)} "
+        f"| Unrendered: {len(unrendered_pending)} | GKD tokens active: {len(gkd_clients)} "
+        f"| Render batch: {[x['key'] for x in render_batch]}",
         flush=True,
     )
-
-    archived_ready: list[dict[str, Any]] = []
-    render_batch: list[dict[str, Any]] = []
-    for item in batch:
-        ep_key = item["key"]
-        ep_work = work_root / ep_key
-        ep_work.mkdir(parents=True, exist_ok=True)
-        gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
-        subprocess.run(["rclone", "copy", gdrive_dst, str(ep_work)], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        arch_mp4 = ep_work / f"{ep_key}_2Line_Master.mp4"
-        arch_thumb = ep_work / f"{ep_key}_2Line_Thumbnail_v2.jpg"
-        if arch_mp4.exists() and arch_mp4.stat().st_size > 2_000_000 and arch_thumb.exists():
-            print(f"[Archive Hit] Reusing pre-rendered {arch_mp4.name} from Google Drive.", flush=True)
-            archived_ready.append({"item": item, "ep_key": ep_key, "ep_work": ep_work, "final_mp4": arch_mp4, "thumb_jpg": arch_thumb})
-        else:
-            render_batch.append(item)
+    if not render_batch:
+        return published_recs
 
     prepared: list[dict[str, Any]] = []
     timelines_in: dict[str, Any] = {}
@@ -594,11 +647,10 @@ def build_and_schedule_batch(
     studio = _ensure_studio_repo()
     studio_pub = studio / "public"
 
-    if render_batch:
-        api_key = _load_elevenlabs_key()
-        stems_dir = Path(os.environ.get("GKD_STEMS_DIR") or "/tmp/lotusnaga_stems")
-        cues = _ensure_cues(stems_dir)
-        dawn_root = _sync_sacred_dawn_visuals()
+    api_key = _load_elevenlabs_key()
+    stems_dir = Path(os.environ.get("GKD_STEMS_DIR") or "/tmp/lotusnaga_stems")
+    cues = _ensure_cues(stems_dir)
+    dawn_root = _sync_sacred_dawn_visuals()
 
     for item in render_batch:
         ep_key = item["key"]
@@ -801,47 +853,6 @@ def build_and_schedule_batch(
         timelines_in[ep_key] = tl
         prepared.append({"item": item, "ep_key": ep_key, "ep_work": ep_work, "master_wav": master_wav, "thumb_jpg": thumb_jpg, "tl": tl})
 
-    def _publish_episode(item: dict[str, Any], ep_key: str, final_mp4: Path, thumb_jpg: Path, archive_first: bool) -> dict[str, Any]:
-        if archive_first:
-            prepend_random_logo_intro(final_mp4)
-            gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
-            subprocess.run(["rclone", "copyto", str(final_mp4), f"{gdrive_dst}/{final_mp4.name}"], check=False)
-            subprocess.run(["rclone", "copyto", str(thumb_jpg), f"{gdrive_dst}/{thumb_jpg.name}"], check=False)
-
-        yt_title = (
-            item["yt_title"]
-            .replace("தமிழர் பண்பாடு", "குரு குல தேசம்")
-            .replace("@TamilDailyLife", "@guru-kula-desam")
-            .replace("@lotusnaga", "@guru-kula-desam")
-        )
-        desc = build_clean_description(item["series"], item)
-        pub_at = None if (int(item["day"]) == 1 and item["series"] in ("thiruppavai", "thiruvembavai")) else item["publish_at_ist"]
-        rec = upload_and_schedule_video(
-            clients=gkd_clients,
-            mp4_path=final_mp4,
-            thumb_path=thumb_jpg,
-            title=yt_title,
-            description=desc,
-            tags=[item["series"], "Margazhi", "Thiruvasagam", "Thiruppavai", "GuruKulaDesam", "Thamarai Nagarajan", item["title"]],
-            playlist_key=item["series"],
-            publish_at_ist=pub_at,
-            channel_id=GKD_CHANNEL_ID,
-        )
-        rec["key"] = ep_key
-        rec["series"] = item["series"]
-        rec["date"] = item["date"]
-        reg.setdefault("published", {})[ep_key] = rec
-        save_registry(reg)
-        return rec
-
-    published_recs: list[dict[str, Any]] = []
-    try:
-        for arch in archived_ready:
-            published_recs.append(_publish_episode(arch["item"], arch["ep_key"], arch["final_mp4"], arch["thumb_jpg"], archive_first=False))
-    except QuotaExhaustedError as qe:
-        print(f"[Quota Exit] {qe} — archived MP4s remain cached on Google Drive for next window.", flush=True)
-        return published_recs
-
     if not prepared:
         return published_recs
 
@@ -998,11 +1009,18 @@ print("LAUNCHED_OK", conc, flush=True)
             subprocess.run(["ffmpeg", "-nostdin", "-y", "-i", str(raw_mp4), "-i", str(p_obj["master_wav"]), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", str(final_mp4)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
             raw_mp4.unlink(missing_ok=True)
 
-            try:
-                published_recs.append(_publish_episode(item, ep_key, final_mp4, p_obj["thumb_jpg"], archive_first=True))
-            except QuotaExhaustedError as qe:
-                print(f"[Quota Exit] {qe} — {final_mp4.name} is archived on Google Drive for the next quota window.", flush=True)
-                break
+            prepend_random_logo_intro(final_mp4)
+            gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
+            subprocess.run(["rclone", "copyto", str(final_mp4), f"{gdrive_dst}/{final_mp4.name}"], check=False)
+            subprocess.run(["rclone", "copyto", str(p_obj["thumb_jpg"]), f"{gdrive_dst}/{p_obj['thumb_jpg'].name}"], check=False)
+            if not quota_exhausted:
+                try:
+                    published_recs.append(_publish_episode(item, ep_key, final_mp4, p_obj["thumb_jpg"], archive_first=False))
+                except QuotaExhaustedError as qe:
+                    print(f"[Quota] {qe}; switching to pre-archive mode for remaining rendered episodes.", flush=True)
+                    quota_exhausted = True
+            else:
+                print(f"[Archived] {final_mp4.name} saved to Google Drive Archive (ready for automatic 20:00 IST upload on quota reset).", flush=True)
         return published_recs
     finally:
         if sid not in PROTECTED_SESSIONS and sid not in existing:

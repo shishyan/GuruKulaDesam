@@ -73,7 +73,7 @@ PLAYLISTS = {
     "thiruppavai": {
         "title": "திருப்பாவை 30 பாசுரங்கள் • மார்கழி சிறப்பு (Thiruppavai)",
         "description": "ஆண்டாள் நாச்சியார் அருளிய திருப்பாவை 30 பாசுரங்களும் 2-வரி எளிய பேச்சுத் தமிழ் விளக்கமும் — @guru-kula-desam",
-        "slot_ist": (18, 0),
+        "slot_ist": (20, 0),
     },
     "thiruvembavai": {
         "title": "திருவெம்பாவை 20 பாடல்கள் • மார்கழி சிறப்பு (Thiruvembavai)",
@@ -249,9 +249,9 @@ def ensure_playlist(clients: list[tuple[str, Any]], playlist_title: str, descrip
     return None
 
 
-def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | None, video_id: str) -> None:
+def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | None, video_id: str) -> bool:
     if not playlist_id:
-        return
+        return False
     for _, yt in clients:
         try:
             yt.playlistItems().insert(
@@ -264,15 +264,16 @@ def add_video_to_playlist(clients: list[tuple[str, Any]], playlist_id: str | Non
                 },
             ).execute()
             print(f"[Playlist] Added {video_id} -> {playlist_id}", flush=True)
-            return
+            return True
         except HttpError as he:
             if "quotaExceeded" in str(he):
                 continue
             print(f"[Playlist Warn] {he}", flush=True)
-            return
+            return False
         except OSError as oe:
             print(f"[Playlist Warn] transient socket error: {oe}", flush=True)
             continue
+    return False
 
 
 def build_clean_description(series: str, item: dict[str, Any]) -> str:
@@ -472,7 +473,7 @@ def load_all_60_catalog() -> list[dict[str, Any]]:
             "series": "thiruppavai",
             "verse_num": d,
             "badge_ta": f"திருப்பாவை {d:02d}",
-            "publish_at_ist": _one_day_prior_ist(it["date"], 18, 0),
+            "publish_at_ist": _one_day_prior_ist(it["date"], 20, 0),
         })
     for it in tv_items:
         sec_en = it.get("section_en", "")
