@@ -711,54 +711,82 @@ def render_cloud_ci_fallback(channel_key: str, sp: dict, out_short_mp4: Path) ->
     probe_audio = WORK_DIR / f"ci_probe_{vid}.m4a"
     probe_wav = WORK_DIR / f"ci_probe_{vid}.wav"
 
-    cookie_args = ["--cookies", "/tmp/yt_cookies.txt"] if Path("/tmp/yt_cookies.txt").exists() else []
-    # 1. Fast audio probe over first 255s to pick dynamic vocal onset & phrase-boundary duration (27s..57.5s)
-    probe_end = int(min(dur_total, 260))
+    # Tier 3A: Prefer Google Drive raw source (`CompanionShorts_RawSources/<vid>.mp4`) first to bypass datacenter IP blocks!
+    pulled_from_drive = False
+    if shutil.which("rclone"):
+        r_raw = subprocess.run(
+            ["rclone", "copyto", f"gdrive:GuruKulaDesam/CompanionShorts_RawSources/{vid}.mp4", str(temp_src)],
+            capture_output=True,
+            text=True,
+        )
+        if r_raw.returncode == 0 and temp_src.exists() and temp_src.stat().st_size > 500_000:
+            pulled_from_drive = True
+            print(f"  ☁️ [Cloud CI] Pulled raw master MP4 from Drive CompanionShorts_RawSources/{vid}.mp4", flush=True)
+
     ss = 25.0 if dur_total >= 85.0 else max(0.0, (dur_total - 38.0) / 2.0)
     cdur = min(44.0, max(20.0, dur_total - 4.0))
-    dl_aud = subprocess.run(
-        [
-            "yt-dlp", "--no-playlist", "--js-runtimes", "deno", "--js-runtimes", "node", *cookie_args,
-            "--download-sections", f"*0-{probe_end}",
-            "-f", "bestaudio[ext=m4a]/bestaudio/best",
-            "-o", str(probe_audio),
-            f"https://www.youtube.com/watch?v={vid}",
-        ],
-        capture_output=True,
-        text=True,
-    )
-    if dl_aud.returncode == 0 and probe_audio.exists():
+    lead_pad = ss
+
+    if pulled_from_drive:
         conv = subprocess.run(
-            ["ffmpeg", "-y", "-i", str(probe_audio), "-vn", "-ac", "1", "-ar", "16000", str(probe_wav)],
+            ["ffmpeg", "-y", "-i", str(temp_src), "-vn", "-ac", "1", "-ar", "16000", str(probe_wav)],
             capture_output=True,
             text=True,
         )
         if conv.returncode == 0 and probe_wav.exists():
             try:
-                ss, cdur = compute_dynamic_window_from_wav(
-                    str(probe_wav), min(dur_total, float(probe_end)), vid_id=vid, is_music=is_music
-                )
+                ss, cdur = compute_dynamic_window_from_wav(str(probe_wav), dur_total, vid_id=vid, is_music=is_music)
             except Exception:
                 pass
-    probe_audio.unlink(missing_ok=True)
-    probe_wav.unlink(missing_ok=True)
+        probe_wav.unlink(missing_ok=True)
+        lead_pad = ss
+    else:
+        cookie_args = ["--cookies", "/tmp/yt_cookies.txt"] if Path("/tmp/yt_cookies.txt").exists() else []
+        # 1. Fast audio probe over first 255s to pick dynamic vocal onset & phrase-boundary duration (27s..57.5s)
+        probe_end = int(min(dur_total, 260))
+        dl_aud = subprocess.run(
+            [
+                "yt-dlp", "--no-playlist", "--js-runtimes", "deno", "--js-runtimes", "node", *cookie_args,
+                "--download-sections", f"*0-{probe_end}",
+                "-f", "bestaudio[ext=m4a]/bestaudio/best",
+                "-o", str(probe_audio),
+                f"https://www.youtube.com/watch?v={vid}",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        if dl_aud.returncode == 0 and probe_audio.exists():
+            conv = subprocess.run(
+                ["ffmpeg", "-y", "-i", str(probe_audio), "-vn", "-ac", "1", "-ar", "16000", str(probe_wav)],
+                capture_output=True,
+                text=True,
+            )
+            if conv.returncode == 0 and probe_wav.exists():
+                try:
+                    ss, cdur = compute_dynamic_window_from_wav(
+                        str(probe_wav), min(dur_total, float(probe_end)), vid_id=vid, is_music=is_music
+                    )
+                except Exception:
+                    pass
+        probe_audio.unlink(missing_ok=True)
+        probe_wav.unlink(missing_ok=True)
 
-    sec_start = max(0.0, round(ss - 3.0, 2))
-    lead_pad = round(ss - sec_start, 2)
-    dl = subprocess.run(
-        [
-            "yt-dlp", "--no-playlist", "--js-runtimes", "deno", "--js-runtimes", "node", *cookie_args,
-            "--download-sections", f"*{int(sec_start)}-{int(ss + cdur + 5)}",
-            "-f", "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best",
-            "--merge-output-format", "mp4",
-            "-o", str(temp_src),
-            f"https://www.youtube.com/watch?v={vid}",
-        ],
-        capture_output=True,
-        text=True,
-    )
-    if dl.returncode != 0 or not temp_src.exists():
-        return False
+        sec_start = max(0.0, round(ss - 3.0, 2))
+        lead_pad = round(ss - sec_start, 2)
+        dl = subprocess.run(
+            [
+                "yt-dlp", "--no-playlist", "--js-runtimes", "deno", "--js-runtimes", "node", *cookie_args,
+                "--download-sections", f"*{int(sec_start)}-{int(ss + cdur + 5)}",
+                "-f", "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best",
+                "--merge-output-format", "mp4",
+                "-o", str(temp_src),
+                f"https://www.youtube.com/watch?v={vid}",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        if dl.returncode != 0 or not temp_src.exists():
+            return False
 
     fade_st = round(max(0.5, cdur - 1.2), 2)
     ass_path = WORK_DIR / f"ci_hdr_{vid}.ass"
