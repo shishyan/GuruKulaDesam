@@ -380,7 +380,7 @@ def load_all_60_catalog() -> list[dict[str, Any]]:
             "series": "thiruppavai",
             "verse_num": d,
             "badge_ta": f"திருப்பாவை {d:02d}",
-            "publish_at_ist": _one_day_prior_ist(it["date"], 5, 0),
+            "publish_at_ist": _one_day_prior_ist(it["date"], 18, 0),
         })
     for it in tv_items:
         sec_en = it.get("section_en", "")
@@ -391,7 +391,7 @@ def load_all_60_catalog() -> list[dict[str, Any]]:
                 "key": f"thiruvembavai_{vnum:02d}",
                 "series": "thiruvembavai",
                 "badge_ta": f"திருவெம்பாவை {vnum:02d}",
-                "publish_at_ist": _one_day_prior_ist(it["date"], 5, 30),
+                "publish_at_ist": _one_day_prior_ist(it["date"], 18, 0),
             })
         else:
             catalog.append({
@@ -399,7 +399,7 @@ def load_all_60_catalog() -> list[dict[str, Any]]:
                 "key": f"thiruppalliyezhuchchi_{vnum:02d}",
                 "series": "thiruppalliyezhuchchi",
                 "badge_ta": f"திருப்பள்ளியெழுச்சி {vnum:02d}",
-                "publish_at_ist": _one_day_prior_ist(it["date"], 5, 30),
+                "publish_at_ist": _one_day_prior_ist(it["date"], 18, 0),
             })
     return catalog
 
