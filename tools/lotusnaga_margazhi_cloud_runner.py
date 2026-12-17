@@ -9,7 +9,7 @@ Builds and schedules future Margazhi days (`2026-12-17 .. 2027-01-14`) across:
   - Thiruppalliyezhuchchi Days 02–10 (@ 05:30 IST)
 
 Strictly enforces:
-  - Voice: LotusNagarajan (`TK88mIFUXm9kgDIQJdHT`), Generation 1 (`eleven_v4_exp_baseref_mu`)
+  - Voice: Lotus (`chBM3yDFjv5lOWh6yX2D` PVC, fallback `afG28uTUsQ1e3MwHwQln`), `eleven_v4`
   - 4-stem studio score (`Intro.wav`, `Interlude.wav`, `Background.wav`, `Outro.wav`) @ -14 LUFS
   - Colab GPU Whisper alignment + Remotion `TamilDailyLifeDynamic` 1080p30 render (dynamic `nproc` concurrency)
   - Mandatory Tamil font verification (`fc-list :lang=ta`)

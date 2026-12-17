@@ -6,8 +6,7 @@
 Stage 2 (Audio + Studio Cues + 30fps RTA Spectrum) & Stage 3 (Zero-Video-Credit nano-pro 16:9
 Storyboards + v2 Movie-Poster Thumbnails + Visual QA Contact Sheets) for the 3 Women's Series Pilots.
 
-Voice: ElevenLabs `GuruKulaDesam` (`Mu63hpI1uigjGMdYVTDr`) @ 0.86x rubberband formant-preserved
-       using key provided by user (`ELEVENLABS_KEY` env or explicit arg).
+Voice: ElevenLabs `Lotus` (`chBM3yDFjv5lOWh6yX2D` PVC on `ELEVENLABS_FALLBACK_API_KEY`, fallback `afG28uTUsQ1e3MwHwQln` on `ELEVENLABS_API_KEY`) on `eleven_v4`.
 """
 
 from __future__ import annotations
@@ -41,7 +40,7 @@ if str(SCRIPT_DIR) not in sys.path:
 
 from women_3pillars_catalog import EPISODES, SCENE_STYLE_PREFIX, validate_catalog  # noqa: E402
 
-VOICE_ID = "Mu63hpI1uigjGMdYVTDr"  # GuruKulaDesam custom Tamil voice
+VOICE_ID = os.environ.get("LOTUS_VOICE_ID", "chBM3yDFjv5lOWh6yX2D")  # Lotus (Tamil Female PVC)
 TEMPO = 0.86
 
 ASSETS_TDL = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/tamil-daily-life")

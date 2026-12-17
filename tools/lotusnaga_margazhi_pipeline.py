@@ -10,8 +10,8 @@ Publishes and schedules the complete 60-episode Margazhi devotional series:
   - Thiruppalliyezhuchchi 01–10 (2027-01-05 .. 2027-01-14 @ 05:30 IST, with Ep 01 pilot ready now)
 
 Voice & Model Invariant:
-  - Strictly ElevenLabs `LotusNagarajan` (`TK88mIFUXm9kgDIQJdHT`)
-  - Strictly Generation 1 model (`eleven_v4_exp_baseref_mu`, stability=0.50, similarity_boost=0.75, 1.0x)
+  - Strictly ElevenLabs `Lotus` (`chBM3yDFjv5lOWh6yX2D` PVC, fallback `afG28uTUsQ1e3MwHwQln`)
+  - Strictly `eleven_v4` model (stability=0.50, similarity_boost=0.75, 1.0x)
   - Mixed with 4 studio stems (`Intro.wav`, `Interlude.wav`, `Background.wav`, `Outro.wav`) @ -14 LUFS
   - Colab GPU Whisper alignment + Remotion 1080p30 + 3.0s muted random logo intro crossfade
   - Native YouTube Data API v3 upload + `publishAt` future scheduling + v2 Movie-Poster Thumbnails + Playlists
@@ -58,8 +58,10 @@ EXPECTED_HANDLE = "@lotusnaga"
 GKD_CHANNEL_ID = "UCPqB1A_WzpLJec6q69BOO3Q"  # @guru-kula-desam
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
-VOICE_ID = "TK88mIFUXm9kgDIQJdHT"  # LotusNagarajan
-GEN1_MODEL_ID = "eleven_v4_exp_baseref_mu"  # Generation 1 (exact match to user's sample)
+VOICE_NAME = "Lotus"
+VOICE_ID = os.environ.get("LOTUS_VOICE_ID", "chBM3yDFjv5lOWh6yX2D")  # Lotus (Tamil Female PVC)
+FALLBACK_LOTUS_VOICE_ID = "afG28uTUsQ1e3MwHwQln"  # Lotus on primary account
+GEN1_MODEL_ID = os.environ.get("LOTUS_MODEL_ID", "eleven_v4")  # Native eleven_v4 on Lotus PVC
 
 CREDS_DIR = REPO_ROOT / "data" / "credentials"
 DRIVE_CREDS_DIR = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Tools/Credentials")

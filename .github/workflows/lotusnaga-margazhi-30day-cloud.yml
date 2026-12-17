@@ -100,6 +100,9 @@ jobs:
       - name: Build & Schedule Upcoming @guru-kula-desam Margazhi Episodes
         env:
           ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          LOTUS_VOICE_ID: "chBM3yDFjv5lOWh6yX2D"
+          LOTUS_MODEL_ID: "eleven_v4"
           GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
           COLAB_CLI_AUTH: adc
           TAMIL_LYRIC_STUDIO_DIR: ${{ github.workspace }}/tamil-lyric-studio
