@@ -967,6 +967,11 @@ print("BOOT_AND_WHISPER_OK", flush=True)
             item = p_obj["item"]
             tl = p_obj["tl"]
             ep_work = p_obj["ep_work"]
+            gdrive_dst = f"gdrive:GuruKulaDesam/Assets/tamil-daily-life/LotusNaga_Margazhi_Archive/{ep_key}"
+            chk = subprocess.run(["rclone", "lsf", gdrive_dst, "--include", f"{ep_key}_2Line_Master.mp4"], capture_output=True, text=True)
+            if chk.returncode == 0 and f"{ep_key}_2Line_Master.mp4" in chk.stdout:
+                print(f"[Skip Already Archived] {ep_key}_2Line_Master.mp4 already on Google Drive.", flush=True)
+                continue
             props = {
                 "titlePillText": tl["titlePillText"],
                 "audioFile": tl["audioFile"],
