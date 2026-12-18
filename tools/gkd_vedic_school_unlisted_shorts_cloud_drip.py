@@ -153,43 +153,137 @@ def upload_unlisted_playwright_cloud(
             else:
                 return "", "error:details_timeout"
 
-            page.wait_for_timeout(1200)
-            video_id = ""
-            for _ in range(25):
+            page.wait_for_timeout(1800)
+
+            def _dismiss_studio_overlays() -> list[str]:
+                return page.evaluate(
+                    """() => {
+                        const dismissed = [];
+                        const walk = (root, insideUpload) => {
+                            if (!root) return;
+                            const all = root.querySelectorAll ? root.querySelectorAll('*') : [];
+                            for (const el of all) {
+                                const tag = el.tagName || '';
+                                const isUpload = tag === 'YTCP-UPLOADS-DIALOG';
+                                const nowInside = insideUpload || isUpload;
+                                if (!isUpload && !insideUpload && (tag.endsWith('-DIALOG') || tag === 'TP-YT-PAPER-DIALOG')) {
+                                    const rect = el.getBoundingClientRect ? el.getBoundingClientRect() : {width: 0, height: 0};
+                                    const isOpen = el.hasAttribute('opened') || (rect.width > 40 && rect.height > 40);
+                                    if (isOpen && rect.width > 0 && rect.height > 0) {
+                                        const txt = (el.innerText || '').trim().slice(0, 160);
+                                        if (/verify it.{1,3}s you|confirm it.{1,3}s really you/i.test(txt)) continue;
+                                        const clickables = [];
+                                        const collectBtns = (r) => {
+                                            if (!r) return;
+                                            for (const b of (r.querySelectorAll ? r.querySelectorAll('*') : [])) {
+                                                if (['BUTTON', 'YTCP-BUTTON', 'TP-YT-PAPER-BUTTON'].includes(b.tagName)) clickables.push(b);
+                                                if (b.shadowRoot) collectBtns(b.shadowRoot);
+                                            }
+                                        };
+                                        collectBtns(el);
+                                        if (el.shadowRoot) collectBtns(el.shadowRoot);
+                                        for (const b of clickables) {
+                                            const bt = (b.innerText || b.getAttribute('aria-label') || '').trim();
+                                            if (/^(Got it|Dismiss|Close|Not now|OK|Cancel|Skip)$/i.test(bt)) {
+                                                b.click();
+                                                dismissed.push(tag + ':' + bt);
+                                                break;
+                                            }
+                                        }
+                                    }
+                                }
+                                if (el.shadowRoot) walk(el.shadowRoot, nowInside);
+                            }
+                        };
+                        walk(document, false);
+                        for (const bd of document.querySelectorAll('tp-yt-iron-overlay-backdrop.opened, tp-yt-iron-overlay-backdrop[opened]')) {
+                            bd.style.pointerEvents = 'none';
+                        }
+                        return dismissed;
+                    }"""
+                )
+
+            dismissed = _dismiss_studio_overlays()
+            if dismissed:
+                print(f"[Studio Cloud] Dismissed overlay modals: {dismissed}", flush=True)
+                page.wait_for_timeout(1000)
+
+            def _extract_video_id() -> str:
                 hrefs = page.evaluate(
-                    "() => Array.from(document.querySelectorAll('ytcp-uploads-dialog a, ytcp-video-info a, a.ytcp-video-info')).map(a => a.href).filter(h => h.includes('youtu.be/'))"
+                    """() => {
+                        const out = [];
+                        const walk = (root) => {
+                            if (!root) return;
+                            for (const el of (root.querySelectorAll ? root.querySelectorAll('*') : [])) {
+                                try {
+                                    if (el.tagName === 'A' && el.href) out.push(el.href);
+                                    const vidAttr = el.getAttribute && (el.getAttribute('video-id') || el.getAttribute('data-video-id'));
+                                    if (vidAttr) out.push('youtu.be/' + vidAttr);
+                                    if ((el.tagName === 'YTCP-VIDEO-INFO' || el.tagName === 'A') && el.innerText && el.innerText.includes('youtu.be/')) {
+                                        out.push(el.innerText);
+                                    }
+                                    if (el.shadowRoot) walk(el.shadowRoot);
+                                } catch (e) {}
+                            }
+                        };
+                        walk(document);
+                        return out;
+                    }"""
                 )
                 for h in hrefs:
-                    m = re.search(r"youtu\.be/([A-Za-z0-9_-]{11})", h)
+                    m = re.search(r"youtu\.be/([A-Za-z0-9_-]{11})", str(h))
                     if m:
-                        video_id = m.group(1)
-                        break
+                        return m.group(1)
+                return ""
+
+            video_id = ""
+            for _ in range(15):
+                video_id = _extract_video_id()
                 if video_id:
                     break
                 page.wait_for_timeout(1500)
 
+            def _safe_fill_box(loc: Any, value: str) -> None:
+                _dismiss_studio_overlays()
+                loc.scroll_into_view_if_needed()
+                try:
+                    loc.click(force=True, timeout=10000)
+                except Exception:
+                    loc.evaluate("el => el.focus()")
+                page.keyboard.press("Control+A")
+                page.keyboard.press("Backspace")
+                try:
+                    loc.fill(value, force=True, timeout=10000)
+                except Exception:
+                    loc.evaluate("el => { el.focus(); el.textContent = ''; el.dispatchEvent(new InputEvent('input', {bubbles: true})); }")
+                    page.keyboard.insert_text(value)
+
             tbox = page.locator("ytcp-video-title #textbox, #title-textarea #textbox").first
-            tbox.click()
-            page.keyboard.press("Control+A")
-            page.keyboard.press("Backspace")
-            tbox.fill(job["yt_title"][:98])
-            page.wait_for_timeout(500)
+            _safe_fill_box(tbox, job["yt_title"][:98])
+            page.wait_for_timeout(600)
 
             dbox = page.locator("ytcp-video-description #textbox, #description-textarea #textbox").first
-            dbox.click()
-            page.keyboard.press("Control+A")
-            page.keyboard.press("Backspace")
-            dbox.fill(job["yt_description"][:4900])
+            _safe_fill_box(dbox, job["yt_description"][:4900])
             page.wait_for_timeout(600)
 
             page.evaluate("() => { const r = document.querySelector(\"tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']\"); if (r) r.click(); }")
-            page.wait_for_timeout(500)
+            page.wait_for_timeout(600)
 
-            for _ in range(3):
-                page.locator("#next-button").first.click()
-                page.wait_for_timeout(1500)
+            for _ in range(4):
+                unlisted_chk = page.locator("tp-yt-paper-radio-button[name='UNLISTED']")
+                if unlisted_chk.count() > 0 and unlisted_chk.first.is_visible():
+                    break
+                _dismiss_studio_overlays()
+                nxt = page.locator("ytcp-uploads-dialog #next-button, #next-button").first
+                try:
+                    nxt.click(force=True, timeout=8000)
+                except Exception:
+                    nxt.evaluate("el => el.click()")
+                page.wait_for_timeout(1600)
 
             for wait_i in range(90):
+                if not video_id:
+                    video_id = _extract_video_id()
                 ptxt = page.evaluate("() => { const el = document.querySelector('ytcp-video-upload-progress'); return el ? (el.innerText || '').trim() : ''; }")
                 if "Uploading " not in ptxt and (
                     "Checks complete" in ptxt or "No issues found" in ptxt or ("Processing" in ptxt and wait_i >= 3) or ("complete" in ptxt.lower() and wait_i >= 3)
@@ -197,14 +291,36 @@ def upload_unlisted_playwright_cloud(
                     break
                 page.wait_for_timeout(2000)
 
+            _dismiss_studio_overlays()
             unlisted = page.locator("tp-yt-paper-radio-button[name='UNLISTED']").first
             unlisted.scroll_into_view_if_needed()
-            unlisted.click()
+            try:
+                unlisted.click(force=True, timeout=8000)
+            except Exception:
+                unlisted.evaluate("el => el.click()")
             page.wait_for_timeout(800)
+            if unlisted.get_attribute("aria-checked") != "true":
+                unlisted.evaluate("el => el.click()")
+                page.wait_for_timeout(600)
             assert unlisted.get_attribute("aria-checked") == "true", "Failed to select UNLISTED"
 
-            page.locator("#done-button").first.click()
-            page.wait_for_timeout(5000)
+            done_btn = page.locator("ytcp-uploads-dialog #done-button, #done-button").first
+            try:
+                done_btn.click(force=True, timeout=8000)
+            except Exception:
+                done_btn.evaluate("el => el.click()")
+            page.wait_for_timeout(4000)
+
+            confirm_btn = page.locator("ytcp-confirmation-dialog #confirm-button")
+            if confirm_btn.count() > 0 and confirm_btn.first.is_visible():
+                try:
+                    confirm_btn.first.click(force=True, timeout=6000)
+                except Exception:
+                    confirm_btn.first.evaluate("el => el.click()")
+                page.wait_for_timeout(3000)
+
+            if not video_id:
+                video_id = _extract_video_id()
             return video_id, ("unlisted" if video_id else "unlisted_no_id")
         finally:
             browser.close()
