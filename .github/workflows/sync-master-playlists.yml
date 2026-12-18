@@ -82,10 +82,10 @@ jobs:
         run: |
           git config --global user.name "Guru Kula Desam Bot"
           git config --global user.email "bot@gurukuladesam.org"
-          if [ -f production/master_playlist_sync_plan.json ]; then
-            git add production/master_playlist_sync_plan.json
-            if [ -n "$(git status --porcelain production/master_playlist_sync_plan.json)" ]; then
-              git commit -m "chore(playlists): update master playlist sync plan [skip ci]"
+          if [ -f production/master_playlist_sync_plan.json ] || [ -f production/youtube_backup/playlists.json ]; then
+            git add production/master_playlist_sync_plan.json production/youtube_backup/playlists.json
+            if [ -n "$(git status --porcelain production/master_playlist_sync_plan.json production/youtube_backup/playlists.json)" ]; then
+              git commit -m "chore(playlists): update master playlist sync plan & cache [skip ci]"
               git pull --rebase --autostash origin master || true
               git push origin HEAD:master || true
             fi

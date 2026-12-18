@@ -3,7 +3,7 @@
  * Always serves fresh HTML, JS, CSS, and JSON when online; falls back to cache offline.
  */
 
-const CACHE_NAME = 'gurukuladesam-v17';
+const CACHE_NAME = 'gurukuladesam-v18';
 
 const STATIC_ASSETS = [
   './',

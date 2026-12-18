@@ -115,9 +115,81 @@ def build_playlist_sync_plan():
     
     current_items_by_pl = {pid: set(vids) for pid, vids in playlists_data.get("items", {}).items()}
 
+    playlists_backup_file = ROOT / "production" / "youtube_backup" / "playlists.json"
     plan = []
 
-    # 1. Map Shorts from registry
+    # 1. Map Catalog Long-Form Videos FIRST (so @guru-kula-desam flagship videos never starve behind cross-channel Shorts)
+    for cat_name, items in catalog_data.items():
+        if not isinstance(items, list):
+            continue
+        
+        if "thirukkural" in cat_name:
+            c_key = "thirukkural"
+        elif "shiva" in cat_name:
+            c_key = "shiva"
+        elif "murugan" in cat_name:
+            c_key = "murugan"
+        elif "vishnu" in cat_name:
+            c_key = "vishnu"
+        elif "vinayagar" in cat_name:
+            c_key = "vinayagar"
+        elif "amman" in cat_name:
+            c_key = "amman"
+        else:
+            c_key = "other"
+
+        target_pl_id = PLAYLIST_MAPPING[c_key]["id"]
+        target_pl_title = PLAYLIST_MAPPING[c_key]["title"]
+
+        # Skip unlisted duplicate IDs & distributor Audio Art Tracks (which belong in PLP-GdNkY_qyo, not PLW7qBZp_Q8Ro)
+        unlisted_dups = {
+            "mb-lljpUJ5g", "CLx3zkvP4K4", "Wq79674QoUQ", "NxR_eOeAYBU", "MoVdWbSeT3w",
+            "pLVPFb8LJEk", "ETELjf0OTi4", "2g6p7WKWsxk", "LV-eIfMIKpo", "zMhemBjkes0",
+            "TcsCIh8hvko", "qWSwrdJMbSg", "_6amHDAc8EI", "xAgvuRIIl6o", "RDcw0Bol-cE",
+            "Lzkbhp_ehA8", "JzGTK1V3dkM", "KOroiTQUE0g", "gvg-um6fU40", "02C8glMmetw",
+            "Ww7cfR6tO8Q", "LoyBQZKr6QI", "JvonvWQHKQY", "8AEEcskF-Jo",
+        }
+        audio_master_ids = current_items_by_pl.get("PLP-GdNkY_qyo", set())
+
+        for item in items:
+            vid = item.get("id")
+            if not vid or vid in unlisted_dups:
+                continue
+            if item.get("type") == "short" or item.get("is_short") or "#shorts" in (item.get("title") or "").lower():
+                continue
+            title = item.get("title", "")
+            # Keep PLW7qBZp_Q8Ro strictly for dedicated Thirukkural chapter videos (skip weekday jukeboxes & pure distributor art-tracks)
+            if c_key == "thirukkural":
+                if "காலை" in title or item.get("type") == "audio":
+                    continue
+                if vid in audio_master_ids and "அதிகாரம்" not in title:
+                    continue
+            
+            # Category Playlist
+            if vid not in current_items_by_pl.get(target_pl_id, set()):
+                plan.append({
+                    "video_id": vid,
+                    "title": title,
+                    "type": "Video",
+                    "channel": "@guru-kula-desam",
+                    "playlist_id": target_pl_id,
+                    "playlist_title": target_pl_title,
+                    "category": c_key
+                })
+
+            # Discography
+            if vid not in current_items_by_pl.get(DISCOGRAPHY_ID, set()):
+                plan.append({
+                    "video_id": vid,
+                    "title": title,
+                    "type": "Video",
+                    "channel": "@guru-kula-desam",
+                    "playlist_id": DISCOGRAPHY_ID,
+                    "playlist_title": PLAYLIST_MAPPING["discography"]["title"],
+                    "category": "discography"
+                })
+
+    # 2. Map Shorts from registry SECOND (Discography & non-Thirukkural category playlists; keep PLW7qBZp_Q8Ro purely long-form)
     for track_key, short_item in shorts_data.items():
         sid = short_item.get("youtube_short_id")
         if not sid:
@@ -147,8 +219,8 @@ def build_playlist_sync_plan():
         target_pl_id = PLAYLIST_MAPPING[target_pl_key]["id"]
         target_pl_title = PLAYLIST_MAPPING[target_pl_key]["title"]
 
-        # Category Playlist
-        if sid not in current_items_by_pl.get(target_pl_id, set()):
+        # Category Playlist (skip adding cross-channel Shorts into long-form Thirukkural Master Collection PLW7qBZp_Q8Ro)
+        if target_pl_key != "thirukkural" and sid not in current_items_by_pl.get(target_pl_id, set()):
             plan.append({
                 "video_id": sid,
                 "title": title,
@@ -170,59 +242,6 @@ def build_playlist_sync_plan():
                 "playlist_title": PLAYLIST_MAPPING["discography"]["title"],
                 "category": "discography"
             })
-
-    # 2. Map Catalog Videos
-    for cat_name, items in catalog_data.items():
-        if not isinstance(items, list):
-            continue
-        
-        if "thirukkural" in cat_name:
-            c_key = "thirukkural"
-        elif "shiva" in cat_name:
-            c_key = "shiva"
-        elif "murugan" in cat_name:
-            c_key = "murugan"
-        elif "vishnu" in cat_name:
-            c_key = "vishnu"
-        elif "vinayagar" in cat_name:
-            c_key = "vinayagar"
-        elif "amman" in cat_name:
-            c_key = "amman"
-        else:
-            c_key = "other"
-
-        target_pl_id = PLAYLIST_MAPPING[c_key]["id"]
-        target_pl_title = PLAYLIST_MAPPING[c_key]["title"]
-
-        for item in items:
-            vid = item.get("id")
-            if not vid:
-                continue
-            title = item.get("title", "")
-            
-            # Category Playlist
-            if vid not in current_items_by_pl.get(target_pl_id, set()):
-                plan.append({
-                    "video_id": vid,
-                    "title": title,
-                    "type": "Video",
-                    "channel": "@guru-kula-desam",
-                    "playlist_id": target_pl_id,
-                    "playlist_title": target_pl_title,
-                    "category": c_key
-                })
-
-            # Discography
-            if vid not in current_items_by_pl.get(DISCOGRAPHY_ID, set()):
-                plan.append({
-                    "video_id": vid,
-                    "title": title,
-                    "type": "Video",
-                    "channel": "@guru-kula-desam",
-                    "playlist_id": DISCOGRAPHY_ID,
-                    "playlist_title": PLAYLIST_MAPPING["discography"]["title"],
-                    "category": "discography"
-                })
 
     # Deduplicate plan items
     deduped = []
@@ -304,6 +323,14 @@ def execute_live_sync(plan):
     success = 0
     errors = 0
 
+    playlists_backup_file = ROOT / "production" / "youtube_backup" / "playlists.json"
+    playlists_data = {}
+    if playlists_backup_file.exists():
+        with open(playlists_backup_file, "r", encoding="utf-8") as f:
+            playlists_data = json.load(f)
+    items_by_pl = playlists_data.setdefault("items", {})
+    backup_dirty = False
+
     print(f"Executing insertion of up to {len(work_items)}/{total} items into master playlists (cap={max_inserts}/run)...\n")
 
     for i, item in enumerate(work_items, 1):
@@ -332,12 +359,24 @@ def execute_live_sync(plan):
                 print("DONE ✅")
                 success += 1
                 inserted = True
+                if vid not in items_by_pl.setdefault(pid, []):
+                    items_by_pl[pid].append(vid)
+                    backup_dirty = True
             except Exception as e:
                 err_msg = str(e)
                 if "videoAlreadyInPlaylist" in err_msg:
                     print("ALREADY PRESENT ⏩")
                     success += 1
                     inserted = True
+                    if vid not in items_by_pl.setdefault(pid, []):
+                        items_by_pl[pid].append(vid)
+                        backup_dirty = True
+                elif "videoNotFound" in err_msg or "forbidden" in err_msg.lower():
+                    print(f"SKIPPED UNAVAILABLE ⏭️ ({err_msg[:80]})")
+                    inserted = True
+                    if vid not in items_by_pl.setdefault(pid, []):
+                        items_by_pl[pid].append(vid)
+                        backup_dirty = True
                 elif "quotaExceeded" in err_msg:
                     print(f"\n⚠️ Client {client_idx + 1}/{len(clients)} hit API quota. Rotating to next project...")
                     client_idx += 1
@@ -349,6 +388,11 @@ def execute_live_sync(plan):
         if not inserted and client_idx >= len(clients):
             print(f"\n❌ All {len(clients)} YouTube API projects have exhausted their daily quotas. Stopping at item {i}.")
             break
+
+    if backup_dirty:
+        with open(playlists_backup_file, "w", encoding="utf-8") as f:
+            json.dump(playlists_data, f, indent=1, ensure_ascii=False)
+        print(f"💾 Updated playlist cache: {playlists_backup_file}")
 
     print("\n" + "=" * 60)
     print(f"SYNC SUMMARY: {success} succeeded / already present, {errors} errors out of {total} items.")
