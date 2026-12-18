@@ -1197,6 +1197,111 @@ while True:
             print(f"[Colab] Released isolated session {session_id}.")
 
 
+
+def render_day_on_runner_cpu(day_entry: dict, timeline_path: Path, proof_only: bool = False) -> Path:
+    """Cloud GitHub Actions runner CPU fallback for Remotion 1080p30 render when Colab GPU CUs are depleted (strictly cloud-only; refuses local workstation)."""
+    if os.environ.get("GITHUB_ACTIONS") != "true" and Path("/home/shishyan").exists():
+        raise RuntimeError("Refusing local workstation master video render (Invariant 1)! CPU fallback is strictly for ephemeral Cloud GitHub Actions runners.")
+    dnum = day_entry["day_number"]
+    day_dir = timeline_path.parent
+    tl = json.loads(timeline_path.read_text(encoding="utf-8"))
+
+    fl = subprocess.run("fc-list :lang=ta family", shell=True, capture_output=True, text=True).stdout.strip()
+    if "tamil" not in fl.lower():
+        raise RuntimeError("FATAL: no Tamil font installed on GitHub Actions runner!")
+
+    studio_work = Path("/tmp/margazhi_runner_remotion_studio")
+    if not (studio_work / "node_modules" / ".bin" / "remotion").exists():
+        shutil.rmtree(studio_work, ignore_errors=True)
+        studio_work.mkdir(parents=True, exist_ok=True)
+        base_tar = Path("/tmp/margazhi_runner_studio_base.tar.gz")
+        if (STUDIO_REPO / "package.json").exists() and (STUDIO_REPO / "src").exists():
+            with tarfile.open(base_tar, "w:gz") as tf:
+                for base_f in ("package.json", "package-lock.json", "tsconfig.json"):
+                    tf.add(STUDIO_REPO / base_f, arcname=base_f)
+                tf.add(STUDIO_REPO / "src", arcname="src")
+                tf.add(STUDIO_PUB / "fonts", arcname="public/fonts")
+                tf.add(STUDIO_PUB / "GuruKulaDesam.png", arcname="public/GuruKulaDesam.png")
+        else:
+            print(f"  ☁️ [Runner CPU Fallback] Pulling {GDRIVE_STUDIO_BASE_TAR} for Remotion bootstrap...")
+            dl_dir = Path("/tmp/studio_base_runner_dl")
+            dl_dir.mkdir(parents=True, exist_ok=True)
+            subprocess.run(["rclone", "copy", GDRIVE_STUDIO_BASE_TAR, str(dl_dir)], check=True)
+            shutil.copy2(dl_dir / "tamil_lyric_studio_base.tar.gz", base_tar)
+        subprocess.run(f"tar -xzf {base_tar} -C {studio_work}", shell=True, check=True)
+        subprocess.run("npm ci --prefer-offline --no-audit", cwd=str(studio_work), shell=True, check=True)
+
+    # Copy episode assets into studio_work/public
+    for rel_item in (tl["audioFile"], tl["spectrumFile"], tl["shotsFolder"]):
+        src_p = STUDIO_PUB / rel_item
+        dst_p = studio_work / "public" / rel_item
+        if src_p.is_dir():
+            shutil.rmtree(dst_p, ignore_errors=True)
+            shutil.copytree(src_p, dst_p)
+        else:
+            dst_p.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src_p, dst_p)
+
+    props_path = studio_work / "props.json"
+    props_path.write_text(
+        json.dumps(
+            {
+                "titlePillText": tl["titlePillText"],
+                "audioFile": tl["audioFile"],
+                "spectrumFile": tl["spectrumFile"],
+                "shotsFolder": tl["shotsFolder"],
+                "fontFamily": "Noto Sans Tamil",
+                "shots": tl["shots"],
+                "captions": tl["captions"],
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
+    proof_local = day_dir / f"Margazhi_Day{dnum:02d}_Colab_Tamil_Proof.png"
+    subprocess.run(
+        f"./node_modules/.bin/remotion still TamilDailyLifeDynamic {proof_local} --props={props_path} --frame=300 --gl=swangle",
+        cwd=str(studio_work),
+        shell=True,
+        check=True,
+    )
+    assert proof_local.exists(), "Runner Tamil proof still missing!"
+    if proof_only:
+        return proof_local
+
+    raw_out = Path(f"/tmp/margazhi_day{dnum:02d}_raw_out.mp4")
+    raw_out.unlink(missing_ok=True)
+    conc = max(2, min(4, os.cpu_count() or 4))
+    print(f"🎬 [Runner CPU Fallback] Rendering Day {dnum:02d} via Remotion (concurrency={conc})...")
+    subprocess.run(
+        f"./node_modules/.bin/remotion render TamilDailyLifeDynamic {raw_out} --props={props_path} --gl=swangle --concurrency={conc}",
+        cwd=str(studio_work),
+        shell=True,
+        check=True,
+    )
+    assert raw_out.exists() and raw_out.stat().st_size > 5_000_000, "Runner Remotion output MP4 missing!"
+
+    final_mp4 = day_dir / f"Margazhi_Day{dnum:02d}_{day_entry['date_iso']}_Master_1080p.mp4"
+    subprocess.run(
+        [
+            "ffmpeg", "-y",
+            "-i", str(raw_out),
+            "-i", str(studio_work / "public" / tl["audioFile"]),
+            "-map", "0:v:0", "-map", "1:a:0",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
+            "-movflags", "+faststart",
+            str(final_mp4),
+        ],
+        check=True,
+    )
+    raw_out.unlink(missing_ok=True)
+    prepend_random_logo_intro(final_mp4)
+    print(f"✅ [Master MP4 Day {dnum:02d} (Runner CPU Fallback)] {final_mp4} ({final_mp4.stat().st_size / 1e6:.2f} MB)")
+    return final_mp4
+
+
 def schedule_day_on_youtube_0430_ist(day_entry: dict, video_mp4: Path, thumb_jpg: Path) -> dict:
     """Upload & schedule Margazhi episode strictly at 04:30 AM IST (23:00:00Z previous UTC evening) on @guru-kula-desam."""
     from google.auth.transport.requests import Request
@@ -1482,14 +1587,23 @@ def main() -> None:
                     )
                     return
 
-                final_mp4 = render_day_on_colab_gpu(
-                    d_entry,
-                    timeline_path,
-                    gpu_tier=args.gpu,
-                    session_id_override=args.session_id,
-                    proof_only=False,
-                    keep_session=False,
-                )
+                used_cpu_fallback = False
+                try:
+                    final_mp4 = render_day_on_colab_gpu(
+                        d_entry,
+                        timeline_path,
+                        gpu_tier=args.gpu,
+                        session_id_override=args.session_id,
+                        proof_only=False,
+                        keep_session=False,
+                    )
+                except Exception as colab_exc:
+                    if os.environ.get("GITHUB_ACTIONS") == "true":
+                        print(f"⚠️ [Colab GPU Unavailable: {colab_exc}] Falling back to Cloud GitHub Runner CPU Remotion render for Day {dnum:02d}...")
+                        final_mp4 = render_day_on_runner_cpu(d_entry, timeline_path, proof_only=False)
+                        used_cpu_fallback = True
+                    else:
+                        raise
                 # Stage rendered Master MP4 & timeline immediately to Google Drive so we never re-render
                 subprocess.run(
                     ["rclone", "copy", str(day_dir), f"{GDRIVE_MARGAZHI_ROOT}/day_{dnum:02d}_{d_entry['date_iso']}"],
@@ -1503,6 +1617,9 @@ def main() -> None:
                     check=True,
                 )
                 completed_in_run += 1
+                if locals().get("used_cpu_fallback"):
+                    print("⏹️ Completed 1 episode via Cloud Runner CPU fallback within job timeout budget; remaining days queued for next 6h tick.")
+                    break
             except RuntimeError as qe:
                 if "exhausted daily insert quota" in str(qe):
                     print(f"⚠️ [YouTube Daily Insert Quota Reached on Day {dnum:02d}] MP4 safely staged on Drive; resuming next quota window.")
