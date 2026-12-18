@@ -275,16 +275,56 @@ def main() -> None:
             )
             if not (r_existing.returncode == 0 and local_mp4.exists() and local_mp4.stat().st_size > 10_000_000):
                 job_spec = f"{ep_dir}:{out_name}"
-                run_cmd(
-                    [sys.executable, str(TEMPLE_TOOLS_DIR / "render_temple_v4_colab.py"), "--stage", "proof", "--job", job_spec],
-                    f"Ep{ep_num:02d} Colab Proof",
-                    env=child_env,
-                )
-                run_cmd(
-                    [sys.executable, str(TEMPLE_TOOLS_DIR / "render_temple_v4_colab.py"), "--stage", "render", "--job", job_spec],
-                    f"Ep{ep_num:02d} Colab Render + Logo Intro",
-                    env=child_env,
-                )
+                try:
+                    run_cmd(
+                        [sys.executable, str(TEMPLE_TOOLS_DIR / "render_temple_v4_colab.py"), "--stage", "proof", "--job", job_spec],
+                        f"Ep{ep_num:02d} Colab Proof",
+                        env=child_env,
+                    )
+                    run_cmd(
+                        [sys.executable, str(TEMPLE_TOOLS_DIR / "render_temple_v4_colab.py"), "--stage", "render", "--job", job_spec],
+                        f"Ep{ep_num:02d} Colab Render + Logo Intro",
+                        env=child_env,
+                    )
+                except Exception as colab_exc:
+                    print(
+                        f"[Temple Cloud Fallback] Colab GPU unavailable ({colab_exc}); falling back to runner CPU libx264 rendering for Ep{ep_num:02d}...",
+                        flush=True,
+                    )
+                    from gkd_logo_intro import prepend_random_logo_intro
+                    work_v4 = ep_dir / "work_stickman_v4"
+                    stage_cpu = Path(f"/tmp/ep{ep_num:02d}_temple_cpu_work")
+                    shutil.rmtree(stage_cpu, ignore_errors=True)
+                    stage_cpu.mkdir(parents=True)
+                    try:
+                        shutil.copy2(work_v4 / "manifest_stickman_v4.json", stage_cpu / "manifest_stickman_v4.json")
+                        shutil.copy2(work_v4 / "spectrum_30fps.bin", stage_cpu / "spectrum_30fps.bin")
+                        shutil.copy2(work_v4 / "me_flow_circle_badge.png", stage_cpu / "me_flow_circle_badge.png")
+                        flac = work_v4 / "master_shishyanpro_v4_full.flac"
+                        shutil.copy2(
+                            flac if flac.exists() else (work_v4 / "master_shishyanpro_v4_full.wav"),
+                            stage_cpu / (flac.name if flac.exists() else "master_shishyanpro_v4_full.wav"),
+                        )
+                        shutil.copytree(ep_dir / "assets", stage_cpu / "assets")
+                        shutil.copytree(ep_dir / "fonts", stage_cpu / "fonts")
+                        shutil.copy2(ep_dir / "GuruKulaDesam.png", stage_cpu / "GuruKulaDesam.png")
+                        workers = max(3, os.cpu_count() or 4)
+                        run_cmd(
+                            [
+                                sys.executable,
+                                "-u",
+                                str(TOOLS_DIR / "remote_temple_v4_worker.py"),
+                                "--work-dir", str(stage_cpu),
+                                "--out-mp4", str(local_mp4),
+                                "--workers", str(workers),
+                            ],
+                            f"Ep{ep_num:02d} Runner CPU Fallback Render",
+                            env=child_env,
+                        )
+                        assert local_mp4.exists() and local_mp4.stat().st_size > 10_000_000, f"CPU fallback output invalid: {local_mp4}"
+                        prepend_random_logo_intro(local_mp4)
+                    finally:
+                        shutil.rmtree(stage_cpu, ignore_errors=True)
                 run_cmd(
                     ["rclone", "copy", str(local_mp4), f"{DRIVE_EPISODES_ROOT}/{drive_folder}/"],
                     f"Ep{ep_num:02d} Upload Master MP4 to Drive",
