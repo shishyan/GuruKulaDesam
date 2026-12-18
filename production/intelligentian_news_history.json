@@ -20,7 +20,8 @@
     "22076d83911d669a",
     "e343c993f33c8972",
     "53110a43af76e341",
-    "73094deb6436312d"
+    "73094deb6436312d",
+    "328974a0a156fa8d"
   ],
   "urls": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
@@ -42,7 +43,8 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmxNckROMlBaQ05qNHAwUTlKbi1paHFCQmd0VXFUblg3OUZCak9CSElwWHZWdWNDWGVCUDhPeG00UjJqei1yNXQybmxBUkNHdFoyVGNDTVhpM3BfNXhZZWR0dFlCcm5BVlVfNy1URFdYay1ETks1SFk3dU5YNFN6SW9PSV9fOFZZSVlQQnZVVzZGVFAtYXhuaDB6ajA?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4ZE5kNDZwOE9RQkIxWUJHLVZCTTg4Zkd0Q3lHaDRNcWFVM1E1Q2YzVmtjbTdvdkhMQnhVcE9mem5fc2FCMlZ0U3Q5aVg0RlJXSDNOeFpiTlJjSVFpSzFRRDhXSFNpTWJucEhfQ2oyUGhFQlJpTFE?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyNjhRbHVrYlZsbm45dU1iQmtVR19PXzNrSjFVQ1JtY2lzY2cwakQzaEZQdnlEYTF4WkJReTdKN1o5SFZlclhZamRVVTZJVU16TUctdkpCcVBHMjFlUngzZmJ1TDNtWnliek9v?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kcTZkUHZGWlljSzZoR1Zkci1aTm94OTMwTFlqb1I4UVQ2a2FUZWlaUWljMkNpY1A4LVBKUUREQ3hnZmRfNXowNXRlblJ5ZGtSVUoxdFdPLXRkejNxTmd4UmxSTzBrMTEyZHVLckR6VFpGNFBiOWxmamZfaFQ?oc=5"
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kcTZkUHZGWlljSzZoR1Zkci1aTm94OTMwTFlqb1I4UVQ2a2FUZWlaUWljMkNpY1A4LVBKUUREQ3hnZmRfNXowNXRlblJ5ZGtSVUoxdFdPLXRkejNxTmd4UmxSTzBrMTEyZHVLckR6VFpGNFBiOWxmamZfaFQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPazcwdW52MWJ3eEVSWkpxX2RwTzFDWVMtcWI0MmJreU9rUTlKRlROUFVYUGFZTkgtWHRqdTJUaW03cFZiRnRJY0ZCdjJHZmFMaHR5elVUeFJiTjZCaWNLWnFPUnJrRkkwOGo4ZXJrRUtUTmFWVnU1TEFjY3E4WXJ4d25Tai1ydnBHTmNSWGJFUGw?oc=5"
   ],
   "stories": [
     {
@@ -244,6 +246,16 @@
       "publishedAt": "2026-12-17T08:02:41+00:00",
       "harvestedAt": "2026-12-17T08:46:54.955072+00:00",
       "fingerprint": "73094deb6436312d"
+    },
+    {
+      "episodeId": "NEWS_20261218_NVIDIA_Nvidia_s_Torch_TensorRT_RTX_cuts_FLUX_",
+      "company": "NVIDIA",
+      "title": "Nvidia's Torch-TensorRT-RTX cuts FLUX latency up to 3.3x on Blackwell",
+      "publisher": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPazcwdW52MWJ3eEVSWkpxX2RwTzFDWVMtcWI0MmJreU9rUTlKRlROUFVYUGFZTkgtWHRqdTJUaW03cFZiRnRJY0ZCdjJHZmFMaHR5elVUeFJiTjZCaWNLWnFPUnJrRkkwOGo4ZXJrRUtUTmFWVnU1TEFjY3E4WXJ4d25Tai1ydnBHTmNSWGJFUGw?oc=5",
+      "publishedAt": "2026-12-17T18:24:58+00:00",
+      "harvestedAt": "2026-12-18T08:41:39.549592+00:00",
+      "fingerprint": "328974a0a156fa8d"
     }
   ]
 }
