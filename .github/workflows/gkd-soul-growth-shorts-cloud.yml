@@ -85,7 +85,7 @@ jobs:
           git config user.email "actions@github.com"
           git add production/soul_growth_shorts_registry.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git pull --rebase origin master
             git commit -m "chore(soul-shorts): update cloud registry [skip ci]"
+            git pull --rebase --autostash origin master || true
             git push origin HEAD:master
           fi
