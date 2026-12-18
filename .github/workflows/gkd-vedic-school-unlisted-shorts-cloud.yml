@@ -85,7 +85,7 @@ jobs:
           git config user.email "actions@github.com"
           git add production/gkd_vedic_school_unlisted_shorts_registry.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git pull --rebase origin master
             git commit -m "chore(vedic-school): update 30 Unlisted Shorts cloud registry [skip ci]"
+            git pull --rebase --autostash origin master || true
             git push origin HEAD:master
           fi
