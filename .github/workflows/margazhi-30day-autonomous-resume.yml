@@ -52,10 +52,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install rclone, FFmpeg (with librubberband), Audio DSP & Colab CLI Dependencies
+      - name: Set up Node.js 22 (for Remotion runner CPU fallback when Colab GPU CUs are depleted)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install rclone, FFmpeg (with librubberband), Tamil Fonts, Chromium Libs & Colab CLI Dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq rclone ffmpeg libsndfile1 rubberband-cli
+          sudo apt-get install -y -qq rclone ffmpeg libsndfile1 rubberband-cli fonts-noto-core fonts-taml fonts-indic fonts-deva fontconfig libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpangocairo-1.0-0 libxshmfence1
+          sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2 || true
+          fc-cache -f
           python -m pip install --upgrade pip
           pip install -q \
             google-colab-cli \
@@ -92,7 +99,7 @@ jobs:
           if [ -n "$COLAB_ADC_JSON" ]; then
             printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
             chmod 600 ~/.config/colab-cli/adc.json
-            GOOGLE_APPLICATION_CREDENTIALS="$HOME/.config/colab-cli/adc.json" colab --auth adc sessions
+            GOOGLE_APPLICATION_CREDENTIALS="$HOME/.config/colab-cli/adc.json" colab --auth adc sessions || true
           fi
 
       - name: Autonomous Margazhi Resume (ElevenLabs eleven_v4 Check -> Colab GPU Render -> 04:30 AM IST Schedule)
