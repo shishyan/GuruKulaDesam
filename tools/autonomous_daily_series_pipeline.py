@@ -372,10 +372,77 @@ def provision_colab_session() -> tuple[str, list[str]]:
     raise RuntimeError("Failed to provision healthy Colab GPU session.")
 
 
-def render_episodes_on_colab(jobs: list[dict[str, Any]]) -> None:
+def render_single_episode_locally_cpu(job: dict[str, Any]) -> Path:
+    """Fallback local runner CPU renderer (`libx264`) using `remote_temple_v4_worker.py` when Colab GPU CUs are depleted."""
+    ep_dir: Path = job["ep_dir"]
+    out_name: str = job["master_name"]
+    slug: str = ep_dir.name
+    work_v4 = ep_dir / "work_stickman_v4"
+
+    stage = Path(f"/tmp/{slug}_cpu_work")
+    if stage.exists():
+        shutil.rmtree(stage)
+    stage.mkdir(parents=True)
+    try:
+        shutil.copy2(work_v4 / "manifest_stickman_v4.json", stage / "manifest_stickman_v4.json")
+        shutil.copy2(work_v4 / "spectrum_30fps.bin", stage / "spectrum_30fps.bin")
+        shutil.copy2(work_v4 / "me_flow_circle_badge.png", stage / "me_flow_circle_badge.png")
+        flac = work_v4 / "master_shishyanpro_v4_full.flac"
+        shutil.copy2(
+            flac if flac.exists() else (work_v4 / "master_shishyanpro_v4_full.wav"),
+            stage / (flac.name if flac.exists() else "master_shishyanpro_v4_full.wav"),
+        )
+        shutil.copytree(ep_dir / "assets", stage / "assets")
+        shutil.copytree(ep_dir / "fonts", stage / "fonts")
+        shutil.copy2(ep_dir / "GuruKulaDesam.png", stage / "GuruKulaDesam.png")
+
+        local_mp4 = ep_dir / out_name
+        workers = max(3, os.cpu_count() or 4)
+        print(f"[Local CPU Fallback] Rendering {slug} -> {local_mp4.name} via libx264 (workers={workers})...", flush=True)
+        subprocess.run(
+            [
+                sys.executable,
+                "-u",
+                str(TOOLS_DIR / "remote_temple_v4_worker.py"),
+                "--work-dir",
+                str(stage),
+                "--out-mp4",
+                str(local_mp4),
+                "--workers",
+                str(workers),
+            ],
+            check=True,
+        )
+        assert local_mp4.exists() and local_mp4.stat().st_size > 5_000_000, f"Local CPU render output invalid: {local_mp4}"
+        prepend_random_logo_intro(local_mp4)
+        return local_mp4
+    finally:
+        shutil.rmtree(stage, ignore_errors=True)
+
+
+def render_episodes_on_colab(jobs: list[dict[str, Any]]) -> list[dict[str, Any]]:
     if not jobs:
-        return
-    sid, _ = provision_colab_session()
+        return []
+    try:
+        sid, _ = provision_colab_session()
+    except Exception as exc:
+        print(
+            f"[Colab Fallback] Colab GPU unavailable ({exc}); falling back to local runner CPU rendering (up to 2 episodes this run within budget).",
+            flush=True,
+        )
+        rendered: list[dict[str, Any]] = []
+        t_start = time.time()
+        for idx, job in enumerate(jobs):
+            # Ensure at least 20 minutes remaining before starting another local CPU episode render
+            if idx > 0 and (time.time() - t_start) > 2400:
+                print("[Local CPU Fallback] Time budget threshold reached; remaining queued episodes will render on next scheduled tick.", flush=True)
+                break
+            render_single_episode_locally_cpu(job)
+            rendered.append(job)
+            if len(rendered) >= 2:
+                break
+        return rendered
+
     try:
         setup_py = Path("/tmp/_cloud_v4_setup.py")
         setup_py.write_text(REMOTE_FONT_AND_DEPS_SCRIPT, encoding="utf-8")
@@ -505,6 +572,7 @@ print(f"SPLIT_META:{{sz}}:{{h.hexdigest()}}:{{','.join(sorted(glob.glob('/conten
                 encoding="utf-8",
             )
             run_colab(["exec", "-s", sid, "-f", str(clean_py), "--timeout", "60"], timeout_s=80, check=False)
+        return jobs
     finally:
         if sid not in PROTECTED_SESSIONS:
             print(f"[Colab Cleanup] Stopping our temporary session {sid}...", flush=True)
@@ -703,9 +771,9 @@ def main() -> None:
         print("[Autonomous Pipeline] 0 prepared jobs for Colab; exiting cleanly.", flush=True)
         return
 
-    render_episodes_on_colab(prepared_jobs)
+    rendered_jobs = render_episodes_on_colab(prepared_jobs)
 
-    for it in prepared_jobs:
+    for it in rendered_jobs:
         ep_dir: Path = it["ep_dir"]
         mp4_path = ep_dir / it["master_name"]
         thumb_path = it["thumb_path"]
