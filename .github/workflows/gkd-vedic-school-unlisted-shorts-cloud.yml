@@ -1,0 +1,91 @@
+name: GuruKulaDesam Vedic School 30 Unlisted Shorts Cloud Drip
+
+on:
+  schedule:
+    # Runs every 6 hours to automatically upload remaining Unlisted Shorts (11-30) from Google Drive
+    # to UCa__K3o4A0K-dkypxsrWcCg as soon as YouTube's 24h Standard-tier upload window resets.
+    - cron: '20 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      max_uploads:
+        description: 'Max Unlisted Shorts to upload in this run'
+        required: false
+        default: '12'
+        type: string
+      dry_run:
+        description: 'Dry-run queue check without uploading (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gkd-vedic-school-unlisted-shorts-cloud
+  cancel-in-progress: false
+
+jobs:
+  upload_unlisted_shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install rclone, YouTube API Client & Headless Playwright Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+          python -m pip install --upgrade pip -q
+          pip install -q google-api-python-client google-auth-oauthlib google-auth-httplib2 playwright
+          playwright install --with-deps chromium
+
+      - name: Restore rclone Drive Config & Studio Session Cookie
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          GKD_VEDIC_SCHOOL_OAUTH_TOKEN: ${{ secrets.GKD_VEDIC_SCHOOL_OAUTH_TOKEN }}
+          GKD_VEDIC_SCHOOL_YT_STORAGE_STATE_B64: ${{ secrets.GKD_VEDIC_SCHOOL_YT_STORAGE_STATE_B64 }}
+        run: |
+          mkdir -p data/credentials ~/.config/rclone
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$GKD_VEDIC_SCHOOL_OAUTH_TOKEN" ]; then
+            printf "%s" "$GKD_VEDIC_SCHOOL_OAUTH_TOKEN" > data/credentials/token_gkd_vedic_school.json
+          fi
+          if [ -n "$GKD_VEDIC_SCHOOL_YT_STORAGE_STATE_B64" ]; then
+            python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["GKD_VEDIC_SCHOOL_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/gkd_vedic_school_storage_state.json","wb").write(raw); print("Restored /tmp/gkd_vedic_school_storage_state.json:", len(raw), "bytes")'
+          fi
+
+      - name: Run Cloud-Autonomous Unlisted Shorts Drip Uploader
+        run: |
+          EXTRA=""
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            EXTRA="--dry-run"
+          fi
+          python tools/gkd_vedic_school_unlisted_shorts_cloud_drip.py \
+            --max-uploads "${{ github.event.inputs.max_uploads || '12' }}" \
+            --cred-dir data/credentials \
+            --registry production/gkd_vedic_school_unlisted_shorts_registry.json \
+            --storage-state /tmp/gkd_vedic_school_storage_state.json \
+            $EXTRA
+
+      - name: Commit & Push Updated Unlisted Shorts Registry
+        run: |
+          git config user.name "Guru Kula Desam Cloud Bot"
+          git config user.email "actions@github.com"
+          git add production/gkd_vedic_school_unlisted_shorts_registry.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git pull --rebase origin master
+            git commit -m "chore(vedic-school): update 30 Unlisted Shorts cloud registry [skip ci]"
+            git push origin HEAD:master
+          fi
