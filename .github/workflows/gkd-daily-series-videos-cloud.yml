@@ -64,7 +64,8 @@ jobs:
       - name: Install rclone, FFmpeg (rubberband), Tamil Fonts & Python Stack
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq rclone ffmpeg libsndfile1 rubberband-cli fonts-noto-core fonts-taml libraqm0
+          sudo apt-get install -y -qq rclone ffmpeg libsndfile1 rubberband-cli fonts-noto-core fonts-taml fonts-dejavu-core fontconfig libraqm0
+          fc-cache -f
           python -m pip install --upgrade pip -q
           pip install -q \
             google-colab-cli \
@@ -75,6 +76,7 @@ jobs:
             soundfile \
             scipy \
             numpy \
+            opencv-python-headless \
             Pillow \
             requests \
             playwright
