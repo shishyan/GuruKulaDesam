@@ -118,24 +118,25 @@ ALL_30_SCHEDULE = [
 ]
 
 
-def load_elevenlabs_key() -> str:
-    for k in ("ELEVENLABS_API_KEY", "ELEVENLABS_FALLBACK_API_KEY"):
-        if os.environ.get(k):
-            return os.environ[k].strip()
-    raise RuntimeError("Missing ELEVENLABS_API_KEY")
-
-
-def check_elevenlabs_quota(api_key: str, min_chars: int = 2500) -> bool:
-    try:
-        req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": api_key})
-        with urllib.request.urlopen(req, timeout=15) as r:
-            sub = json.loads(r.read().decode("utf-8"))
-        rem = int(sub.get("character_limit", 0)) - int(sub.get("character_count", 0))
-        print(f"[ElevenLabs] Remaining chars: {rem}", flush=True)
-        return rem >= min_chars
-    except Exception as exc:
-        print(f"[ElevenLabs] Quota check failed: {exc}", flush=True)
-        return False
+def load_elevenlabs_key(min_chars: int = 2500) -> tuple[str, int]:
+    best_k, best_rem = "", -1
+    for kname in ("ELEVENLABS_API_KEY", "ELEVENLABS_FALLBACK_API_KEY"):
+        k = os.environ.get(kname, "").strip()
+        if not k:
+            continue
+        try:
+            req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": k})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                sub = json.loads(r.read().decode("utf-8"))
+            rem = int(sub.get("character_limit", 0)) - int(sub.get("character_count", 0))
+            print(f"[ElevenLabs] {kname} remaining chars: {rem}", flush=True)
+            if rem > best_rem:
+                best_k, best_rem = k, rem
+        except Exception as exc:
+            print(f"[ElevenLabs] {kname} check failed: {exc}", flush=True)
+    if not best_k:
+        raise RuntimeError("Missing valid ELEVENLABS_API_KEY")
+    return best_k, best_rem
 
 
 def get_oauth_clients() -> list[tuple[str, Any]]:
@@ -237,21 +238,32 @@ def main() -> None:
             print(f"[Dry-Run] Loaded {len(ALL_30_SCHEDULE)} schedule slots; {len(reg.get('episodes', {}))} in registry.", flush=True)
             clients = get_oauth_clients()
             print(f"[Dry-Run] Active OAuth clients: {[c[0] for c in clients]}", flush=True)
+            load_elevenlabs_key()
             return
 
         clients = get_oauth_clients()
         now_ist = datetime.datetime.now(IST)
+        now_utc = datetime.datetime.now(datetime.timezone.utc)
 
         # Phase A: Reschedule existing scheduled videos to 1 GuruKulaDesam + 1 Lotus daily pairs
         for code, _, _, target_ist, _ in ALL_30_SCHEDULE:
             ep = reg["episodes"].get(code)
             if not ep or ep.get("status") != "SCHEDULED" or not ep.get("video_id"):
                 continue
+            existing_utc_str = ep.get("publish_at_utc", "")
+            if existing_utc_str:
+                try:
+                    if datetime.datetime.fromisoformat(existing_utc_str.replace("Z", "+00:00")) <= now_utc:
+                        ep["status"] = "PUBLISHED"
+                        save_merged_registry(reg)
+                        continue
+                except Exception:
+                    pass
             target_dt = datetime.datetime.fromisoformat(target_ist)
             if target_dt < now_ist + datetime.timedelta(minutes=30):
                 target_dt = now_ist + datetime.timedelta(minutes=35)
             target_utc = target_dt.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            if ep.get("publish_at_utc") == target_utc:
+            if existing_utc_str == target_utc:
                 continue
             vid = ep["video_id"]
             for tname, yt in clients:
@@ -306,10 +318,12 @@ def main() -> None:
                     break
 
         if to_render:
-            api_key = load_elevenlabs_key()
-            if not check_elevenlabs_quota(api_key, min_chars=2500 * len(to_render)):
-                print("[Standby] ElevenLabs quota low; exiting cleanly.", flush=True)
-                return
+            api_key, rem_chars = load_elevenlabs_key()
+            if rem_chars < 2500 * len(to_render):
+                print(f"[Standby] ElevenLabs quota low ({rem_chars} chars); skipping render.", flush=True)
+                to_render = []
+
+        if to_render:
 
             WORK_ROOT.mkdir(parents=True, exist_ok=True)
             cues = ensure_cloud_cues(WORK_ROOT / "cues")
@@ -372,9 +386,10 @@ def main() -> None:
             # Render on Colab
             sid = ""
             for gpu_arg in (["--gpu", "l4"], ["--gpu", "t4"], []):
-                out_s = subprocess.run(["colab", "new", *gpu_arg], capture_output=True, text=True).stdout
+                res_c = subprocess.run(["colab", "new", *gpu_arg], capture_output=True, text=True)
+                out_s = (res_c.stdout or "") + "\n" + (res_c.stderr or "")
                 m = re.search(r"Creating session '([^']+)'", out_s)
-                if m:
+                if m and "Session READY" in out_s:
                     sid = m.group(1)
                     break
             assert sid, "Could not allocate Colab session"
@@ -402,6 +417,61 @@ def main() -> None:
                     save_merged_registry(reg)
             finally:
                 subprocess.run(["colab", "stop", "-s", sid], check=False)
+
+        # Phase D: Schedule any Drive-ready unscheduled MP4s onto @guru-kula-desam
+        drive_files = set(subprocess.check_output(["rclone", "lsf", DRIVE_RENDERED], text=True).splitlines())
+        out_dir = WORK_ROOT / "rendered"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        now_ist = datetime.datetime.now(IST)
+        for code, fname, ep_num, target_ist, out_mp4 in ALL_30_SCHEDULE:
+            ep = reg["episodes"].get(code, {})
+            if ep.get("status") in ("SCHEDULED", "PUBLISHED") and ep.get("video_id"):
+                continue
+            if out_mp4 not in drive_files:
+                continue
+            local_mp4 = out_dir / out_mp4
+            if not local_mp4.exists():
+                subprocess.run(["rclone", "copyto", f"{DRIVE_RENDERED}/{out_mp4}", str(local_mp4)], check=True)
+            meta = parse_episode_meta(SCRIPTS_DIR / fname, ep_num)
+            title = meta["yt_title"][:98]
+            if "#Shorts" not in title:
+                title = (title[:90] + " #Shorts").strip()
+            desc = meta["yt_description"].strip() + "\n\n#Shorts #குருகுலதேசம் #GuruKulaDesam"
+            target_dt = datetime.datetime.fromisoformat(target_ist)
+            if target_dt < now_ist + datetime.timedelta(minutes=30):
+                target_dt = now_ist + datetime.timedelta(minutes=35)
+            utc_iso = target_dt.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            uploaded = False
+            for tname, yt in clients:
+                try:
+                    body = {
+                        "snippet": {"title": title, "description": desc, "tags": meta["tags"][:15], "categoryId": "27", "defaultLanguage": "ta", "defaultAudioLanguage": "ta"},
+                        "status": {"privacyStatus": "private", "publishAt": utc_iso, "selfDeclaredMadeForKids": False},
+                    }
+                    media = MediaFileUpload(str(local_mp4), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
+                    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+                    resp = None
+                    while resp is None:
+                        _, resp = req.next_chunk()
+                    vid = resp["id"]
+                    ep["video_id"] = vid
+                    ep["youtube_url"] = f"https://youtube.com/shorts/{vid}"
+                    ep["publish_date_ist"] = target_dt.isoformat(timespec="seconds")
+                    ep["publish_at_utc"] = utc_iso
+                    ep["status"] = "SCHEDULED"
+                    ep["token_used"] = tname
+                    reg["episodes"][code] = ep
+                    save_merged_registry(reg)
+                    print(f"[Phase D] SCHEDULED {code} via {tname}: {ep['youtube_url']} @ {ep['publish_date_ist']}", flush=True)
+                    uploaded = True
+                    break
+                except HttpError as he:
+                    if any(k in str(he) for k in ("quotaExceeded", "uploadLimitExceeded")):
+                        continue
+                    raise
+            if not uploaded:
+                print(f"[Phase D] Quota/limit reached at {code}; remaining MP4s stay safe on Drive.", flush=True)
+                break
 
 
 if __name__ == "__main__":
