@@ -1325,18 +1325,22 @@ def schedule_day_on_youtube_0430_ist(day_entry: dict, video_mp4: Path, thumb_jpg
     for tp in TOKEN_CANDIDATES:
         if not tp.exists():
             continue
-        creds = Credentials.from_authorized_user_file(str(tp))
-        if creds.expired and creds.refresh_token:
-            creds.refresh(Request())
-            tp.write_text(creds.to_json(), encoding="utf-8")
-        yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
-        ch = yt.channels().list(part="id,snippet", mine=True).execute()
-        items = ch.get("items", [])
-        if items and items[0]["id"] == EXPECTED_CHANNEL_ID:
-            clients.append((tp.name, yt))
+        try:
+            creds = Credentials.from_authorized_user_file(str(tp))
+            if creds.expired and creds.refresh_token:
+                creds.refresh(Request())
+                tp.write_text(creds.to_json(), encoding="utf-8")
+            yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+            ch = yt.channels().list(part="id,snippet", mine=True).execute()
+            items = ch.get("items", [])
+            if items and items[0]["id"] == EXPECTED_CHANNEL_ID:
+                clients.append((tp.name, yt))
+        except Exception as exc:
+            print(f"  ⚠️ Token candidate {tp.name} skipped: {exc}")
+            continue
 
     if not clients:
-        raise RuntimeError(f"No valid OAuth token found for {EXPECTED_CHANNEL_ID}")
+        raise RuntimeError(f"All YouTube OAuth projects exhausted daily insert quota or no valid OAuth token found for {EXPECTED_CHANNEL_ID}")
 
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     sched_pub_dt = datetime.datetime.strptime(yt_meta["publishAt"], "%Y-%m-%dT%H:%M:%SZ").replace(
@@ -1625,9 +1629,10 @@ def main() -> None:
                 if locals().get("used_cpu_fallback"):
                     print("⏹️ Completed 1 episode via Cloud Runner CPU fallback within job timeout budget; remaining days queued for next 6h tick.")
                     break
-            except RuntimeError as qe:
-                if "exhausted daily insert quota" in str(qe):
-                    print(f"⚠️ [YouTube Daily Insert Quota Reached on Day {dnum:02d}] MP4 safely staged on Drive; resuming next quota window.")
+            except Exception as qe:
+                err_str = str(qe).lower()
+                if "quota" in err_str or "exhausted daily insert quota" in err_str:
+                    print(f"⚠️ [YouTube Daily Insert Quota Reached on Day {dnum:02d}] MP4 safely staged on Drive; resuming next quota window ({qe}).")
                     break
                 raise
         return
