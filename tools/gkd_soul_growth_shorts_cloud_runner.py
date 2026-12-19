@@ -157,7 +157,8 @@ def build_dynamic_schedule(mf: dict[str, Any]) -> list[tuple[str, str, int, str,
                 else:
                     target_ist = f"{PINNED_EP1_DATES[code]}T{hhmm}:00+05:30"
             else:
-                day_dt = base_ep2 + datetime.timedelta(days=ep_num - 2)
+                offset = (ep_num - 1) if s_num in (3, 4, 7) else (ep_num - 2)
+                day_dt = base_ep2 + datetime.timedelta(days=offset)
                 target_ist = f"{day_dt.isoformat()}T{hhmm}:00+05:30"
             items.append((code, fname, ep_num, target_ist, out_mp4, v_role))
     items.sort(key=lambda x: (x[3], x[0]))
