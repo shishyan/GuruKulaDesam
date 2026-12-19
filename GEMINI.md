@@ -18,11 +18,32 @@
 - Prioritize native accessibility tree interaction (`snapshot`, `find`, `get`, `is`, semantic `click`, `type`, `press`) using stable `@ref` IDs over blind visual pixel coordinate guessing.
 - Run `agent-desktop skills get desktop` or `agent-desktop skills get platform` when operating desktop applications.
 
-### 1.4 Mandatory Cloud GPU Rendering & Whisper Policy — Colab CLI (`colab`)
+### 1.4 Mandatory Cloud GPU Rendering & Whisper Policy — Colab CLI (`colab` 7-Account 15-Session Pool)
 - **Zero Local Master Video Renders & Zero Local Whisper**: Never run full video rendering jobs (`remotion render`, long FFmpeg master compositions, etc.) or Whisper/forced-alignment transcription locally on the workstation. Local workstation resources are strictly reserved for code alignment, script checks, and sub-second test stills (`remotion still ... --gl=angle`).
-- **Colab CLI for All Video Renders & Whisper**: Dispatch all video rendering and all Whisper / forced-alignment tasks to cloud GPU instances via Colab CLI (`colab` / `/home/shishyan/GuruKulaDesam_Local/.venv/bin/colab`).
+- **Colab CLI for All Video Renders & Whisper**: Dispatch all video rendering and all Whisper / forced-alignment tasks to cloud GPU/VM instances via Colab CLI (`colab` / `/home/shishyan/GuruKulaDesam_Local/.venv/bin/colab`).
+- **7-Account `15`-Concurrent Colab GPU/CPU Pool & Automatic Rotation (`~/.config/colab-cli/accounts/<account>_adc.json`)**:
+  - All **7 signed-in Google accounts** are enrolled in `~/.config/colab-cli/accounts/` (`0700` vault) with isolated `--auth adc --config ~/.config/colab-cli/accounts/<account>_sessions.json` state files, providing **`15` concurrent Colab VMs (`7 GPUs + 8 High-RAM CPUs`)** and **`~4,715+` paid Compute Units + `3` `$0` Free-Tier GPUs**:
+    1. **4 Paid Accounts (`12` slots = `4 × 3` sessions: `1 GPU` [`g4`/`l4`/`a100`/`t4`] + `2 High-RAM CPU` VMs per account)**:
+       - **`nagaraj957`** (`nagaraj957@gmail.com` — Ultra, `3` slots)
+       - **`sashanaga`** (`sashanaga@gmail.com` — Ultra, `3` slots)
+       - **`shishyan`** (`shishyan@gmail.com` — Ultra, `3` slots)
+       - **`gurukuladesam`** (`gurukuladesam@gmail.com` — Pro/Ultra, `3` slots)
+    2. **3 Free-Tier Accounts (`3` slots = `3 × 1` session: `1 Free T4 GPU` [`gpu-t4-s-ft`, `$0` CU] with `CPU` fallback per account)**:
+       - **`influenzian`** (`influenzian@gmail.com` — Free Tier, `1` slot: `colab new --gpu t4` -> `colab new`)
+       - **`karmicgenie`** (`karmicgenieshow@gmail.com` — Free Tier, `1` slot: `colab new --gpu t4` -> `colab new`)
+       - **`lotusnaga`** (`lotusnaga@gmail.com` — Free Tier, `1` slot: `colab new --gpu t4` -> `colab new`)
+  - **Multi-Account Rotation Command Pattern**:
+    ```bash
+    GOOGLE_APPLICATION_CREDENTIALS=~/.config/colab-cli/accounts/<account>_adc.json \
+      /home/shishyan/GuruKulaDesam_Local/.venv/bin/colab --auth adc \
+      --config ~/.config/colab-cli/accounts/<account>_sessions.json <sessions|usage|new|upload|exec|download|stop> ...
+    ```
+  - **Slot-Selection Priority**: Always check `colab --auth adc --config <acct>_sessions.json sessions` across the 7-account pool first:
+    1. Claim **`0`-active accounts first** (`0/<cap>`) so every job gets a primary **hardware GPU (`G4` -> `L4` -> `T4` -> `A100` on Paid; Free `T4` on Free Tier)** before spilling into secondary CPU slots.
+    2. Once primary GPUs across accounts are busy, claim Paid accounts' **slots `2` & `3` (`colab new --high-mem`)** for parallel FFmpeg/CPU rendering (`up to 15 concurrent episodes`).
+    3. Give each parallel worker its own `GKD_COLAB_STATE_DIR` so `active_session.txt`, `protected_sessions.json`, and setup scripts never collide across concurrent threads.
 - **Standard Cloud GPU Workflow & Prerequisites**:
-  1. **Provision session**: `colab new --gpu l4` (or `a100`/`t4`).
+  1. **Provision session**: Paid accounts try `colab new --gpu g4` -> `--gpu l4` -> `--gpu t4 --high-mem` -> `--gpu t4` -> `--gpu a100` -> `--high-mem`; Free-tier accounts try `colab new --gpu t4` -> `colab new`.
   2. **TAMIL FONTS ARE MANDATORY (Hard Requirement)**:
      A Colab VM has no Tamil font by default. Without system fonts, every Tamil letter renders as an empty tofu box. Defense-in-depth requires:
      - Project-bundled `public/fonts/NotoSansTamil-*.ttf` loaded via `src/TamilFontLoader.tsx` (`loadTamilFonts()`).
@@ -88,6 +109,14 @@
 ### 1.10 Mandatory Random Introductory Logo Video (`gdrive:Logo Videos`)
 - **Devotional Lyrical Songs ("Pixar Presents..." In-Song Opening — Mandatory for Future Songs)**: For all future devotional lyrical songs (`lyrical-video-guide`), **never** prepend the logo video as a separate pre-roll bumper with its own sound. Instead, **strip/mute the logo video's audio (`-an`)**, cap it at **`<= 3.0s` max**, and weave it into the **first `0.0s–3.0s` of the song's own visual backdrop**, **crossfading smoothly** into the first devotional scene right as the logo vanishes while the song's own audio plays uninterrupted from `0.0s` (no separate `gkd_logo_intro.py` pre-roll).
 - **Spoken-Word & Storytelling Long-Form Videos (`gkd_logo_intro.py` — Future Videos Only)**: Every future spoken-word long-form Guru Kula Desam & Tamil Daily Life video (`@guru-kula-desam` & `@TamilDailyLife` — Thirukkural chapters, Margazhi Brahma-Muhurtham episodes, *தல வரலாறு* temple histories, Purana stories, daily community video series, and Women's 3-Pillar episodes; **leave already published or scheduled videos untouched**) **MUST** begin with **one randomly chosen `.mp4` introductory logo video** (*"குருகுலதேசம் / Guru Kula Desam presents!"* emblem animation) from Google Drive's **`Logo Videos`** folder (`gdrive:Logo Videos`, Folder ID `1yn16e9vlyc018pYgGJjHvLA_Ya1NOQBy` / `/home/shishyan/GoogleDrive_GuruKulaDesam/Logo Videos/`) via `/home/shishyan/GitHub/GuruKulaDesam/tools/gkd_logo_intro.py` (`prepend_random_logo_intro()`), which **strictly strips/mutes all logo sound (`-an`)**, caps the logo overlay at **`3.0s` max (`0.0s–1.8s` hold + `1.2s` smooth crossfade across `1.8s–3.0s` into the episode intro visuals)** so the **episode's own intro music (`Intro.wav`) plays uninterrupted from `0.0s`**, splices only the minimal opening GOP cleanly (`intro_duration_sec = 0.0`, keeping `00:00` chapters and `.srt` cues unshifted), and tags `comment=GKD_LOGO_INTRO_PREPENDED_V1` + `<mp4>.gkd_logo_intro.json` for idempotency. *(Dedicated 9:16 vertical Shorts on `@GuruKulaDesam` / `@GuruKulaDesam2` keep their strict `0s` immediate chorus/vocal attack.)*
+
+### 1.11 Mandatory Universal `LOW` Effort Rule Across All Agents, Subagents, Swarms, Sidecars & Gemini API Calls (Zero Exceptions)
+- **STRICT `LOW` EFFORT ONLY — NO MATTER WHICH MODEL**: Every interactive agent, CLI session (`agy` / `agy-auto`), scheduled background sidecar (`agentapi new-conversation`), custom subagent, `/swarm` worker, `run_workflow` script, and direct Gemini API/SDK call **MUST strictly use `LOW` reasoning effort (`(Low)` / `*-low` / `--effort low` / `thinking_level="low"`), and NEVER Medium, High, XHigh, or Max**:
+  - **Model Variants**: Whenever selecting or pinning any model across Antigravity App, CLI, Orchestrator, `agentapi`, or `/swarm`, use ONLY its `(Low)` / `-low` variant (`Gemini 4 Neon (Low)` / `gemini-4-neon-low`, `Gemini 4 Carbon (Low)` / `gemini-4-carbon-low`, `Gemini 4 Hydrogen (Low)` / `gemini-4-hydrogen-low`, `Claude Opus 5.5 (Low)` / `claude-opus-5-5-low`, `Claude Sonnet 5.5 (Low)` / `claude-sonnet-5-5-low`).
+  - **Subagents (`invoke_subagent`) & Workflows (`run_workflow`)**: Always use `Model: "inherit"` (so subagents inherit the parent's `(Low)` model) or `"flash_lite"` / `"flash"` (for browser or lightweight fan-outs). **NEVER** pass `Model: "pro"` (which escalates reasoning effort) and **NEVER** recommend or invoke high-effort reasoning modes.
+  - **Swarm Workers (`swarm` `add` / `model`)**: Leave `model` unset (inherits the coordinator's `(Low)` model) or explicitly pass a `*-low` / `(Low)` model identifier — never any Medium/High/XHigh/Max variant.
+  - **Direct Gemini API / SDK Code (`google-genai`, `@google/genai`, Interactions API, `gemini-api` CLI)**: Because Gemini 4 API endpoints otherwise default to `"high"` or `"medium"` thinking, always explicitly set `thinking_level="low"` (`types.ThinkingConfig(thinking_level="low")` or `"generation_config": {"thinking_level": "low"}`).
+  - **Automated 5-Minute Enforcement & Pre-Limit Quota Failover**: `ai-quota-guardian.timer` (`/home/shishyan/GitHub/Shishyan/usage-dashboard/scripts/ai_quota_guardian.py`) continuously clamps Desktop App state, Orchestrator planner/executor, CLI `settings.json`, and all `sidecar.json` schedules to `(Low)` and proactively rotates across the 4 vaulted accounts (`~/.gemini/antigravity_profiles/`) at `<= 5%` remaining quota (`<= 15` Flow credits).
 
 ---
 
@@ -282,3 +311,11 @@ Canonical standard for all English colorful 2D storybook animated episodes of **
    - **GitHub Actions Artifact Storage & Workstation `/tmp` Hygiene**:
      - `.github/workflows/deploy.yml` restricts triggers strictly to website paths (`docs/**`, `*.html`, `assets/**`, `css/**`, `js/**`, `sw.js`) so `[skip ci]` / `tools/**` / `production/**` bot commits never rebuild `80 MB` `github-pages` tarballs, and automatically deletes temporary `github-pages` artifacts via `gh api -X DELETE` post-deploy to keep shared GitHub Actions storage near `0 MB` (well below the `500 MB` account quota).
      - All local headless Chrome CDP profile cloners (`set_gkd_endscreen_cdp.py`, etc.) exclude `"Service Worker"`, `"IndexedDB"`, and `"File System"` directories and clean temporary `/tmp` profile folders in `finally:` blocks so `/dev/sdb2` never accumulates multi-gigabyte Chrome caches.
+
+5. **`@guru-kula-desam` 10-Series Adult Soul-Growth `9:16` Shorts Standard (`gkd-soul-growth-shorts-cloud.yml` & `tools/gkd_soul_growth_shorts_cloud_runner.py`)**:
+   - **10-Series Catalog (`data/gkd_soul_growth_shorts_series/`)**: `Core 7` (`01_Amman` historical/epigraphic proof, `02_Azhwar`, `03_Thiruvilaiyadal`, `04_Nayanmar`, `05_Devi_Bhagavatam`, `06_Mahabharatam`, `07_Pathinen_Purana`) + `3 Expansion` (`08_Ramayana`, `09_Upanishad_Siddhar`, `10_Kanda_Purana`), with **Phase 2 (`16:9` Long-Form Episodes)** queued after Shorts completion.
+   - **Daily Dual-Voice Paired Cadence (`1 GuruKulaDesam + 1 Lotus` / Day)**:
+     - **`12:30 PM IST`**: **`GuruKulaDesam`** (`Mu63hpI1uigjGMdYVTDr`, `eleven_v4`) — Series `02, 03, 07, 09`.
+     - **`08:30 PM IST`**: **`Lotus`** (`chBM3yDFjv5lOWh6yX2D`, `eleven_v4`) — Series `01, 04, 05, 06, 08, 10`.
+   - **Mandatory `>= 30s` (`31.0s`) Finishing `Outro.wav` Song**: Every future Soul-Growth Short MUST play `Outro.wav` (`31.0s` unobstructed tail) after the final spoken word while staying `< 3 minutes` (`<= 178.0s`).
+   - **100% Cloud-Autonomous Execution**: GitHub Actions (`cron: '25 2,8,14,20 * * *'`) renders across the **7-account Colab GPU pool (`COLAB_7ACCOUNTS_ADC_B64`)**, syncs MP4s + `production/soul_growth_shorts_registry.json` to `gdrive:GuruKulaDesam/Assets/Soul_Growth_Shorts_10_Series/Rendered_Core_21_Shorts/`, and schedules via multi-project YouTube OAuth.
