@@ -9,7 +9,7 @@ on:
       max_renders:
         description: 'Max queued episodes to render per run'
         required: false
-        default: '3'
+        default: '9'
         type: string
       reschedule_only:
         description: 'Only reschedule existing videos without rendering new ones (true/false)'
@@ -58,8 +58,9 @@ jobs:
           GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
           GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
           COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
+          COLAB_7ACCOUNTS_ADC_B64: ${{ secrets.COLAB_7ACCOUNTS_ADC_B64 }}
         run: |
-          mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli
+          mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli/accounts
           [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_472322435541.json
           [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_gkd_942198183044.json
           [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" > data/credentials/token_gkd_839236964216.json
@@ -68,13 +69,16 @@ jobs:
             printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
             chmod 600 ~/.config/colab-cli/adc.json
           fi
+          if [ -n "$COLAB_7ACCOUNTS_ADC_B64" ]; then
+            python -c 'import base64,gzip,json,os; from pathlib import Path; d=json.loads(gzip.decompress(base64.b64decode(os.environ["COLAB_7ACCOUNTS_ADC_B64"].strip())).decode()); acc=Path.home()/".config/colab-cli/accounts"; acc.mkdir(parents=True,exist_ok=True); [((acc/f"{k}_adc.json").write_text(json.dumps(v)), (acc/f"{k}_adc.json").chmod(0o600), (acc/f"{k}_sessions.json").write_text("{}")) for k,v in d.items()]; print("Restored 7-account Colab ADC pool:", sorted(d.keys()))'
+          fi
 
       - name: Run Cloud-Autonomous Soul-Growth Shorts Pipeline
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
         run: |
-          FLAGS="--max-renders ${{ github.event.inputs.max_renders || '3' }}"
+          FLAGS="--max-renders ${{ github.event.inputs.max_renders || '9' }}"
           [ "${{ github.event.inputs.reschedule_only || 'false' }}" = "true" ] && FLAGS="$FLAGS --reschedule-only"
           [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ] && FLAGS="$FLAGS --dry-run"
           python tools/gkd_soul_growth_shorts_cloud_runner.py $FLAGS
@@ -85,7 +89,7 @@ jobs:
           git config user.email "actions@github.com"
           git add production/soul_growth_shorts_registry.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
+            git pull --rebase origin master
             git commit -m "chore(soul-shorts): update cloud registry [skip ci]"
-            git pull --rebase --autostash origin master || true
             git push origin HEAD:master
           fi

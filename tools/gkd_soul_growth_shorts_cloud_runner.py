@@ -383,40 +383,112 @@ def main() -> None:
                 for src, arc in assets:
                     tar.add(src, arcname=arc)
 
-            # Render on Colab
-            sid = ""
-            for gpu_arg in (["--gpu", "l4"], ["--gpu", "t4"], []):
-                res_c = subprocess.run(["colab", "new", *gpu_arg], capture_output=True, text=True)
-                out_s = (res_c.stdout or "") + "\n" + (res_c.stderr or "")
-                m = re.search(r"Creating session '([^']+)'", out_s)
-                if m and "Session READY" in out_s:
-                    sid = m.group(1)
-                    break
-            assert sid, "Could not allocate Colab session"
-            try:
-                subprocess.run(["colab", "upload", "-s", sid, str(bundle_p), "/content/soul_cloud_wave.tar.gz"], check=True)
-                time.sleep(3)
-                subprocess.run(
-                    ["colab", "exec", "-s", sid, "--timeout", "180"],
-                    input="import subprocess\nsubprocess.run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic libraqm0 && fc-cache -f -v && mkdir -p /content/soul_val3 && tar -xzf /content/soul_cloud_wave.tar.gz -C /content/soul_val3', shell=True, check=True)\n",
-                    text=True, check=True,
+            # Render across 7-account Colab GPU pool (3 Ultra + 1 Pro + 3 Free)
+            import concurrent.futures
+            import shutil
+
+            PAID_ACCTS = ["sashanaga", "shishyan", "gurukuladesam", "nagaraj957"]
+            FREE_ACCTS = ["influenzian", "karmicgenie", "lotusnaga"]
+            ALL_ACCTS = PAID_ACCTS + FREE_ACCTS
+            ACCT_CAP = {a: (3 if a in PAID_ACCTS else 1) for a in ALL_ACCTS}
+            ACCTS_DIR = Path.home() / ".config" / "colab-cli" / "accounts"
+
+            def _acct_env(acct: str, cfg_path: Path) -> dict[str, str]:
+                env = os.environ.copy()
+                env["GOOGLE_APPLICATION_CREDENTIALS"] = str(ACCTS_DIR / f"{acct}_adc.json")
+                env["COLAB_CLI_AUTH"] = "adc"
+                env["COLAB_CLI_CONFIG"] = str(cfg_path)
+                return env
+
+            def _list_acct_sessions(acct: str, env: dict[str, str]) -> set[str]:
+                r = subprocess.run(["colab", "--auth", "adc", "--config", env["COLAB_CLI_CONFIG"], "sessions"], env=env, capture_output=True, text=True, timeout=30)
+                sids = set()
+                for ln in (r.stdout or "").splitlines():
+                    m = re.match(r"^\s*\[([^\]]+)\]", ln)
+                    if m and not ln.strip().startswith("[colab]"):
+                        sids.add(m.group(1))
+                return sids
+
+            open_slots: list[tuple[int, int, str]] = []
+            for acct in ALL_ACCTS:
+                if not (ACCTS_DIR / f"{acct}_adc.json").exists():
+                    continue
+                cfg = ACCTS_DIR / f"{acct}_sessions.json"
+                if not cfg.exists():
+                    cfg.write_text("{}", encoding="utf-8")
+                live = len(_list_acct_sessions(acct, _acct_env(acct, cfg)))
+                cap = ACCT_CAP[acct]
+                for slot_i in range(live, cap):
+                    tier = 0 if (slot_i == 0 and acct in PAID_ACCTS) else (1 if acct in FREE_ACCTS else 2)
+                    open_slots.append((tier, slot_i, acct))
+            open_slots.sort()
+            print(f"[Colab 7-Acct Pool] Open slots ({len(open_slots)}): {[(a, t) for t, _, a in open_slots]}", flush=True)
+            assert open_slots, "No open Colab slots across all 7 accounts"
+
+            def _render_job_on_acct(j: dict[str, Any], acct: str) -> None:
+                code = j["code"]
+                w_cfg = WORK_ROOT / f"colab_cfg_{code}_{acct}.json"
+                src_cfg = ACCTS_DIR / f"{acct}_sessions.json"
+                shutil.copy2(src_cfg, w_cfg) if src_cfg.exists() else w_cfg.write_text("{}", encoding="utf-8")
+                env = _acct_env(acct, w_cfg)
+                existing = _list_acct_sessions(acct, env)
+                gpu_cmds = (
+                    [["--gpu", "t4"], []]
+                    if acct in FREE_ACCTS
+                    else [["--gpu", "g4"], ["--gpu", "l4"], ["--gpu", "t4", "--high-mem"], ["--gpu", "t4"], ["--gpu", "a100"], ["--high-mem"]]
                 )
-                subprocess.run(
-                    ["colab", "exec", "-s", sid, "--timeout", "0"],
-                    input="import subprocess\np=subprocess.Popen(['python3','-u','/content/soul_val3/remote_soul_growth_shorts_colab_worker.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\nfor ln in p.stdout: print(ln, end='', flush=True)\nassert p.wait() == 0\n",
-                    text=True, check=True,
-                )
-                out_dir = WORK_ROOT / "rendered"
-                out_dir.mkdir(parents=True, exist_ok=True)
-                for j in jobs:
+                sid = ""
+                for ga in gpu_cmds:
+                    rc = subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "new", *ga], env=env, capture_output=True, text=True)
+                    out_s = (rc.stdout or "") + "\n" + (rc.stderr or "")
+                    m = re.search(r"Creating session '([^']+)'", out_s)
+                    if m and "Session READY" in out_s and m.group(1) not in existing:
+                        sid = m.group(1)
+                        print(f"[{code}] Provisioned {sid} on {acct} ({' '.join(ga) or 'cpu'})", flush=True)
+                        break
+                assert sid, f"Could not allocate Colab session on {acct} for {code}"
+                sub_bundle = Path(f"/tmp/soul_cloud_{code}.tar.gz")
+                sub_mf = WORK_ROOT / f"manifest_{code}.json"
+                sub_mf.write_text(json.dumps({"jobs": [j]}, ensure_ascii=False, indent=2), encoding="utf-8")
+                with tarfile.open(sub_bundle, "w:gz") as tar:
+                    tar.add(sub_mf, arcname="manifest.json")
+                    tar.add(DIYA_OVERLAY, arcname="shorts_diyas_48_overlay.png")
+                    tar.add(REMOTE_WORKER, arcname="remote_soul_growth_shorts_colab_worker.py")
+                    tar.add(WORK_ROOT / code / f"{code}_audio.m4a", arcname=j["audio_rel"])
+                    for rel in j["scene_rels"]:
+                        tar.add(WORK_ROOT / rel, arcname=rel)
+                try:
+                    subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "upload", "-s", sid, str(sub_bundle), "/content/soul_wave.tar.gz"], env=env, check=True)
+                    time.sleep(3)
+                    subprocess.run(
+                        ["colab", "--auth", "adc", "--config", str(w_cfg), "exec", "-s", sid, "--timeout", "180"],
+                        env=env,
+                        input="import subprocess\nsubprocess.run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic libraqm0 && fc-cache -f -v && mkdir -p /content/soul_val3 && tar -xzf /content/soul_wave.tar.gz -C /content/soul_val3', shell=True, check=True)\n",
+                        text=True, check=True,
+                    )
+                    subprocess.run(
+                        ["colab", "--auth", "adc", "--config", str(w_cfg), "exec", "-s", sid, "--timeout", "0"],
+                        env=env,
+                        input="import subprocess\np=subprocess.Popen(['python3','-u','/content/soul_val3/remote_soul_growth_shorts_colab_worker.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\nfor ln in p.stdout: print(ln, end='', flush=True)\nassert p.wait() == 0\n",
+                        text=True, check=True,
+                    )
+                    out_dir = WORK_ROOT / "rendered"
+                    out_dir.mkdir(parents=True, exist_ok=True)
                     dst = out_dir / j["out_mp4"]
-                    subprocess.run(["colab", "download", "-s", sid, f"/content/soul_val3/rendered/{j['out_mp4']}", str(dst)], check=True)
+                    subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "download", "-s", sid, f"/content/soul_val3/rendered/{j['out_mp4']}", str(dst)], env=env, check=True)
                     subprocess.run(["rclone", "copy", str(dst), f"{DRIVE_RENDERED}/"], check=True)
                     durl = subprocess.check_output(["rclone", "link", f"{DRIVE_RENDERED}/{j['out_mp4']}"], text=True).strip()
-                    reg["episodes"][j["code"]] = {"drive_url": durl, "out_mp4": j["out_mp4"], "status": "DRIVE_READY_PENDING_QUOTA"}
+                    reg["episodes"][code] = {"drive_url": durl, "out_mp4": j["out_mp4"], "status": "DRIVE_READY_PENDING_QUOTA"}
                     save_merged_registry(reg)
-            finally:
-                subprocess.run(["colab", "stop", "-s", sid], check=False)
+                    print(f"[{code}] Rendered & synced to Drive: {durl}", flush=True)
+                finally:
+                    subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "stop", "-s", sid], env=env, check=False)
+
+            max_w = min(len(jobs), len(open_slots))
+            with concurrent.futures.ThreadPoolExecutor(max_workers=max_w) as ex:
+                futs = [ex.submit(_render_job_on_acct, j, open_slots[i % len(open_slots)][2]) for i, j in enumerate(jobs)]
+                for fut in concurrent.futures.as_completed(futs):
+                    fut.result()
 
         # Phase D: Schedule any Drive-ready unscheduled MP4s onto @guru-kula-desam
         drive_files = set(subprocess.check_output(["rclone", "lsf", DRIVE_RENDERED], text=True).splitlines())
