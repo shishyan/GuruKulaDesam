@@ -648,7 +648,7 @@ def main() -> None:
 
             def _render_shard_with_failover(shard_jobs: list[dict[str, Any]], shard_idx: int) -> None:
                 codes_str = ",".join(j["code"] for j in shard_jobs)
-                for attempt in range(min(3, len(distinct_accts))):
+                for attempt in range(len(distinct_accts)):
                     acct = distinct_accts[(shard_idx + attempt) % len(distinct_accts)]
                     w_cfg = WORK_ROOT / f"colab_cfg_w{wave_num}_s{shard_idx}_{acct}_{attempt}.json"
                     sid = ""
