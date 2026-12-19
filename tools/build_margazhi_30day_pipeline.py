@@ -1384,12 +1384,13 @@ def schedule_day_on_youtube_0430_ist(day_entry: dict, video_mp4: Path, thumb_jpg
             print(f"✅ [YouTube 04:30 IST] Scheduled {video_id} at {yt_meta['publishAt_ist']} via {tname}")
             break
         except HttpError as he:
-            if "quotaExceeded" in str(he):
+            if "quotaExceeded" in str(he) or "uploadLimitExceeded" in str(he):
+                print(f"  ⚠️ Token {tname} hit quota/upload limit: {he}")
                 continue
             raise
 
     if not video_id:
-        raise RuntimeError("All YouTube OAuth projects exhausted daily insert quota.")
+        raise RuntimeError("All YouTube OAuth projects exhausted daily insert quota or channel hit uploadLimitExceeded.")
 
     # Apply verified v2 thumbnail with multi-token rotation
     for tname, yt in clients:
@@ -1631,8 +1632,13 @@ def main() -> None:
                     break
             except Exception as qe:
                 err_str = str(qe).lower()
-                if "quota" in err_str or "exhausted daily insert quota" in err_str:
-                    print(f"⚠️ [YouTube Daily Insert Quota Reached on Day {dnum:02d}] MP4 safely staged on Drive; resuming next quota window ({qe}).")
+                if (
+                    "quota" in err_str
+                    or "uploadlimit" in err_str
+                    or "exceeded the number of videos" in err_str
+                    or "exhausted daily insert quota" in err_str
+                ):
+                    print(f"⚠️ [YouTube Daily Upload/Quota Limit Reached on Day {dnum:02d}] MP4 safely staged on Drive; resuming next quota window ({qe}).")
                     break
                 raise
         return
