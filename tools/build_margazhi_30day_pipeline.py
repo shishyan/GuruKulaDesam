@@ -1543,8 +1543,13 @@ def main() -> None:
 
             print(f"\n==================== AUTONOMOUS RESUME: DAY {dnum:02d} ({d_entry['date_iso']}) ====================")
             thumb_path, shots_dir = ensure_day_gdrive_visuals_pulled(d_entry, drive_files=drive_files)
-            assert thumb_path.exists() and thumb_path.stat().st_size < 2_000_000, f"Missing Drive v2 poster for Day {dnum:02d}"
-            assert len(list(shots_dir.glob("shot_*.jpg"))) == 12, f"Missing 12 Drive dawn shots for Day {dnum:02d}"
+            if not (thumb_path.exists() and thumb_path.stat().st_size < 2_000_000):
+                print(f"⏳ [Standby — Waiting for Drive Visuals] Missing Drive v2 poster for Day {dnum:02d} ({thumb_path.name}); skipping until generated.")
+                continue
+            dawn_shots = list(shots_dir.glob("shot_*.jpg"))
+            if len(dawn_shots) < 12:
+                print(f"⏳ [Standby — Waiting for Drive Visuals] Incomplete dawn keyframes ({len(dawn_shots)}/12) for Day {dnum:02d}; skipping until generated.")
+                continue
 
             # Check if Master MP4 was already rendered & staged on Google Drive (deferred only by YouTube daily quota)
             day_rel = f"day_{dnum:02d}_{d_entry['date_iso']}"
