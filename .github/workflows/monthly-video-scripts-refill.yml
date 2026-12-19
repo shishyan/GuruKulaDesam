@@ -90,12 +90,13 @@ jobs:
             --days "$DAYS_AHEAD" \
             $FORCE_FLAG \
             $SYNC_FLAG
+          python tools/refill_soul_growth_shorts_scripts.py --min-days-ahead 35 $SYNC_FLAG
 
       - name: Commit & Push Updated Script Bank to Master
         run: |
           git config user.name "gurukuladesam-bot"
           git config user.email "bot@gurukuladesam.com"
-          git add -f data/daily_video_scripts/ data/arivom_araneri/ data/aalaya_vishesham/ data/nandri_maravom/
+          git add -f data/daily_video_scripts/ data/arivom_araneri/ data/aalaya_vishesham/ data/nandri_maravom/ data/gkd_soul_growth_shorts_series/
           if git diff --cached --quiet; then
             echo "No script changes to commit."
           else

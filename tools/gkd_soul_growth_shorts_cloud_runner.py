@@ -4,17 +4,20 @@
 100% Cloud-Autonomous Runner for @guru-kula-desam Adult Soul-Growth Shorts
 ===========================================================================
 Runs in GitHub Actions (`ubuntu-latest`) with ZERO dependency on any local PC:
-  - Phase A: Reschedules already-uploaded Shorts to `1 GuruKulaDesam (12:30 IST) + 1 Lotus (20:30 IST)` daily pairs.
-  - Phase B: Schedules any already-rendered Drive MP4s without a `video_id`.
-  - Phase C: Renders up to `--max-renders` unrendered episodes (prioritizing S09 `GuruKulaDesam` for Dec 28-30 pairs, then S08 & S10 `Lotus`) via:
-      ElevenLabs `eleven_v4` + 4-stem studio mix (`>= 30s` / `31.0s` `Outro.wav` tail, `< 178s`)
-      -> `gkd_editorial_artworks_pool` 9:16 plates from Google Drive
-      -> Colab GPU (`colab` CLI) `1080x1920` `30fps` render
-      -> `ffprobe` check -> Drive upload -> `@guru-kula-desam` OAuth schedule.
+  - Dynamic 10-Category Daily Morning & Evening Peak Schedule:
+      Morning Peak (IST): S01 06:00, S02 06:50, S03 07:40, S04 08:30, S07 09:20
+      Evening Peak (IST): S05 17:30, S09 18:20, S06 19:05, S08 20:15, S10 21:05
+  - Rolling 33-Day (>1 Month) Production Lead:
+      - Phase A: Reschedules already-uploaded SCHEDULED Shorts to exact Peak slots (never touches PUBLISHED).
+      - Phase B/C: Synthesizes ElevenLabs `eleven_v4` (dual-key dynamic voice mapping + Drive audio cache,
+        ZERO synthetic TTS ever) + 31.0s `Outro.wav` tail (<178s), renders in parallel across the
+        7-account Colab GPU pool (`tools/colab_7account_pool.py`) with 3.5s provisioning stagger & failover.
+      - Phase D: Schedules Drive-ready MP4s via 2-project OAuth rotation + Playwright YouTube Studio overflow.
 """
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import datetime
 import hashlib
 import json
@@ -23,6 +26,7 @@ import re
 import subprocess
 import sys
 import tarfile
+import threading
 import time
 import urllib.request
 from pathlib import Path
@@ -42,6 +46,11 @@ REPO_ROOT = TOOLS_DIR.parent
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
+from colab_7account_pool import (  # noqa: E402
+    COLAB_BIN,
+    discover_open_colab_slots,
+    provision_pool_session,
+)
 from gdrive_cloud_lock import acquire_drive_execution_lease, rclone_read_json, rclone_write_json  # noqa: E402
 
 SCRIPTS_DIR = REPO_ROOT / "data" / "gkd_soul_growth_shorts_series"
@@ -52,6 +61,7 @@ REGISTRY_PATH = REPO_ROOT / "production" / "soul_growth_shorts_registry.json"
 
 DRIVE_SERIES_ROOT = "gdrive:GuruKulaDesam/Assets/Soul_Growth_Shorts_10_Series"
 DRIVE_RENDERED = f"{DRIVE_SERIES_ROOT}/Rendered_Core_21_Shorts"
+DRIVE_AUDIO_CACHE = f"{DRIVE_SERIES_ROOT}/audio_cache_31s"
 DRIVE_REGISTRY = f"{DRIVE_RENDERED}/soul_growth_shorts_registry.json"
 DRIVE_TDL_ASSETS = "gdrive:GuruKulaDesam/Assets/tamil-daily-life"
 DRIVE_POOL = f"{DRIVE_TDL_ASSETS}/gkd_editorial_artworks_pool"
@@ -59,69 +69,113 @@ DRIVE_POOL = f"{DRIVE_TDL_ASSETS}/gkd_editorial_artworks_pool"
 WORK_ROOT = Path(os.environ.get("SOUL_GROWTH_WORK_ROOT", "/tmp/soul_growth_cloud"))
 CHANNEL_ID = "UCPqB1A_WzpLJec6q69BOO3Q"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+LEAD_DAYS = 33
 
 TOKEN_CANDIDATES = [
     REPO_ROOT / "data" / "credentials" / "token_gkd_839236964216.json",
     REPO_ROOT / "data" / "credentials" / "token_472322435541.json",
-    REPO_ROOT / "data" / "credentials" / "token_gkd_942198183044.json",
-    REPO_ROOT / "data" / "credentials" / "token_gurukuladesam_flagship.json",
 ]
 
-FORBIDDEN_CTA = ("subscribe", "சப்ஸ்கிரைப்", "லைக்", "பகிருங்கள்", "பெல்", "அடுத்த காணொளி")
+# Daily Morning & Evening Peak Slots (IST) — 1 Short from each of the 10 categories every day
+SERIES_PEAK_SLOTS = {
+    "01_Amman_Kathaigal_Scripts.md": (1, "Amman", "Lotus", "06:00"),
+    "02_Azhwar_Kathaigal_Scripts.md": (2, "Azhwar", "GuruKulaDesam", "06:50"),
+    "03_Thiruvilaiyadal_Kathaigal_Scripts.md": (3, "Thiruvilaiyadal", "GuruKulaDesam", "07:40"),
+    "04_Nayanmar_Kathaigal_Scripts.md": (4, "Nayanmar", "Lotus", "08:30"),
+    "07_Pathinen_Purana_Kathaigal_Scripts.md": (7, "Purana", "GuruKulaDesam", "09:20"),
+    "05_Devi_Bhagavatam_Kathaigal_Scripts.md": (5, "DeviBhagavatam", "Lotus", "17:30"),
+    "09_Queue_Upanishad_Siddhar_Kathaigal_Scripts.md": (9, "UpanishadSiddhar", "GuruKulaDesam", "18:20"),
+    "06_Mahabharatam_Kathaigal_Scripts.md": (6, "Mahabharatam", "Lotus", "19:05"),
+    "08_Queue_Ramayana_Kathaigal_Scripts.md": (8, "Ramayana", "Lotus", "20:15"),
+    "10_Queue_Kanda_Purana_Kathaigal_Scripts.md": (10, "KandaPurana", "Lotus", "21:05"),
+}
 
-# Exact 30-Episode Paired Schedule: 1 GuruKulaDesam (12:30 IST) + 1 Lotus (20:30 IST) daily
-ALL_30_SCHEDULE = [
-    # Dec 18 (Tonight)
-    ("S01E01", "01_Amman_Kathaigal_Scripts.md", 1, "2026-12-18T20:30:00+05:30", "GKD_SoulShort_S01E01_Amman_Madurai_Meenakshi.mp4"),
-    # Dec 19 (1 GuruKulaDesam + 1 Lotus)
-    ("S02E01", "02_Azhwar_Kathaigal_Scripts.md", 1, "2026-12-19T14:30:00+05:30", "GKD_SoulShort_S02E01_Azhwar_Thirumangai.mp4"),
-    ("S05E01", "05_Devi_Bhagavatam_Kathaigal_Scripts.md", 1, "2026-12-19T20:30:00+05:30", "GKD_SoulShort_S05E01_DeviBhagavatam_MadhuKaitabha.mp4"),
-    # Dec 20
-    ("S07E01", "07_Pathinen_Purana_Kathaigal_Scripts.md", 1, "2026-12-20T12:30:00+05:30", "GKD_SoulShort_S07E01_Purana_Jadabharata.mp4"),
-    ("S06E01", "06_Mahabharatam_Kathaigal_Scripts.md", 1, "2026-12-20T20:30:00+05:30", "GKD_SoulShort_S06E01_Mahabharatam_YakshaPrasnam.mp4"),
-    # Dec 21
-    ("S03E01", "03_Thiruvilaiyadal_Kathaigal_Scripts.md", 1, "2026-12-21T12:30:00+05:30", "GKD_SoulShort_S03E01_Thiruvilaiyadal_Nakkeerar.mp4"),
-    ("S04E01", "04_Nayanmar_Kathaigal_Scripts.md", 1, "2026-12-21T20:30:00+05:30", "GKD_SoulShort_S04E01_Nayanmar_Poosalar.mp4"),
-    # Dec 22
-    ("S02E02", "02_Azhwar_Kathaigal_Scripts.md", 2, "2026-12-22T12:30:00+05:30", "GKD_SoulShort_S02E02_Azhwar_Thiruppan.mp4"),
-    ("S01E02", "01_Amman_Kathaigal_Scripts.md", 2, "2026-12-22T20:30:00+05:30", "GKD_SoulShort_S01E02_Amman_Samayapuram.mp4"),
-    # Dec 23
-    ("S07E02", "07_Pathinen_Purana_Kathaigal_Scripts.md", 2, "2026-12-23T12:30:00+05:30", "GKD_SoulShort_S07E02_Purana_GajendraMoksham.mp4"),
-    ("S05E02", "05_Devi_Bhagavatam_Kathaigal_Scripts.md", 2, "2026-12-23T20:30:00+05:30", "GKD_SoulShort_S05E02_DeviBhagavatam_Raktabija.mp4"),
-    # Dec 24
-    ("S03E02", "03_Thiruvilaiyadal_Kathaigal_Scripts.md", 2, "2026-12-24T12:30:00+05:30", "GKD_SoulShort_S03E02_Thiruvilaiyadal_PittukkuMan.mp4"),
-    ("S06E02", "06_Mahabharatam_Kathaigal_Scripts.md", 2, "2026-12-24T20:30:00+05:30", "GKD_SoulShort_S06E02_Mahabharatam_ViduraVirundhu.mp4"),
-    # Dec 25
-    ("S02E03", "02_Azhwar_Kathaigal_Scripts.md", 3, "2026-12-25T12:30:00+05:30", "GKD_SoulShort_S02E03_Azhwar_Kulasekara.mp4"),
-    ("S04E02", "04_Nayanmar_Kathaigal_Scripts.md", 2, "2026-12-25T20:30:00+05:30", "GKD_SoulShort_S04E02_Nayanmar_Kannappar.mp4"),
-    # Dec 26
-    ("S07E03", "07_Pathinen_Purana_Kathaigal_Scripts.md", 3, "2026-12-26T12:30:00+05:30", "GKD_SoulShort_S07E03_Purana_IndraAnts.mp4"),
-    ("S01E03", "01_Amman_Kathaigal_Scripts.md", 3, "2026-12-26T20:30:00+05:30", "GKD_SoulShort_S01E03_Amman_AbhiramiBhattar.mp4"),
-    # Dec 27
-    ("S03E03", "03_Thiruvilaiyadal_Kathaigal_Scripts.md", 3, "2026-12-27T12:30:00+05:30", "GKD_SoulShort_S03E03_Thiruvilaiyadal_NariPari.mp4"),
-    ("S05E03", "05_Devi_Bhagavatam_Kathaigal_Scripts.md", 3, "2026-12-27T20:30:00+05:30", "GKD_SoulShort_S05E03_DeviBhagavatam_Sudarshana.mp4"),
-    # Dec 28 (S09 GuruKulaDesam + S06E03 Lotus)
-    ("S09E01", "09_Queue_Upanishad_Siddhar_Kathaigal_Scripts.md", 1, "2026-12-28T12:30:00+05:30", "GKD_SoulShort_S09E01_Upanishad_Nachiketa.mp4"),
-    ("S06E03", "06_Mahabharatam_Kathaigal_Scripts.md", 3, "2026-12-28T20:30:00+05:30", "GKD_SoulShort_S06E03_Mahabharatam_KuntiVaram.mp4"),
-    # Dec 29 (S09 GuruKulaDesam + S04E03 Lotus)
-    ("S09E02", "09_Queue_Upanishad_Siddhar_Kathaigal_Scripts.md", 2, "2026-12-29T12:30:00+05:30", "GKD_SoulShort_S09E02_Upanishad_TatTvamAsi.mp4"),
-    ("S04E03", "04_Nayanmar_Kathaigal_Scripts.md", 3, "2026-12-29T20:30:00+05:30", "GKD_SoulShort_S04E03_Nayanmar_KaraikkalAmmaiyar.mp4"),
-    # Dec 30 (S09 GuruKulaDesam + S08E01 Lotus)
-    ("S09E03", "09_Queue_Upanishad_Siddhar_Kathaigal_Scripts.md", 3, "2026-12-30T12:30:00+05:30", "GKD_SoulShort_S09E03_Siddhar_Pattinathar.mp4"),
-    ("S08E01", "08_Queue_Ramayana_Kathaigal_Scripts.md", 1, "2026-12-30T20:30:00+05:30", "GKD_SoulShort_S08E01_Ramayana_Sabari.mp4"),
-    # Dec 31 .. Jan 04 (Remaining Lotus S08 & S10)
-    ("S08E02", "08_Queue_Ramayana_Kathaigal_Scripts.md", 2, "2026-12-31T20:30:00+05:30", "GKD_SoulShort_S08E02_Ramayana_Guhan.mp4"),
-    ("S08E03", "08_Queue_Ramayana_Kathaigal_Scripts.md", 3, "2027-01-01T20:30:00+05:30", "GKD_SoulShort_S08E03_Ramayana_Vibhishana.mp4"),
-    ("S10E01", "10_Queue_Kanda_Purana_Kathaigal_Scripts.md", 1, "2027-01-02T20:30:00+05:30", "GKD_SoulShort_S10E01_KandaPurana_Pranava.mp4"),
-    ("S10E02", "10_Queue_Kanda_Purana_Kathaigal_Scripts.md", 2, "2027-01-03T20:30:00+05:30", "GKD_SoulShort_S10E02_KandaPurana_Surapadman.mp4"),
-    ("S10E03", "10_Queue_Kanda_Purana_Kathaigal_Scripts.md", 3, "2027-01-04T20:30:00+05:30", "GKD_SoulShort_S10E03_KandaPurana_Valli.mp4"),
-]
+# Exact filenames for Ep 1..3 already rendered on Drive
+LEGACY_MP4_NAMES = {
+    "S01E01": "GKD_SoulShort_S01E01_Amman_Madurai_Meenakshi.mp4",
+    "S01E02": "GKD_SoulShort_S01E02_Amman_Samayapuram.mp4",
+    "S01E03": "GKD_SoulShort_S01E03_Amman_AbhiramiBhattar.mp4",
+    "S02E01": "GKD_SoulShort_S02E01_Azhwar_Thirumangai.mp4",
+    "S02E02": "GKD_SoulShort_S02E02_Azhwar_Thiruppan.mp4",
+    "S02E03": "GKD_SoulShort_S02E03_Azhwar_Kulasekara.mp4",
+    "S03E01": "GKD_SoulShort_S03E01_Thiruvilaiyadal_Nakkeerar.mp4",
+    "S03E02": "GKD_SoulShort_S03E02_Thiruvilaiyadal_PittukkuMan.mp4",
+    "S03E03": "GKD_SoulShort_S03E03_Thiruvilaiyadal_NariPari.mp4",
+    "S04E01": "GKD_SoulShort_S04E01_Nayanmar_Poosalar.mp4",
+    "S04E02": "GKD_SoulShort_S04E02_Nayanmar_Kannappar.mp4",
+    "S04E03": "GKD_SoulShort_S04E03_Nayanmar_KaraikkalAmmaiyar.mp4",
+    "S05E01": "GKD_SoulShort_S05E01_DeviBhagavatam_MadhuKaitabha.mp4",
+    "S05E02": "GKD_SoulShort_S05E02_DeviBhagavatam_Raktabija.mp4",
+    "S05E03": "GKD_SoulShort_S05E03_DeviBhagavatam_Sudarshana.mp4",
+    "S06E01": "GKD_SoulShort_S06E01_Mahabharatam_YakshaPrasnam.mp4",
+    "S06E02": "GKD_SoulShort_S06E02_Mahabharatam_ViduraVirundhu.mp4",
+    "S06E03": "GKD_SoulShort_S06E03_Mahabharatam_KuntiVaram.mp4",
+    "S07E01": "GKD_SoulShort_S07E01_Purana_Jadabharata.mp4",
+    "S07E02": "GKD_SoulShort_S07E02_Purana_GajendraMoksham.mp4",
+    "S07E03": "GKD_SoulShort_S07E03_Purana_IndraAnts.mp4",
+    "S08E01": "GKD_SoulShort_S08E01_Ramayana_Sabari.mp4",
+    "S08E02": "GKD_SoulShort_S08E02_Ramayana_Guhan.mp4",
+    "S08E03": "GKD_SoulShort_S08E03_Ramayana_Vibhishana.mp4",
+    "S09E01": "GKD_SoulShort_S09E01_Upanishad_Nachiketa.mp4",
+    "S09E02": "GKD_SoulShort_S09E02_Upanishad_TatTvamAsi.mp4",
+    "S09E03": "GKD_SoulShort_S09E03_Siddhar_Pattinathar.mp4",
+    "S10E01": "GKD_SoulShort_S10E01_KandaPurana_Pranava.mp4",
+    "S10E02": "GKD_SoulShort_S10E02_KandaPurana_Surapadman.mp4",
+    "S10E03": "GKD_SoulShort_S10E03_KandaPurana_Valli.mp4",
+}
+
+PINNED_EP1_DATES = {
+    "S01E01": "2026-12-18",
+    "S02E01": "2026-12-19",
+    "S05E01": "2026-12-19",
+    "S09E01": "2026-12-19",
+    "S06E01": "2026-12-19",
+    "S08E01": "2026-12-19",
+    "S10E01": "2026-12-19",
+    "S03E01": "2026-12-20",
+    "S04E01": "2026-12-20",
+    "S07E01": "2026-12-20",
+}
 
 
-def load_elevenlabs_key(min_chars: int = 2500) -> tuple[str, int]:
-    best_k, best_rem = "", -1
+def build_dynamic_schedule(mf: dict[str, Any]) -> list[tuple[str, str, int, str, str, str]]:
+    """Return [(code, fname, ep_num, target_ist_iso, out_mp4, voice_role)] sorted chronologically."""
+    base_ep2 = datetime.date(2026, 12, 20)
+    items: list[tuple[str, str, int, str, str, str]] = []
+    for s_entry in mf.get("series", []):
+        fname = s_entry["file"]
+        s_num, short_tag, v_role, hhmm = SERIES_PEAK_SLOTS[fname]
+        for ep in s_entry.get("episodes", []):
+            ep_num = int(ep["episode_num"])
+            code = f"S{s_num:02d}E{ep_num:02d}"
+            out_mp4 = LEGACY_MP4_NAMES.get(code, f"GKD_SoulShort_{code}_{short_tag}.mp4")
+            if code in PINNED_EP1_DATES:
+                if code == "S01E01":
+                    target_ist = "2026-12-18T20:30:00+05:30"
+                elif code == "S02E01":
+                    target_ist = "2026-12-19T14:30:00+05:30"
+                else:
+                    target_ist = f"{PINNED_EP1_DATES[code]}T{hhmm}:00+05:30"
+            else:
+                day_dt = base_ep2 + datetime.timedelta(days=ep_num - 2)
+                target_ist = f"{day_dt.isoformat()}T{hhmm}:00+05:30"
+            items.append((code, fname, ep_num, target_ist, out_mp4, v_role))
+    items.sort(key=lambda x: (x[3], x[0]))
+    return items
+
+
+def discover_elevenlabs_keys() -> list[dict[str, Any]]:
+    """Inspect all ElevenLabs keys and dynamically map Lotus & GuruKulaDesam/ShishyanTM voice IDs."""
+    env_vals = dict(os.environ)
+    for env_p in (REPO_ROOT / ".env", Path("/home/shishyan/GuruKulaDesam_Local/.env")):
+        if env_p.exists():
+            for ln in env_p.read_text(encoding="utf-8").splitlines():
+                if "=" in ln and not ln.strip().startswith("#"):
+                    k, v = ln.split("=", 1)
+                    env_vals.setdefault(k.strip(), v.strip().strip("\"'"))
+    keys_info: list[dict[str, Any]] = []
     for kname in ("ELEVENLABS_API_KEY", "ELEVENLABS_FALLBACK_API_KEY"):
-        k = os.environ.get(kname, "").strip()
+        k = env_vals.get(kname, "").strip()
         if not k:
             continue
         try:
@@ -129,14 +183,17 @@ def load_elevenlabs_key(min_chars: int = 2500) -> tuple[str, int]:
             with urllib.request.urlopen(req, timeout=15) as r:
                 sub = json.loads(r.read().decode("utf-8"))
             rem = int(sub.get("character_limit", 0)) - int(sub.get("character_count", 0))
-            print(f"[ElevenLabs] {kname} remaining chars: {rem}", flush=True)
-            if rem > best_rem:
-                best_k, best_rem = k, rem
+            req_v = urllib.request.Request("https://api.elevenlabs.io/v1/voices", headers={"xi-api-key": k})
+            with urllib.request.urlopen(req_v, timeout=15) as rv:
+                vs = json.loads(rv.read().decode("utf-8")).get("voices", [])
+            vmap = {v["name"]: v["voice_id"] for v in vs}
+            lotus_id = vmap.get("Lotus") or ""
+            gkd_id = vmap.get("GuruKulaDesam") or vmap.get("ShishyanTM") or ""
+            print(f"[ElevenLabs] {kname} ({sub.get('tier')}) rem={rem} Lotus={lotus_id} Male={gkd_id}", flush=True)
+            keys_info.append({"name": kname, "key": k, "rem": rem, "Lotus": lotus_id, "GuruKulaDesam": gkd_id})
         except Exception as exc:
             print(f"[ElevenLabs] {kname} check failed: {exc}", flush=True)
-    if not best_k:
-        raise RuntimeError("Missing valid ELEVENLABS_API_KEY")
-    return best_k, best_rem
+    return keys_info
 
 
 def get_oauth_clients() -> list[tuple[str, Any]]:
@@ -176,30 +233,6 @@ def save_merged_registry(reg: dict[str, Any]) -> None:
     rclone_write_json(DRIVE_REGISTRY, reg)
 
 
-def parse_episode_meta(md_path: Path, ep_num: int) -> dict[str, Any]:
-    txt = md_path.read_text(encoding="utf-8")
-    ep_blocks = re.split(r"(?=^## Episode \d+:)", txt, flags=re.MULTILINE)
-    eb = next(b for b in ep_blocks if b.strip().startswith(f"## Episode {ep_num}:"))
-    yt_t = re.search(r"\*\*YouTube Title[^*]*\*\*:?\s*(.+)$", eb, re.MULTILINE).group(1).strip()
-    yt_d = re.search(r"\*\*YouTube Description:?\*\*:?\s*(.+)$", eb, re.MULTILINE).group(1).strip()
-    top_h = re.search(r"\*\*Top 15% Header:?\*\*:?\s*(.+)$", eb, re.MULTILINE).group(1).strip()
-    tags_m = re.search(r"\*\*Tags:?\*\*:?\s*(.+)$", eb, re.MULTILINE)
-    tags = [t.strip() for t in tags_m.group(1).split(",") if t.strip()] if tags_m else ["Shorts", "GuruKulaDesam"]
-    series_part = top_h.split("|")[-1].strip() if "|" in top_h else top_h
-    ep_title_clean = re.sub(r"\s*#Shorts\s*$", "", yt_t).strip()
-    return {
-        "header_series": f"குரு குல தேசம் • {series_part}",
-        "header_title": ep_title_clean[:56],
-        "yt_title": yt_t,
-        "yt_description": yt_d,
-        "tags": tags,
-    }
-
-
-def dur_of(p: Path) -> float:
-    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(p)], text=True).strip())
-
-
 def ensure_cloud_cues(cues_dir: Path) -> dict[str, Path]:
     cues_dir.mkdir(parents=True, exist_ok=True)
     raw_dir = cues_dir / "raw"
@@ -221,12 +254,139 @@ def ensure_cloud_cues(cues_dir: Path) -> dict[str, Path]:
     return cues
 
 
+def schedule_short_via_studio_playwright(
+    storage_state_path: Path,
+    video_path: Path,
+    title: str,
+    description: str,
+    target_dt: datetime.datetime,
+) -> tuple[str, str]:
+    """Zero-API-quota Playwright YouTube Studio Scheduled Short uploader."""
+    from playwright.sync_api import sync_playwright
+
+    if not storage_state_path.exists():
+        return "", "missing_storage_state"
+    date_ui = target_dt.strftime("%b %-d, %Y")
+    time_ui = target_dt.strftime("%-I:%M %p")
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled", "--disable-dev-shm-usage", "--mute-audio"])
+        ctx = browser.new_context(storage_state=str(storage_state_path), viewport={"width": 1600, "height": 1000}, timezone_id="Asia/Kolkata")
+        page = ctx.new_page()
+        try:
+            page.goto(f"https://studio.youtube.com/channel/{CHANNEL_ID}", wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(4500)
+            if "accounts.google.com" in page.url or "ServiceLogin" in page.url:
+                return "", "cookie_expired"
+            page.locator("#upload-icon, ytcp-button#upload-button, #create-icon").first.click()
+            page.wait_for_timeout(1200)
+            up_item = page.locator("#text-item-0, tp-yt-paper-item:has-text('Upload videos')").first
+            if up_item.count() > 0 and up_item.is_visible():
+                up_item.click()
+                page.wait_for_timeout(1500)
+            cdp = ctx.new_cdp_session(page)
+            cdp.send("DOM.enable")
+            doc = cdp.send("DOM.getDocument", {"depth": -1, "pierce": True})
+
+            def find_picker(node: dict[str, Any]) -> int | None:
+                if node.get("nodeName") == "INPUT":
+                    attrs = node.get("attributes", [])
+                    amap = {attrs[i]: attrs[i + 1] for i in range(0, len(attrs) - 1, 2)}
+                    if amap.get("type") == "file":
+                        return node.get("nodeId")
+                for ch in node.get("children", []) + node.get("shadowRoots", []):
+                    r = find_picker(ch)
+                    if r:
+                        return r
+                return None
+
+            nid = find_picker(doc["root"])
+            if not nid:
+                return "", "no_picker"
+            cdp.send("DOM.setFileInputFiles", {"files": [str(video_path.resolve())], "nodeId": nid})
+            for _ in range(30):
+                page.wait_for_timeout(2000)
+                dlg_txt = page.locator("ytcp-uploads-dialog").inner_text() if page.locator("ytcp-uploads-dialog").count() else ""
+                if "daily upload limit" in dlg_txt.lower():
+                    return "", "daily_limit"
+                if "verify it" in dlg_txt.lower():
+                    return "", "verify_challenge"
+                tloc = page.locator("ytcp-video-title #textbox, #title-textarea #textbox")
+                if tloc.count() > 0 and tloc.first.is_visible():
+                    break
+            else:
+                return "", "details_timeout"
+
+            video_id = ""
+            for _ in range(15):
+                hrefs = page.evaluate("() => Array.from(document.querySelectorAll('ytcp-uploads-dialog a, ytcp-video-info a')).map(a => a.href).filter(h => h.includes('youtu.be/'))")
+                for h in hrefs:
+                    m = re.search(r"youtu\.be/([A-Za-z0-9_-]{11})", h)
+                    if m:
+                        video_id = m.group(1)
+                        break
+                if video_id:
+                    break
+                page.wait_for_timeout(1200)
+
+            tbox = page.locator("ytcp-video-title #textbox, #title-textarea #textbox").first
+            tbox.click()
+            page.keyboard.press("Control+A")
+            tbox.fill(title[:98])
+            dbox = page.locator("ytcp-video-description #textbox, #description-textarea #textbox").first
+            dbox.click()
+            page.keyboard.press("Control+A")
+            dbox.fill(description[:4900])
+            page.evaluate("() => { const r = document.querySelector(\"tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']\"); if (r) r.click(); }")
+            for _ in range(3):
+                page.locator("#next-button").first.click()
+                page.wait_for_timeout(1400)
+            sched_btn = page.locator("#schedule-radio-button, tp-yt-paper-radio-button[name='SCHEDULE'], #second-container-expand-button")
+            if sched_btn.count() > 0:
+                sched_btn.first.scroll_into_view_if_needed()
+                sched_btn.first.click()
+                page.wait_for_timeout(1000)
+            dt_trig = page.locator("ytcp-date-picker #datepicker-trigger, ytcp-text-dropdown-trigger#datepicker-trigger").first
+            if dt_trig.count() > 0 and dt_trig.is_visible():
+                dt_trig.click()
+                page.wait_for_timeout(800)
+                di = page.locator("ytcp-date-picker tp-yt-paper-dialog input, tp-yt-paper-input input").first
+                if di.count() > 0 and di.is_visible():
+                    di.click()
+                    page.keyboard.press("Control+A")
+                    di.fill(date_ui)
+                    page.keyboard.press("Enter")
+                    page.wait_for_timeout(800)
+            ti = page.locator("ytcp-datetime-picker #time-of-day-container input, ytcp-form-input-container#time-of-day-container input").first
+            if ti.count() > 0 and ti.is_visible():
+                ti.click()
+                page.keyboard.press("Control+A")
+                ti.fill(time_ui)
+                page.keyboard.press("Enter")
+                page.wait_for_timeout(800)
+            for _ in range(90):
+                ptxt = page.evaluate("() => { const e = document.querySelector('ytcp-video-upload-progress'); return e ? (e.innerText||'').trim() : ''; }")
+                if "Uploading " not in ptxt:
+                    break
+                page.wait_for_timeout(2000)
+            page.locator("#done-button").first.click()
+            page.wait_for_timeout(5000)
+            return video_id, ("SCHEDULED" if video_id else "scheduled_no_id")
+        finally:
+            browser.close()
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-renders", type=int, default=3)
+    ap.add_argument("--max-renders", type=int, default=12)
     ap.add_argument("--reschedule-only", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+
+    mf = json.loads(MANIFEST_IN.read_text(encoding="utf-8"))
+    schedule = build_dynamic_schedule(mf)
+    now_ist = datetime.datetime.now(IST)
+    horizon_dt = now_ist + datetime.timedelta(days=LEAD_DAYS)
+    horizon_items = [it for it in schedule if datetime.datetime.fromisoformat(it[3]) <= horizon_dt]
 
     with acquire_drive_execution_lease(DRIVE_SERIES_ROOT, "gkd_soul_growth_shorts") as has_lease:
         if not has_lease:
@@ -235,18 +395,18 @@ def main() -> None:
 
         reg = load_merged_registry()
         if args.dry_run:
-            print(f"[Dry-Run] Loaded {len(ALL_30_SCHEDULE)} schedule slots; {len(reg.get('episodes', {}))} in registry.", flush=True)
-            clients = get_oauth_clients()
-            print(f"[Dry-Run] Active OAuth clients: {[c[0] for c in clients]}", flush=True)
-            load_elevenlabs_key()
+            print(f"[Dry-Run] Manifest={mf.get('total_episodes')} eps | Horizon({LEAD_DAYS}d)={len(horizon_items)} slots | Registry={len(reg.get('episodes', {}))}", flush=True)
+            get_oauth_clients()
+            discover_elevenlabs_keys()
+            slots = discover_open_colab_slots()
+            print(f"[Dry-Run] Open Colab slots across 7 accounts: {len(slots)}/15", flush=True)
             return
 
         clients = get_oauth_clients()
-        now_ist = datetime.datetime.now(IST)
         now_utc = datetime.datetime.now(datetime.timezone.utc)
 
-        # Phase A: Reschedule existing scheduled videos to 1 GuruKulaDesam + 1 Lotus daily pairs
-        for code, _, _, target_ist, _ in ALL_30_SCHEDULE:
+        # Phase A: Reschedule existing SCHEDULED videos into Morning & Evening Peak slots
+        for code, _, _, target_ist, _, _ in horizon_items:
             ep = reg["episodes"].get(code)
             if not ep or ep.get("status") != "SCHEDULED" or not ep.get("video_id"):
                 continue
@@ -304,27 +464,22 @@ def main() -> None:
         if args.reschedule_only:
             return
 
-        # Phase B & C: Render queued episodes (prioritizing S09 GuruKulaDesam, then S08 & S10 Lotus)
+        # Phase B & C: Render unrendered episodes within the 33-day rolling horizon
         drive_files = set(subprocess.check_output(["rclone", "lsf", DRIVE_RENDERED], text=True).splitlines())
-        mf = json.loads(MANIFEST_IN.read_text(encoding="utf-8"))
-        to_render = []
-        for code, fname, ep_num, target_ist, out_mp4 in ALL_30_SCHEDULE:
+        audio_cache_files = set(subprocess.check_output(["rclone", "lsf", DRIVE_AUDIO_CACHE], text=True).splitlines()) if subprocess.run(["rclone", "lsf", DRIVE_AUDIO_CACHE], capture_output=True).returncode == 0 else set()
+
+        candidates = []
+        for code, fname, ep_num, target_ist, out_mp4, v_role in horizon_items:
             ep = reg["episodes"].get(code, {})
             if ep.get("status") in ("SCHEDULED", "PUBLISHED") and ep.get("video_id"):
                 continue
             if out_mp4 not in drive_files:
-                to_render.append((code, fname, ep_num, target_ist, out_mp4))
-                if len(to_render) >= args.max_renders:
+                candidates.append((code, fname, ep_num, target_ist, out_mp4, v_role))
+                if len(candidates) >= args.max_renders:
                     break
 
-        if to_render:
-            api_key, rem_chars = load_elevenlabs_key()
-            if rem_chars < 2500 * len(to_render):
-                print(f"[Standby] ElevenLabs quota low ({rem_chars} chars); skipping render.", flush=True)
-                to_render = []
-
-        if to_render:
-
+        if candidates:
+            keys_info = discover_elevenlabs_keys()
             WORK_ROOT.mkdir(parents=True, exist_ok=True)
             cues = ensure_cloud_cues(WORK_ROOT / "cues")
             pool_dir = WORK_ROOT / "pool"
@@ -333,18 +488,35 @@ def main() -> None:
                 subprocess.run(["rclone", "copy", DRIVE_POOL, str(pool_dir)], check=True)
             pool_files = sorted(pool_dir.glob("*.jpg"))
 
-            jobs, assets = [], []
-            for code, fname, ep_num, _, out_mp4 in to_render:
+            from build_soul_growth_core21_pipeline import build_audio_mix  # reuse exact 31.0s mix!
+
+            jobs = []
+            for code, fname, ep_num, _, out_mp4, v_role in candidates:
                 s_entry = next(s for s in mf["series"] if s["file"] == fname)
                 ep_entry = next(e for e in s_entry["episodes"] if e["episode_num"] == ep_num)
-                meta = parse_episode_meta(SCRIPTS_DIR / fname, ep_num)
                 ep_dir = WORK_ROOT / code
                 ep_dir.mkdir(parents=True, exist_ok=True)
+                audio_m4a = ep_dir / f"{code}_audio.m4a"
+                timing_json = ep_dir / f"{code}_timings.json"
 
-                # Synth ElevenLabs eleven_v4 + 31.0s Outro.wav
-                from build_soul_growth_core21_pipeline import build_audio_mix  # reuse exact 31.0s mix!
-                audio_m4a, clauses, dur = build_audio_mix(code, s_entry["voice_id"], ep_entry["acts"], api_key, cues, ep_dir)
-                assets.append((audio_m4a, f"audio/{code}_audio.m4a"))
+                # Restore cached audio from Drive if present
+                if not audio_m4a.exists() and f"{code}_audio.m4a" in audio_cache_files and f"{code}_timings.json" in audio_cache_files:
+                    subprocess.run(["rclone", "copyto", f"{DRIVE_AUDIO_CACHE}/{code}_audio.m4a", str(audio_m4a)], check=True)
+                    subprocess.run(["rclone", "copyto", f"{DRIVE_AUDIO_CACHE}/{code}_timings.json", str(timing_json)], check=True)
+
+                if not (audio_m4a.exists() and timing_json.exists()):
+                    char_need = sum(len(ep_entry["acts"][f"act{i}"]) for i in range(1, 5)) + 50
+                    chosen = next((k for k in sorted(keys_info, key=lambda x: -x["rem"]) if k["rem"] >= char_need and k.get(v_role)), None)
+                    if not chosen:
+                        print(f"[Standby TTS] {code} needs {char_need} chars; no ElevenLabs key has enough remaining quota.", flush=True)
+                        continue
+                    audio_m4a, clauses, dur = build_audio_mix(code, chosen[v_role], ep_entry["acts"], chosen["key"], cues, ep_dir)
+                    chosen["rem"] -= char_need
+                    subprocess.run(["rclone", "copyto", str(audio_m4a), f"{DRIVE_AUDIO_CACHE}/{code}_audio.m4a"], check=False)
+                    subprocess.run(["rclone", "copyto", str(timing_json), f"{DRIVE_AUDIO_CACHE}/{code}_timings.json"], check=False)
+                else:
+                    tdata = json.loads(timing_json.read_text(encoding="utf-8"))
+                    clauses, dur = tdata["clauses"], tdata["duration"]
 
                 scene_rels = []
                 for si in range(1, 7):
@@ -358,144 +530,91 @@ def main() -> None:
                         if tw <= w:
                             im = im.crop(((w - tw) // 2, 0, (w - tw) // 2 + tw, h))
                         im.resize((768, 1376), Image.Resampling.LANCZOS).save(sc_p, "JPEG", quality=92)
-                    rel = f"scenes/{code}_sc{si:02d}.jpg"
-                    scene_rels.append(rel)
-                    assets.append((sc_p, rel))
+                    scene_rels.append(f"scenes/{code}_sc{si:02d}.jpg")
 
+                series_part = ep_entry["top_header"].split("|")[-1].strip() if "|" in ep_entry["top_header"] else ep_entry["top_header"]
+                ep_title_clean = re.sub(r"\s*#Shorts\s*$", "", ep_entry["yt_title"]).strip()
                 jobs.append({
                     "code": code,
                     "out_mp4": out_mp4,
-                    "header_series": meta["header_series"],
-                    "header_title": meta["header_title"],
+                    "header_series": f"குரு குல தேசம் • {series_part}",
+                    "header_title": ep_title_clean[:56],
                     "duration": dur,
                     "audio_rel": f"audio/{code}_audio.m4a",
                     "scene_rels": scene_rels,
                     "clauses": clauses,
                 })
 
-            mf_out = WORK_ROOT / "cloud_manifest.json"
-            mf_out.write_text(json.dumps({"jobs": jobs}, ensure_ascii=False, indent=2), encoding="utf-8")
-            bundle_p = Path("/tmp/soul_cloud_wave.tar.gz")
-            with tarfile.open(bundle_p, "w:gz") as tar:
-                tar.add(mf_out, arcname="manifest.json")
-                tar.add(DIYA_OVERLAY, arcname="shorts_diyas_48_overlay.png")
-                tar.add(REMOTE_WORKER, arcname="remote_soul_growth_shorts_colab_worker.py")
-                for src, arc in assets:
-                    tar.add(src, arcname=arc)
+            if jobs:
+                open_slots = discover_open_colab_slots()
+                assert open_slots, "No open Colab slots across all 7 accounts"
+                prov_lock = threading.Lock()
+                reg_lock = threading.Lock()
 
-            # Render across 7-account Colab GPU pool (3 Ultra + 1 Pro + 3 Free)
-            import concurrent.futures
-            import shutil
+                def _render_with_failover(j: dict[str, Any], slot_idx: int) -> None:
+                    code = j["code"]
+                    for attempt in range(3):
+                        acct = open_slots[(slot_idx + attempt) % len(open_slots)][2]
+                        w_cfg = WORK_ROOT / f"colab_cfg_{code}_{acct}_{attempt}.json"
+                        with prov_lock:
+                            sid, env = provision_pool_session(acct, w_cfg)
+                            time.sleep(3.5)
+                        print(f"[{code}] Provisioned {sid} on {acct} (attempt {attempt+1})", flush=True)
+                        sub_bundle = Path(f"/tmp/soul_cloud_{code}.tar.gz")
+                        sub_mf = WORK_ROOT / f"manifest_{code}.json"
+                        sub_mf.write_text(json.dumps({"jobs": [j]}, ensure_ascii=False, indent=2), encoding="utf-8")
+                        with tarfile.open(sub_bundle, "w:gz") as tar:
+                            tar.add(sub_mf, arcname="manifest.json")
+                            tar.add(DIYA_OVERLAY, arcname="shorts_diyas_48_overlay.png")
+                            tar.add(REMOTE_WORKER, arcname="remote_soul_growth_shorts_colab_worker.py")
+                            tar.add(WORK_ROOT / code / f"{code}_audio.m4a", arcname=j["audio_rel"])
+                            for rel in j["scene_rels"]:
+                                tar.add(WORK_ROOT / rel, arcname=rel)
+                        try:
+                            subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "upload", "-s", sid, str(sub_bundle), "/content/soul_wave.tar.gz"], env=env, check=True)
+                            time.sleep(3)
+                            subprocess.run(
+                                [COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "exec", "-s", sid, "--timeout", "0"],
+                                env=env,
+                                input=(
+                                    "import subprocess\n"
+                                    "subprocess.run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic libraqm0 && fc-cache -f -v && mkdir -p /content/soul_val3 && tar -xzf /content/soul_wave.tar.gz -C /content/soul_val3', shell=True, check=True)\n"
+                                    "p=subprocess.Popen(['python3','-u','/content/soul_val3/remote_soul_growth_shorts_colab_worker.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\n"
+                                    "for ln in p.stdout: print(ln, end='', flush=True)\n"
+                                    "assert p.wait() == 0\n"
+                                ),
+                                text=True, check=True,
+                            )
+                            out_dir = WORK_ROOT / "rendered"
+                            out_dir.mkdir(parents=True, exist_ok=True)
+                            dst = out_dir / j["out_mp4"]
+                            subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "download", "-s", sid, f"/content/soul_val3/rendered/{j['out_mp4']}", str(dst)], env=env, check=True)
+                            subprocess.run(["rclone", "copy", str(dst), f"{DRIVE_RENDERED}/"], check=True)
+                            durl = subprocess.check_output(["rclone", "link", f"{DRIVE_RENDERED}/{j['out_mp4']}"], text=True).strip()
+                            with reg_lock:
+                                reg["episodes"][code] = {"drive_url": durl, "out_mp4": j["out_mp4"], "status": "DRIVE_READY_PENDING_QUOTA"}
+                                save_merged_registry(reg)
+                            print(f"[{code}] Rendered & synced to Drive: {durl}", flush=True)
+                            return
+                        except Exception as exc:
+                            print(f"[{code}] Attempt {attempt+1} on {acct} failed: {exc}", flush=True)
+                            if attempt == 2:
+                                raise
+                        finally:
+                            subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "stop", "-s", sid], env=env, check=False)
 
-            PAID_ACCTS = ["sashanaga", "shishyan", "gurukuladesam", "nagaraj957"]
-            FREE_ACCTS = ["influenzian", "karmicgenie", "lotusnaga"]
-            ALL_ACCTS = PAID_ACCTS + FREE_ACCTS
-            ACCT_CAP = {a: (3 if a in PAID_ACCTS else 1) for a in ALL_ACCTS}
-            ACCTS_DIR = Path.home() / ".config" / "colab-cli" / "accounts"
+                with concurrent.futures.ThreadPoolExecutor(max_workers=min(len(jobs), len(open_slots))) as ex:
+                    futs = [ex.submit(_render_with_failover, j, i) for i, j in enumerate(jobs)]
+                    for fut in concurrent.futures.as_completed(futs):
+                        fut.result()
 
-            def _acct_env(acct: str, cfg_path: Path) -> dict[str, str]:
-                env = os.environ.copy()
-                env["GOOGLE_APPLICATION_CREDENTIALS"] = str(ACCTS_DIR / f"{acct}_adc.json")
-                env["COLAB_CLI_AUTH"] = "adc"
-                env["COLAB_CLI_CONFIG"] = str(cfg_path)
-                return env
-
-            def _list_acct_sessions(acct: str, env: dict[str, str]) -> set[str]:
-                r = subprocess.run(["colab", "--auth", "adc", "--config", env["COLAB_CLI_CONFIG"], "sessions"], env=env, capture_output=True, text=True, timeout=30)
-                sids = set()
-                for ln in (r.stdout or "").splitlines():
-                    m = re.match(r"^\s*\[([^\]]+)\]", ln)
-                    if m and not ln.strip().startswith("[colab]"):
-                        sids.add(m.group(1))
-                return sids
-
-            open_slots: list[tuple[int, int, str]] = []
-            for acct in ALL_ACCTS:
-                if not (ACCTS_DIR / f"{acct}_adc.json").exists():
-                    continue
-                cfg = ACCTS_DIR / f"{acct}_sessions.json"
-                if not cfg.exists():
-                    cfg.write_text("{}", encoding="utf-8")
-                live = len(_list_acct_sessions(acct, _acct_env(acct, cfg)))
-                cap = ACCT_CAP[acct]
-                for slot_i in range(live, cap):
-                    tier = 0 if (slot_i == 0 and acct in PAID_ACCTS) else (1 if acct in FREE_ACCTS else 2)
-                    open_slots.append((tier, slot_i, acct))
-            open_slots.sort()
-            print(f"[Colab 7-Acct Pool] Open slots ({len(open_slots)}): {[(a, t) for t, _, a in open_slots]}", flush=True)
-            assert open_slots, "No open Colab slots across all 7 accounts"
-
-            def _render_job_on_acct(j: dict[str, Any], acct: str) -> None:
-                code = j["code"]
-                w_cfg = WORK_ROOT / f"colab_cfg_{code}_{acct}.json"
-                src_cfg = ACCTS_DIR / f"{acct}_sessions.json"
-                shutil.copy2(src_cfg, w_cfg) if src_cfg.exists() else w_cfg.write_text("{}", encoding="utf-8")
-                env = _acct_env(acct, w_cfg)
-                existing = _list_acct_sessions(acct, env)
-                gpu_cmds = (
-                    [["--gpu", "t4"], []]
-                    if acct in FREE_ACCTS
-                    else [["--gpu", "g4"], ["--gpu", "l4"], ["--gpu", "t4", "--high-mem"], ["--gpu", "t4"], ["--gpu", "a100"], ["--high-mem"]]
-                )
-                sid = ""
-                for ga in gpu_cmds:
-                    rc = subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "new", *ga], env=env, capture_output=True, text=True)
-                    out_s = (rc.stdout or "") + "\n" + (rc.stderr or "")
-                    m = re.search(r"Creating session '([^']+)'", out_s)
-                    if m and "Session READY" in out_s and m.group(1) not in existing:
-                        sid = m.group(1)
-                        print(f"[{code}] Provisioned {sid} on {acct} ({' '.join(ga) or 'cpu'})", flush=True)
-                        break
-                assert sid, f"Could not allocate Colab session on {acct} for {code}"
-                sub_bundle = Path(f"/tmp/soul_cloud_{code}.tar.gz")
-                sub_mf = WORK_ROOT / f"manifest_{code}.json"
-                sub_mf.write_text(json.dumps({"jobs": [j]}, ensure_ascii=False, indent=2), encoding="utf-8")
-                with tarfile.open(sub_bundle, "w:gz") as tar:
-                    tar.add(sub_mf, arcname="manifest.json")
-                    tar.add(DIYA_OVERLAY, arcname="shorts_diyas_48_overlay.png")
-                    tar.add(REMOTE_WORKER, arcname="remote_soul_growth_shorts_colab_worker.py")
-                    tar.add(WORK_ROOT / code / f"{code}_audio.m4a", arcname=j["audio_rel"])
-                    for rel in j["scene_rels"]:
-                        tar.add(WORK_ROOT / rel, arcname=rel)
-                try:
-                    subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "upload", "-s", sid, str(sub_bundle), "/content/soul_wave.tar.gz"], env=env, check=True)
-                    time.sleep(3)
-                    subprocess.run(
-                        ["colab", "--auth", "adc", "--config", str(w_cfg), "exec", "-s", sid, "--timeout", "180"],
-                        env=env,
-                        input="import subprocess\nsubprocess.run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic libraqm0 && fc-cache -f -v && mkdir -p /content/soul_val3 && tar -xzf /content/soul_wave.tar.gz -C /content/soul_val3', shell=True, check=True)\n",
-                        text=True, check=True,
-                    )
-                    subprocess.run(
-                        ["colab", "--auth", "adc", "--config", str(w_cfg), "exec", "-s", sid, "--timeout", "0"],
-                        env=env,
-                        input="import subprocess\np=subprocess.Popen(['python3','-u','/content/soul_val3/remote_soul_growth_shorts_colab_worker.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\nfor ln in p.stdout: print(ln, end='', flush=True)\nassert p.wait() == 0\n",
-                        text=True, check=True,
-                    )
-                    out_dir = WORK_ROOT / "rendered"
-                    out_dir.mkdir(parents=True, exist_ok=True)
-                    dst = out_dir / j["out_mp4"]
-                    subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "download", "-s", sid, f"/content/soul_val3/rendered/{j['out_mp4']}", str(dst)], env=env, check=True)
-                    subprocess.run(["rclone", "copy", str(dst), f"{DRIVE_RENDERED}/"], check=True)
-                    durl = subprocess.check_output(["rclone", "link", f"{DRIVE_RENDERED}/{j['out_mp4']}"], text=True).strip()
-                    reg["episodes"][code] = {"drive_url": durl, "out_mp4": j["out_mp4"], "status": "DRIVE_READY_PENDING_QUOTA"}
-                    save_merged_registry(reg)
-                    print(f"[{code}] Rendered & synced to Drive: {durl}", flush=True)
-                finally:
-                    subprocess.run(["colab", "--auth", "adc", "--config", str(w_cfg), "stop", "-s", sid], env=env, check=False)
-
-            max_w = min(len(jobs), len(open_slots))
-            with concurrent.futures.ThreadPoolExecutor(max_workers=max_w) as ex:
-                futs = [ex.submit(_render_job_on_acct, j, open_slots[i % len(open_slots)][2]) for i, j in enumerate(jobs)]
-                for fut in concurrent.futures.as_completed(futs):
-                    fut.result()
-
-        # Phase D: Schedule any Drive-ready unscheduled MP4s onto @guru-kula-desam
+        # Phase D: Schedule any Drive-ready unscheduled MP4s onto @guru-kula-desam (OAuth + Studio fallback)
         drive_files = set(subprocess.check_output(["rclone", "lsf", DRIVE_RENDERED], text=True).splitlines())
         out_dir = WORK_ROOT / "rendered"
         out_dir.mkdir(parents=True, exist_ok=True)
         now_ist = datetime.datetime.now(IST)
-        for code, fname, ep_num, target_ist, out_mp4 in ALL_30_SCHEDULE:
+        st_path = Path("/tmp/gkd_storage_state.json")
+        for code, fname, ep_num, target_ist, out_mp4, _ in horizon_items:
             ep = reg["episodes"].get(code, {})
             if ep.get("status") in ("SCHEDULED", "PUBLISHED") and ep.get("video_id"):
                 continue
@@ -504,11 +623,12 @@ def main() -> None:
             local_mp4 = out_dir / out_mp4
             if not local_mp4.exists():
                 subprocess.run(["rclone", "copyto", f"{DRIVE_RENDERED}/{out_mp4}", str(local_mp4)], check=True)
-            meta = parse_episode_meta(SCRIPTS_DIR / fname, ep_num)
-            title = meta["yt_title"][:98]
+            s_entry = next(s for s in mf["series"] if s["file"] == fname)
+            ep_entry = next(e for e in s_entry["episodes"] if e["episode_num"] == ep_num)
+            title = ep_entry["yt_title"][:98]
             if "#Shorts" not in title:
                 title = (title[:90] + " #Shorts").strip()
-            desc = meta["yt_description"].strip() + "\n\n#Shorts #குருகுலதேசம் #GuruKulaDesam"
+            desc = ep_entry["yt_description"].strip() + "\n\n#Shorts #குருகுலதேசம் #GuruKulaDesam"
             target_dt = datetime.datetime.fromisoformat(target_ist)
             if target_dt < now_ist + datetime.timedelta(minutes=30):
                 target_dt = now_ist + datetime.timedelta(minutes=35)
@@ -517,7 +637,7 @@ def main() -> None:
             for tname, yt in clients:
                 try:
                     body = {
-                        "snippet": {"title": title, "description": desc, "tags": meta["tags"][:15], "categoryId": "27", "defaultLanguage": "ta", "defaultAudioLanguage": "ta"},
+                        "snippet": {"title": title, "description": desc, "tags": ep_entry["tags"][:15], "categoryId": "27", "defaultLanguage": "ta", "defaultAudioLanguage": "ta"},
                         "status": {"privacyStatus": "private", "publishAt": utc_iso, "selfDeclaredMadeForKids": False},
                     }
                     media = MediaFileUpload(str(local_mp4), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
@@ -526,23 +646,28 @@ def main() -> None:
                     while resp is None:
                         _, resp = req.next_chunk()
                     vid = resp["id"]
-                    ep["video_id"] = vid
-                    ep["youtube_url"] = f"https://youtube.com/shorts/{vid}"
-                    ep["publish_date_ist"] = target_dt.isoformat(timespec="seconds")
-                    ep["publish_at_utc"] = utc_iso
-                    ep["status"] = "SCHEDULED"
-                    ep["token_used"] = tname
+                    ep.update({"video_id": vid, "youtube_url": f"https://youtube.com/shorts/{vid}", "publish_date_ist": target_dt.isoformat(timespec="seconds"), "publish_at_utc": utc_iso, "status": "SCHEDULED", "token_used": tname})
                     reg["episodes"][code] = ep
                     save_merged_registry(reg)
-                    print(f"[Phase D] SCHEDULED {code} via {tname}: {ep['youtube_url']} @ {ep['publish_date_ist']}", flush=True)
+                    print(f"[Phase D OAuth] SCHEDULED {code} via {tname}: {ep['youtube_url']} @ {ep['publish_date_ist']}", flush=True)
                     uploaded = True
                     break
                 except HttpError as he:
                     if any(k in str(he) for k in ("quotaExceeded", "uploadLimitExceeded")):
                         continue
                     raise
+            if not uploaded and st_path.exists():
+                vid, st_res = schedule_short_via_studio_playwright(st_path, local_mp4, title, desc, target_dt)
+                if vid:
+                    ep.update({"video_id": vid, "youtube_url": f"https://youtube.com/shorts/{vid}", "publish_date_ist": target_dt.isoformat(timespec="seconds"), "publish_at_utc": utc_iso, "status": "SCHEDULED", "token_used": "studio_playwright"})
+                    reg["episodes"][code] = ep
+                    save_merged_registry(reg)
+                    print(f"[Phase D Studio] SCHEDULED {code}: {ep['youtube_url']} @ {ep['publish_date_ist']}", flush=True)
+                    uploaded = True
+                else:
+                    print(f"[Phase D Studio] Stopped at {code}: {st_res}", flush=True)
             if not uploaded:
-                print(f"[Phase D] Quota/limit reached at {code}; remaining MP4s stay safe on Drive.", flush=True)
+                print(f"[Phase D] Upload cap reached at {code}; remaining MP4s stay safe on Drive.", flush=True)
                 break
 
 

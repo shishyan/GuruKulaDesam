@@ -76,9 +76,10 @@
 
 ---
 
-## 5. Mandatory `>= 30s` Finishing Outro & Daily Dual-Voice (`1 Lotus + 1 GuruKulaDesam`) Cadence
+## 5. Mandatory `>= 30s` Finishing Outro & Daily 10-Category Morning/Evening Peak Cadence (`310`-Episode Bank)
 
-- **Finishing Outro Song (`>= 30.0s`)**: Every future Soul-Growth Short MUST play `Outro.wav` (`31.0s` unobstructed musical tail) after the final spoken word, keeping total duration `< 3 minutes` (`<= 176.5s`, target `190–225` spoken Tamil words / `~130–144s` narration + `31.0s` `Outro.wav`).
-- **Daily Dual-Voice Publishing (`2 Shorts / Day` on `@guru-kula-desam`)**:
-  - **`12:30 PM IST` (`12:30:00+05:30`)**: **`GuruKulaDesam`** voice (`S02` ஆழ்வார், `S03` திருவிளையாடல், `S07` பதினெண் புராணம், `S09` உபநிடதம்/சித்தர்).
-  - **`08:30 PM IST` (`20:30:00+05:30`)**: **`Lotus`** voice (`S01` அம்மன், `S04` நாயனார், `S05` தேவி பாகவதம், `S06` மகாபாரதம், `S08` இராமாயணம், `S10` கந்த புராணம்).
+- **Finishing Outro Song (`>= 30.0s`)**: Every future Soul-Growth Short MUST play `Outro.wav` (`31.0s` unobstructed musical tail) after the final spoken word, keeping total duration `< 3 minutes` (`<= 176.5s`, target `180–215` spoken Tamil words / `~125–142s` narration + `31.0s` `Outro.wav`).
+- **Daily 10-Category Morning & Evening Peak Publishing (`10 Shorts / Day` on `@guru-kula-desam`)**:
+  - **Morning Peak (`06:00–09:20 IST`)**: `06:00` `S01` அம்மன் (`Lotus`), `06:50` `S02` ஆழ்வார் (`GuruKulaDesam`), `07:40` `S03` திருவிளையாடல் (`GuruKulaDesam`), `08:30` `S04` நாயனார் (`Lotus`), `09:20` `S07` பதினெண் புராணம் (`GuruKulaDesam`).
+  - **Evening Peak (`17:30–21:05 IST`)**: `17:30` `S05` தேவி பாகவதம் (`Lotus`), `18:20` `S09` உபநிடதம்/சித்தர் (`GuruKulaDesam`), `19:05` `S06` மகாபாரதம் (`Lotus`), `20:15` `S08` இராமாயணம் (`Lotus`), `21:05` `S10` கந்த புராணம் (`Lotus`).
+- **Permanent 31-Day Rolling Cloud Lead**: `310` pre-authored episodes (`31` per category) + automated GitHub Actions cron (`cron: '25 */4 * * *'`) + monthly refill (`tools/refill_soul_growth_shorts_scripts.py`).
