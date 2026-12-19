@@ -122,6 +122,20 @@
   - **Direct Gemini API / SDK Code (`google-genai`, `@google/genai`, Interactions API, `gemini-api` CLI)**: Because Gemini 4 API endpoints otherwise default to `"high"` or `"medium"` thinking, always explicitly set `thinking_level="low"` (`types.ThinkingConfig(thinking_level="low")` or `"generation_config": {"thinking_level": "low"}`).
   - **Automated 5-Minute Enforcement & Pre-Limit Quota Failover**: `ai-quota-guardian.timer` (`/home/shishyan/GitHub/Shishyan/usage-dashboard/scripts/ai_quota_guardian.py`) continuously clamps Desktop App state, Orchestrator planner/executor, CLI `settings.json`, and all `sidecar.json` schedules to `(Low)` and proactively rotates across the 4 vaulted accounts (`~/.gemini/antigravity_profiles/`) at `<= 5%` remaining quota (`<= 15` Flow credits).
 
+### 1.12 7-Account Google Flow (`gflow-headless`) & Flow Music (`flow.google.com` / `flowmusic.app`) Credit Pool
+- **Total Monthly Flow Pool (`76,300` credits/month across `3 Ultra + 1 Pro + 3 Free` accounts)**:
+  1. **`sashanaga`** (`sashanaga@gmail.com` — **Ultra**, `25,000/mo`): Chrome `Profile 3` | `gflow` profile `sashanaga` (`authenticated=true`, `8,120` live credits).
+  2. **`nagaraj957`** (`nagaraj957@gmail.com` — **Ultra**, `25,000/mo`): Chrome `Default` | `gflow` profile `nagaraj957` (`authenticated=true`, `51` live credits).
+  3. **`shishyan`** (`shishyan@gmail.com` — **Ultra**, `25,000/mo`): Chrome `Profile 2` | `gflow` profile `nagaraj97` (`10,050` cached credits; run `gflow auth open --profile nagaraj97` if `FlowAppError` appears; note `profile_shishyan` currently holds `nagaraj957@gmail.com`'s cookie) + Suno `@shishyan` Basic.
+  4. **`gurukuladesam`** (`gurukuladesam@gmail.com` — **Pro**, `1,000/mo`): Chrome `Profile 7` | `gflow` profile `gurukuladesam` (default, `authenticated=true`, `50` live credits) | **Primary `flowmusic.app` Studio account** (`~/.gemini/agent_routing.json` `"flowmusic_account": "gurukuladesam"`) + Suno `@gurukuladesam` Premium (`903` cached tracks).
+  5. **`influenzian`** (`influenzian@gmail.com` — **Free**, `100/mo` + `5/wk` Gemini Web Veo): Chrome `Profile 4` | `flowmusic.app` via `Profile 4` | `gflow` profile `influenzian` (`not_linked`; link via `gflow auth login --browser chrome --profile influenzian`).
+  6. **`karmicgenie`** (`karmicgenieshow@gmail.com` — **Free**, `100/mo` + `5/wk` Gemini Web Veo): Chrome `Profile 5` | `flowmusic.app` via `Profile 5` | `gflow` profile `karmicgenie` (`not_linked`).
+  7. **`lotusnaga`** (`lotusnaga@gmail.com` — **Free**, `100/mo` + `5/wk` Gemini Web Veo): Chrome `Profile 6` | `flowmusic.app` via `Profile 6` | `gflow` profile `lotusnaga` (`not_linked`).
+- **3-Layer Flow Music & Sound Architecture**:
+  1. **Google Flow Shared Media & Music Pool (`flow.google.com`)**: Image, Video, and Flow Music share each account's monthly Flow credits (`gflow-headless credits user --profile <acct> --json`), auto-rotated at `<= 15` credits via `~/.gemini/agent_routing.json` (`ai_quota_guardian.py`) with 35-minute cooldown on exit `10` (`WafRejectionError`).
+  2. **Flow Music Studio (`https://www.flowmusic.app/session`)**: Routed via `"flowmusic_account"` in `~/.gemini/agent_routing.json` (`gurukuladesam` primary on Chrome `Profile 7`, rotatable across all 7 Chrome profiles).
+  3. **`gflow-headless audio generate` SFX & Suno / 4-Stem Studio Library**: `gflow audio` bridges to the `1.33M`-credit 3-account ElevenLabs pool, backed by Suno (`903` cached tracks) and the 4 canonical studio WAV stems (`Intro.wav`, `Interlude.wav`, `Background.wav`, `Outro.wav`).
+
 ---
 
 ## 2. Master Table of Consolidated Skills & Runbooks
