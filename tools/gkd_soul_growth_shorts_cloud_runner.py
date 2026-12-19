@@ -62,6 +62,7 @@ REGISTRY_PATH = REPO_ROOT / "production" / "soul_growth_shorts_registry.json"
 DRIVE_SERIES_ROOT = "gdrive:GuruKulaDesam/Assets/Soul_Growth_Shorts_10_Series"
 DRIVE_RENDERED = f"{DRIVE_SERIES_ROOT}/Rendered_Core_21_Shorts"
 DRIVE_AUDIO_CACHE = f"{DRIVE_SERIES_ROOT}/audio_cache_31s"
+DRIVE_SCENES_CACHE = f"{DRIVE_SERIES_ROOT}/scenes_cache_9x16"
 DRIVE_REGISTRY = f"{DRIVE_RENDERED}/soul_growth_shorts_registry.json"
 DRIVE_TDL_ASSETS = "gdrive:GuruKulaDesam/Assets/tamil-daily-life"
 DRIVE_POOL = f"{DRIVE_TDL_ASSETS}/gkd_editorial_artworks_pool"
@@ -175,7 +176,7 @@ def discover_elevenlabs_keys() -> list[dict[str, Any]]:
                     k, v = ln.split("=", 1)
                     env_vals.setdefault(k.strip(), v.strip().strip("\"'"))
     keys_info: list[dict[str, Any]] = []
-    for kname in ("ELEVENLABS_API_KEY", "ELEVENLABS_FALLBACK_API_KEY"):
+    for kname in ("ELEVENLABS_API_KEY", "ELEVENLABS_FALLBACK_API_KEY", "ELEVENLABS_WOMEN_API_KEY"):
         k = env_vals.get(kname, "").strip()
         if not k:
             continue
@@ -378,7 +379,8 @@ def schedule_short_via_studio_playwright(
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-renders", type=int, default=12)
+    ap.add_argument("--max-renders", type=int, default=15)
+    ap.add_argument("--max-episode", type=int, default=7)
     ap.add_argument("--reschedule-only", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -387,7 +389,10 @@ def main() -> None:
     schedule = build_dynamic_schedule(mf)
     now_ist = datetime.datetime.now(IST)
     horizon_dt = now_ist + datetime.timedelta(days=LEAD_DAYS)
-    horizon_items = [it for it in schedule if datetime.datetime.fromisoformat(it[3]) <= horizon_dt]
+    horizon_items = [
+        it for it in schedule
+        if it[2] <= args.max_episode and datetime.datetime.fromisoformat(it[3]) <= horizon_dt
+    ]
 
     with acquire_drive_execution_lease(DRIVE_SERIES_ROOT, "gkd_soul_growth_shorts") as has_lease:
         if not has_lease:
@@ -521,8 +526,11 @@ def main() -> None:
 
                 scene_rels = []
                 for si in range(1, 7):
-                    sc_p = WORK_ROOT / "scenes" / f"{code}_sc{si:02d}.jpg"
+                    sc_name = f"{code}_sc{si:02d}.jpg"
+                    sc_p = WORK_ROOT / "scenes" / sc_name
                     sc_p.parent.mkdir(parents=True, exist_ok=True)
+                    if not sc_p.exists():
+                        subprocess.run(["rclone", "copyto", f"{DRIVE_SCENES_CACHE}/{sc_name}", str(sc_p)], capture_output=True)
                     if not sc_p.exists():
                         digest = int(hashlib.sha256(f"{code}|{si}".encode()).hexdigest(), 16)
                         im = Image.open(pool_files[digest % len(pool_files)]).convert("RGB")
@@ -531,7 +539,7 @@ def main() -> None:
                         if tw <= w:
                             im = im.crop(((w - tw) // 2, 0, (w - tw) // 2 + tw, h))
                         im.resize((768, 1376), Image.Resampling.LANCZOS).save(sc_p, "JPEG", quality=92)
-                    scene_rels.append(f"scenes/{code}_sc{si:02d}.jpg")
+                    scene_rels.append(f"scenes/{sc_name}")
 
                 series_part = ep_entry["top_header"].split("|")[-1].strip() if "|" in ep_entry["top_header"] else ep_entry["top_header"]
                 ep_title_clean = re.sub(r"\s*#Shorts\s*$", "", ep_entry["yt_title"]).strip()
