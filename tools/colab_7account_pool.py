@@ -96,7 +96,7 @@ def provision_pool_session(acct: str, work_cfg: Path) -> tuple[str, dict[str, st
     gpu_cmds = (
         [["--gpu", "t4"], []]
         if acct in FREE_ACCOUNTS
-        else [["--gpu", "g4"], ["--gpu", "l4"], ["--gpu", "t4", "--high-mem"], ["--gpu", "t4"], ["--gpu", "a100"], ["--high-mem"]]
+        else [["--gpu", "g4"], ["--gpu", "l4"], ["--gpu", "t4", "--high-mem"], ["--gpu", "t4"], ["--gpu", "a100"], ["--high-mem"], []]
     )
     for ga in gpu_cmds:
         rc = subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(work_cfg), "new", *ga], env=env, capture_output=True, text=True)

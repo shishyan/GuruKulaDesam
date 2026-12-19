@@ -2,19 +2,19 @@ name: GuruKulaDesam Soul-Growth Shorts Cloud Pipeline
 
 on:
   schedule:
-    # Runs every 4 hours (maintains permanent 31-day rolling lead across all 10 categories)
-    - cron: '25 */4 * * *'
+    # Runs every 30 minutes (concurrency prevents overlap) until all 310 Shorts or credits/quota are consumed
+    - cron: '*/30 * * * *'
   workflow_dispatch:
     inputs:
       max_renders:
-        description: 'Max queued episodes to render per run'
+        description: 'Max queued episodes to render per wave'
         required: false
-        default: '6'
+        default: '15'
         type: string
       max_episode:
-        description: 'Max episode number per series (7 = First Week)'
+        description: 'Max episode number per series (31 = Full Month)'
         required: false
-        default: '7'
+        default: '31'
         type: string
       reschedule_only:
         description: 'Only reschedule existing videos without rendering new ones (true/false)'
@@ -90,7 +90,7 @@ jobs:
           ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
           ELEVENLABS_WOMEN_API_KEY: ${{ secrets.ELEVENLABS_WOMEN_API_KEY }}
         run: |
-          FLAGS="--max-renders ${{ github.event.inputs.max_renders || '6' }} --max-episode ${{ github.event.inputs.max_episode || '7' }}"
+          FLAGS="--max-renders ${{ github.event.inputs.max_renders || '15' }} --max-episode ${{ github.event.inputs.max_episode || '31' }}"
           [ "${{ github.event.inputs.reschedule_only || 'false' }}" = "true" ] && FLAGS="$FLAGS --reschedule-only"
           [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ] && FLAGS="$FLAGS --dry-run"
           python tools/gkd_soul_growth_shorts_cloud_runner.py $FLAGS
