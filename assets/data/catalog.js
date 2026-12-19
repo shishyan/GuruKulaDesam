@@ -14701,6 +14701,30 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "slWPwOWWgaA",
+      "title": "திருப்பாவை, ஓங்கி உலகளந்த உத்தமன்! | அறிவோம் அறநெறி",
+      "type": "film",
+      "is_short": false,
+      "duration": 444,
+      "playlists": [
+        "Discography",
+        "Lord Vishnu & Krishna Songs"
+      ],
+      "category": "vishnu_krishna",
+      "home_page": "vaishnava.html",
+      "description": "திருப்பாவை, ஓங்கி உலகளந்த உத்தமன்! | அறிவோம் அறநெறி\n\nOfficial YouTube: https://www.youtube.com/watch?v=slWPwOWWgaA\n#GuruKulaDesam",
+      "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+      "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
+      "lyrics": "",
+      "meaning": "ஸ்ரீமந் நாராயணன், ஸ்ரீ ராமபிரான் மற்றும் ஸ்ரீ கிருஷ்ணரின் சரணாகதி தத்துவத்தைப் போற்றும் வைணவப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.4",
+      "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "rZmF5YraoNs",
       "title": "புள்ளும் சிலம்பினகாண் | திருப்பாவை 06 | Thiruppavai 06",
       "type": "film",
@@ -15550,6 +15574,31 @@ window.GKD_SITE_CATALOG = {
       "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
       "age_band": "6-9",
       "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "NUaWXOQW03Q",
+      "title": "🪔 மார்கழி சிறப்பு — திருப்பாவை: ஓங்கி உலகளந்த | மார்கழி நாள் 03 #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "Lord Vishnu & Krishna Songs",
+        "YouTube Shorts"
+      ],
+      "category": "vishnu_krishna",
+      "home_page": "vaishnava.html",
+      "description": "🪔 மார்கழி சிறப்பு — திருப்பாவை: ஓங்கி உலகளந்த | மார்கழி நாள் 03 #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=NUaWXOQW03Q\n#GuruKulaDesam",
+      "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+      "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
+      "lyrics": "",
+      "meaning": "ஸ்ரீமந் நாராயணன், ஸ்ரீ ராமபிரான் மற்றும் ஸ்ரீ கிருஷ்ணரின் சரணாகதி தத்துவத்தைப் போற்றும் வைணவப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.4",
+      "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
     }
   ],
   "amman": [
@@ -16243,6 +16292,30 @@ window.GKD_SITE_CATALOG = {
       "category": "thala_varalaru",
       "home_page": "thala-varalaru.html",
       "description": "7-ஆம் நூற்றாண்டு பல்லவர் குடைவரைச் சிறப்பு! | குரங்கணில்முட்டம் தல வரலாறு [அசைவூட்டம்]\n\nOfficial YouTube: https://www.youtube.com/watch?v=7aWau5k8r_o\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் — ஆகம & திருத்தல வரலாற்று ஆய்வுக் குழு",
+      "source": "தென்னிந்தியத் திருக்கோயில் தல வரலாறு & ஆகமச் சிற்ப மரபு",
+      "lyrics": "",
+      "meaning": "பாடல் பெற்ற திருத்தலத்தின் ஆகம அமைப்பு, கல்வெட்டுச் சிறப்பு, தல விருட்சம் மற்றும் புராண வரலாற்றை விளக்கும் ஆவணப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.7",
+      "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
+      "age_band": "14-15",
+      "age_label": "14–15 வயது • உயர்நிலை"
+    },
+    {
+      "id": "Sw28KdETCjM",
+      "title": "8-ஆம் நூற்றாண்டு அதிசயம்! | திருக்காளக்குடி தல வரலாறு | Thirukkalakkudi [கதை வர்ணனை]",
+      "type": "film",
+      "is_short": false,
+      "duration": 397,
+      "playlists": [
+        "Discography",
+        "தல வரலாறு | Temple History"
+      ],
+      "category": "thala_varalaru",
+      "home_page": "thala-varalaru.html",
+      "description": "8-ஆம் நூற்றாண்டு அதிசயம்! | திருக்காளக்குடி தல வரலாறு | Thirukkalakkudi [கதை வர்ணனை]\n\nOfficial YouTube: https://www.youtube.com/watch?v=Sw28KdETCjM\n#GuruKulaDesam",
       "author": "குரு குல தேசம் — ஆகம & திருத்தல வரலாற்று ஆய்வுக் குழு",
       "source": "தென்னிந்தியத் திருக்கோயில் தல வரலாறு & ஆகமச் சிற்ப மரபு",
       "lyrics": "",
