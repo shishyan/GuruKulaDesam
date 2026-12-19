@@ -176,7 +176,7 @@ def discover_elevenlabs_keys() -> list[dict[str, Any]]:
                     k, v = ln.split("=", 1)
                     env_vals.setdefault(k.strip(), v.strip().strip("\"'"))
     keys_info: list[dict[str, Any]] = []
-    for kname in ("ELEVENLABS_API_KEY", "ELEVENLABS_FALLBACK_API_KEY", "ELEVENLABS_WOMEN_API_KEY"):
+    for kname in ("ELEVENLABS_GURUKULADESAM_API_KEY", "ELEVENLABS_API_KEY", "ELEVENLABS_FALLBACK_API_KEY", "ELEVENLABS_WOMEN_API_KEY"):
         k = env_vals.get(kname, "").strip()
         if not k:
             continue
