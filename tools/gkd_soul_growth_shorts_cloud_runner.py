@@ -379,7 +379,7 @@ def schedule_short_via_studio_playwright(
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-renders", type=int, default=15)
+    ap.add_argument("--max-renders", type=int, default=6)
     ap.add_argument("--max-episode", type=int, default=7)
     ap.add_argument("--reschedule-only", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
@@ -425,7 +425,11 @@ def main() -> None:
                         continue
                 except Exception:
                     pass
-            target_dt = datetime.datetime.fromisoformat(target_ist)
+            orig_dt = datetime.datetime.fromisoformat(target_ist)
+            orig_utc = orig_dt.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            if existing_utc_str == orig_utc:
+                continue
+            target_dt = orig_dt
             if target_dt < now_ist + datetime.timedelta(minutes=30):
                 target_dt = now_ist + datetime.timedelta(minutes=35)
             target_utc = target_dt.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -556,66 +560,69 @@ def main() -> None:
 
             if jobs:
                 open_slots = discover_open_colab_slots()
-                assert open_slots, "No open Colab slots across all 7 accounts"
-                prov_lock = threading.Lock()
-                reg_lock = threading.Lock()
+                if not open_slots:
+                    print("[Colab Pool Busy] 0/15 slots free right now; audio cached on Drive for next cron.", flush=True)
+                else:
+                    prov_lock = threading.Lock()
+                    reg_lock = threading.Lock()
+                    distinct_accts = list(dict.fromkeys(s[2] for s in open_slots))
 
-                def _render_with_failover(j: dict[str, Any], slot_idx: int) -> None:
-                    code = j["code"]
-                    for attempt in range(3):
-                        acct = open_slots[(slot_idx + attempt) % len(open_slots)][2]
-                        w_cfg = WORK_ROOT / f"colab_cfg_{code}_{acct}_{attempt}.json"
-                        with prov_lock:
-                            sid, env = provision_pool_session(acct, w_cfg)
-                            time.sleep(3.5)
-                        print(f"[{code}] Provisioned {sid} on {acct} (attempt {attempt+1})", flush=True)
-                        sub_bundle = Path(f"/tmp/soul_cloud_{code}.tar.gz")
-                        sub_mf = WORK_ROOT / f"manifest_{code}.json"
-                        sub_mf.write_text(json.dumps({"jobs": [j]}, ensure_ascii=False, indent=2), encoding="utf-8")
-                        with tarfile.open(sub_bundle, "w:gz") as tar:
-                            tar.add(sub_mf, arcname="manifest.json")
-                            tar.add(DIYA_OVERLAY, arcname="shorts_diyas_48_overlay.png")
-                            tar.add(REMOTE_WORKER, arcname="remote_soul_growth_shorts_colab_worker.py")
-                            tar.add(WORK_ROOT / code / f"{code}_audio.m4a", arcname=j["audio_rel"])
-                            for rel in j["scene_rels"]:
-                                tar.add(WORK_ROOT / rel, arcname=rel)
-                        try:
-                            subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "upload", "-s", sid, str(sub_bundle), "/content/soul_wave.tar.gz"], env=env, check=True)
-                            time.sleep(3)
-                            subprocess.run(
-                                [COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "exec", "-s", sid, "--timeout", "0"],
-                                env=env,
-                                input=(
-                                    "import subprocess\n"
-                                    "subprocess.run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic libraqm0 && fc-cache -f -v && mkdir -p /content/soul_val3 && tar -xzf /content/soul_wave.tar.gz -C /content/soul_val3', shell=True, check=True)\n"
-                                    "p=subprocess.Popen(['python3','-u','/content/soul_val3/remote_soul_growth_shorts_colab_worker.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\n"
-                                    "for ln in p.stdout: print(ln, end='', flush=True)\n"
-                                    "assert p.wait() == 0\n"
-                                ),
-                                text=True, check=True,
-                            )
-                            out_dir = WORK_ROOT / "rendered"
-                            out_dir.mkdir(parents=True, exist_ok=True)
-                            dst = out_dir / j["out_mp4"]
-                            subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "download", "-s", sid, f"/content/soul_val3/rendered/{j['out_mp4']}", str(dst)], env=env, check=True)
-                            subprocess.run(["rclone", "copy", str(dst), f"{DRIVE_RENDERED}/"], check=True)
-                            durl = subprocess.check_output(["rclone", "link", f"{DRIVE_RENDERED}/{j['out_mp4']}"], text=True).strip()
-                            with reg_lock:
-                                reg["episodes"][code] = {"drive_url": durl, "out_mp4": j["out_mp4"], "status": "DRIVE_READY_PENDING_QUOTA"}
-                                save_merged_registry(reg)
-                            print(f"[{code}] Rendered & synced to Drive: {durl}", flush=True)
-                            return
-                        except Exception as exc:
-                            print(f"[{code}] Attempt {attempt+1} on {acct} failed: {exc}", flush=True)
-                            if attempt == 2:
-                                raise
-                        finally:
-                            subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "stop", "-s", sid], env=env, check=False)
+                    def _render_with_failover(j: dict[str, Any], slot_idx: int) -> None:
+                        code = j["code"]
+                        for attempt in range(min(3, len(distinct_accts))):
+                            acct = distinct_accts[(slot_idx + attempt) % len(distinct_accts)]
+                            w_cfg = WORK_ROOT / f"colab_cfg_{code}_{acct}_{attempt}.json"
+                            sid = ""
+                            try:
+                                with prov_lock:
+                                    sid, env = provision_pool_session(acct, w_cfg)
+                                    time.sleep(3.5)
+                                print(f"[{code}] Provisioned {sid} on {acct} (attempt {attempt+1})", flush=True)
+                                sub_bundle = Path(f"/tmp/soul_cloud_{code}.tar.gz")
+                                sub_mf = WORK_ROOT / f"manifest_{code}.json"
+                                sub_mf.write_text(json.dumps({"jobs": [j]}, ensure_ascii=False, indent=2), encoding="utf-8")
+                                with tarfile.open(sub_bundle, "w:gz") as tar:
+                                    tar.add(sub_mf, arcname="manifest.json")
+                                    tar.add(DIYA_OVERLAY, arcname="shorts_diyas_48_overlay.png")
+                                    tar.add(REMOTE_WORKER, arcname="remote_soul_growth_shorts_colab_worker.py")
+                                    tar.add(WORK_ROOT / code / f"{code}_audio.m4a", arcname=j["audio_rel"])
+                                    for rel in j["scene_rels"]:
+                                        tar.add(WORK_ROOT / rel, arcname=rel)
+                                subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "upload", "-s", sid, str(sub_bundle), "/content/soul_wave.tar.gz"], env=env, check=True)
+                                time.sleep(3)
+                                subprocess.run(
+                                    [COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "exec", "-s", sid, "--timeout", "0"],
+                                    env=env,
+                                    input=(
+                                        "import subprocess\n"
+                                        "subprocess.run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic libraqm0 && fc-cache -f -v && mkdir -p /content/soul_val3 && tar -xzf /content/soul_wave.tar.gz -C /content/soul_val3', shell=True, check=True)\n"
+                                        "p=subprocess.Popen(['python3','-u','/content/soul_val3/remote_soul_growth_shorts_colab_worker.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)\n"
+                                        "for ln in p.stdout: print(ln, end='', flush=True)\n"
+                                        "assert p.wait() == 0\n"
+                                    ),
+                                    text=True, check=True,
+                                )
+                                out_dir = WORK_ROOT / "rendered"
+                                out_dir.mkdir(parents=True, exist_ok=True)
+                                dst = out_dir / j["out_mp4"]
+                                subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "download", "-s", sid, f"/content/soul_val3/rendered/{j['out_mp4']}", str(dst)], env=env, check=True)
+                                subprocess.run(["rclone", "copy", str(dst), f"{DRIVE_RENDERED}/"], check=True)
+                                durl = subprocess.check_output(["rclone", "link", f"{DRIVE_RENDERED}/{j['out_mp4']}"], text=True).strip()
+                                with reg_lock:
+                                    reg["episodes"][code] = {"drive_url": durl, "out_mp4": j["out_mp4"], "status": "DRIVE_READY_PENDING_QUOTA"}
+                                    save_merged_registry(reg)
+                                print(f"[{code}] Rendered & synced to Drive: {durl}", flush=True)
+                                return
+                            except Exception as exc:
+                                print(f"[{code}] Attempt {attempt+1} on {acct} failed: {exc}", flush=True)
+                            finally:
+                                if sid:
+                                    subprocess.run([COLAB_BIN, "--auth", "adc", "--config", str(w_cfg), "stop", "-s", sid], env=env, check=False)
 
-                with concurrent.futures.ThreadPoolExecutor(max_workers=min(len(jobs), len(open_slots))) as ex:
-                    futs = [ex.submit(_render_with_failover, j, i) for i, j in enumerate(jobs)]
-                    for fut in concurrent.futures.as_completed(futs):
-                        fut.result()
+                    with concurrent.futures.ThreadPoolExecutor(max_workers=min(len(jobs), len(open_slots))) as ex:
+                        futs = [ex.submit(_render_with_failover, j, i) for i, j in enumerate(jobs)]
+                        for fut in concurrent.futures.as_completed(futs):
+                            fut.result()
 
         # Phase D: Schedule any Drive-ready unscheduled MP4s onto @guru-kula-desam (OAuth + Studio fallback)
         drive_files = set(subprocess.check_output(["rclone", "lsf", DRIVE_RENDERED], text=True).splitlines())
