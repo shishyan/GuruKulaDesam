@@ -256,7 +256,7 @@ def ensure_cloud_cues(cues_dir: Path) -> dict[str, Path]:
     return cues
 
 
-def schedule_short_via_studio_playwright(
+def _schedule_short_via_studio_playwright_impl(
     storage_state_path: Path,
     video_path: Path,
     title: str,
@@ -376,6 +376,14 @@ def schedule_short_via_studio_playwright(
         finally:
             browser.close()
 
+
+
+def schedule_short_via_studio_playwright(*a: Any, **kw: Any) -> tuple[str, str]:
+    """Never let a Studio UI failure (timeout/selector/cookie) abort the whole render run."""
+    try:
+        return _schedule_short_via_studio_playwright_impl(*a, **kw)
+    except Exception as exc:
+        return "", f"studio_error:{type(exc).__name__}:{str(exc)[:80]}"
 
 def main() -> None:
     ap = argparse.ArgumentParser()
