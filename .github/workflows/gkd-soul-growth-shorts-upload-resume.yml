@@ -1,0 +1,107 @@
+name: GuruKulaDesam Soul-Growth Shorts Upload Auto-Resume
+
+on:
+  schedule:
+    # Runs every 30 minutes (concurrency prevents overlap) until all 310 Shorts or credits/quota are consumed
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      max_renders:
+        description: 'Max queued episodes to render per wave'
+        required: false
+        default: '15'
+        type: string
+      max_episode:
+        description: 'Max episode number per series (31 = Full Month)'
+        required: false
+        default: '31'
+        type: string
+      reschedule_only:
+        description: 'Only reschedule existing videos without rendering new ones (true/false)'
+        required: false
+        default: 'false'
+        type: string
+      dry_run:
+        description: 'Dry-run check without modifying YouTube or rendering (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gkd-soul-growth-shorts-upload-resume
+  cancel-in-progress: false
+
+jobs:
+  soul_growth_shorts_cloud:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install rclone, FFmpeg, Tamil Fonts & Colab/YouTube Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone ffmpeg rubberband-cli fonts-noto-core fonts-taml libraqm0
+          python -m pip install --upgrade pip -q
+          pip install -q google-colab-cli google-api-python-client google-auth-oauthlib google-auth-httplib2 Pillow playwright
+          playwright install --with-deps chromium
+
+      - name: Restore Credentials (YouTube OAuth, rclone, Colab ADC & ElevenLabs)
+        env:
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3 }}
+          GKD_YT_STORAGE_STATE_B64: ${{ secrets.GKD_YT_STORAGE_STATE_B64 }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
+          COLAB_7ACCOUNTS_ADC_B64: ${{ secrets.COLAB_7ACCOUNTS_ADC_B64 }}
+        run: |
+          mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli/accounts
+          [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_472322435541.json
+          [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_gkd_942198183044.json
+          [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_3" > data/credentials/token_gkd_839236964216.json
+          [ -n "$GURUKULADESAM_RCLONE_CONF" ] && printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          if [ -n "$COLAB_ADC_JSON" ]; then
+            printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
+            chmod 600 ~/.config/colab-cli/adc.json
+          fi
+          if [ -n "$GKD_YT_STORAGE_STATE_B64" ]; then
+            python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["GKD_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/gkd_storage_state.json","wb").write(raw); print("Restored /tmp/gkd_storage_state.json:", len(raw), "bytes")'
+          fi
+          if [ -n "$COLAB_7ACCOUNTS_ADC_B64" ]; then
+            python -c 'import base64,gzip,json,os; from pathlib import Path; d=json.loads(gzip.decompress(base64.b64decode(os.environ["COLAB_7ACCOUNTS_ADC_B64"].strip())).decode()); acc=Path.home()/".config/colab-cli/accounts"; acc.mkdir(parents=True,exist_ok=True); [((acc/f"{k}_adc.json").write_text(json.dumps(v)), (acc/f"{k}_adc.json").chmod(0o600), (acc/f"{k}_sessions.json").write_text("{}")) for k,v in d.items()]; print("Restored 7-account Colab ADC pool:", sorted(d.keys()))'
+          fi
+
+      - name: Run Cloud-Autonomous Soul-Growth Shorts Pipeline
+        env:
+          ELEVENLABS_GURUKULADESAM_API_KEY: ${{ secrets.ELEVENLABS_GURUKULADESAM_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
+          ELEVENLABS_WOMEN_API_KEY: ${{ secrets.ELEVENLABS_WOMEN_API_KEY }}
+        run: |
+          FLAGS="--schedule-only --max-episode ${{ github.event.inputs.max_episode || '31' }}"
+          [ "${{ github.event.inputs.reschedule_only || 'false' }}" = "true" ] && FLAGS="$FLAGS --reschedule-only"
+          [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ] && FLAGS="$FLAGS --dry-run"
+          python tools/gkd_soul_growth_shorts_cloud_runner.py $FLAGS
+
+      - name: Commit & Push Updated Registry
+        run: |
+          git config user.name "Guru Kula Desam Cloud Bot"
+          git config user.email "actions@github.com"
+          git add production/soul_growth_shorts_registry.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(soul-shorts): update cloud registry [skip ci]"
+            git pull --rebase --autostash origin master
+            git push origin HEAD:master
+          fi

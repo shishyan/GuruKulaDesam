@@ -229,6 +229,16 @@ def load_merged_registry() -> dict[str, Any]:
 
 
 def save_merged_registry(reg: dict[str, Any]) -> None:
+    # Concurrent render + upload-resume runs: never lose a video_id already recorded on Drive.
+    try:
+        drive_reg = rclone_read_json(DRIVE_REGISTRY)
+        if drive_reg and isinstance(drive_reg.get("episodes"), dict):
+            for k, v in drive_reg["episodes"].items():
+                mine = reg["episodes"].get(k)
+                if v.get("video_id") and (not mine or not mine.get("video_id")):
+                    reg["episodes"][k] = v
+    except Exception:
+        pass
     reg["updated_at_ist"] = datetime.datetime.now(IST).isoformat(timespec="seconds")
     REGISTRY_PATH.parent.mkdir(parents=True, exist_ok=True)
     REGISTRY_PATH.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -391,6 +401,7 @@ def main() -> None:
     ap.add_argument("--max-episode", type=int, default=31)
     ap.add_argument("--time-budget-min", type=int, default=58)
     ap.add_argument("--reschedule-only", action="store_true")
+    ap.add_argument("--schedule-only", action="store_true", help="Only upload/schedule Drive-ready MP4s (no rendering); auto-resumes when YouTube quota is available")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     run_start = time.monotonic()
@@ -404,7 +415,7 @@ def main() -> None:
         if it[2] <= args.max_episode and datetime.datetime.fromisoformat(it[3]) <= horizon_dt
     ]
 
-    with acquire_drive_execution_lease(DRIVE_SERIES_ROOT, "gkd_soul_growth_shorts") as has_lease:
+    with acquire_drive_execution_lease(f"{DRIVE_SERIES_ROOT}/upload_resume" if args.schedule_only else DRIVE_SERIES_ROOT, "gkd_soul_growth_shorts_upload" if args.schedule_only else "gkd_soul_growth_shorts") as has_lease:
         if not has_lease:
             print("[Lease] Active local/cloud run holds lease; yielding cleanly.", flush=True)
             return
@@ -549,6 +560,9 @@ def main() -> None:
             return False
 
         yt_quota_exhausted = schedule_drive_ready_mp4s()
+        if args.schedule_only:
+            print(f"[Upload-Resume] done; quota_exhausted={yt_quota_exhausted}", flush=True)
+            return
 
         # Phase B & C: Multi-wave sharded rendering within time budget
         WORK_ROOT.mkdir(parents=True, exist_ok=True)
