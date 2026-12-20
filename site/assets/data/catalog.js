@@ -9250,6 +9250,31 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "AJUpvAvjXvU",
+      "title": "அர்ச்சகரின் தோளில் கருவறை சென்ற திருப்பாணாழ்வார்! பணிவின் வெற்றி #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics",
+        "YouTube Shorts"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "அர்ச்சகரின் தோளில் கருவறை சென்ற திருப்பாணாழ்வார்! பணிவின் வெற்றி #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=AJUpvAvjXvU\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "taqQBLgAa6E",
       "title": "இராமனுக்காகத் தவம் கிடந்த சபரி! குரு வாக்கின் வலிமை #Shorts",
       "type": "short",
@@ -9400,6 +9425,31 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "aC4Ay3fCq5A",
+      "title": "நக்கீரரும் நெற்றிக்கண்ணும்! இறைவனே நின்றாலும் வளையாத சத்தியம் #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics",
+        "YouTube Shorts"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "நக்கீரரும் நெற்றிக்கண்ணும்! இறைவனே நின்றாலும் வளையாத சத்தியம் #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=aC4Ay3fCq5A\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "UkzFeOoTIaM",
       "title": "நசிகேதனும் எமதர்மனும்! மரணத்திற்குப் பின் எஞ்சுவது எது #Shorts",
       "type": "short",
@@ -9413,6 +9463,31 @@ window.GKD_SITE_CATALOG = {
       "category": "dharma_ethics",
       "home_page": "virtues.html",
       "description": "நசிகேதனும் எமதர்மனும்! மரணத்திற்குப் பின் எஞ்சுவது எது #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=UkzFeOoTIaM\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "qUUCR8u8wUA",
+      "title": "பூசலார் நாயனார்! கற்கோயிலை விட உயர்ந்த மனக்கோயிலின் ரகசியம் #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics",
+        "YouTube Shorts"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "பூசலார் நாயனார்! கற்கோயிலை விட உயர்ந்த மனக்கோயிலின் ரகசியம் #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=qUUCR8u8wUA\n#GuruKulaDesam",
       "author": "குரு குல தேசம் ஆசிரமம்",
       "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
       "lyrics": "",
@@ -14113,6 +14188,31 @@ window.GKD_SITE_CATALOG = {
       "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
       "age_band": "10-13",
       "age_label": "10–13 வயது • இளம்"
+    },
+    {
+      "id": "_VL9rlxHyLs",
+      "title": "🪔 மார்கழி சிறப்பு — திருவெம்பாவை 03: முத்தன்ன வெண்நகையாய் | மார்கழி நாள் 03 #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "Lord Shiva Songs",
+        "YouTube Shorts"
+      ],
+      "category": "shiva",
+      "home_page": "saiva-neri.html",
+      "description": "🪔 மார்கழி சிறப்பு — திருவெம்பாவை 03: முத்தன்ன வெண்நகையாய் | மார்கழி நாள் 03 #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=_VL9rlxHyLs\n#GuruKulaDesam",
+      "author": "சமயக் குரவர் நால்வர் (சம்பந்தர் • அப்பர் • சுந்தரர் • மாணிக்கவாசகர்) / சேந்தனார்",
+      "source": "பன்னிரு திருமுறை — தமிழ்ப் பண்ணிசை மறை",
+      "lyrics": "",
+      "meaning": "முழுமுதற் பரம்பொருள் சிவபெருமானின் திருவருளையும் பன்னிரு திருமுறைப் பண்ணிசை மரபையும் போற்றும் சைவ நெறிப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.2",
+      "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
+      "age_band": "10-13",
+      "age_label": "10–13 வயது • இளம்"
     }
   ],
   "murugan": [
@@ -17478,6 +17578,31 @@ window.GKD_SITE_CATALOG = {
       "sub_neri_ta": "3.5 சாக்த வழிபாடு, அம்பிகை & முப்பெரும் தேவியர் துதி",
       "age_band": "10-13",
       "age_label": "10–13 வயது • இளம்"
+    },
+    {
+      "id": "Wn05sd8KdNY",
+      "title": "சமயபுரம் மாரியம்மன் செப்பேடு வரலாறு! மூலிகை சிலையும் அபிஷேக ரகசியமும் #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "Goddess Amman Songs",
+        "YouTube Shorts"
+      ],
+      "category": "amman",
+      "home_page": "sakthi.html",
+      "description": "சமயபுரம் மாரியம்மன் செப்பேடு வரலாறு! மூலிகை சிலையும் அபிஷேக ரகசியமும் #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=Wn05sd8KdNY\n#GuruKulaDesam",
+      "author": "அபிராமி பட்டர் / குமரகுருபரர் / சாக்த வழிபாட்டு மரபு",
+      "source": "அபிராமி அந்தாதி & முப்பெரும் தேவியர் தோத்திரம்",
+      "lyrics": "",
+      "meaning": "ஆதிபராசக்தி, கலைமகள் மற்றும் திருமகளின் அருட்கருணையைப் போற்றும் சாக்த வழிபாட்டுப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.5",
+      "sub_neri_ta": "3.5 சாக்த வழிபாடு, அம்பிகை & முப்பெரும் தேவியர் துதி",
+      "age_band": "10-13",
+      "age_label": "10–13 வயது • இளம்"
     }
   ],
   "thala_varalaru": [
@@ -17594,6 +17719,30 @@ window.GKD_SITE_CATALOG = {
       "source": "தென்னிந்தியத் திருக்கோயில் தல வரலாறு & ஆகமச் சிற்ப மரபு",
       "lyrics": "",
       "meaning": "பன்னிரு திருமுறைப் பண்ணிசை மற்றும் தொன்மை வாய்ந்த பாடல் பெற்ற சிவத்தலங்களின் தத்துவ வரலாறு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.7",
+      "sub_neri_ta": "3.7 ஆகம விஞ்ஞானம், சிற்ப சாத்திரம் & திருக்கோயில் தல வரலாறு",
+      "age_band": "14-15",
+      "age_label": "14–15 வயது • உயர்நிலை"
+    },
+    {
+      "id": "T6o2hY0hdMQ",
+      "title": "1300 ஆண்டு பழமையான இசைக் கல்வெட்டு! | குடுமியான்மலை தல வரலாறு | Kudumiyanmalai",
+      "type": "film",
+      "is_short": false,
+      "duration": 453,
+      "playlists": [
+        "Discography",
+        "தல வரலாறு | Temple History"
+      ],
+      "category": "thala_varalaru",
+      "home_page": "thala-varalaru.html",
+      "description": "1300 ஆண்டு பழமையான இசைக் கல்வெட்டு! | குடுமியான்மலை தல வரலாறு | Kudumiyanmalai\n\nOfficial YouTube: https://www.youtube.com/watch?v=T6o2hY0hdMQ\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் — ஆகம & திருத்தல வரலாற்று ஆய்வுக் குழு",
+      "source": "தென்னிந்தியத் திருக்கோயில் தல வரலாறு & ஆகமச் சிற்ப மரபு",
+      "lyrics": "",
+      "meaning": "பாடல் பெற்ற திருத்தலத்தின் ஆகம அமைப்பு, கல்வெட்டுச் சிறப்பு, தல விருட்சம் மற்றும் புராண வரலாற்றை விளக்கும் ஆவணப் படைப்பு.",
       "neri": "bhakti_neri",
       "neri_ta": "பக்தி நெறி",
       "sub_neri": "3.7",
