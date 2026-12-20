@@ -15983,6 +15983,30 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "G9CZr1V4L0g",
+      "title": "Thiruppavai Margazhi Thingal First Song Meaning & Thiruvempavai | Margazhi Day 1 Darshan",
+      "type": "film",
+      "is_short": false,
+      "duration": 243,
+      "playlists": [
+        "Discography",
+        "Lord Vishnu & Krishna Songs"
+      ],
+      "category": "vishnu_krishna",
+      "home_page": "vaishnava.html",
+      "description": "Thiruppavai Margazhi Thingal First Song Meaning & Thiruvempavai | Margazhi Day 1 Darshan\n\nOfficial YouTube: https://www.youtube.com/watch?v=G9CZr1V4L0g\n#GuruKulaDesam",
+      "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+      "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
+      "lyrics": "",
+      "meaning": "ஸ்ரீமந் நாராயணன், ஸ்ரீ ராமபிரான் மற்றும் ஸ்ரீ கிருஷ்ணரின் சரணாகதி தத்துவத்தைப் போற்றும் வைணவப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.4",
+      "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "diblSOvZENA",
       "title": "Vishnu Mantra Chant | விஷ்ணும் ஜிஷ்ணும் | Vishnum Jishnum",
       "type": "film",
