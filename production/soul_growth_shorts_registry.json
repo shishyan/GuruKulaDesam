@@ -118,7 +118,7 @@
       "video_id": "IMMkJqUIhNw",
       "youtube_url": "https://youtube.com/shorts/IMMkJqUIhNw",
       "publish_at_utc": "2026-12-20T12:00:00Z",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "token_used": "token_gkd_839236964216.json"
     },
     "S06E02": {
@@ -128,7 +128,7 @@
       "video_id": "VdonBlqW_XE",
       "youtube_url": "https://youtube.com/shorts/VdonBlqW_XE",
       "publish_at_utc": "2026-12-20T13:35:00Z",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "token_used": "token_gkd_839236964216.json"
     },
     "S04E02": {
@@ -234,7 +234,7 @@
     "S09E02": {
       "drive_url": "https://drive.google.com/open?id=1UiFFjaGb0sQOZR5Tr9ITvoS44GYTyu1L",
       "out_mp4": "GKD_SoulShort_S09E02_Upanishad_TatTvamAsi.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "i4PmsjuyK0s",
       "youtube_url": "https://youtube.com/shorts/i4PmsjuyK0s",
       "publish_date_ist": "2026-12-20T18:20:00+05:30",
@@ -244,7 +244,7 @@
     "S08E02": {
       "drive_url": "https://drive.google.com/open?id=1CDtZ6YEJ3S-uxgosSwWEyJ138zg_VfAZ",
       "out_mp4": "GKD_SoulShort_S08E02_Ramayana_Guhan.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "F1RPAqtS7X4",
       "youtube_url": "https://youtube.com/shorts/F1RPAqtS7X4",
       "publish_date_ist": "2026-12-20T20:15:00+05:30",
@@ -294,7 +294,7 @@
     "S10E02": {
       "drive_url": "https://drive.google.com/open?id=1zIkXXGBUBpVuEuca10r0tEz3dEhVfTTZ",
       "out_mp4": "GKD_SoulShort_S10E02_KandaPurana_Surapadman.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "sjWrErsR1P0",
       "youtube_url": "https://youtube.com/shorts/sjWrErsR1P0",
       "publish_date_ist": "2026-12-20T21:05:00+05:30",
@@ -910,7 +910,17 @@
       "publish_date_ist": "2026-12-28T09:20:00+05:30",
       "publish_at_utc": "2026-12-28T03:50:00Z",
       "token_used": "token_gkd_839236964216.json"
+    },
+    "S08E08": {
+      "drive_url": "https://drive.google.com/open?id=1SMKErKIysFa_fEH8ze0vtrUVxr7V6GfG",
+      "out_mp4": "GKD_SoulShort_S08E08_Ramayana.mp4",
+      "status": "SCHEDULED",
+      "video_id": "1iGtyO6g2jw",
+      "youtube_url": "https://youtube.com/shorts/1iGtyO6g2jw",
+      "publish_date_ist": "2026-12-26T20:15:00+05:30",
+      "publish_at_utc": "2026-12-26T14:45:00Z",
+      "token_used": "token_gkd_839236964216.json"
     }
   },
-  "updated_at_ist": "2026-12-20T15:33:38+05:30"
+  "updated_at_ist": "2026-12-20T21:09:16+05:30"
 }
