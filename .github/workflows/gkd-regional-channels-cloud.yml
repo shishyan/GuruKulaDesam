@@ -1,0 +1,107 @@
+name: GuruKulaDesam Regional Sister Channels Cloud Builder & Scheduler (@gurukuladesh Hindi & @gurukuladesham Telugu)
+
+on:
+  schedule:
+    # Runs every 12 hours (01:10 & 13:10 UTC = 06:40 AM & 06:40 PM IST) to build & schedule
+    # localized Hindi (@gurukuladesh) and Telugu (@gurukuladesham) episodes across the 7-Account
+    # 15-Session Colab GPU/CPU Pool (4 Paid × 3 + 3 Free × 1 Free T4/CPU).
+    # Yields immediately whenever a local --local-override lease is active on Google Drive!
+    - cron: '10 1,13 * * *'
+  workflow_dispatch:
+    inputs:
+      max_episodes:
+        description: 'Max regional episodes to render & publish in this run (default: 2)'
+        required: false
+        default: '2'
+        type: string
+      episode_id:
+        description: 'Optional specific episode_id override'
+        required: false
+        default: ''
+        type: string
+      dry_run:
+        description: 'Inspect queue & quota without rendering/uploading (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gkd-regional-channels-cloud
+  cancel-in-progress: false
+
+jobs:
+  build_and_publish_regional_channels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install rclone, FFmpeg (rubberband), Devanagari/Telugu/Tamil Fonts & Python Stack
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone ffmpeg libsndfile1 rubberband-cli fonts-noto-core fonts-deva fonts-telu fonts-taml fonts-indic libraqm0
+          python -m pip install --upgrade pip -q
+          pip install -q \
+            google-colab-cli \
+            google-api-python-client \
+            google-auth-oauthlib \
+            google-auth-httplib2 \
+            librosa \
+            soundfile \
+            scipy \
+            numpy \
+            Pillow \
+            requests
+
+      - name: Restore Regional OAuth Tokens, rclone Drive & Colab ADC
+        env:
+          GURUKULADESH_OAUTH_TOKEN: ${{ secrets.GURUKULADESH_OAUTH_TOKEN }}
+          GURUKULADESHAM_OAUTH_TOKEN: ${{ secrets.GURUKULADESHAM_OAUTH_TOKEN }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          COLAB_ADC_JSON: ${{ secrets.COLAB_ADC_JSON }}
+        run: |
+          mkdir -p data/credentials ~/.config/rclone ~/.config/colab-cli
+          if [ -n "$GURUKULADESH_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURUKULADESH_OAUTH_TOKEN" > data/credentials/token_gurukuladesh.json
+          fi
+          if [ -n "$GURUKULADESHAM_OAUTH_TOKEN" ]; then
+            printf "%s" "$GURUKULADESHAM_OAUTH_TOKEN" > data/credentials/token_gurukuladesham.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$COLAB_ADC_JSON" ]; then
+            printf "%s" "$COLAB_ADC_JSON" > ~/.config/colab-cli/adc.json
+            chmod 600 ~/.config/colab-cli/adc.json
+          fi
+
+      - name: Run Autonomous Regional Channels Cloud Builder & Scheduler
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_FALLBACK_API_KEY: ${{ secrets.ELEVENLABS_FALLBACK_API_KEY }}
+          ELEVENLABS_GURUKULADESAM_API_KEY: ${{ secrets.ELEVENLABS_GURUKULADESAM_API_KEY }}
+          ELEVENLABS_BACKUP_API_KEY: ${{ secrets.ELEVENLABS_BACKUP_API_KEY }}
+          GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
+          COLAB_CLI_AUTH: adc
+          GKD_STEMS_DIR: /tmp/gkd_temple_stems
+        run: |
+          ARGS="--work-root /tmp/gkd_regional_cloud_work --max-episodes ${{ github.event.inputs.max_episodes || '2' }}"
+          if [ -n "${{ github.event.inputs.episode_id }}" ]; then
+            ARGS="$ARGS --episode-id ${{ github.event.inputs.episode_id }}"
+          fi
+          if [ "${{ github.event.inputs.dry_run || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python tools/gkd_regional_channels_cloud_runner.py $ARGS
