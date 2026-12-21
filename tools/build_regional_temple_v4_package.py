@@ -593,19 +593,10 @@ def main() -> None:
 
     intro_pcm = read_stem_stereo_44k(INTRO_WAV, out_dir)
     interlude_pcm = read_stem_stereo_44k(INTERLUDE_WAV, out_dir)
-    custom_outro_wav = Path(manifest["outro_wav_path"]) if manifest.get("outro_wav_path") else None
-    fallback_inst_wav = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/regional-stems/Outro_Kadavulai_Instrumentation.wav")
-    if custom_outro_wav and custom_outro_wav.exists():
-        full_outro_pcm = read_stem_stereo_44k(custom_outro_wav, out_dir)
-        trim_offset_sec = float(manifest.get("outro_trim_offset_sec", 0.0))
-        print(f"[Outro Audio] Using localized Suno stem: {custom_outro_wav.name} (offset={trim_offset_sec:.1f}s)", flush=True)
-    elif fallback_inst_wav.exists():
-        full_outro_pcm = read_stem_stereo_44k(fallback_inst_wav, out_dir)
-        trim_offset_sec = 0.0
-        print(f"[Outro Audio] Using shared Suno Instrumentation stem: {fallback_inst_wav.name}", flush=True)
-    else:
-        full_outro_pcm = read_stem_stereo_44k(OUTRO_WAV, out_dir)
-        trim_offset_sec = 90.0
+    # Always use the original Tamil 'கடவுளை கடலுள்' vocal Outro.wav from 0.0s (owner directive)
+    full_outro_pcm = read_stem_stereo_44k(OUTRO_WAV, out_dir)
+    trim_offset_sec = 0.0
+    print(f"[Outro Audio] Using original Tamil கடவுளை கடலுள் stem: {OUTRO_WAV.name} (offset=0.0s)", flush=True)
     outro_pcm = full_outro_pcm[int(round(trim_offset_sec * SR)) :]
 
     inst_buf = np.zeros((total_samples, 2), dtype=np.float32)

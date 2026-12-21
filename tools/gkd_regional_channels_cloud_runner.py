@@ -223,6 +223,7 @@ def main() -> None:
     ap.add_argument("--work-root", default="/home/shishyan/GuruKulaDesam_Local/regional_pilots")
     ap.add_argument("--max-episodes", type=int, default=2)
     ap.add_argument("--episode-id", default="", help="Optional specific episode_id filter")
+    ap.add_argument("--lang", default="", help="Optional language filter (te or hi)")
     ap.add_argument("--series", default="", help="Optional series_key filter (e.g. temple_history)")
     ap.add_argument("--batch", type=int, default=0, help="Optional 108-temple batch_num filter (1..18)")
     ap.add_argument("--use-gflow", action="store_true", help="Generate bespoke 2K scenes & v2 posters via gflow-headless (local workstation)")
@@ -261,6 +262,8 @@ def main() -> None:
         pending: list[dict[str, Any]] = []
         for rec in staged:
             if args.episode_id and rec["episode_id"] != args.episode_id:
+                continue
+            if args.lang and rec.get("language_code") != args.lang:
                 continue
             if args.series and rec.get("series_key") != args.series:
                 continue

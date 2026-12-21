@@ -162,7 +162,7 @@ print("EP_PROOF_OK:{slug}", flush=True)
 """
             pp = Path(f"/tmp/{slug}_proof.py")
             pp.write_text(proof_py, encoding="utf-8")
-            run_local(f"{COLAB_BIN} exec -s {session_id} -f '{pp}' --timeout 600", retries=1, timeout_s=620)
+            run_local(f"{COLAB_BIN} exec -s {session_id} -f '{pp}' --timeout 600", retries=3, timeout_s=620)
 
             manifest = json.loads((ep_dir / "work_stickman_v4" / "manifest_stickman_v4.json").read_text(encoding="utf-8"))
             closing_id = manifest.get("closing_beat_id", "B20")
