@@ -96,7 +96,12 @@ jobs:
           GOOGLE_APPLICATION_CREDENTIALS: /home/runner/.config/colab-cli/adc.json
           COLAB_CLI_AUTH: adc
           GKD_STEMS_DIR: /tmp/gkd_temple_stems
+          GKD_LOGO_VIDEOS_DIR: /tmp/gkd_logo_videos
         run: |
+          # Pull clean, simple, 100%-unobstructed Hindi & Telugu logo intro MP4s (zero crossing lines over emblem)
+          mkdir -p /tmp/gkd_logo_videos/Hindi /tmp/gkd_logo_videos/Telugu
+          rclone copy "gdrive:Logo Videos/Hindi" /tmp/gkd_logo_videos/Hindi
+          rclone copy "gdrive:Logo Videos/Telugu" /tmp/gkd_logo_videos/Telugu
           ARGS="--work-root /tmp/gkd_regional_cloud_work --max-episodes ${{ github.event.inputs.max_episodes || '2' }}"
           if [ -n "${{ github.event.inputs.episode_id }}" ]; then
             ARGS="$ARGS --episode-id ${{ github.event.inputs.episode_id }}"

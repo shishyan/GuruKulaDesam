@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 import sys
 import time
@@ -122,8 +123,9 @@ def stage_proof(jobs: list[tuple[Path, str, str]], session_id: str | None = None
     SESSION_FILE.parent.mkdir(parents=True, exist_ok=True)
     SESSION_FILE.write_text(session_id, encoding="utf-8")
     try:
-        Path("/tmp/regional_v4_setup.py").write_text(REMOTE_INDIC_FONT_AND_DEPS_SCRIPT, encoding="utf-8")
-        run_local(f"{COLAB_BIN} exec -s {session_id} -f /tmp/regional_v4_setup.py --timeout 1200", retries=1, timeout_s=1220)
+        setup_py = f"/tmp/regional_v4_setup_{os.getpid()}.py"
+        Path(setup_py).write_text(REMOTE_INDIC_FONT_AND_DEPS_SCRIPT, encoding="utf-8")
+        run_local(f"{COLAB_BIN} exec -s {session_id} -f '{setup_py}' --timeout 420", retries=3, timeout_s=450)
         run_local(f"{COLAB_BIN} upload -s {session_id} '{BASE_WORKER_SRC}' /content/remote_temple_v4_worker.py", retries=3, timeout_s=90)
         run_local(f"{COLAB_BIN} upload -s {session_id} '{REGIONAL_WORKER_SRC}' /content/remote_regional_temple_v4_worker.py", retries=3, timeout_s=90)
         time.sleep(3)
@@ -240,14 +242,22 @@ print(f"STATUS:BUSY:\\n{{tail}}")
             local_out.with_suffix(local_out.suffix + ".gkd_logo_intro.json").unlink(missing_ok=True)
             download_large_chunked(session_id, remote_out, local_out, slug, chunk_mb=40)
             ep_v4_manifest = json.loads((ep_dir / "work_stickman_v4" / "manifest_stickman_v4.json").read_text(encoding="utf-8"))
-            custom_logo_dir = Path(ep_v4_manifest["logo_videos_dir"]) if ep_v4_manifest.get("logo_videos_dir") else None
+            lang_sub = "Hindi" if ep_v4_manifest.get("language_code") == "hi" else ("Telugu" if ep_v4_manifest.get("language_code") == "te" else "")
+            env_logo_root = os.environ.get("GKD_LOGO_VIDEOS_DIR")
+            cand_dirs = [
+                Path(env_logo_root) / lang_sub if (env_logo_root and lang_sub) else None,
+                Path(ep_v4_manifest["logo_videos_dir"]) if ep_v4_manifest.get("logo_videos_dir") else None,
+                Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Logo Videos") / lang_sub if lang_sub else None,
+            ]
             chosen_logo_mp4 = None
-            if custom_logo_dir and custom_logo_dir.is_dir():
-                cand_mp4s = sorted(p for p in custom_logo_dir.glob("*.mp4") if p.is_file() and p.stat().st_size > 200_000)
-                if cand_mp4s:
-                    import random
-                    chosen_logo_mp4 = random.SystemRandom().choice(cand_mp4s)
-                    print(f"🎬 [Regional Logo Intro] Selected localized logo video: {chosen_logo_mp4}", flush=True)
+            for custom_logo_dir in cand_dirs:
+                if custom_logo_dir and custom_logo_dir.is_dir():
+                    cand_mp4s = sorted(p for p in custom_logo_dir.glob("*.mp4") if p.is_file() and p.stat().st_size > 200_000)
+                    if cand_mp4s:
+                        import random
+                        chosen_logo_mp4 = random.SystemRandom().choice(cand_mp4s)
+                        print(f"🎬 [Regional Logo Intro] Selected clean localized logo video: {chosen_logo_mp4}", flush=True)
+                        break
             prepend_random_logo_intro(local_out, logo_mp4=chosen_logo_mp4)
             rm_py = f"import shutil; shutil.rmtree('{remote_work}', ignore_errors=True)"
             rp = Path(f"/tmp/{slug}_rm.py")

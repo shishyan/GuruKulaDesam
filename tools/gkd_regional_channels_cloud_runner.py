@@ -15,12 +15,12 @@ localized regional series (`temple_history`, `dharma_katha`, `deva_kritajnata`, 
        - Uses Wikimedia Commons real temple photos + `gflow-headless` `2K` plates locally when `--use-gflow`
          is passed, OR draws 20 unique deterministic `1920x1080` plates from `gdrive:GuruKulaDesam/Assets/Sacred_16x9_Scene_Pool/`
          in headless GitHub Actions cloud mode + renders HarfBuzz/Raqm 50/50 3D-gold Hindi/Telugu v2 Movie-Poster thumbnails!
-  4. Synthesizes ElevenLabs `GuruKulaDesam` (`hi` / `te` @ `0.94x`) + 4-stem studio mix with the localized
-     Suno closing song (`Outro_Kadavulai_Hindi.wav` / `Outro_Kadavulai_Telugu.wav`, fallback `Outro_Kadavulai_Instrumentation.wav`).
+  4. Synthesizes ElevenLabs `GuruKulaDesam` (`hi` / `te` @ `0.94x`) + 4-stem studio mix with the original
+     Tamil *கடவுளை கடலுள்* vocal `Outro.wav` (`offset=0.0s`).
   5. Renders all queued episodes in ONE isolated Colab GPU session (`render_regional_temple_v4_colab.py`),
-     weaves the `3.0s` muted localized logo intro (`Logo Videos/Hindi` / `Logo Videos/Telugu`), archives full
-     bundles to Google Drive (`gdrive:GuruKulaDesam/Regional_Channels/`), and publishes/schedules onto
-     `@gurukuladesh` and `@gurukuladesham`!
+     weaves the clean, simple, 100%-unobstructed `3.0s` muted localized logo intro (`Logo Videos/Hindi` /
+     `Logo Videos/Telugu`, zero crossing lines over emblem), archives full bundles to Google Drive
+     (`gdrive:GuruKulaDesam/Regional_Channels/`), and publishes/schedules onto `@gurukuladesh` and `@gurukuladesham`!
 """
 from __future__ import annotations
 
@@ -163,17 +163,12 @@ def render_v2_poster_thumbnail_indic(
 
 def ensure_cloud_stems_and_logos() -> None:
     tdl_dir = Path(os.environ.get("GKD_STEMS_DIR") or "/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/tamil-daily-life")
-    reg_stems_dir = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Assets/regional-stems")
-    logo_root = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Logo Videos")
+    logo_root = Path(os.environ.get("GKD_LOGO_VIDEOS_DIR") or "/home/shishyan/GoogleDrive_GuruKulaDesam/Logo Videos")
 
     if not (tdl_dir / "Intro.wav").exists():
         tdl_dir.mkdir(parents=True, exist_ok=True)
         for sname in ("Intro.wav", "Interlude.wav", "Background.wav", "Outro.wav"):
             subprocess.run(["rclone", "copyto", f"{DRIVE_TDL_STEMS}/{sname}", str(tdl_dir / sname)], check=False)
-
-    if not (reg_stems_dir / "Outro_Kadavulai_Hindi.wav").exists():
-        reg_stems_dir.mkdir(parents=True, exist_ok=True)
-        subprocess.run(["rclone", "copy", DRIVE_REGIONAL_STEMS, str(reg_stems_dir)], check=False)
 
     for sub in ("Hindi", "Telugu"):
         if not list((logo_root / sub).glob("*.mp4")):
