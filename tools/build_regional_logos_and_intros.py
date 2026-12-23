@@ -8,15 +8,16 @@ Pure Pillow + NumPy + FFmpeg implementation (zero OpenCV dependency).
 CLEAN LOGO INTRO STANDARD (Mandatory for Hindi `@gurukuladesh` & Telugu `@gurukuladesham`):
   - Keep the opening emblem **simple, regal, and 100% unobstructed**, matching the Tamil
     `Logo Videos` visual clarity.
+  - **ZERO outer black ring / black shade**: Clip the circular/elliptical alpha mask tightly
+    to the exact outer edge of the emerald green ring (zero black halo outside the green ring)
+    and never darken the emblem with a black fade-in or heavy black vignette.
   - **ZERO lines, ribbons, X-strokes, lightning, or geometric streaks** drawn over or across
     the logo emblem, deity, or banner text.
   - **ZERO dots, sparks, or particles** drawn inside or over the circular emblem (any soft
-    warm out-of-focus bokeh is strictly masked *outside* the outer green ring, behind the logo).
-  - Full-presence centered circular emblem (~88–92% of 1080p frame height) with a serene,
-    slow gentle zoom-in (`1.00 -> 1.04`) and soft warm radial ambient halo strictly *behind*
-    the emblem over a softly darkened, blurred sacred temple/mountain backdrop.
-  - `gkd_logo_intro.py` then crossfades this muted (`-an`) logo cleanly across `[0.0s .. 3.0s]`
-    (`1.8s` hold + `1.2s` smooth alpha dissolve) over the episode's own `Intro.wav`.
+    warm out-of-focus bokeh is strictly placed *outside* the outer green ring, behind the logo).
+  - Full-presence centered circular emblem (~88–92% of 1080p frame height) at 100% full
+    brightness from frame 0 with a serene, slow gentle zoom-in (`1.00 -> 1.04`) and soft warm
+    radial ambient halo strictly *behind* the emblem over a softly blurred sacred backdrop.
 """
 from __future__ import annotations
 
@@ -43,38 +44,47 @@ def _find_brand_asset(filename: str) -> Path:
     raise FileNotFoundError(f"Brand asset not found: {filename} in {BRAND_DIRS}")
 
 
-def extract_circular_logo_rgba(src_jpg: Path, out_1024_png: Path, out_288_png: Path) -> Image.Image:
-    im = Image.open(src_jpg).convert("RGB").resize((1024, 1024), Image.Resampling.LANCZOS)
-    arr = np.array(im)
-
+def trim_to_green_ring_rgba(im: Image.Image) -> Image.Image:
+    """
+    Tightly mask an emblem image strictly to the outer edge of its emerald-green ring so
+    ZERO black outer border / black halo ever surrounds the circular logo, then normalize
+    to a crisp centered 1024x1024 RGBA circle.
+    """
+    rgba = im.convert("RGBA")
+    arr = np.array(rgba)
     g_dom = arr[:, :, 1].astype(np.float32) - np.maximum(arr[:, :, 0], arr[:, :, 2]).astype(np.float32)
-    ys, xs = np.where(g_dom > 35.0)
-    cx = float(np.median(xs)) if len(xs) > 100 else 512.0
-    cy = float(np.median(ys)) if len(ys) > 100 else 512.0
-    dists = np.sqrt((xs - cx) ** 2 + (ys - cy) ** 2)
-    outer_r = float(np.percentile(dists, 99.3)) if len(dists) > 100 else 452.0
+    # Detect the vivid emerald-green outer ring
+    green_mask = (g_dom > 35.0) & (arr[:, :, 3] > 128)
+    ys, xs = np.where(green_mask)
+    if len(xs) < 200:
+        return rgba.resize((1024, 1024), Image.Resampling.LANCZOS)
 
-    yy, xx = np.mgrid[0:1024, 0:1024].astype(np.float32)
-    rr = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2)
-    alpha = np.clip((outer_r + 1.5 - rr) / 3.0, 0.0, 1.0)
-    rgba = np.dstack([arr, np.round(alpha * 255.0).astype(np.uint8)])
+    x_min, x_max = float(xs.min()), float(xs.max())
+    y_min, y_max = float(ys.min()), float(ys.max())
+    cx = (x_min + x_max) * 0.5
+    cy = (y_min + y_max) * 0.5
+    # Inset by 1.5px inside the outermost green edge so zero dark anti-alias fringe leaks out
+    rx = max(10.0, (x_max - x_min) * 0.5 - 1.5)
+    ry = max(10.0, (y_max - y_min) * 0.5 - 1.5)
 
-    pad_r = int(round(outer_r * 1.08))
-    x0 = max(0, int(round(cx)) - pad_r)
-    y0 = max(0, int(round(cy)) - pad_r)
-    x1 = min(1024, int(round(cx)) + pad_r)
-    y1 = min(1024, int(round(cy)) + pad_r)
-    cropped = Image.fromarray(rgba[y0:y1, x0:x1], mode="RGBA")
+    h, w = arr.shape[:2]
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    norm_r = np.sqrt(((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2)
+    # Smooth 2px anti-aliased edge right on the outer green boundary (alpha = 0 outside green ring)
+    edge_width = 2.0 / min(rx, ry)
+    alpha = np.clip((1.0 - norm_r) / edge_width + 0.5, 0.0, 1.0)
 
-    master_1024 = cropped.resize((1024, 1024), Image.Resampling.LANCZOS)
-    wm_288 = cropped.resize((288, 288), Image.Resampling.LANCZOS)
+    out_arr = arr.copy()
+    out_arr[:, :, 3] = np.round(alpha * 255.0).astype(np.uint8)
 
-    out_1024_png.parent.mkdir(parents=True, exist_ok=True)
-    out_288_png.parent.mkdir(parents=True, exist_ok=True)
-    master_1024.save(out_1024_png, "PNG")
-    wm_288.save(out_288_png, "PNG")
-    print(f"[Logo RGBA] Saved {out_1024_png.name} (1024x1024) & {out_288_png.name} (288x288)", flush=True)
-    return master_1024
+    # Crop tightly to the exact outer green-ring bounding box (with 2px margin) and make circular 1024x1024
+    pad = 2
+    ix0 = max(0, int(math.floor(x_min)) - pad)
+    iy0 = max(0, int(math.floor(y_min)) - pad)
+    ix1 = min(w, int(math.ceil(x_max)) + pad)
+    iy1 = min(h, int(math.ceil(y_max)) + pad)
+    cropped = Image.fromarray(out_arr[iy0:iy1, ix0:ix1], mode="RGBA")
+    return cropped.resize((1024, 1024), Image.Resampling.LANCZOS)
 
 
 def render_localized_logo_intro_mp4(
@@ -84,12 +94,13 @@ def render_localized_logo_intro_mp4(
     seed: int = 42,
 ) -> None:
     """
-    Render a clean, simple, 100%-unobstructed 4.0s 1080p30 muted logo intro MP4:
-      - Dark serene misty backdrop (subtly blurred + vignetted)
-      - Soft warm golden ambient glow STRICTLY BEHIND the circular emblem
-      - Gentle out-of-focus bokeh motes STRICTLY OUTSIDE the emblem circle (behind the logo)
-      - Crisp, unaltered, centered circular emblem gently zooming 936px -> 980px
-      - ZERO crossing lines, ZERO ribbons, ZERO sparks/dots drawn on top of the emblem
+    Render a clean, bright, 100%-unobstructed 4.0s 1080p30 muted logo intro MP4:
+      - Softly blurred natural sacred backdrop (no heavy black shade/vignette)
+      - Warm golden ambient aura STRICTLY BEHIND the circular emblem
+      - Subtle warm bokeh STRICTLY OUTSIDE the emblem circle (rendered before emblem)
+      - Crisp, unaltered, zero-black-border centered circular emblem at 100% brightness
+        from frame 0, gently zooming 936px -> 982px
+      - ZERO crossing lines, ZERO ribbons, ZERO black ring, ZERO particles over the emblem
     """
     W, H, FPS = 1920, 1080, 30
     N_FRAMES = 120  # 4.0s (gkd_logo_intro.py holds 0.0-1.8s + smooth alpha fade 1.8-3.0s)
@@ -100,17 +111,17 @@ def render_localized_logo_intro_mp4(
             Image.open(backdrop_jpg)
             .convert("RGB")
             .resize((2080, 1170), Image.Resampling.LANCZOS)
-            .filter(ImageFilter.GaussianBlur(radius=14.0))
+            .filter(ImageFilter.GaussianBlur(radius=10.0))
         )
 
     # Subtle out-of-focus background bokeh placed strictly in the left/right margins (never over logo)
     rng = np.random.default_rng(seed)
-    n_bokeh = 18
+    n_bokeh = 16
     bk_side = np.array([-1.0 if i % 2 == 0 else 1.0 for i in range(n_bokeh)], dtype=np.float32)
     bk_x0 = W * 0.5 + bk_side * rng.uniform(560.0, 880.0, n_bokeh)
     bk_y0 = rng.uniform(140.0, H - 140.0, n_bokeh)
     bk_vy = rng.uniform(-14.0, -4.0, n_bokeh)
-    bk_rad = rng.uniform(10.0, 26.0, n_bokeh)
+    bk_rad = rng.uniform(10.0, 24.0, n_bokeh)
     bk_phase = rng.uniform(0.0, math.tau, n_bokeh)
 
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
@@ -128,35 +139,36 @@ def render_localized_logo_intro_mp4(
     )
 
     yy_f, xx_f = np.mgrid[0:H, 0:W].astype(np.float32)
-    rad_center = np.sqrt(((xx_f - W * 0.5) / (W * 0.55)) ** 2 + ((yy_f - H * 0.5) / (H * 0.55)) ** 2)
-    vignette = np.clip(0.95 - 0.65 * (rad_center ** 1.45), 0.14, 1.0)[:, :, None]
-    halo_base = np.exp(-((xx_f - W * 0.5) ** 2 + (yy_f - H * 0.5) ** 2) / (2.0 * (430.0 ** 2)))[:, :, None]
+    rad_center = np.sqrt(((xx_f - W * 0.5) / (W * 0.62)) ** 2 + ((yy_f - H * 0.5) / (H * 0.62)) ** 2)
+    # Very gentle natural edge falloff (keeps corners atmospheric without any heavy black shade)
+    vignette = np.clip(1.02 - 0.32 * (rad_center ** 1.5), 0.58, 1.0)[:, :, None]
+    halo_base = np.exp(-((xx_f - W * 0.5) ** 2 + (yy_f - H * 0.5) ** 2) / (2.0 * (460.0 ** 2)))[:, :, None]
 
-    # Deep serene dark-slate fallback canvas if no backdrop image is provided
-    dark_canvas = np.zeros((H, W, 3), dtype=np.float32)
-    dark_canvas[:, :, 0] = 10.0
-    dark_canvas[:, :, 1] = 14.0
-    dark_canvas[:, :, 2] = 18.0
+    # Soft warm-twilight fallback canvas if no backdrop image is provided
+    fallback_canvas = np.zeros((H, W, 3), dtype=np.float32)
+    fallback_canvas[:, :, 0] = 28.0
+    fallback_canvas[:, :, 1] = 36.0
+    fallback_canvas[:, :, 2] = 44.0
 
     try:
         for f in range(N_FRAMES):
             t = f / float(FPS)
             u = f / float(N_FRAMES - 1)
 
-            # 1. Softly darkened serene backdrop (matches Tamil logo clarity)
+            # 1. Clean, serene softly blurred sacred backdrop (no heavy black darkening)
             if bg_im is not None:
                 zx = int(round((2080 - W) * 0.5 * u))
                 zy = int(round((1170 - H) * 0.5 * u))
                 crop_im = bg_im.crop((zx, zy, zx + W, zy + H))
-                base_bg = np.array(crop_im, dtype=np.float32) * 0.28
+                base_bg = np.array(crop_im, dtype=np.float32) * 0.58
             else:
-                base_bg = dark_canvas
+                base_bg = fallback_canvas
 
-            # Gentle warm radial aura STRICTLY behind the emblem
-            halo_strength = 0.24 + 0.08 * math.sin(t * 2.0)
+            # Warm golden radial aura STRICTLY behind the emblem
+            halo_strength = 0.28 + 0.08 * math.sin(t * 2.0)
             frame_arr = np.clip(
                 base_bg * vignette
-                + halo_base * halo_strength * np.array([255.0, 175.0, 55.0], dtype=np.float32),
+                + halo_base * halo_strength * np.array([255.0, 195.0, 85.0], dtype=np.float32),
                 0,
                 255,
             )
@@ -169,21 +181,19 @@ def render_localized_logo_intro_mp4(
                 by = float(bk_y0[i] + bk_vy[i] * t)
                 r = float(bk_rad[i])
                 pulse = 0.55 + 0.45 * math.sin(t * 1.8 + float(bk_phase[i]))
-                al = int(round(48 * pulse))
-                bk_draw.ellipse([bx - r, by - r, bx + r, by + r], fill=(255, 200, 90, al))
+                al = int(round(44 * pulse))
+                bk_draw.ellipse([bx - r, by - r, bx + r, by + r], fill=(255, 210, 105, al))
             bk_blur = bk_im.filter(ImageFilter.GaussianBlur(radius=8.0))
             bk_arr = np.array(bk_blur, dtype=np.float32)
             bk_a = bk_arr[:, :, 3:4] / 255.0
             frame_arr = np.clip(frame_arr + bk_arr[:, :, :3] * bk_a, 0, 255)
 
-            # 3. Crisp, 100%-unobstructed centered circular emblem on TOP (nothing ever drawn over it)
-            ease = 1.0 - (1.0 - min(1.0, t / 0.45)) ** 3 if t < 0.45 else 1.0
-            fade_in = min(1.0, t / 0.30) if t < 0.30 else 1.0
-            diam = int(round(926 + 52 * (0.25 * ease + 0.75 * u)))
+            # 3. Crisp, 100%-unobstructed centered circular emblem on TOP at full brightness from frame 0
+            diam = int(round(936 + 46 * u))
             em_im = logo_rgba_im.resize((diam, diam), Image.Resampling.LANCZOS)
             em_arr = np.array(em_im, dtype=np.float32)
             em_rgb = em_arr[:, :, :3]
-            em_a = (em_arr[:, :, 3:4] / 255.0) * fade_in
+            em_a = em_arr[:, :, 3:4] / 255.0
 
             lx = (W - diam) // 2
             ly = (H - diam) // 2
@@ -205,16 +215,30 @@ def render_localized_logo_intro_mp4(
         rc = proc.wait()
         if rc != 0:
             raise RuntimeError(f"Logo intro encode failed rc={rc}")
-    print(f"[Logo Intro MP4] Saved clean unobstructed {out_mp4} ({out_mp4.stat().st_size / (1024*1024):.2f} MB)", flush=True)
+    print(f"[Logo Intro MP4] Saved clean zero-black-shade {out_mp4} ({out_mp4.stat().st_size / (1024*1024):.2f} MB)", flush=True)
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Build clean unobstructed Hindi & Telugu logo intro MP4s.")
+    ap = argparse.ArgumentParser(description="Build clean unobstructed zero-black-ring Hindi & Telugu logo intro MP4s.")
     ap.add_argument("--no-rclone", action="store_true", help="Skip syncing rebuilt MP4s to Google Drive via rclone.")
     args = ap.parse_args()
 
-    hi_rgba = Image.open(_find_brand_asset("GurukulaDesh_Hindi_1024.png")).convert("RGBA")
-    te_rgba = Image.open(_find_brand_asset("GurukulaDesham_Telugu_1024.png")).convert("RGBA")
+    # Load from the cleanest full-res channel logo source and trim strictly to the outer green ring
+    hi_src = Image.open(_find_brand_asset("GurukulaDesh_Channel_Logo_1024.png")).convert("RGBA")
+    te_src = Image.open(_find_brand_asset("GurukulaDesham_Channel_Logo_1024.png")).convert("RGBA")
+
+    hi_rgba = trim_to_green_ring_rgba(hi_src)
+    te_rgba = trim_to_green_ring_rgba(te_src)
+
+    # Persist the trimmed zero-black-ring RGBA emblems (1024x1024 & 288x288 watermark) in both brand dirs
+    for d in BRAND_DIRS:
+        if d.is_dir():
+            hi_rgba.save(d / "GurukulaDesh_Hindi_1024.png", "PNG")
+            hi_rgba.resize((288, 288), Image.Resampling.LANCZOS).save(d / "GurukulaDesh_Hindi.png", "PNG")
+            hi_rgba.resize((288, 288), Image.Resampling.LANCZOS).save(d / "GurukulaDesh_Watermark_288.png", "PNG")
+            te_rgba.save(d / "GurukulaDesham_Telugu_1024.png", "PNG")
+            te_rgba.resize((288, 288), Image.Resampling.LANCZOS).save(d / "GurukulaDesham_Telugu.png", "PNG")
+            te_rgba.resize((288, 288), Image.Resampling.LANCZOS).save(d / "GurukulaDesham_Watermark_288.png", "PNG")
 
     hi_bg = Path("/home/shishyan/GuruKulaDesam_Local/regional_pilots/gurukuladesh_ep01_kashi/assets/B02.jpg")
     te_bg = Path("/home/shishyan/GuruKulaDesam_Local/regional_pilots/gurukuladesham_ep01_tirumala/assets/B02.jpg")
@@ -228,7 +252,7 @@ def main() -> None:
     if not args.no_rclone:
         subprocess.run(["rclone", "copy", str(hi_mp4), "gdrive:Logo Videos/Hindi"], check=False)
         subprocess.run(["rclone", "copy", str(te_mp4), "gdrive:Logo Videos/Telugu"], check=False)
-        print("[Drive Synced] Clean Hindi & Telugu logo intro MP4s uploaded to gdrive:Logo Videos/{Hindi,Telugu}/", flush=True)
+        print("[Drive Synced] Clean zero-black-ring Hindi & Telugu logo intro MP4s uploaded!", flush=True)
 
 
 if __name__ == "__main__":
