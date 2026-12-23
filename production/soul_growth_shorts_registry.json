@@ -324,7 +324,7 @@
     "S04E04": {
       "drive_url": "https://drive.google.com/open?id=1fE4oG0A855xvPSIpjpRNKGODRR0-c9mE",
       "out_mp4": "GKD_SoulShort_S04E04_Nayanmar.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "UROgTMrH-m0",
       "youtube_url": "https://youtube.com/shorts/UROgTMrH-m0",
       "publish_date_ist": "2026-12-23T08:30:00+05:30",
@@ -334,7 +334,7 @@
     "S03E04": {
       "drive_url": "https://drive.google.com/open?id=19RFHAE_7qLPxUfJXvgkXdQwV1njz0qli",
       "out_mp4": "GKD_SoulShort_S03E04_Thiruvilaiyadal.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "L6iWuAdUXSM",
       "youtube_url": "https://youtube.com/shorts/L6iWuAdUXSM",
       "publish_date_ist": "2026-12-23T07:40:00+05:30",
@@ -444,7 +444,7 @@
     "S07E04": {
       "drive_url": "https://drive.google.com/open?id=1rCpE5wcy3PElojyBT8y0QQi2Fttmccmc",
       "out_mp4": "GKD_SoulShort_S07E04_Purana.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "HSD67Pn-_qY",
       "youtube_url": "https://youtube.com/shorts/HSD67Pn-_qY",
       "publish_date_ist": "2026-12-23T09:20:00+05:30",
@@ -2726,7 +2726,82 @@
       "publish_date_ist": "2027-01-15T17:30:00+05:30",
       "publish_at_utc": "2027-01-15T12:00:00Z",
       "token_used": "token_gkd_839236964216.json"
+    },
+    "S05E27": {
+      "drive_url": "https://drive.google.com/open?id=1NYBc07KOLqsfhBwYD20OZnIrjio8_2ZA",
+      "out_mp4": "GKD_SoulShort_S05E27_DeviBhagavatam.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S01E30": {
+      "drive_url": "https://drive.google.com/open?id=1kamxC3ebv07a9oaXbcPLznxvwbm2rQB0",
+      "out_mp4": "GKD_SoulShort_S01E30_Amman.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S04E28": {
+      "drive_url": "https://drive.google.com/open?id=1O8AUfKH8Buu5N0J6M2g0vSpnYZ0T_xg9",
+      "out_mp4": "GKD_SoulShort_S04E28_Nayanmar.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S03E28": {
+      "drive_url": "https://drive.google.com/open?id=1w_o5C7etzwoqS4nz0HAniziffsAlmL7q",
+      "out_mp4": "GKD_SoulShort_S03E28_Thiruvilaiyadal.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S08E28": {
+      "drive_url": "https://drive.google.com/open?id=1d_Yo-n_bdaYy3Z5f8qW5YIv_1qCuFwei",
+      "out_mp4": "GKD_SoulShort_S08E28_Ramayana.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S02E30": {
+      "drive_url": "https://drive.google.com/open?id=1mzYazUB6vWBMtB1wRRih5aT9hJB4LOmj",
+      "out_mp4": "GKD_SoulShort_S02E30_Azhwar.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S10E28": {
+      "drive_url": "https://drive.google.com/open?id=1U0cJ-YVOYnJYUMhqW0-i6mI47IwXSu0i",
+      "out_mp4": "GKD_SoulShort_S10E28_KandaPurana.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S02E29": {
+      "drive_url": "https://drive.google.com/open?id=1J7PbdyAedh8ewxzs2VXxJVr3AvzvjjSR",
+      "out_mp4": "GKD_SoulShort_S02E29_Azhwar.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S01E29": {
+      "drive_url": "https://drive.google.com/open?id=1N4foDrWC0JrEjQTSI8d6pHKY9GZrceGz",
+      "out_mp4": "GKD_SoulShort_S01E29_Amman.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S07E28": {
+      "drive_url": "https://drive.google.com/open?id=1kx7-hJk-qKIuTesk83tDR_NHvifqoxck",
+      "out_mp4": "GKD_SoulShort_S07E28_Purana.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S10E29": {
+      "drive_url": "https://drive.google.com/open?id=1aBtjhN_ZoplV6KJS9io0bZ_GUAwIsVH1",
+      "out_mp4": "GKD_SoulShort_S10E29_KandaPurana.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S05E29": {
+      "drive_url": "https://drive.google.com/open?id=1nskVE0VqzWs5MWRuK_Wlh1Re2_frqhx8",
+      "out_mp4": "GKD_SoulShort_S05E29_DeviBhagavatam.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S09E29": {
+      "drive_url": "https://drive.google.com/open?id=1Zma6hXZz4RdtCGck3veolbJy0gwEdh6y",
+      "out_mp4": "GKD_SoulShort_S09E29_UpanishadSiddhar.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S06E29": {
+      "drive_url": "https://drive.google.com/open?id=1mn3SpySyf-R413rBOYOi137zCeuw0oeT",
+      "out_mp4": "GKD_SoulShort_S06E29_Mahabharatam.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
+    },
+    "S08E29": {
+      "drive_url": "https://drive.google.com/open?id=1T_X6WMTvckDsze0qWU9wmbcm9Qj7AqfW",
+      "out_mp4": "GKD_SoulShort_S08E29_Ramayana.mp4",
+      "status": "DRIVE_READY_PENDING_QUOTA"
     }
   },
-  "updated_at_ist": "2026-12-23T07:38:15+05:30"
+  "updated_at_ist": "2026-12-23T14:01:04+05:30"
 }
