@@ -1014,7 +1014,7 @@ def generate_google_site():
 
       <div class="canonical-card" onclick="window.open('https://sites.google.com/view/wwwgurukuladesamcom/home/syllabus/%E0%AE%87%E0%AE%B1-%E0%AE%87%E0%AE%9A-%E0%AE%B5%E0%AE%B0%E0%AE%A8%E0%AE%A4', '_blank')" style="cursor:pointer;">
         <h4>🎵 இறை இசை விருந்து</h4>
-        <p>கூகிள் தளத்தில் பதிக்கப்பட்டுள்ள 5 தெய்வீக இசை வீடியோக்கள்.</p>
+        <p>கூகிள் தளத்தில் பதிக்கப்பட்டுள்ள 5 பக்தி இசை வீடியோக்கள்.</p>
         <span style="color:var(--gold); font-size:0.8rem; font-weight:700;">திறக்க ↗</span>
       </div>
 

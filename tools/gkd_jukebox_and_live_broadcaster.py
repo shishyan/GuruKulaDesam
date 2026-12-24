@@ -45,7 +45,7 @@ JUKEBOX_OUT_DIR.mkdir(parents=True, exist_ok=True)
 DEITY_JUKEBOX_THEMES = {
     "murugan": {
         "title": "🕉️ முருகன் திருப்புகழ் & கந்தர் அனுபூதி 1 மணி நேர இசைத் தொகுப்பு | Non-Stop Lord Murugan Songs Jukebox 1080p",
-        "live_title": "🔴 LIVE 24/7: முருகன் திருப்புகழ் & கந்தர் அனுபூதி இடைவிடாத தெய்வீக இசை | Lord Murugan Bhakti Radio",
+        "live_title": "🔴 LIVE 24/7: முருகன் திருப்புகழ் & கந்தர் அனுபூதி இடைவிடாத பக்தி இசை | Lord Murugan Bhakti Radio",
         "cluster_hooks": "Lord Murugan Devotional Songs | Thiruppugazh With Lyrics | Morning Pooja Music | Sashti & Krittika Special",
         "tags": [
             "முருகன் பாடல்கள்", "திருப்புகழ்", "கந்தர் அனுபூதி", "Murugan Songs",

@@ -460,7 +460,7 @@ def _polish_beats_and_interludes(
             "title_ta": callout,
             "callout": callout,
             "caption": str(raw_it.get("caption") or callout).strip(),
-            "subtitle_ta": "குரு குல தேசம் • தெய்வீக இசைத் தியானம்",
+            "subtitle_ta": "குரு குல தேசம் • இசைத் தியானம்",
         })
     return beats, interludes
 

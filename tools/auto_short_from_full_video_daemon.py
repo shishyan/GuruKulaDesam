@@ -194,6 +194,12 @@ FORBIDDEN_CTA_TOKENS = (
     "hit the bell",
 )
 
+# Banned generic filler phrases (user invariant — never emit in titles, descriptions, or tags)
+FORBIDDEN_PHRASES = (
+    "தெய்வீக இசை",
+    "தெய்வீகஇசை",
+)
+
 
 def parse_iso8601_duration(dur_str: str) -> int:
     if not dur_str:
@@ -851,6 +857,9 @@ def assert_zero_cta(title: str, desc: str) -> None:
     for tok in FORBIDDEN_CTA_TOKENS:
         if re.search(r"(?:^|[\s.,!?;:\"'•—|#(\[])" + re.escape(tok.lower()), blob):
             raise AssertionError(f"Zero-CTA violation in Companion Short metadata: found {tok!r}")
+    for phrase in FORBIDDEN_PHRASES:
+        if phrase in title or phrase in desc:
+            raise AssertionError(f"Banned phrase violation in Companion Short metadata: found {phrase!r}")
 
 
 def _clean_short_clause(text: str, max_len: int) -> str:
@@ -981,17 +990,20 @@ Full Video:
         ]
     elif is_music:
         sub_part = _clean_short_clause(parts_pipe[1], 24) if len(parts_pipe) > 1 else "குரு குல தேசம்"
-        clean_lead = _clean_short_clause(lead, 44)
-        short_title = f"🎵 தெய்வீக இசை — {clean_lead} | {sub_part} #Shorts"
+        clean_lead = _clean_short_clause(lead, 58)
+        if sub_part.lower() in clean_lead.lower():
+            short_title = f"{clean_lead} #Shorts"
+        else:
+            short_title = f"{clean_lead} | {sub_part} #Shorts"
         if len(short_title) > 98:
-            short_title = f"🎵 தெய்வீக இசை — {_clean_short_clause(lead, 58)} #Shorts"[:98]
+            short_title = f"{_clean_short_clause(lead, 74)} #Shorts"[:98]
         desc = f"""{short_title}
 
 🎬 முழுப் பாடல் காணொளி (Full 1080p Music Video):
 {full_title}
 {full_url}
 
-குரு குல தேசம் (GuruKulaDesam) — தெய்வீகத் தமிழ் இசை, திருமுறை, திருப்புகழ் & திருக்குறள் ஞானத் தொகுப்பு.
+குரு குல தேசம் (GuruKulaDesam) — தமிழ் பக்திப் பாடல்கள், திருமுறை, திருப்புகழ் & திருக்குறள் ஞானத் தொகுப்பு.
 
 #Shorts #குருகுலதேசம் #பக்திபாடல்கள் #TamilDevotionalSongs #Thirumurai"""
         base_tags = [
@@ -1022,7 +1034,7 @@ Full Video:
 {full_title}
 {full_url}
 
-குரு குல தேசம் (GuruKulaDesam) — தென்னிந்தியத் திருக்கோயில் தல வரலாறு & தெய்வீகத் தமிழ் இசைத் தொகுப்பு.
+குரு குல தேசம் (GuruKulaDesam) — தென்னிந்தியத் திருக்கோயில் தல வரலாறு & தமிழ் பக்திப் பாடல்கள் தொகுப்பு.
 
 #Shorts #குருகுலதேசம் #தலவரலாறு #தமிழ்நாட்டுக்கோயில்கள் #ஆன்மீகம்"""
         base_tags = [
@@ -1044,6 +1056,8 @@ Full Video:
         if not tc or tc.lower() in seen:
             continue
         if any(bad in tc.lower() for bad in FORBIDDEN_CTA_TOKENS):
+            continue
+        if any(phrase in tc for phrase in FORBIDDEN_PHRASES):
             continue
         seen.add(tc.lower())
         if sum(len(x) + 3 for x in combined_tags) + len(tc) <= 420:

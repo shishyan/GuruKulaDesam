@@ -275,7 +275,7 @@ DEITY_HOOKS = {
     "thirukkural": {
         "badge": "திருவள்ளுவர் அருளிய திருக்குறள் | ETERNAL TAMIL WISDOM",
         "hook_en": "2,000-Year-Old Sacred Tamil Wisdom for Noble Living",
-        "hook_ta": "உலகப் பொதுமறை திருக்குறள் — தெய்வீக இசை வடிவம்",
+        "hook_ta": "உலகப் பொதுமறை திருக்குறள் — இன்னிசை வடிவம்",
         "tags": ["#Shorts", "#Thirukkural", "#Thiruvalluvar", "#TamilWisdom", "#UniversalEthics", "#TamilDevotional", "#GuruKulaDesam"],
     },
 }
