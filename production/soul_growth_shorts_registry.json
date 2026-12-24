@@ -424,7 +424,7 @@
     "S02E06": {
       "drive_url": "https://drive.google.com/open?id=13fzZ_9uLbIztfhFf9cjb0HW_Z4gXDcop",
       "out_mp4": "GKD_SoulShort_S02E06_Azhwar.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "vCdOXR84Jhw",
       "youtube_url": "https://youtube.com/shorts/vCdOXR84Jhw",
       "publish_date_ist": "2026-12-24T06:50:00+05:30",
@@ -644,7 +644,7 @@
     "S01E06": {
       "drive_url": "https://drive.google.com/open?id=1sqsh04_zb_8ko73GpWAIx8iZMM_l0oVo",
       "out_mp4": "GKD_SoulShort_S01E06_Amman.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "fNKaC8b-AA8",
       "youtube_url": "https://youtube.com/shorts/fNKaC8b-AA8",
       "publish_date_ist": "2026-12-24T06:00:00+05:30",
@@ -3046,7 +3046,47 @@
       "publish_date_ist": "2027-01-18T20:15:00+05:30",
       "publish_at_utc": "2027-01-18T14:45:00Z",
       "token_used": "token_gkd_839236964216.json"
+    },
+    "S10E31": {
+      "drive_url": "https://drive.google.com/open?id=1DuRzDrLEZt6N4ASzZ4ZhgR1j5TVq1TLu",
+      "out_mp4": "GKD_SoulShort_S10E31_KandaPurana.mp4",
+      "status": "SCHEDULED",
+      "video_id": "VT81de8QKpw",
+      "youtube_url": "https://youtube.com/shorts/VT81de8QKpw",
+      "publish_date_ist": "2027-01-18T21:05:00+05:30",
+      "publish_at_utc": "2027-01-18T15:35:00Z",
+      "token_used": "token_gkd_839236964216.json"
+    },
+    "S03E31": {
+      "drive_url": "https://drive.google.com/open?id=1XqGKKMZGktIRSBBei_UH6kqBrS7XV6lm",
+      "out_mp4": "GKD_SoulShort_S03E31_Thiruvilaiyadal.mp4",
+      "status": "SCHEDULED",
+      "video_id": "VNBc4PR3ETI",
+      "youtube_url": "https://youtube.com/shorts/VNBc4PR3ETI",
+      "publish_date_ist": "2027-01-19T07:40:00+05:30",
+      "publish_at_utc": "2027-01-19T02:10:00Z",
+      "token_used": "token_gkd_839236964216.json"
+    },
+    "S07E31": {
+      "drive_url": "https://drive.google.com/open?id=1NBkjgay_w73PsuBDWqbPkW7lgVR7BCFL",
+      "out_mp4": "GKD_SoulShort_S07E31_Purana.mp4",
+      "status": "SCHEDULED",
+      "video_id": "PH2DiBfrgQM",
+      "youtube_url": "https://youtube.com/shorts/PH2DiBfrgQM",
+      "publish_date_ist": "2027-01-19T09:20:00+05:30",
+      "publish_at_utc": "2027-01-19T03:50:00Z",
+      "token_used": "token_gkd_839236964216.json"
+    },
+    "S04E31": {
+      "drive_url": "https://drive.google.com/open?id=1NdHqHg6xJB9fO46pt3Ywkk3ZEmCSWtsx",
+      "out_mp4": "GKD_SoulShort_S04E31_Nayanmar.mp4",
+      "status": "SCHEDULED",
+      "video_id": "neOGOaS-ZFI",
+      "youtube_url": "https://youtube.com/shorts/neOGOaS-ZFI",
+      "publish_date_ist": "2027-01-19T08:30:00+05:30",
+      "publish_at_utc": "2027-01-19T03:00:00Z",
+      "token_used": "token_gkd_839236964216.json"
     }
   },
-  "updated_at_ist": "2026-12-24T03:00:38+05:30"
+  "updated_at_ist": "2026-12-24T07:13:38+05:30"
 }
