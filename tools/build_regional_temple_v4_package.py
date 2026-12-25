@@ -70,7 +70,7 @@ from build_temple_v4_package import (  # noqa: E402
 
 GURUKULADESAM_VOICE_ID = "Mu63hpI1uigjGMdYVTDr"
 GURUKULADESAM_VOICE_NAME = "GuruKulaDesam"
-REGIONAL_TEMPO = 0.94  # Crisp, warm storytelling cadence for dubbed Hindi/Telugu GuruKulaDesam voice
+REGIONAL_TEMPO = float(os.environ.get("GKD_VOICE_TEMPO") or "0.96")  # Default 96% vocal-only cadence for GuruKulaDesam (music stems stay strictly 1.00x)
 
 REGIONAL_TTS_CACHE_DIR = Path(
     os.environ.get("GKD_REGIONAL_TTS_CACHE_DIR")
@@ -116,7 +116,7 @@ def load_gkd_voice_api_key(voice_id: str) -> tuple[str, str]:
         os.environ.get("ELEVENLABS_FALLBACK_API_KEY") or env_d.get("ELEVENLABS_FALLBACK_API_KEY", ""),
         os.environ.get("ELEVENLABS_API_KEY") or env_d.get("ELEVENLABS_API_KEY", ""),
     ]
-    preferred_ids = [voice_id, "uFeQuyJntdNJxKblDVFm", "Mu63hpI1uigjGMdYVTDr", "4Ti6ecav4G1JU5JkCUn5"]
+    preferred_ids = [voice_id, "uFeQuyJntdNJxKblDVFm", "DiNo5xrr2Wtjj8nF7ejl", "Mu63hpI1uigjGMdYVTDr"]
     for k in candidates:
         if not k:
             continue
@@ -216,6 +216,12 @@ def synthesize_regional_beat(
                 )
                 return
             last_err = f"HTTP {resp.status_code}: {resp.text[:300]}"
+            if resp.status_code in (401, 402, 429) and ("quota" in resp.text.lower() or "credit" in resp.text.lower()):
+                print(f"  [ElevenLabs Failover] Quota hit on current key at {bid}; rotating to next GuruKulaDesam account...", flush=True)
+                api_key, voice_id = load_gkd_voice_api_key(voice_id)
+                url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_192"
+                headers["xi-api-key"] = api_key
+                continue
         except requests.RequestException as exc:
             last_err = str(exc)
         time.sleep(2 * attempt)

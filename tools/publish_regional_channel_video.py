@@ -319,6 +319,7 @@ def publish_via_local_cdp(
     video_path: Path,
     thumb_path: Path,
     meta: dict[str, Any],
+    publish_at_iso: str | None = None,
 ) -> dict[str, Any]:
     import glob
     import shutil
@@ -332,7 +333,19 @@ def publish_via_local_cdp(
     studio_url = f"https://studio.youtube.com/channel/{cid}"
     safe_title = meta["title"].strip()[:98]
     description = meta["description"].strip()[:4900]
-    tags_csv = ", ".join(meta.get("tags") or [])[:485]
+    # Keep total tag string cleanly under 420 chars (dropping whole tags from the end; never >500/500 with channel defaults)
+    tag_list: list[str] = []
+    tag_len = 0
+    for _t in (meta.get("tags") or []):
+        _ts = str(_t).strip()
+        if not _ts:
+            continue
+        add_len = len(_ts) + (2 if tag_list else 0)
+        if tag_len + add_len > 420:
+            break
+        tag_list.append(_ts)
+        tag_len += add_len
+    tags_csv = ", ".join(tag_list)
 
     # Clone active nagaraj957 headless Chrome profile into temporary directory (strictly excluding caches per Rule 8.4)
     src_root = Path("/home/shishyan/.local/share/gflow-cli/profile_nagaraj957")
@@ -343,6 +356,7 @@ def publish_via_local_cdp(
         "DawnGraphiteCache", "DawnWebGPUCache", "BrowserMetrics", "Crashpad",
         "Service Worker", "IndexedDB", "File System", "component_crx_cache",
         "extensions_crx_cache", "optimization_guide_model_store",
+        "Session Storage", "Sessions", "Shared Dictionary",
     }
     tmp_profile = Path(tempfile.mkdtemp(prefix=f"yt_reg_cdp_{spec['key']}_"))
     chrome_proc = None
@@ -351,12 +365,23 @@ def publish_via_local_cdp(
             fp = src_root / fname
             if fp.exists():
                 shutil.copy2(fp, tmp_profile / fname)
+
+        def _safe_copy2(src: str, dst: str) -> None:
+            try:
+                shutil.copy2(src, dst)
+            except FileNotFoundError:
+                pass
+
         shutil.copytree(
             src_root / "Default",
             tmp_profile / "Default",
             symlinks=True,
-            ignore=lambda _s, names: [n for n in names if n in exclude_dirs or n.startswith("Singleton")],
+            ignore=lambda _s, names: [
+                n for n in names
+                if n in exclude_dirs or n.startswith("Singleton") or n.endswith((".dbtmp", ".tmp", ".journal")) or n in ("LOCK", "LOG", "LOG.old")
+            ],
             ignore_dangling_symlinks=True,
+            copy_function=_safe_copy2,
             dirs_exist_ok=True,
         )
         for sp in glob.glob(str(tmp_profile / "Singleton*")):
@@ -432,7 +457,29 @@ def publish_via_local_cdp(
                         return r
                 return None
 
-            fnode = find_file_input(doc["root"])
+            fnode = None
+            for _up_try in range(4):
+                doc = cdp.send("DOM.getDocument", {"depth": -1, "pierce": True})
+                fnode = find_file_input(doc["root"])
+                if fnode:
+                    break
+                if _up_try == 1:
+                    try:
+                        body_len = page.evaluate("document.body ? document.body.innerText.trim().length : 0")
+                    except Exception:
+                        body_len = 0
+                    if body_len == 0:
+                        page.goto(studio_url, wait_until="domcontentloaded", timeout=60000)
+                        page.wait_for_timeout(5000)
+                page.wait_for_timeout(3000)
+                _click_by_text_or_id(
+                    page,
+                    selectors=("#upload-icon", "ytcp-button#upload-button", "#create-icon"),
+                    texts=("Upload videos", "Create", "CREATE"),
+                )
+                page.wait_for_timeout(2000)
+                _click_by_text_or_id(page, selectors=("#text-item-0",), texts=("Upload videos",))
+                page.wait_for_timeout(2500)
             if not fnode:
                 page.screenshot(path=f"/tmp/cdp_err_{spec['key']}.png")
                 raise RuntimeError(f"Could not find upload <input type='file'> on {studio_url} (see /tmp/cdp_err_{spec['key']}.png)")
@@ -481,17 +528,35 @@ def publish_via_local_cdp(
             page.wait_for_timeout(800)
 
             if thumb_path.exists():
-                t_inputs = page.locator("ytcp-thumbnails-compact-editor-uploader input[type='file'], input#file-loader")
-                if t_inputs.count() > 0:
-                    t_inputs.first.set_input_files(str(thumb_path.resolve()))
-                else:
-                    try:
-                        with page.expect_file_chooser(timeout=6000) as fc:
-                            _click_by_text_or_id(page, texts=("Upload file", "Upload thumbnail"))
-                        fc.value.set_files(str(thumb_path.resolve()))
-                    except Exception as te:
-                        print(f"  [CDP Thumbnail Note] {te}", flush=True)
-                page.wait_for_timeout(2500)
+                def _find_img_input(node: dict[str, Any]) -> int | None:
+                    if node.get("nodeName") == "INPUT":
+                        attrs = node.get("attributes") or []
+                        kv = dict(zip(attrs[::2], attrs[1::2]))
+                        if kv.get("type") == "file" and ("image" in kv.get("accept", "") or kv.get("id") == "file-loader"):
+                            return node.get("nodeId")
+                    for ch in node.get("children") or []:
+                        found = _find_img_input(ch)
+                        if found:
+                            return found
+                    for sr in node.get("shadowRoots") or []:
+                        found = _find_img_input(sr)
+                        if found:
+                            return found
+                    return None
+                try:
+                    t_doc = cdp.send("DOM.getDocument", {"depth": -1, "pierce": True})
+                    t_nid = _find_img_input(t_doc["root"])
+                    if t_nid:
+                        cdp.send("DOM.setFileInputFiles", {"nodeId": t_nid, "files": [str(thumb_path.resolve())]})
+                        print(f"  [CDP Thumbnail] Attached {thumb_path.name} via shadow-DOM CDP", flush=True)
+                    else:
+                        t_inputs = page.locator("input[type='file'][accept*='image'], ytcp-thumbnails-compact-editor-uploader input[type='file'], input#file-loader")
+                        if t_inputs.count() > 0:
+                            t_inputs.first.set_input_files(str(thumb_path.resolve()))
+                            print(f"  [CDP Thumbnail] Attached {thumb_path.name} via Playwright locator", flush=True)
+                except Exception as te:
+                    print(f"  [CDP Thumbnail Note] {te}", flush=True)
+                page.wait_for_timeout(3000)
 
             not_kids = page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']")
             if not_kids.count() > 0:
@@ -503,6 +568,11 @@ def publish_via_local_cdp(
             if toggle_btn.count() > 0 and toggle_btn.is_visible():
                 toggle_btn.click()
                 page.wait_for_timeout(1200)
+            # Clear any pre-filled channel default tags (e.g. Temple History defaults) so tags never exceed 500/500
+            clear_tags = page.locator("ytcp-form-input-container#tags-container #clear-button, ytcp-chip-bar #clear-button").first
+            if clear_tags.count() > 0 and clear_tags.is_visible():
+                clear_tags.click()
+                page.wait_for_timeout(400)
             tags_input = page.locator("ytcp-form-input-container#tags-container input#text-input, input[aria-label='Tags']").first
             if tags_csv and tags_input.count() > 0 and tags_input.is_visible():
                 tags_input.scroll_into_view_if_needed()
@@ -516,12 +586,75 @@ def publish_via_local_cdp(
                 _click_by_text_or_id(page, selectors=("#next-button",), texts=("Next", "NEXT"))
                 page.wait_for_timeout(2200)
 
-            pub_radio = page.locator("tp-yt-paper-radio-button[name='PUBLIC']")
-            if pub_radio.count() > 0:
-                pub_radio.first.scroll_into_view_if_needed()
-                pub_radio.first.click()
+            scheduled_label = "public_now"
+            if publish_at_iso:
+                try:
+                    dt_utc = datetime.datetime.fromisoformat(publish_at_iso.replace("Z", "+00:00"))
+                    dt_ist = dt_utc.astimezone(IST)
+                    date_str = dt_ist.strftime("%b %-d, %Y")
+                    time_str = dt_ist.strftime("%-I:%M %p")
+                    sched_btn = page.locator("#second-container-expand-button, tp-yt-paper-radio-button[name='SCHEDULE']").first
+                    sched_btn.wait_for(state="visible", timeout=12000)
+                    if sched_btn.count() > 0:
+                        sched_btn.scroll_into_view_if_needed()
+                        sched_btn.click()
+                        page.wait_for_timeout(1500)
+                        date_trigger = page.locator("#datepicker-trigger").first
+                        if date_trigger.count() > 0:
+                            date_trigger.click()
+                            page.wait_for_timeout(1000)
+                            # Focus the datepicker's own inner input via DOM to avoid overlay/div interception
+                            focused_dp = page.evaluate("""() => {
+                                const dp = document.querySelector('ytcp-date-picker');
+                                if (!dp) return false;
+                                const inp = dp.querySelector('input');
+                                if (!inp) return false;
+                                inp.focus();
+                                inp.select();
+                                return true;
+                            }""")
+                            if not focused_dp:
+                                page.locator("ytcp-date-picker input").first.click(force=True)
+                            page.keyboard.press("Control+a")
+                            page.keyboard.type(date_str, delay=30)
+                            page.keyboard.press("Enter")
+                            page.wait_for_timeout(1200)
+                        focused_tm = page.evaluate("""() => {
+                            const c = document.querySelector('#time-of-day-container, ytcp-form-input-container#time-of-day-container');
+                            if (!c) return false;
+                            const inp = c.querySelector('input');
+                            if (!inp) return false;
+                            inp.click();
+                            inp.focus();
+                            inp.select();
+                            return true;
+                        }""")
+                        if focused_tm:
+                            page.wait_for_timeout(400)
+                            page.keyboard.press("Control+a")
+                            page.keyboard.type(time_str, delay=30)
+                            page.keyboard.press("Enter")
+                            page.wait_for_timeout(1200)
+                        scheduled_label = publish_at_iso
+                        print(f"[CDP Studio] Scheduled for {date_str} {time_str} IST ({publish_at_iso})", flush=True)
+                    else:
+                        raise RuntimeError("Schedule control not visible")
+                except Exception as sch_exc:
+                    shot_err = f"/tmp/cdp_schedule_err_{spec['key']}_{video_id or 'err'}.png"
+                    try:
+                        page.screenshot(path=shot_err)
+                    except Exception:
+                        pass
+                    raise RuntimeError(
+                        f"Strict schedule requested ({publish_at_iso}) but Studio Schedule UI failed (refusing Public fallback; proof={shot_err}): {sch_exc}"
+                    ) from sch_exc
             else:
-                _click_by_text_or_id(page, texts=("Public",))
+                pub_radio = page.locator("tp-yt-paper-radio-button[name='PUBLIC']")
+                if pub_radio.count() > 0:
+                    pub_radio.first.scroll_into_view_if_needed()
+                    pub_radio.first.click()
+                else:
+                    _click_by_text_or_id(page, texts=("Public",))
             page.wait_for_timeout(2000)
 
             print("[CDP Studio] Waiting for byte upload to hit 100%...", flush=True)
@@ -537,19 +670,19 @@ def publish_via_local_cdp(
                     break
                 page.wait_for_timeout(3000)
 
-            _click_by_text_or_id(page, selectors=("#done-button",), texts=("Publish", "PUBLISH", "Save", "SAVE"))
+            _click_by_text_or_id(page, selectors=("#done-button",), texts=("Schedule", "SCHEDULE", "Publish", "PUBLISH", "Save", "SAVE"))
             page.wait_for_timeout(4000)
-            _click_by_text_or_id(page, texts=("Publish anyway", "PUBLISH ANYWAY"))
+            _click_by_text_or_id(page, texts=("Publish anyway", "PUBLISH ANYWAY", "Schedule anyway"))
             page.wait_for_timeout(6000)
 
             shot_p = f"/tmp/cdp_published_{spec['key']}_{video_id or 'ok'}.png"
             page.screenshot(path=shot_p)
-            print(f"[CDP Published] {channel_handle} -> https://youtu.be/{video_id} (proof={shot_p})", flush=True)
+            print(f"[CDP Published] {channel_handle} -> https://youtu.be/{video_id} ({scheduled_label}, proof={shot_p})", flush=True)
             return {
                 "video_id": video_id,
                 "url": f"https://youtu.be/{video_id}" if video_id else "",
                 "transport": "cdp_nagaraj957_headless",
-                "publish_at": "public_now",
+                "publish_at": scheduled_label,
             }
     finally:
         if chrome_proc:
@@ -585,7 +718,7 @@ def publish_regional_episode(
     if result is None:
         if allow_cdp_fallback and not os.environ.get("GITHUB_ACTIONS"):
             print(f"[Fallback] Using local headless Chrome CDP ({CDP_URL}) for {channel_handle}...", flush=True)
-            result = publish_via_local_cdp(channel_handle, video_path, thumb_path, meta)
+            result = publish_via_local_cdp(channel_handle, video_path, thumb_path, meta, publish_at_iso=publish_at_iso)
         else:
             raise RuntimeError(
                 f"No valid OAuth token available for {channel_handle} ({CHANNEL_SPECS[channel_handle]['channel_id']}). "
