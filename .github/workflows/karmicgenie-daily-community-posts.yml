@@ -1,0 +1,79 @@
+name: Daily Wisdom Community Posts 45-Day Cloud Scheduler (@karmicgenie)
+
+on:
+  schedule:
+    # Runs 2x/day (07:30 AM & 07:30 PM IST) to maintain a permanent 45-day rolling buffer
+    # inside YouTube's native Cloud SCHEDULED queue across all 171+ @karmicgenie wisdom videos!
+    - cron: '0 2,14 * * *'
+  workflow_dispatch:
+    inputs:
+      schedule_days:
+        description: 'Rolling days ahead to maintain in YouTube Cloud SCHEDULED queue (1/day @ 5:30 PM IST)'
+        required: false
+        default: '45'
+      max_ops:
+        description: 'Max new scheduled posts per run before saving state and yielding'
+        required: false
+        default: '12'
+
+concurrency:
+  group: "karmicgenie-daily-community-posts"
+  cancel-in-progress: false
+
+jobs:
+  karmicgenie-daily-wisdom-buffer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone, Fonts, Pillow, Requests & Playwright Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone fonts-noto-core fonts-dejavu-core
+          python -m pip install --upgrade pip -q
+          python -m pip install -q pillow requests playwright
+          playwright install --with-deps chromium
+
+      - name: Restore rclone Google Drive Config & @karmicgenie Headless YouTube Session
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          KARMICGENIE_YT_STORAGE_STATE_B64: ${{ secrets.KARMICGENIE_YT_STORAGE_STATE_B64 }}
+        run: |
+          mkdir -p ~/.config/rclone
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          if [ -n "$KARMICGENIE_YT_STORAGE_STATE_B64" ]; then
+            python -c 'import base64,gzip,os; raw=base64.b64decode(os.environ["KARMICGENIE_YT_STORAGE_STATE_B64"].strip()); raw=gzip.decompress(raw) if raw[:2]==b"\x1f\x8b" else raw; open("/tmp/karmicgenie_storage_state.json","wb").write(raw); print("Restored /tmp/karmicgenie_storage_state.json:", len(raw), "bytes")'
+          fi
+
+      - name: Verify @karmicgenie YouTube Session Health & Email Alert If Cookie Expires
+        env:
+          YPP_AUDIT_EMAIL_TO: ${{ secrets.YPP_AUDIT_EMAIL_TO }}
+          YPP_AUDIT_EMAIL_FROM: ${{ secrets.YPP_AUDIT_EMAIL_FROM }}
+          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_SMTP_HOST }}
+          YPP_AUDIT_SMTP_PORT: ${{ secrets.YPP_AUDIT_SMTP_PORT }}
+          YPP_AUDIT_SMTP_USER: ${{ secrets.YPP_AUDIT_SMTP_USER }}
+          YPP_AUDIT_SMTP_PASSWORD: ${{ secrets.YPP_AUDIT_SMTP_PASSWORD }}
+        run: |
+          python tools/refresh_yt_community_secrets.py --check-cloud --channel KG --storage-state /tmp/karmicgenie_storage_state.json
+
+      - name: Maintain 45-Day Rolling Cloud Schedule on @karmicgenie (1/Day @ 5:30 PM IST / 7:00 AM EST)
+        run: |
+          DAYS="${{ github.event.inputs.schedule_days || '45' }}"
+          MAX_OPS="${{ github.event.inputs.max_ops || '12' }}"
+          python tools/karmicgenie_daily_community_posts.py \
+            --schedule-days "$DAYS" \
+            --max-ops "$MAX_OPS" \
+            --cloud-headless \
+            --storage-state /tmp/karmicgenie_storage_state.json

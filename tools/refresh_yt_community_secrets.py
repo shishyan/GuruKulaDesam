@@ -40,6 +40,7 @@ CHANNEL_URLS = {
     "GKD": ("@guru-kula-desam", "https://www.youtube.com/channel/UCPqB1A_WzpLJec6q69BOO3Q/posts", "GKD_YT_STORAGE_STATE_B64"),
     "TDL": ("@TamilDailyLife", "https://www.youtube.com/channel/UCDdEZ6CPCr6tIzWdDY9mzxg/posts", "TAMILDAILYLIFE_YT_STORAGE_STATE_B64"),
     "INF": ("@influenzian", "https://studio.youtube.com/channel/UCcJFqC7z0f-ARNcJadKiKpQ", "INFLUENZIAN_YT_STORAGE_STATE_B64"),
+    "KG": ("@karmicgenie", "https://www.youtube.com/channel/UCmixCKV4uTv3wIp634IRLXg/posts", "KARMICGENIE_YT_STORAGE_STATE_B64"),
 }
 
 
@@ -191,7 +192,7 @@ def refresh_local_secrets(repo: str = "shishyan/GuruKulaDesam") -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-cloud", action="store_true", help="Verify restored session in CI and email alert if expired")
-    ap.add_argument("--channel", choices=["GKD", "TDL", "INF"], default="GKD")
+    ap.add_argument("--channel", choices=["GKD", "TDL", "INF", "KG"], default="GKD")
     ap.add_argument("--storage-state", default="/tmp/gkd_storage_state.json")
     ap.add_argument("--refresh-local", action="store_true", help="Export fresh cookies headlessly & update GitHub secrets")
     ap.add_argument("--repo", default="shishyan/GuruKulaDesam")
