@@ -26,6 +26,7 @@ import os
 import smtplib
 import subprocess
 import sys
+from datetime import datetime, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
@@ -42,7 +43,14 @@ CHANNEL_URLS = {
 }
 
 
-def send_expiry_alert_email(channel_label: str, secret_name: str, reason: str) -> None:
+def send_expiry_alert_email(channel_label: str, secret_name: str, reason: str, force_email: bool = False) -> None:
+    if not force_email and datetime.now(timezone.utc).weekday() != 6:
+        print(
+            f"[Alert Throttled] Skipping expiry email for {channel_label} (weekly cadence: Sundays UTC only).",
+            flush=True,
+        )
+        return
+
     smtp_host = os.environ.get("YPP_AUDIT_SMTP_HOST", "smtp.gmail.com").strip()
     smtp_port = int(os.environ.get("YPP_AUDIT_SMTP_PORT", "587").strip() or "587")
     smtp_user = os.environ.get("YPP_AUDIT_SMTP_USER", "").strip()
