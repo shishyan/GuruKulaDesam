@@ -3,8 +3,7 @@
 Generalized V4 Colab L4 GPU Worker (`remote_temple_v4_worker.py`):
 Renders any GuruKulaDesam Temple V4 episode bundle (`--work-dir /content/epXX_work --out-mp4 /content/...mp4`):
   - Top-center 50%-transparent white notch pill driven dynamically by `manifest["notch_pill_title_ta"]`
-  - Bottom-left oval-headed Yoga Stickman narrator (`x=24, y=820`, 8 classical Yoga Asanas)
-  - Top-right exact Google Flow `@Me` circular badge (`x=1736, y=24`)
+  - Bottom-left Google Flow `@Me` circular portrait badge (`me_flow_circle_badge.png`, centered at `cx=104, cy=HEIGHT - 102`) with 3 mild TV-news remote-reporter animations (`NewsReporterBadgeAnimator`: 1. Broadcast Heartbeat & Concentric Signal Ripples, 2. Conversational Micro-Tilt & On-Air Rim Sheen Sweep, 3. Voice-Reactive Radial Micro-EQ Halo & Telephoto Drift; top-right corner kept clean, zero Yoga Stickman animation)
   - Borderless, mild-feathered-backdrop, strictly CENTER-ALIGNED bottom Tamil captions (`1240x136` at `x=340, y=892`)
   - Small-size upward rain + 4-edge shiny golden RTA sound waves + bottom-right `GuruKulaDesam.png`
   - Parallel `h264_nvenc` rendering + lossless concat + `256k` AAC audio muxing
@@ -425,136 +424,6 @@ class GoldenSpectrumTelemetry:
             roi[:] = np.clip(glow_bgr * eff_a + roi.astype(np.float32) * (1.0 - eff_a), 0, 255).astype(np.uint8)
 
 
-def build_yoga_cushion() -> np.ndarray:
-    yy, xx = np.mgrid[0:240, 0:230].astype(np.float32)
-    dist = np.sqrt(((xx - 115.0) / 112.0) ** 2 + ((yy - 122.0) / 116.0) ** 2)
-    return (np.clip(1.0 - dist, 0.0, 1.0) ** 1.65 * 0.26)[:, :, None]
-
-
-YOGA_CUSHION_ALPHA = build_yoga_cushion()
-
-YOGA_POSES: dict[str, dict[str, tuple[float, float]]] = {
-    "padmasana": {"head_c": (230, 166), "neck": (230, 218), "pelvis": (230, 348), "l_sh": (196, 232), "r_sh": (264, 232), "l_elb": (166, 306), "r_elb": (294, 306), "l_hand": (144, 384), "r_hand": (316, 384), "l_hip": (208, 348), "r_hip": (252, 348), "l_knee": (140, 404), "r_knee": (320, 404), "l_foot": (252, 414), "r_foot": (208, 414)},
-    "siddhasana_crown": {"head_c": (230, 166), "neck": (230, 218), "pelvis": (230, 348), "l_sh": (196, 232), "r_sh": (264, 232), "l_elb": (152, 152), "r_elb": (308, 152), "l_hand": (214, 68), "r_hand": (246, 68), "l_hip": (208, 348), "r_hip": (252, 348), "l_knee": (140, 404), "r_knee": (320, 404), "l_foot": (252, 414), "r_foot": (208, 414)},
-    "anjali_tadasana": {"head_c": (230, 126), "neck": (230, 178), "pelvis": (230, 286), "l_sh": (200, 190), "r_sh": (260, 190), "l_elb": (166, 238), "r_elb": (294, 238), "l_hand": (224, 206), "r_hand": (236, 206), "l_hip": (212, 286), "r_hip": (248, 286), "l_knee": (210, 354), "r_knee": (250, 354), "l_foot": (204, 420), "r_foot": (256, 420)},
-    "urdhva_hastasana": {"head_c": (230, 128), "neck": (230, 180), "pelvis": (230, 288), "l_sh": (200, 192), "r_sh": (260, 192), "l_elb": (172, 124), "r_elb": (288, 124), "l_hand": (210, 56), "r_hand": (250, 56), "l_hip": (214, 288), "r_hip": (246, 288), "l_knee": (214, 354), "r_knee": (246, 354), "l_foot": (212, 420), "r_foot": (248, 420)},
-    "vrikshasana": {"head_c": (230, 128), "neck": (230, 180), "pelvis": (230, 286), "l_sh": (200, 192), "r_sh": (260, 192), "l_elb": (170, 122), "r_elb": (290, 122), "l_hand": (222, 54), "r_hand": (238, 54), "l_hip": (216, 286), "r_hip": (246, 286), "l_knee": (216, 354), "r_knee": (306, 320), "l_foot": (216, 420), "r_foot": (232, 342)},
-    "virabhadrasana_2": {"head_c": (228, 138), "neck": (228, 190), "pelvis": (230, 296), "l_sh": (198, 200), "r_sh": (262, 200), "l_elb": (134, 202), "r_elb": (326, 202), "l_hand": (74, 204), "r_hand": (386, 204), "l_hip": (210, 296), "r_hip": (250, 296), "l_knee": (146, 348), "r_knee": (308, 360), "l_foot": (144, 420), "r_foot": (360, 420)},
-    "trikonasana": {"head_c": (176, 214), "neck": (200, 236), "pelvis": (252, 288), "l_sh": (184, 250), "r_sh": (214, 224), "l_elb": (158, 306), "r_elb": (218, 154), "l_hand": (136, 368), "r_hand": (222, 86), "l_hip": (234, 288), "r_hip": (268, 288), "l_knee": (186, 354), "r_knee": (316, 354), "l_foot": (134, 420), "r_foot": (364, 420)},
-    "natarajasana": {"head_c": (188, 134), "neck": (196, 186), "pelvis": (214, 288), "l_sh": (176, 194), "r_sh": (218, 194), "l_elb": (118, 184), "r_elb": (286, 184), "l_hand": (74, 162), "r_hand": (340, 226), "l_hip": (202, 288), "r_hip": (232, 288), "l_knee": (204, 354), "r_knee": (316, 304), "l_foot": (204, 420), "r_foot": (340, 226)},
-}
-SERENE_EYES_POSES = {"padmasana", "siddhasana_crown", "anjali_tadasana"}
-
-
-def draw_thick_capsule(bgr, alpha, p0, p1, inner_bgr, inner_w, outline_w):
-    ip0, ip1 = (int(round(p0[0])), int(round(p0[1]))), (int(round(p1[0])), int(round(p1[1])))
-    cv2.line(bgr, ip0, ip1, (26, 16, 10), outline_w, cv2.LINE_AA)
-    cv2.line(alpha, ip0, ip1, 240, outline_w, cv2.LINE_AA)
-    cv2.line(bgr, ip0, ip1, inner_bgr, inner_w, cv2.LINE_AA)
-    cv2.line(alpha, ip0, ip1, 255, inner_w, cv2.LINE_AA)
-
-
-def eval_yoga_pose(schedule: list[dict], rel_t: float):
-    for idx, seg in enumerate(schedule):
-        if rel_t <= seg["rel_end_sec"] or idx == len(schedule) - 1:
-            t0, pose, prev_pose = float(seg["rel_start_sec"]), seg["pose"], seg.get("prev_pose", seg["pose"])
-            dt = rel_t - t0
-            p_curr = YOGA_POSES[pose]
-            if pose != prev_pose and dt < 0.90:
-                u = max(0.0, min(1.0, dt / 0.90))
-                ease = 0.5 - 0.5 * math.cos(math.pi * u)
-                p_prev = YOGA_POSES[prev_pose]
-                return {k: (p_prev[k][0] + (p_curr[k][0] - p_prev[k][0]) * ease, p_prev[k][1] + (p_curr[k][1] - p_prev[k][1]) * ease) for k in p_curr}, (pose if u > 0.5 else prev_pose)
-            return p_curr, pose
-    last_pose = schedule[-1]["pose"]
-    return YOGA_POSES[last_pose], last_pose
-
-
-def render_yoga_stickman_sprite(joints, active_pose: str, env: float, g_f: int):
-    ss_w, ss_h = 460, 480
-    bgr, alpha = np.zeros((ss_h, ss_w, 3), dtype=np.uint8), np.zeros((ss_h, ss_w), dtype=np.uint8)
-    breathe = math.sin(g_f * 0.06) * 3.0
-    j = {k: (v[0], v[1] + (0.0 if "foot" in k else (breathe if "head" in k or "hand" in k or "elb" in k or "sh" in k or "neck" in k else breathe * 0.45))) for k, v in joints.items()}
-    cream, dark_fill, saffron, gold = (245, 253, 255), (52, 36, 28), (20, 155, 252), (36, 212, 255)
-
-    cv2.ellipse(bgr, (230, 430), (144, 15), 0, 0, 360, (16, 48, 92), -1, cv2.LINE_AA)
-    cv2.ellipse(alpha, (230, 430), (144, 15), 0, 0, 360, 175, -1, cv2.LINE_AA)
-    cv2.ellipse(bgr, (230, 428), (140, 12), 0, 0, 360, gold, 3, cv2.LINE_AA)
-    cv2.ellipse(alpha, (230, 428), (140, 12), 0, 0, 360, 215, 3, cv2.LINE_AA)
-
-    hx, hy = int(round(j["head_c"][0])), int(round(j["head_c"][1]))
-    rot = g_f * 0.032
-    for deg in range(0, 360, 20):
-        a0, a1 = rot + math.radians(deg), rot + math.radians(deg + 10)
-        p0, p1 = (int(hx + 78 * math.cos(a0)), int(hy + 78 * math.sin(a0))), (int(hx + 78 * math.cos(a1)), int(hy + 78 * math.sin(a1)))
-        cv2.line(bgr, p0, p1, gold, 3, cv2.LINE_AA); cv2.line(alpha, p0, p1, 165, 3, cv2.LINE_AA)
-
-    for leg_a, leg_b, leg_c in (("r_hip", "r_knee", "r_foot"), ("l_hip", "l_knee", "l_foot")):
-        draw_thick_capsule(bgr, alpha, j[leg_a], j[leg_b], cream, 9, 17)
-        draw_thick_capsule(bgr, alpha, j[leg_b], j[leg_c], cream, 8, 16)
-        fx, fy = int(round(j[leg_c][0])), int(round(j[leg_c][1]))
-        cv2.circle(bgr, (fx, fy), 6, cream, -1, cv2.LINE_AA); cv2.circle(alpha, (fx, fy), 6, 255, -1, cv2.LINE_AA)
-
-    draw_thick_capsule(bgr, alpha, j["neck"], j["pelvis"], cream, 12, 20)
-    draw_thick_capsule(bgr, alpha, j["l_sh"], j["r_sh"], cream, 10, 18)
-
-    lx, ly, rx, ry, px, py = *j["l_hip"], *j["r_hip"], *j["pelvis"]
-    veshti_pts = np.array([[int(lx - 10), int(ly - 8)], [int(rx + 10), int(ry - 8)], [int(px + 28), int(py + 30)], [int(px - 28), int(py + 30)]], dtype=np.int32)
-    cv2.fillPoly(bgr, [veshti_pts], (228, 244, 250), cv2.LINE_AA); cv2.fillPoly(alpha, [veshti_pts], 255, cv2.LINE_AA)
-    cv2.polylines(bgr, [veshti_pts], True, (26, 16, 10), 4, cv2.LINE_AA)
-    cv2.line(bgr, (int(px - 26), int(py + 26)), (int(px + 26), int(py + 26)), gold, 5, cv2.LINE_AA)
-
-    draw_thick_capsule(bgr, alpha, j["l_sh"], j["r_hip"], saffron, 11, 18)
-    draw_thick_capsule(bgr, alpha, (j["l_sh"][0] + 3, j["l_sh"][1] - 2), (j["r_hip"][0] + 3, j["r_hip"][1] - 2), gold, 3, 3)
-
-    for sh_k, el_k, ha_k in (("r_sh", "r_elb", "r_hand"), ("l_sh", "l_elb", "l_hand")):
-        draw_thick_capsule(bgr, alpha, j[sh_k], j[el_k], cream, 9, 17)
-        draw_thick_capsule(bgr, alpha, j[el_k], j[ha_k], cream, 8, 16)
-        hx_h, hy_h = int(round(j[ha_k][0])), int(round(j[ha_k][1]))
-        cv2.circle(bgr, (hx_h, hy_h), 9, (26, 16, 10), -1, cv2.LINE_AA); cv2.circle(bgr, (hx_h, hy_h), 6, cream, -1, cv2.LINE_AA)
-        cv2.circle(alpha, (hx_h, hy_h), 9, 255, -1, cv2.LINE_AA)
-
-    nx_i, ny_i = int(round(j["neck"][0])), int(round(j["neck"][1]))
-    for dx in (-10, 0, 10):
-        cv2.circle(bgr, (nx_i + dx, ny_i + (2 if dx == 0 else 0)), 6, (18, 52, 130), -1, cv2.LINE_AA)
-        cv2.circle(bgr, (nx_i + dx, ny_i + (2 if dx == 0 else 0)), 4, (32, 108, 196), -1, cv2.LINE_AA)
-        cv2.circle(alpha, (nx_i + dx, ny_i + (2 if dx == 0 else 0)), 6, 255, -1, cv2.LINE_AA)
-
-    kx_i, ky_i = hx, hy - 52
-    cv2.ellipse(bgr, (kx_i, ky_i), (18, 13), 0, 0, 360, (26, 16, 10), -1, cv2.LINE_AA)
-    cv2.ellipse(bgr, (kx_i, ky_i), (15, 10), 0, 0, 360, dark_fill, -1, cv2.LINE_AA)
-    cv2.ellipse(bgr, (kx_i, ky_i), (15, 10), 0, 0, 360, cream, 5, cv2.LINE_AA)
-    cv2.ellipse(alpha, (kx_i, ky_i), (18, 13), 0, 0, 360, 255, -1, cv2.LINE_AA)
-
-    cv2.ellipse(bgr, (hx, hy), (39, 50), 0, 0, 360, (26, 16, 10), -1, cv2.LINE_AA)
-    cv2.ellipse(bgr, (hx, hy), (34, 45), 0, 0, 360, dark_fill, -1, cv2.LINE_AA)
-    cv2.ellipse(bgr, (hx, hy), (34, 45), 0, 0, 360, cream, 7, cv2.LINE_AA)
-    cv2.ellipse(alpha, (hx, hy), (39, 50), 0, 0, 360, 255, -1, cv2.LINE_AA)
-
-    for dy_v, half_v in ((-22, 17), (-15, 16)):
-        cv2.line(bgr, (hx - half_v, hy + dy_v), (hx + half_v, hy + dy_v), (255, 252, 248), 3, cv2.LINE_AA)
-    cv2.circle(bgr, (hx, hy - 18), 4, (58, 58, 242), -1, cv2.LINE_AA)
-
-    serene_closed = active_pose in SERENE_EYES_POSES
-    blink = 104 <= (g_f % 112) <= 107
-    for ex_off in (-12, 12):
-        ex, ey = hx + ex_off, hy + 1
-        if serene_closed or blink:
-            cv2.ellipse(bgr, (ex, ey - 1), (6, 4), 0, 15, 165, cream, 3, cv2.LINE_AA)
-        else:
-            cv2.circle(bgr, (ex, ey), 4, cream, -1, cv2.LINE_AA)
-
-    mx, my = hx, hy + 21
-    if env > 0.14 and not serene_closed:
-        mh = int(round(3 + min(1.0, env) * 6))
-        cv2.ellipse(bgr, (mx, my), (8, mh), 0, 0, 360, (130, 155, 255), -1, cv2.LINE_AA)
-        cv2.ellipse(bgr, (mx, my), (8, mh), 0, 0, 360, cream, 3, cv2.LINE_AA)
-    else:
-        cv2.ellipse(bgr, (mx, my - 2), (9, 5), 0, 15, 165, cream, 3, cv2.LINE_AA)
-
-    return cv2.resize(bgr, (230, 240), interpolation=cv2.INTER_AREA), (cv2.resize(alpha, (230, 240), interpolation=cv2.INTER_AREA).astype(np.float32) / 255.0)[:, :, None]
-
-
 def compute_ken_burns_frame(src_big_bgr: np.ndarray, motion: str, progress: float) -> np.ndarray:
     ih, iw = src_big_bgr.shape[:2]
     base = WIDTH / float(iw)
@@ -597,6 +466,251 @@ def open_bg_source(assets_dir: Path, beat: dict):
 SUBTLE_BOT_ALPHA = np.broadcast_to((0.22 * (np.linspace(0.0, 1.0, 160, dtype=np.float32) ** 1.4))[:, None, None], (160, WIDTH, 1)).copy()
 
 
+class NewsReporterBadgeAnimator:
+    """
+    Mild, broadcast-grade TV-news remote-reporter animation engine for the bottom-left
+    circular `@Me` presenter medallion (`me_flow_circle_badge.png`, 144x144 RGBA).
+
+    Cycles seamlessly across 3 distinct mild animations every `cycle_sec` (default 18s)
+    with a smooth `fade_sec` (1.5s) cosine crossfade so the inset always feels alive
+    like a live news-channel remote correspondent without distracting from temple visuals:
+      - Mode 0 (`BROADCAST_PULSE`): Calm ~35 BPM breathing scale (1.000..1.024 + voice boost),
+        gentle ±1.6px vertical hover, and 3 staggered concentric golden/amber broadcast signal
+        ripples expanding softly outward from the medallion rim.
+      - Mode 1 (`ON_AIR_TILT_SHEEN`): Ultra-mild ±1.5 deg conversational micro-tilt + ±1.5px
+        horizontal poise drift, rotating 24K-gold rim specular arc, delicate interior diagonal
+        glass-glint sweep every 5.5s, and softly breathing ON-AIR crimson-gold pinpoint jewel.
+      - Mode 2 (`VOICE_WAVE_HALO`): Gentle telephoto micro-zoom drift (1.000..1.024) + subtle
+        ±1.3px orbital float paired with 28 voice-reactive radial micro-EQ ticks around the
+        outer golden rim driven by live vocal spectrum telemetry (`spec.voc`).
+    """
+
+    MODE_NAMES = ("BROADCAST_PULSE", "ON_AIR_TILT_SHEEN", "VOICE_WAVE_HALO")
+
+    def __init__(
+        self,
+        badge_bgr: np.ndarray,
+        badge_alpha: np.ndarray,
+        anchor_cx: int = 104,
+        anchor_cy: int = HEIGHT - 102,
+        cycle_sec: float = 18.0,
+        fade_sec: float = 1.5,
+    ):
+        self.src_bgr = badge_bgr.copy()
+        self.src_alpha = badge_alpha[:, :, 0].astype(np.float32) if badge_alpha.ndim == 3 else badge_alpha.astype(np.float32)
+        self.bh, self.bw = self.src_bgr.shape[:2]
+        self.radius = min(self.bw, self.bh) * 0.5
+        self.anchor_cx = int(anchor_cx)
+        self.anchor_cy = int(anchor_cy)
+        self.cycle_frames = max(90, int(round(cycle_sec * FPS)))
+        self.fade_frames = max(12, int(round(fade_sec * FPS)))
+
+        # Local ROI canvas large enough to hold outer ripples without ever clipping (radius <= 104)
+        self.pad = 40
+        self.cw = self.bw + self.pad * 2
+        self.ch = self.bh + self.pad * 2
+        self.lcx = self.cw * 0.5
+        self.lcy = self.ch * 0.5
+
+        # Precompute radial coordinates on the local canvas for fast sheen/mask math
+        yy, xx = np.mgrid[0 : self.ch, 0 : self.cw].astype(np.float32)
+        self._dx = xx - self.lcx
+        self._dy = yy - self.lcy
+        self._diag = (self._dx * 0.78 + self._dy * 0.62) / max(1.0, self.radius)
+        self._n_ticks = 28
+        self._tick_angles = np.linspace(0.0, math.tau, self._n_ticks, endpoint=False, dtype=np.float32)
+        self._tick_cos = np.cos(self._tick_angles)
+        self._tick_sin = np.sin(self._tick_angles)
+        # Map 28 radial ticks symmetrically onto vocal bins 4..48
+        half_n = self._n_ticks // 2
+        bins_half = np.linspace(4, 46, half_n, dtype=np.int32)
+        self._tick_bins = np.concatenate([bins_half, bins_half[::-1]])
+
+    def _mode_weights(self, g_f: int, force_mode: int | None = None) -> tuple[float, float, float]:
+        if force_mode is not None:
+            w = [0.0, 0.0, 0.0]
+            w[int(force_mode) % 3] = 1.0
+            return (w[0], w[1], w[2])
+        mode_idx = (g_f // self.cycle_frames) % 3
+        pos = g_f % self.cycle_frames
+        weights = [0.0, 0.0, 0.0]
+        if pos < self.fade_frames:
+            u = 0.5 - 0.5 * math.cos(math.pi * (pos / float(self.fade_frames)))
+            prev_idx = (mode_idx - 1) % 3
+            weights[mode_idx] = u
+            weights[prev_idx] = 1.0 - u
+        else:
+            weights[mode_idx] = 1.0
+        return (weights[0], weights[1], weights[2])
+
+    def _voice_energy(self, spec: GoldenSpectrumTelemetry | None, g_f: int) -> tuple[float, np.ndarray]:
+        if spec is None or spec.n_frames <= 0:
+            t = g_f / float(FPS)
+            idle = 0.28 + 0.16 * math.sin(t * 3.1)
+            bins = np.full(64, idle, dtype=np.float32)
+            return float(np.clip(idle, 0.0, 1.0)), bins
+        f0 = max(0, min(spec.n_frames - 1, g_f))
+        # Smooth over a short 7-frame window so reporter rings feel calm & broadcast-damped
+        lo, hi = max(0, f0 - 3), min(spec.n_frames, f0 + 4)
+        voc_avg = np.mean(spec.voc[lo:hi], axis=0)
+        beat_avg = float(np.mean(spec.beat_env[lo:hi]))
+        voc_lvl = float(np.clip(np.mean(voc_avg[4:44]) * 1.85 + beat_avg * 0.22, 0.0, 1.0))
+        return voc_lvl, voc_avg
+
+    def draw_onto(
+        self,
+        frame_bgr: np.ndarray,
+        g_f: int,
+        spec: GoldenSpectrumTelemetry | None = None,
+        force_mode: int | None = None,
+    ) -> None:
+        t = g_f / float(FPS)
+        w0, w1, w2 = self._mode_weights(g_f, force_mode=force_mode)
+        voc_lvl, voc_bins = self._voice_energy(spec, g_f)
+
+        # --- Compute mild blended transform across the 3 modes ---
+        # Mode 0: calm ~35 BPM breathing scale + gentle vertical float
+        breath0 = 0.5 - 0.5 * math.cos(math.tau * 0.583 * t)
+        s0 = 1.0 + 0.020 * breath0 + 0.014 * voc_lvl
+        dx0 = 0.0
+        dy0 = -1.6 * math.sin(math.tau * 0.32 * t)
+        ang0 = 0.0
+
+        # Mode 1: conversational micro-tilt (±1.5 deg) + subtle horizontal poise drift
+        s1 = 1.006 + 0.008 * voc_lvl
+        dx1 = 1.5 * math.sin(math.tau * 0.21 * t)
+        dy1 = -0.8 * math.cos(math.tau * 0.42 * t)
+        ang1 = 1.15 * math.sin(math.tau * 0.22 * t) + 0.35 * math.sin(math.tau * 0.37 * t + 0.9)
+
+        # Mode 2: telephoto micro-zoom drift + delicate orbital micro-float
+        s2 = 1.0 + 0.022 * (0.5 + 0.5 * math.sin(math.tau * 0.17 * t)) + 0.010 * voc_lvl
+        dx2 = 1.3 * math.cos(math.tau * 0.19 * t)
+        dy2 = 1.3 * math.sin(math.tau * 0.19 * t)
+        ang2 = 0.45 * math.sin(math.tau * 0.15 * t)
+
+        scale = w0 * s0 + w1 * s1 + w2 * s2
+        shift_x = w0 * dx0 + w1 * dx1 + w2 * dx2
+        shift_y = w0 * dy0 + w1 * dy1 + w2 * dy2
+        angle_deg = w0 * ang0 + w1 * ang1 + w2 * ang2
+
+        # Local ROI bounds on frame_bgr
+        ox = int(round(self.anchor_cx - self.lcx))
+        oy = int(round(self.anchor_cy - self.lcy))
+
+        # --- Layer A (behind portrait): Broadcast effects canvas ---
+        fx_bgr = np.zeros((self.ch, self.cw, 3), dtype=np.uint8)
+        fx_a = np.zeros((self.ch, self.cw), dtype=np.float32)
+        cx_i = int(round(self.lcx + shift_x))
+        cy_i = int(round(self.lcy + shift_y))
+        eff_r = self.radius * scale
+
+        # Soft constant broadcast ambient shadow/glow behind medallion
+        cv2.circle(fx_bgr, (cx_i, cy_i), int(round(eff_r + 6)), (24, 152, 232), 4, cv2.LINE_AA)
+        cv2.circle(fx_a, (cx_i, cy_i), int(round(eff_r + 6)), 0.18 + 0.10 * voc_lvl, 4, cv2.LINE_AA)
+
+        # Mode 0 effect: 3 staggered concentric broadcast signal ripples
+        if w0 > 0.01:
+            ring_cols = [(98, 206, 250), (64, 152, 244), (195, 236, 255)]
+            period_s = 2.6
+            for k in range(3):
+                phase = ((t / period_s) + k / 3.0) % 1.0
+                r_px = int(round(eff_r + 1.0 + phase * 26.0))
+                # Smooth fade-in then smooth fade-out
+                fade_in = min(1.0, phase / 0.12)
+                fade_out = (1.0 - phase) ** 1.45
+                ring_alpha = w0 * fade_in * fade_out * (0.30 + 0.24 * voc_lvl)
+                if ring_alpha > 0.01 and r_px < (self.cw // 2 - 2):
+                    thick = 2 if phase < 0.55 else 1
+                    cv2.circle(fx_bgr, (cx_i, cy_i), r_px, ring_cols[k], thick, cv2.LINE_AA)
+                    cv2.circle(fx_a, (cx_i, cy_i), r_px, float(ring_alpha), thick, cv2.LINE_AA)
+
+        # Mode 2 effect: 28 voice-reactive radial micro-EQ ticks around the outer perimeter
+        if w2 > 0.01:
+            for ti in range(self._n_ticks):
+                bin_e = float(voc_bins[self._tick_bins[ti]])
+                idle_e = 0.14 + 0.10 * math.sin(t * 2.8 + ti * 0.45)
+                e = min(1.0, max(bin_e * 1.75, idle_e))
+                r_in = eff_r + 2.5
+                r_out = r_in + 3.0 + e * 12.0
+                p0 = (int(round(cx_i + self._tick_cos[ti] * r_in)), int(round(cy_i + self._tick_sin[ti] * r_in)))
+                p1 = (int(round(cx_i + self._tick_cos[ti] * r_out)), int(round(cy_i + self._tick_sin[ti] * r_out)))
+                # Gold-to-cream luminous tick color
+                col = (
+                    int(round(70 + 135 * e)),
+                    int(round(190 + 55 * e)),
+                    255,
+                )
+                tick_a = w2 * (0.28 + 0.44 * e)
+                cv2.line(fx_bgr, p0, p1, col, 2, cv2.LINE_AA)
+                cv2.line(fx_a, p0, p1, float(tick_a), 2, cv2.LINE_AA)
+
+        # Subtle Gaussian bloom on background effects so rings & ticks look broadcast-silky
+        if np.any(fx_a > 0.008):
+            fx_glow = cv2.GaussianBlur(fx_a, (5, 5), 1.3) * 0.55
+            eff_fx_a = np.clip(np.maximum(fx_a, fx_glow), 0.0, 0.85)[:, :, None]
+            blend_rgba_onto(frame_bgr, ox, oy, fx_bgr, eff_fx_a)
+
+        # --- Layer B: Warped circular portrait medallion ---
+        M = cv2.getRotationMatrix2D((self.bw * 0.5, self.bh * 0.5), angle_deg, scale)
+        M[0, 2] += (self.lcx - self.bw * 0.5) + shift_x
+        M[1, 2] += (self.lcy - self.bh * 0.5) + shift_y
+
+        warped_bgr = cv2.warpAffine(
+            self.src_bgr, M, (self.cw, self.ch),
+            flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0),
+        )
+        warped_a = cv2.warpAffine(
+            self.src_alpha, M, (self.cw, self.ch),
+            flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0.0,
+        )
+
+        # Mode 1 interior diagonal glass-glint sweep (clipped strictly inside the portrait mask)
+        if w1 > 0.01:
+            glint_phase = (t % 5.5) / 5.5
+            if glint_phase < 0.34:
+                u_g = glint_phase / 0.34
+                band_pos = -1.65 + u_g * 3.30
+                band = np.exp(-((self._diag - band_pos) ** 2) / 0.045).astype(np.float32)
+                glint_a = band * (0.14 * w1 * math.sin(math.pi * u_g)) * (warped_a > 0.4).astype(np.float32)
+                if np.any(glint_a > 0.005):
+                    g_col = np.array([218.0, 242.0, 255.0], dtype=np.float32)
+                    warped_bgr = np.clip(
+                        warped_bgr.astype(np.float32) * (1.0 - glint_a[:, :, None]) + g_col * glint_a[:, :, None],
+                        0, 255,
+                    ).astype(np.uint8)
+
+        blend_rgba_onto(frame_bgr, ox, oy, warped_bgr, warped_a[:, :, None])
+
+        # --- Layer C (on top of rim): Mode 1 rotating specular rim arc + subtle ON-AIR dot ---
+        if w1 > 0.01:
+            rim_bgr = np.zeros((self.ch, self.cw, 3), dtype=np.uint8)
+            rim_a = np.zeros((self.ch, self.cw), dtype=np.float32)
+            r_rim = max(4, int(round(eff_r - 1.5)))
+            start_deg = (t * 58.0) % 360.0
+            # Soft rotating 24K specular arc along the golden bezel
+            cv2.ellipse(
+                rim_bgr, (cx_i, cy_i), (r_rim, r_rim), 0.0,
+                start_deg, start_deg + 68.0, (215, 246, 255), 3, cv2.LINE_AA,
+            )
+            cv2.ellipse(
+                rim_a, (cx_i, cy_i), (r_rim, r_rim), 0.0,
+                start_deg, start_deg + 68.0, float(0.46 * w1), 3, cv2.LINE_AA,
+            )
+            # Subtle pulsing crimson-gold ON-AIR pinpoint dot at upper-right rim (-42 deg)
+            dot_rad = math.radians(-42.0)
+            dot_x = int(round(cx_i + math.cos(dot_rad) * (eff_r + 1.5)))
+            dot_y = int(round(cy_i + math.sin(dot_rad) * (eff_r + 1.5)))
+            dot_pulse = 0.55 + 0.45 * math.sin(math.tau * 0.75 * t)
+            dot_alpha = w1 * (0.48 + 0.38 * dot_pulse * (0.65 + 0.35 * voc_lvl))
+            cv2.circle(rim_bgr, (dot_x, dot_y), 7, (42, 72, 238), -1, cv2.LINE_AA)
+            cv2.circle(rim_a, (dot_x, dot_y), 7, float(dot_alpha * 0.34), -1, cv2.LINE_AA)
+            cv2.circle(rim_bgr, (dot_x, dot_y), 4, (58, 72, 250), -1, cv2.LINE_AA)
+            cv2.circle(rim_a, (dot_x, dot_y), 4, float(dot_alpha), -1, cv2.LINE_AA)
+            cv2.circle(rim_bgr, (dot_x - 1, dot_y - 1), 1, (220, 235, 255), -1, cv2.LINE_AA)
+            cv2.circle(rim_a, (dot_x - 1, dot_y - 1), 1, float(dot_alpha), -1, cv2.LINE_AA)
+            blend_rgba_onto(frame_bgr, ox, oy, rim_bgr, np.clip(rim_a, 0.0, 0.95)[:, :, None])
+
+
 def render_beat(
     work_dir: Path,
     beat: dict,
@@ -616,8 +730,6 @@ def render_beat(
 ) -> Path:
     bid = beat["beat_id"]
     total_frames = int(beat["frames"])
-    env_list = beat["env_30fps"]
-    schedule = beat["yoga_schedule"]
     clauses = beat["caption_clauses"]
     motion = beat.get("camera_motion", "push_in_soft")
 
@@ -652,9 +764,8 @@ def render_beat(
     frame_bytes = WIDTH * HEIGHT * 3
     last_vid_frame = None
     notch_x = (WIDTH - notch_bgr.shape[1]) // 2
-    yoga_x, yoga_y = 24, 820
     cap_x, cap_y = 340, 892
-    badge_x, badge_y = WIDTH - badge_bgr.shape[1] - 28, 24
+    badge_anim = NewsReporterBadgeAnimator(badge_bgr, badge_alpha)
     wm_x, wm_y = WIDTH - wm_bgr.shape[1] - 28, HEIGHT - wm_bgr.shape[0] - 24
 
     frame_iter = (grab_frame,) if (grab_frame is not None and src_kind != "video") else range(total_frames)
@@ -694,14 +805,7 @@ def render_beat(
                     break
             blend_rgba_onto(frame_bgr, cap_x, cap_y, *clause_overlays[c_idx])
 
-            roi_yc = frame_bgr[yoga_y : yoga_y + 240, yoga_x : yoga_x + 230].astype(np.float32)
-            frame_bgr[yoga_y : yoga_y + 240, yoga_x : yoga_x + 230] = np.clip(roi_yc * (1.0 - YOGA_CUSHION_ALPHA) + 8.0 * YOGA_CUSHION_ALPHA, 0, 255).astype(np.uint8)
-            env = float(env_list[f]) if f < len(env_list) else 0.0
-            joints, active_pose = eval_yoga_pose(schedule, rel_t)
-            stick_bgr, stick_alpha = render_yoga_stickman_sprite(joints, active_pose, env, g_f)
-            blend_rgba_onto(frame_bgr, yoga_x, yoga_y, stick_bgr, stick_alpha)
-
-            blend_rgba_onto(frame_bgr, badge_x, badge_y, badge_bgr, badge_alpha)
+            badge_anim.draw_onto(frame_bgr, g_f, spec)
             blend_rgba_onto(frame_bgr, wm_x, wm_y, wm_bgr, wm_alpha)
 
             if grab_frame is not None and f == grab_frame:

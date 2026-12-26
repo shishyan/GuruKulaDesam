@@ -7,7 +7,7 @@ Extends `remote_temple_v4_worker.py` seamlessly to Hindi (Devanagari), Telugu, a
   - HarfBuzz/Raqm ligature-accurate shaping across Devanagari (`0x0900..0x097F`),
     Telugu (`0x0C00..0x0C7F`), and Tamil (`0x0B80..0x0BFF`) + Latin (`NotoSans-Bold.ttf`).
   - Top-center 50%-transparent white notch pill (`manifest["notch_pill_title_ta"]`).
-  - Bottom-left Google Flow `@Me` circular portrait badge (`x=28, y=HEIGHT - h - 24`; top-right corner kept clean, zero Yoga Stickman animation) + bottom-right `GuruKulaDesam.png` watermark.
+  - Bottom-left Google Flow `@Me` circular portrait badge (`me_flow_circle_badge.png`, centered at `cx=104, cy=HEIGHT - 102`) with 3 mild TV-news remote-reporter animations (`NewsReporterBadgeAnimator`: 1. Broadcast Heartbeat & Concentric Signal Ripples, 2. Conversational Micro-Tilt & On-Air Rim Sheen Sweep, 3. Voice-Reactive Radial Micro-EQ Halo & Telephoto Drift; top-right corner kept clean, zero Yoga Stickman animation) + bottom-right `GuruKulaDesam.png` watermark.
   - Borderless, feathered-backdrop centered bottom captions (`1240x136` at `x=340, y=892`).
   - Upward sacred rain + 4-edge golden RTA sound waves + parallel `h264_nvenc` rendering.
 """
@@ -33,6 +33,7 @@ from remote_temple_v4_worker import (  # noqa: E402
     FPS,
     GoldenSpectrumTelemetry,
     HEIGHT,
+    NewsReporterBadgeAnimator,
     SUBTLE_BOT_ALPHA,
     UpwardRainPool,
     WIDTH,
@@ -292,7 +293,7 @@ def render_beat_indic(
     last_vid_frame = None
     notch_x = (WIDTH - notch_bgr.shape[1]) // 2
     cap_x, cap_y = 340, 888
-    badge_x, badge_y = 28, HEIGHT - badge_bgr.shape[0] - 24
+    badge_anim = NewsReporterBadgeAnimator(badge_bgr, badge_alpha)
     wm_x, wm_y = WIDTH - wm_bgr.shape[1] - 28, HEIGHT - wm_bgr.shape[0] - 24
 
     frame_iter = (grab_frame,) if (grab_frame is not None and src_kind != "video") else range(total_frames)
@@ -332,7 +333,7 @@ def render_beat_indic(
                     break
             blend_rgba_onto(frame_bgr, cap_x, cap_y, *clause_overlays[c_idx])
 
-            blend_rgba_onto(frame_bgr, badge_x, badge_y, badge_bgr, badge_alpha)
+            badge_anim.draw_onto(frame_bgr, g_f, spec)
             blend_rgba_onto(frame_bgr, wm_x, wm_y, wm_bgr, wm_alpha)
 
             if grab_frame is not None and f == grab_frame:

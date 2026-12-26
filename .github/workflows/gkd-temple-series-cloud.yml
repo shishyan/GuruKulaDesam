@@ -5,6 +5,12 @@ on:
     # Runs every 12 hours (02:20 & 14:20 UTC = 07:50 AM & 07:50 PM IST) to keep future
     # தல வரலாறு slots (<= 2/day @ 07:00 AM IST & 07:30 PM IST) rendered on Colab GPU and scheduled
     # onto @guru-kula-desam without requiring the local workstation to stay on.
+    # Visual Badge Standard (`tools/remote_temple_v4_worker.py` -> `NewsReporterBadgeAnimator`):
+    #   Bottom-left `@Me` circular portrait (`me_flow_circle_badge.png`) animates mildly across 3 rotating
+    #   TV-news remote-reporter modes every 18s (1.5s cosine crossfade):
+    #     1) BROADCAST_PULSE (calm ~35 BPM breathing + 3 staggered concentric golden signal ripples)
+    #     2) ON_AIR_TILT_SHEEN (±1.5 deg micro-tilt + rotating 24K bezel sheen + glass glint + ON-AIR dot)
+    #     3) VOICE_WAVE_HALO (telephoto micro-zoom drift + 28 voice-reactive radial micro-EQ perimeter ticks)
     # Yields immediately whenever a local --local-override lease is active on Google Drive!
     - cron: '20 2,14 * * *'
   workflow_dispatch:
