@@ -29,7 +29,8 @@
     "c8fb1c89594b76e7",
     "9687b19925190f98",
     "ae5b7578ebaa9b6c",
-    "1a780f0daaef5063"
+    "1a780f0daaef5063",
+    "e6c52b04de862c87"
   ],
   "urls": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
@@ -60,7 +61,8 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vQTItNndNcUEwOHVCWTZwU1ltaXdiOEFzT3EyM21TdENYdGNwcUlMRjRlWnliNldkSnRwSHRsQWt4aHB0QTJpUTBOY0NnMnFHT2ozaDQ5cmpGdVlYX3dBUlRCTTdqWjJFb2dz?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XeGhPQTB2dWJFUkZrcWc2TkU1cnNaVnMzU0lBOWExWFkzbVVmVGVTOEljeWlIWE9rS1F1a0RDZHYtQmJSQ3RvNDNZTnZGLVdwcG8td2NvZm1ET3oxQ0IwTnFRazVBSTNfMkFzcFI5SHQ1NmVzQ1ppVzBB?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lV2V2QktzMkdZa3gxaUpaWnBGOTM4c29mSEkxRm5vbkN4aWx0bGxwaW14d1YtWDFiOU5oQ2hmUzJLWjJUVTFpekJsSm5Vb1BvSlM1VE5MdndMZEFPWVFIOTNyYVZVQWs?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczVOSXl2RUpydG1lSFBFRUJTbWJXOHJ6QXZRS3V5SEVCWEc0RHUtWW1nUldwTXRxbzRvbjQwM2Y5VjlDTExQR0M2YVA4SXBsSHRzeTg4SVQwd0FTUWJPT2E3VUp0OTlEZmdNb1FLWm1jS05oZHRFRFV2XzdndDdfNFFVeWxBSll0cU9wVHFib3Q?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczVOSXl2RUpydG1lSFBFRUJTbWJXOHJ6QXZRS3V5SEVCWEc0RHUtWW1nUldwTXRxbzRvbjQwM2Y5VjlDTExQR0M2YVA4SXBsSHRzeTg4SVQwd0FTUWJPT2E3VUp0OTlEZmdNb1FLWm1jS05oZHRFRFV2XzdndDdfNFFVeWxBSll0cU9wVHFib3Q?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZE9PYkVJOG5VTVpYZFpKeTFrbDhXWllzWl9LSFFCWkxhRk1fUW51VXRKOFdXR0NPTHNycFM3aDUxb0pBeENRZFZxQ1Qxb044QkdVMkZENGpMMDQwMkxVVWlVazlzSjFQTkZVOWhvVjJJUm9Hd3ZRNWtRU1RhX19ybHlXeVNWdmliLTNFMjg3YXdubWNseHhPQktwYlcwWEVKNTBmT3pJek50NGRmNmxPVmlTNloxTjB5dkRmQy0zbGlianZScVVmSGZnWUVQb25pSlV3?oc=5"
   ],
   "stories": [
     {
@@ -352,6 +354,16 @@
       "publishedAt": "2026-12-24T23:16:45+00:00",
       "harvestedAt": "2026-12-26T08:57:30.955339+00:00",
       "fingerprint": "1a780f0daaef5063"
+    },
+    {
+      "episodeId": "NEWS_20261227_MICROSOFT_AWS_Can_Block_Bedrock_Requests_Microso",
+      "company": "MICROSOFT",
+      "title": "AWS Can Block Bedrock Requests; Microsoft Copilot Preview Requires Separate Tenant Spending Policies",
+      "publisher": "Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZE9PYkVJOG5VTVpYZFpKeTFrbDhXWllzWl9LSFFCWkxhRk1fUW51VXRKOFdXR0NPTHNycFM3aDUxb0pBeENRZFZxQ1Qxb044QkdVMkZENGpMMDQwMkxVVWlVazlzSjFQTkZVOWhvVjJJUm9Hd3ZRNWtRU1RhX19ybHlXeVNWdmliLTNFMjg3YXdubWNseHhPQktwYlcwWEVKNTBmT3pJek50NGRmNmxPVmlTNloxTjB5dkRmQy0zbGlianZScVVmSGZnWUVQb25pSlV3?oc=5",
+      "publishedAt": "2026-12-27T00:14:04+00:00",
+      "harvestedAt": "2026-12-27T09:18:08.111606+00:00",
+      "fingerprint": "e6c52b04de862c87"
     }
   ]
 }
