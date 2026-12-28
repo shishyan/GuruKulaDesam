@@ -102,7 +102,7 @@ def check_recent_failed_workflows() -> list[str]:
         return []
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=24)
     failures = []
-    for repo in ("shishyan/GuruKulaDesam", "shishyan/GuruKulaDesam-University"):
+    for repo in ("shishyan/GuruKulaDesam", "shishyan/Vedic-Wisdom-Institute"):
         url = f"https://api.github.com/repos/{repo}/actions/runs?status=failure&per_page=20"
         req = urllib.request.Request(
             url,
