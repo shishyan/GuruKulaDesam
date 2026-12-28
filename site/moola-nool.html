@@ -1,25 +1,1086 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ta">
 <head>
-  <meta charset="utf-8">
-  <title>Redirecting to Guru Kula Desam (gurukuladesam.org)...</title>
-  <link rel="canonical" href="https://gurukuladesam.org/">
-  <meta http-equiv="refresh" content="0; url=https://gurukuladesam.org/">
-  <script>
-    (function() {
-      var target = "https://gurukuladesam.org" + (window.location.pathname && window.location.pathname !== "/index.html" ? window.location.pathname : "/") + (window.location.search || "") + (window.location.hash || "");
-      window.location.replace(target);
-    })();
-  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>மூல சாத்திர நூலகம் — சுலோகம் &amp; பதவுரை | குரு குல தேசம்</title>
+  <meta name="application-name" content="குரு குல தேசம்">
+  <meta property="og:site_name" content="குரு குல தேசம்">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <meta name="description" content="குரு குல தேசம் மூல சாத்திர நூலகம்: உபநிடதங்கள், பகவத் கீதை, பதஞ்சலி யோக சூத்திரம், சிவஞானபோதம், திருமந்திரம்.">
+  <link rel="stylesheet" href="assets/css/style.css?v=6.0">
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #0d0a1a; color: #f7e7c4; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; text-align: center; }
-    a { color: #f5c542; text-decoration: underline; }
+    
+    /* Moola Nool Sacred Library Design System */
+    .canon-hero {
+      background: linear-gradient(135deg, rgba(8, 14, 26, 0.98) 0%, rgba(15, 23, 42, 0.95) 50%, rgba(20, 35, 60, 0.98) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.38);
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 16px 45px rgba(0, 0, 0, 0.65), 0 0 35px rgba(212, 175, 55, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    .canon-hero::after {
+      content: "ॐ";
+      position: absolute;
+      right: 25px;
+      top: -20px;
+      font-size: 15rem;
+      color: rgba(212, 175, 55, 0.04);
+      font-family: serif;
+      pointer-events: none;
+    }
+    .canon-layout {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 28px;
+      align-items: flex-start;
+    }
+    @media (max-width: 960px) {
+      .canon-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* Sidebar Navigator */
+    .canon-sidebar {
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 16px;
+      padding: 20px;
+      position: sticky;
+      top: 80px;
+      max-height: calc(100vh - 100px);
+      overflow-y: auto;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+    .canon-search-box {
+      margin-bottom: 16px;
+      position: relative;
+    }
+    .canon-search-input {
+      width: 100%;
+      background: rgba(10, 15, 30, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #fff;
+      padding: 10px 14px 10px 38px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .canon-search-input:focus {
+      border-color: var(--gold, #d4af37);
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.25);
+    }
+    .canon-search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: #94a3b8;
+    }
+    .canon-cat-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-bright, #ffd700);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin: 18px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .canon-item-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 1px solid transparent;
+      color: #cbd5e1;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .canon-item-btn:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+    .canon-item-btn.active {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: var(--gold, #d4af37);
+      color: var(--gold-bright, #ffd700);
+      font-weight: 600;
+    }
+    .canon-item-btn .item-tag {
+      font-size: 0.72rem;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 10px;
+      color: #94a3b8;
+    }
+    /* Main Viewer Panel */
+    .canon-viewer {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+    .scripture-header-card {
+      background: linear-gradient(135deg, rgba(20, 30, 50, 0.9), rgba(12, 20, 36, 0.9));
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-left: 5px solid var(--gold, #d4af37);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 24px;
+    }
+    .scripture-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .scripture-main-title {
+      font-size: 1.6rem;
+      color: #fff;
+      margin: 0;
+      font-weight: 800;
+    }
+    .scripture-sanskrit {
+      color: var(--gold-soft, #f6e05e);
+      font-size: 1.1rem;
+      font-family: serif;
+      margin-top: 4px;
+    }
+    .scripture-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .meta-pill {
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .meta-pill.gold {
+      background: rgba(212, 175, 55, 0.15);
+      color: var(--gold-bright, #ffd700);
+      border-color: rgba(212, 175, 55, 0.35);
+    }
+    /* Section Tabs */
+    .section-tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 12px;
+    }
+    .sec-tab-btn {
+      background: rgba(10, 15, 30, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #94a3b8;
+      padding: 7px 16px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .sec-tab-btn:hover {
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .sec-tab-btn.active {
+      background: rgba(212, 175, 55, 0.18);
+      border-color: var(--gold, #d4af37);
+      color: var(--gold-bright, #ffd700);
+      font-weight: 600;
+    }
+    /* Verse Card */
+    .verse-card {
+      background: rgba(10, 16, 32, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.3);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .verse-card:hover {
+      border-color: rgba(212, 175, 55, 0.4);
+    }
+    .verse-badge-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .verse-number-badge {
+      background: rgba(212, 175, 55, 0.2);
+      color: var(--gold-bright, #ffd700);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 12px;
+    }
+    .verse-copy-btn {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #94a3b8;
+      font-size: 0.78rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+    }
+    .verse-copy-btn:hover {
+      color: #fff;
+      border-color: rgba(212, 175, 55, 0.5);
+    }
+    .root-sanskrit-block {
+      background: rgba(212, 175, 55, 0.05);
+      border-left: 3px solid var(--gold, #d4af37);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 12px;
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.7;
+      font-family: 'Georgia', serif;
+      white-space: pre-line;
+    }
+    .root-tamil-translit {
+      color: #f1f5f9;
+      font-size: 1.02rem;
+      font-weight: 500;
+      line-height: 1.7;
+      margin-bottom: 16px;
+      white-space: pre-line;
+      padding-left: 8px;
+    }
+    /* Padavurai Table */
+    .padavurai-wrapper {
+      margin: 16px 0;
+      background: rgba(5, 10, 22, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .padavurai-toggle-btn {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: none;
+      color: var(--gold-soft, #f6e05e);
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+    }
+    .padavurai-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    .padavurai-table th {
+      background: rgba(15, 23, 42, 0.9);
+      color: #94a3b8;
+      padding: 8px 12px;
+      text-align: left;
+      font-weight: 600;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .padavurai-table td {
+      padding: 8px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      vertical-align: top;
+    }
+    .padavurai-table tr:last-child td {
+      border-bottom: none;
+    }
+    .padavurai-word {
+      color: var(--gold-bright, #ffd700);
+      font-weight: 600;
+      width: 35%;
+    }
+    .padavurai-meaning {
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+    /* Bhavartha & Notes */
+    .bhavartha-box {
+      background: rgba(16, 185, 129, 0.06);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+    }
+    .bhavartha-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #34d399;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .bhavartha-text {
+      font-size: 0.95rem;
+      color: #f1f5f9;
+      line-height: 1.6;
+      margin: 0;
+    }
+    .bhashya-note-box {
+      background: rgba(56, 189, 248, 0.06);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      color: #93c5fd;
+      line-height: 1.5;
+    }
+    .bhashya-note-box strong {
+      color: #bae6fd;
+    }
+    /* Heritage Visual Cards */
+    .heritage-visual-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 36px;
+    }
+    .heritage-visual-card {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .heritage-visual-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+    }
+    .heritage-visual-caption {
+      padding: 12px 14px;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      line-height: 1.4;
+    }
+  
+    /* Dual Mode Switch & Children-Friendly Reader Enhancement */
+    .view-mode-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 16px 0 24px;
+      padding: 12px 18px;
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+    .view-mode-tabs {
+      display: inline-flex;
+      background: rgba(10, 15, 30, 0.8);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .view-mode-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .view-mode-btn:hover {
+      color: #fff;
+    }
+    .view-mode-btn.active {
+      background: rgba(212, 175, 55, 0.25);
+      color: #ffd700;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.2);
+    }
+    .kid-friendly-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #34d399;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 16px;
+    }
+    .kid-story-box {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.12) 0%, rgba(30, 41, 59, 0.7) 100%);
+      border-left: 4px solid #f59e0b;
+      border-radius: 0 12px 12px 0;
+      padding: 14px 18px;
+      margin: 14px 0 8px;
+    }
+    .kid-story-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #fbbf24;
+      margin-bottom: 6px;
+    }
+    .archive-doc-viewer {
+      width: 100%;
+      height: 750px;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 14px;
+      background: #0f172a;
+      overflow: hidden;
+      margin-top: 16px;
+    }
+    .archive-meta-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 12px;
+      padding: 12px 18px;
+      margin-bottom: 14px;
+    }
+
+
   </style>
 </head>
-<body>
-  <main>
-    <h1>Guru Kula Desam has moved to gurukuladesam.org</h1>
-    <p>Redirecting automatically... If you are not redirected, <a href="https://gurukuladesam.org/">click here to visit gurukuladesam.org</a>.</p>
+<body class="gkd-unified-page">
+  <!-- UNIFIED SANCTUARY TOP NAVIGATION BAR -->
+  <header class="gkd-site-nav no-print">
+    <div class="gkd-site-nav-inner">
+      <a href="index.html" class="gkd-site-brand">
+        <img src="assets/images/icon-192.png" alt="குரு குல தேசம்">
+        <div>
+          <div class="gkd-site-brand-title">குரு குல தேசம்</div>
+          <div class="gkd-site-brand-sub">வித்யா குடீரம் • இணையப் பள்ளி</div>
+        </div>
+      </a>
+
+      <nav class="gkd-nav-menu" aria-label="முதன்மை வழிகாட்டல்">
+        <div class="gkd-nav-item">
+          <a href="index.html" class="gkd-nav-link">முகப்பு</a>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="books.html" class="gkd-nav-link">4 வேத நெறிகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="books.html?neri=illara_neri">🏠 1. இல்லற நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=dharma_neri">⚖️ 2. தர்ம நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=bhakti_neri">🪔 3. பக்தி நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=gnana_neri">☸️ 4. ஞான நெறி (7 உட்பிரிவுகள்)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="school.html" class="gkd-nav-link">வகுப்புகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="school.html">🏛️ பள்ளி போர்டல் (தரம் 1–12)</a>
+            <a href="tharam-1.html">🌱 தொடக்கப் பள்ளி (தரம் 1–4)</a>
+            <a href="tharam-5.html">🌿 நடுநிலைப் பள்ளி (தரம் 5–8)</a>
+            <a href="tharam-9.html">🛡️ உயர்நிலைப் பள்ளி (தரம் 9–10)</a>
+            <a href="tharam-11.html">🏹 மேல்நிலைப் பள்ளி (தரம் 11–12)</a>
+            <a href="higher-studies.html">🎓 உயர்கல்வி (B.A. / M.A. / Ph.D.)</a>
+            <a href="syllabus.html">📋 பாடத்திட்ட வரைபடம் (Syllabus)</a>
+            <a href="kalvi.html">🧭 குருகுலக் கல்வி நெறி</a>
+            <a href="classes.html">⏰ தினசரி வகுப்பு முறை</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="puranas.html" class="gkd-nav-link active">நூலகம் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="puranas.html">📚 23 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 15 மூல சாத்திர நூலகம்</a>
+            <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
+            <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="youtube.html" class="gkd-nav-link">இசை &amp; காணொளி &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="youtube.html">🎬 அனைத்துக் காணொளிகள்</a>
+            <a href="saiva-neri.html">🔱 சைவ நெறி &amp; திருமுறை</a>
+            <a href="murugan.html">🦚 முருக நெறி &amp; திருப்புகழ்</a>
+            <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
+            <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
+            <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="thala-varalaru.html">🛕 திருக்கோயில் தல வரலாறு</a>
+            <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="vedanta-yoga.html">☸️ உபநிடத &amp; யோக தியானம்</a>
+            <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="grihastha.html" class="gkd-nav-link">வாழ்வியல் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="grihastha.html">🏠 இல்லற தர்மம் &amp; சாசனம்</a>
+            <a href="virtues.html">🌱 அகர வரிசை நற்பண்புகள்</a>
+            <a href="siddha.html">🌿 சித்த மருத்துவ நல்வாழ்வு</a>
+            <a href="panpaadu.html">🎉 தமிழர் பண்பாடு &amp; விழாக்கள்</a>
+            <a href="sannidhis.html">🛕 ஆசிரம மகா சந்நிதிகள்</a>
+            <a href="help.html">❓ உதவி வழிகாட்டி</a>
+            <a href="about.html">🕉️ தத்துவ தரிசனம்</a>
+          </div>
+        </div>
+      </nav>
+
+      <a href="school.html" class="gkd-nav-cta">வகுப்பறை &rarr;</a>
+    </div>
+  </header>
+  <main class="main-content">
+    <div class="gkd-clean-header" style="padding:14px 20px !important; margin-bottom:16px !important;">
+      <div>
+        <h1 style="font-size:1.35rem !important;">மூல சாத்திர நூலகம் (15 மூல சாத்திரங்கள்)</h1>
+        <p style="font-size:0.84rem !important;">மூலச் சுலோகங்கள், சொல்-பொருள் பதவுரை மற்றும் பாஷ்ய உரைகளைப் பக்கவாரியாக வாசியுங்கள்.</p>
+      </div>
+      <a href="puranas.html" class="gkd-nav-cta" style="background:rgba(212,175,55,0.2)!important;color:#fde68a!important;border:1px solid #fbbf24!important;">புராணக் கதைகள் &rarr;</a>
+    </div>
+    <div class="canon-layout">
+
+      <!-- LEFT SIDEBAR: SCRIPTURE LIST & SEARCH -->
+      <aside class="canon-sidebar" id="canonSidebar">
+        <div class="canon-search-box">
+          <svg class="canon-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="moolaSearchInput" class="canon-search-input" placeholder="சூத்திரம், பதவுரை தேடுக..." oninput="handleMoolaSearch(this.value)">
+        </div>
+
+        <div id="moolaNeriFilterBar" style="display:flex; flex-wrap:wrap; gap:5px; margin-bottom:10px;">
+          <button type="button" class="sec-tab-btn active" style="padding:4px 9px; font-size:0.74rem;" id="moolaAllBtn" data-mneri="all" onclick="setMoolaNeriFilter('all', this)">அனைத்தும் (15)</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="illara_neri" onclick="setMoolaNeriFilter('illara_neri', this)">🏡 இல்லறம்</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="dharma_neri" onclick="setMoolaNeriFilter('dharma_neri', this)">⚖️ தர்மம்</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="bhakti_neri" onclick="setMoolaNeriFilter('bhakti_neri', this)">🪔 பக்தி</button>
+          <button type="button" class="sec-tab-btn" style="padding:4px 9px; font-size:0.74rem;" data-mneri="gnana_neri" onclick="setMoolaNeriFilter('gnana_neri', this)">⚛️ ஞானம்</button>
+        </div>
+
+        <div id="moolaAgeFilterBar" style="display:flex; flex-wrap:wrap; gap:5px; margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.08);">
+          <button type="button" class="sec-tab-btn active" style="padding:3px 8px; font-size:0.72rem;" data-mage="all" onclick="setMoolaAgeFilter('all', this)">4–18+ வயது</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="4-6" onclick="setMoolaAgeFilter('4-6', this)">4–6</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="6-9" onclick="setMoolaAgeFilter('6-9', this)">6–9</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="10-13" onclick="setMoolaAgeFilter('10-13', this)">10–13</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="14-15" onclick="setMoolaAgeFilter('14-15', this)">14–15</button>
+          <button type="button" class="sec-tab-btn" style="padding:3px 8px; font-size:0.72rem;" data-mage="16-18" onclick="setMoolaAgeFilter('16-18', this)">16–18+</button>
+        </div>
+
+        <div id="canonMenuList">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </aside>
+
+      <!-- RIGHT VIEWER: SCRIPTURE & VERSES -->
+      <section class="canon-viewer" id="canonViewer">
+        <div id="scriptureContainer">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+    </div>
   </main>
+  <!-- UNIFIED WHISPER-QUIET 1-LINE FOOTER -->
+  <footer class="gkd-site-footer no-print" id="siteFooter">
+    <div class="gkd-site-footer-inner">
+      <span>&copy; குரு குல தேசம் • வித்யா குடீரம் இணையப் பள்ளி, கோவைப்புதூர்</span>
+      <div class="gkd-site-footer-links">
+        <a href="index.html">முகப்பு</a>
+        <a href="books.html">4 வேத நெறிகள்</a>
+        <a href="school.html">பள்ளி போர்டல்</a>
+        <a href="puranas.html">புராணக் கதைகள்</a>
+        <a href="moola-nool.html">மூல நூல்கள்</a>
+        <a href="syllabus.html">பாடத்திட்டம்</a>
+        <a href="who-we-are.html">யார் நாம்?</a>
+      </div>
+    </div>
+  </footer>
+  <!-- SCRIPTS -->
+  <script src="assets/js/main.js?v=6.0"></script>
+  <script src="assets/js/moola-nool-data.js?v=7.0"></script>
+  <script>
+    var currentScriptureId = 'patanjali-yoga-sutras';
+    var currentSectionId = '';
+    var currentMoolaVersePage = 1;
+    var MOOLA_VERSES_PER_PAGE = 2;
+
+    // Current Reader Display Mode: 'readable' (Clean Kids/Verse View) vs 'archive' (Authentic Scan View)
+    var currentViewMode = 'readable';
+
+        function switchArchiveSource(source) {
+      var frameIa = document.getElementById('frameIaContainer');
+      var framePdf = document.getElementById('framePdfContainer');
+      var framePm = document.getElementById('framePmContainer');
+      var btnIa = document.getElementById('btnArchiveIa');
+      var btnPdf = document.getElementById('btnArchivePdf');
+      var btnPm = document.getElementById('btnArchivePm');
+
+      if (frameIa) frameIa.style.display = (source === 'ia') ? 'block' : 'none';
+      if (framePdf) framePdf.style.display = (source === 'pdf') ? 'block' : 'none';
+      if (framePm) framePm.style.display = (source === 'pm') ? 'block' : 'none';
+
+      if (btnIa) btnIa.classList.toggle('active', source === 'ia');
+      if (btnPdf) btnPdf.classList.toggle('active', source === 'pdf');
+      if (btnPm) btnPm.classList.toggle('active', source === 'pm');
+    }
+
+function setViewMode(mode) {
+      currentViewMode = mode;
+      var btnReadable = document.getElementById('viewModeBtnReadable');
+      var btnArchive = document.getElementById('viewModeBtnArchive');
+      if (btnReadable) btnReadable.classList.toggle('active', mode === 'readable');
+      if (btnArchive) btnArchive.classList.toggle('active', mode === 'archive');
+
+      var readableSec = document.getElementById('readableContentBlock');
+      var archiveSec = document.getElementById('archiveContentBlock');
+      if (readableSec) readableSec.style.display = (mode === 'readable') ? 'block' : 'none';
+      if (archiveSec) archiveSec.style.display = (mode === 'archive') ? 'block' : 'none';
+    }
+
+
+    function initMoolaPortal() {
+      // Check URL parameters
+      var urlParams = new URLSearchParams(window.location.search);
+      var textParam = urlParams.get('text');
+      var secParam = urlParams.get('sec');
+
+      if (textParam && window.MOOLA_NOOL_DATABASE.scriptures[textParam]) {
+        currentScriptureId = textParam;
+      }
+      if (secParam) {
+        currentSectionId = secParam;
+      }
+
+      renderSidebar();
+      renderScripture(currentScriptureId, currentSectionId);
+    }
+
+    var activeMoolaNeri = 'all';
+    var activeMoolaAge = 'all';
+
+    window.setMoolaNeriFilter = function(neriKey, btnEl) {
+      activeMoolaNeri = neriKey || 'all';
+      document.querySelectorAll('#moolaNeriFilterBar .sec-tab-btn').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-mneri') === activeMoolaNeri);
+      });
+      renderSidebar();
+    };
+
+    window.setMoolaAgeFilter = function(ageKey, btnEl) {
+      activeMoolaAge = ageKey || 'all';
+      document.querySelectorAll('#moolaAgeFilterBar .sec-tab-btn').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-mage') === activeMoolaAge);
+      });
+      renderSidebar();
+    };
+
+    function renderSidebar() {
+      var container = document.getElementById('canonMenuList');
+      if (!container || !window.MOOLA_NOOL_DATABASE) return;
+
+      var db = window.MOOLA_NOOL_DATABASE;
+      var html = '';
+      var allCats = db.categories;
+
+      allCats.forEach(function(cat) {
+        var matching = Object.values(db.scriptures).filter(function(sc) {
+          if (sc.category !== cat.id) return false;
+          if (activeMoolaNeri !== 'all' && sc.neri !== activeMoolaNeri) return false;
+          if (activeMoolaAge !== 'all' && sc.age_band !== activeMoolaAge) return false;
+          return true;
+        });
+        if (matching.length === 0) return;
+
+        html += '<div class="canon-cat-title"><span>' + cat.name + '</span></div>';
+        matching.forEach(function(sc) {
+          var activeClass = (sc.id === currentScriptureId) ? ' active' : '';
+          var verseCount = sc.sections.reduce(function(acc, s) { return acc + s.verses.length; }, 0);
+          html += '<button type="button" class="canon-item-btn' + activeClass + '" onclick="selectScripture(\'' + sc.id + '\')">';
+          html += '  <div style="overflow:hidden; text-align:left;">';
+          html += '    <div style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">' + sc.title.split('(')[0].trim() + '</div>';
+          if (sc.neri_ta) {
+            html += '    <div style="font-size:0.7rem; color:#94a3b8; margin-top:2px;">✦ ' + sc.neri_ta + ' • ' + (sc.age_band || '') + ' வயது</div>';
+          }
+          html += '  </div>';
+          html += '  <span class="item-tag">' + verseCount + '</span>';
+          html += '</button>';
+        });
+      });
+
+      if (!html) {
+        html = '<div style="padding:18px 8px; color:#94a3b8; font-size:0.86rem; text-align:center;">இவ்வடிகட்டலில் நூல்கள் இல்லை. "அனைத்தும்" தேர்வு செய்க.</div>';
+      }
+      container.innerHTML = html;
+    }
+
+    function selectScripture(id, secId) {
+      currentScriptureId = id;
+      currentSectionId = secId || '';
+      currentMoolaVersePage = 1;
+      renderSidebar();
+      renderScripture(id, currentSectionId);
+
+      // Update URL query string without reloading
+      var newUrl = window.location.pathname + '?text=' + encodeURIComponent(id);
+      if (currentSectionId) newUrl += '&sec=' + encodeURIComponent(currentSectionId);
+      window.history.replaceState({}, '', newUrl);
+
+      // Scroll to viewer top
+      var viewer = document.getElementById('canonViewer');
+      if (viewer) viewer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function renderScripture(id, focusSecId) {
+      var container = document.getElementById('scriptureContainer');
+      var sc = window.getMoolaScripture(id);
+      if (!container || !sc) return;
+
+      var html = '';
+
+      // Header Card
+      html += '<div class="scripture-header-card">';
+      html += '  <div class="scripture-title-row">';
+      html += '    <div>';
+      html += '      <h2 class="scripture-main-title">' + sc.title + '</h2>';
+      if (sc.sanskritTitle) {
+        html += '      <div class="scripture-sanskrit">' + sc.sanskritTitle + '</div>';
+      }
+      html += '    </div>';
+      html += '    <span class="meta-pill gold">' + sc.academicLevel + '</span>';
+      html += '  </div>';
+      html += '  <p style="color:#cbd5e1; font-size:0.95rem; line-height:1.6; margin: 10px 0;">' + sc.summary + '</p>';
+      html += '  <div class="scripture-meta-pills">';
+      if (sc.neri_ta) {
+        html += '    <span class="meta-pill gold">✦ ' + sc.neri_ta + (sc.sub_neri_ta ? ' • ' + sc.sub_neri_ta : '') + '</span>';
+      }
+      if (sc.age_label) {
+        html += '    <span class="meta-pill" style="border-color:rgba(45,212,191,0.4); color:#5eead4;">🌱 ' + sc.age_label + '</span>';
+      }
+      html += '    <span class="meta-pill"><strong>ஆசிரியர்:</strong> ' + sc.author + '</span>';
+      html += '    <span class="meta-pill"><strong>பாஷ்ய மரபு:</strong> ' + sc.commentaryTradition + '</span>';
+      html += '  </div>';
+      html += '</div>';
+
+      // DUAL MODE SELECTOR BAR (CHILDREN-FRIENDLY READABLE vs AUTHENTIC ARCHIVE SCAN)
+      html += '<div class="view-mode-bar">';
+      html += '  <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">';
+      html += '    <div class="view-mode-tabs">';
+      html += '      <button type="button" class="view-mode-btn' + (currentViewMode === 'readable' ? ' active' : '') + '" id="viewModeBtnReadable" onclick="setViewMode(\'readable\')">';
+      html += '        <span>📖</span> <span>1. எளிய வாசிப்பு நெறி (Kids & Learners Mode)</span>';
+      html += '      </button>';
+      html += '      <button type="button" class="view-mode-btn' + (currentViewMode === 'archive' ? ' active' : '') + '" id="viewModeBtnArchive" onclick="setViewMode(\'archive\')">';
+      html += '        <span>📜</span> <span>2. அசல் நூலக ஏட்டுச்சுவடி / ஆவணம் (Authentic Scan Mode)</span>';
+      html += '      </button>';
+      html += '    </div>';
+      html += '    <span class="kid-friendly-badge">✨ சிறுவர் எளிய விளக்கம் & நீதிக் கதை</span>';
+      html += '  </div>';
+      if (sc.rawPdfUrl || sc.archivePdfUrl) {
+        var rawUrl = sc.rawPdfUrl || sc.archivePdfUrl;
+        html += '  <a href="' + rawUrl + '" target="_blank" rel="noopener noreferrer" class="meta-pill gold" style="text-decoration:none; display:inline-flex; align-items:center; gap:6px;">';
+        html += '    <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px; height:14px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> அசல் நூல் பதிவிறக்கு (Original PDF)';
+        html += '  </a>';
+      }
+      html += '</div>';
+
+      // ARCHIVE VIEWER BLOCK (MODE 2: MULTI-SOURCE MILLION-PAGE EMBEDDED READER)
+      html += '<div id="archiveContentBlock" style="display:' + (currentViewMode === 'archive' ? 'block' : 'none') + ';">';
+      
+      var hasIaEmbed = !!sc.iaEmbedUrl;
+      var hasPdf = !!(sc.rawPdfUrl || sc.archivePdfUrl || sc.iaPdfUrl);
+      var hasPm = !!sc.pmHtmlUrl;
+      
+      // Determine active archive sub-view (default to IA BookReader if available, else PDF or PM)
+      var activeArchiveView = hasIaEmbed ? 'ia' : (hasPdf ? 'pdf' : (hasPm ? 'pm' : 'none'));
+
+      if (hasIaEmbed || hasPdf || hasPm) {
+        html += '  <div class="archive-meta-banner">';
+        html += '    <div>';
+        html += '      <div style="font-size:0.98rem; font-weight:700; color:#ffd700; display:flex; align-items:center; gap:8px;">';
+        html += '        <span>🏛️ முழு மூல நூல் ஆவணக் காப்பகம் (Full Archival Recension & Complete Volume)</span>';
+        if (sc.totalPagesEstimate) {
+          html += '        <span class="meta-pill gold" style="font-size:0.75rem; padding:2px 8px;">' + sc.totalPagesEstimate + '</span>';
+        }
+        html += '      </div>';
+        html += '      <div style="font-size:0.84rem; color:#94a3b8; margin-top:3px;">பாரம்பரியப் பதிப்பு: ' + escapeHtml(sc.commentaryTradition) + (sc.noolahamId ? ' | நூலக எண்: ' + sc.noolahamId : '') + '</div>';
+        html += '    </div>';
+        
+        // Multi-source switcher buttons
+        html += '    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">';
+        if (hasIaEmbed) {
+          html += '      <button type="button" class="sec-tab-btn active" id="btnArchiveIa" onclick="switchArchiveSource(\'ia\')">📖 முழு நூல் ஏட்டுப் புரட்டல் (BookReader)</button>';
+        }
+        if (hasPdf) {
+          var pdfUrl = sc.rawPdfUrl || sc.archivePdfUrl || sc.iaPdfUrl;
+          html += '      <button type="button" class="sec-tab-btn' + (!hasIaEmbed ? ' active' : '') + '" id="btnArchivePdf" onclick="switchArchiveSource(\'pdf\')">📄 அசல் சுவடி PDF நகல்</button>';
+          html += '      <a href="' + pdfUrl + '" target="_blank" rel="noopener noreferrer" class="sec-tab-btn" style="text-decoration:none; font-size:0.8rem; background:rgba(212,175,55,0.15); border-color:#ffd700;">பதிவிறக்கு ↗</a>';
+        }
+        if (hasPm) {
+          html += '      <button type="button" class="sec-tab-btn' + (!hasIaEmbed && !hasPdf ? ' active' : '') + '" id="btnArchivePm" onclick="switchArchiveSource(\'pm\')">📜 மதுரைத் திட்டம் (Unicode Full Text)</button>';
+        }
+        html += '    </div>';
+        html += '  </div>';
+
+        // Viewer Frames
+        if (hasIaEmbed) {
+          html += '  <div id="frameIaContainer" style="display:' + (activeArchiveView === 'ia' ? 'block' : 'none') + ';">';
+          html += '    <iframe class="archive-doc-viewer" src="' + sc.iaEmbedUrl + '" title="' + escapeHtml(sc.title) + ' Full Archive Reader" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>';
+          html += '  </div>';
+        }
+        if (hasPdf) {
+          var pdfViewerSrc = sc.rawPdfUrl || sc.archivePdfUrl || sc.iaPdfUrl;
+          html += '  <div id="framePdfContainer" style="display:' + (activeArchiveView === 'pdf' ? 'block' : 'none') + ';">';
+          html += '    <iframe class="archive-doc-viewer" src="' + pdfViewerSrc + '" title="' + escapeHtml(sc.title) + ' PDF Document" loading="lazy"></iframe>';
+          html += '  </div>';
+        }
+        if (hasPm) {
+          html += '  <div id="framePmContainer" style="display:' + (activeArchiveView === 'pm' ? 'block' : 'none') + ';">';
+          html += '    <iframe class="archive-doc-viewer" src="' + sc.pmHtmlUrl + '" title="' + escapeHtml(sc.title) + ' Project Madurai Full Text" loading="lazy"></iframe>';
+          html += '  </div>';
+        }
+      } else {
+        html += '  <div style="padding:40px; text-align:center; color:#94a3b8; background:rgba(15,23,42,0.6); border-radius:12px;">இந்நூலின் அசல் ஏட்டுச்சுவடி எண்ணிம நகல் விரைவில் இணைக்கப்படும். எளிய வாசிப்பு நெறியைப் பயன்படுத்தவும்.</div>';
+      }
+      html += '</div>';
+
+      // READABLE CONTENT BLOCK WRAPPER START (MODE 1)
+      html += '<div id="readableContentBlock" style="display:' + (currentViewMode === 'readable' ? 'block' : 'none') + ';">';
+
+
+      // Default to first section so we never dump all sections at once!
+      var activeSecObj = (sc.sections && sc.sections.length > 0)
+        ? (sc.sections.find(function(s) { return s.id === focusSecId; }) || sc.sections[0])
+        : null;
+      if (activeSecObj) currentSectionId = activeSecObj.id;
+
+      // Section Tabs (1 active section at a time)
+      if (sc.sections && sc.sections.length > 1) {
+        html += '<div class="section-tab-bar" style="display:flex; flex-wrap:wrap; gap:6px; max-height:110px; overflow-y:auto; padding:6px 0;">';
+        sc.sections.forEach(function(sec) {
+          var isSecActive = (activeSecObj && activeSecObj.id === sec.id);
+          var activeClass = isSecActive ? ' active' : '';
+          html += '<button type="button" class="sec-tab-btn' + activeClass + '" onclick="filterSection(\'' + sec.id + '\')">' + sec.title + '</button>';
+        });
+        html += '</div>';
+      }
+
+      if (activeSecObj) {
+        var allVerses = activeSecObj.verses || [];
+        var totalVPages = Math.max(1, Math.ceil(allVerses.length / MOOLA_VERSES_PER_PAGE));
+        if (currentMoolaVersePage < 1) currentMoolaVersePage = 1;
+        if (currentMoolaVersePage > totalVPages) currentMoolaVersePage = totalVPages;
+        var vStart = (currentMoolaVersePage - 1) * MOOLA_VERSES_PER_PAGE;
+        var pageVerses = allVerses.slice(vStart, vStart + MOOLA_VERSES_PER_PAGE);
+
+        html += '<div class="section-block" id="secBlock_' + activeSecObj.id + '">';
+        html += '  <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin:18px 0 14px; border-bottom:1px solid rgba(212,175,55,0.25); padding-bottom:8px;">';
+        html += '    <h3 style="color:var(--gold-bright); font-size:1.2rem; margin:0;">' + activeSecObj.title + '</h3>';
+        html += '    <span style="font-size:0.82rem; color:#fde68a; font-weight:700;">சுலோகப் பக்கம் ' + currentMoolaVersePage + ' / ' + totalVPages + ' (மொத்தம் ' + allVerses.length + ')</span>';
+        html += '  </div>';
+
+        pageVerses.forEach(function(v, vIdx) {
+          var absIdx = vStart + vIdx;
+          var verseCardId = 'verse_0_' + absIdx;
+          html += '  <article class="verse-card" id="' + verseCardId + '">';
+          html += '    <div class="verse-badge-row">';
+          html += '      <span class="verse-number-badge">' + v.num + '</span>';
+          html += '      <button type="button" class="verse-copy-btn" onclick="copyVerseText(\'' + verseCardId + '\')">📋 நகலெடு</button>';
+          html += '    </div>';
+
+          if (v.rootSanskrit) {
+            html += '    <div class="root-sanskrit-block">' + escapeHtml(v.rootSanskrit) + '</div>';
+          }
+          if (v.rootTamilTranslit) {
+            html += '    <div class="root-tamil-translit">' + escapeHtml(v.rootTamilTranslit) + '</div>';
+          }
+
+          // Padavurai (collapsed by default for slow reveal!)
+          if (v.padavurai && v.padavurai.length > 0) {
+            var padTableId = 'pad_0_' + absIdx;
+            html += '    <div class="padavurai-wrapper">';
+            html += '      <button type="button" class="padavurai-toggle-btn" onclick="togglePadavurai(\'' + padTableId + '\')">';
+            html += '        <span>📖 சொல்-பொருள் பதவுரை காண்க (Padavurai)</span>';
+            html += '        <span id="icon_' + padTableId + '">▸</span>';
+            html += '      </button>';
+            html += '      <div id="' + padTableId + '" style="display:none;">';
+            html += '        <table class="padavurai-table">';
+            html += '          <thead><tr><th>மூலப் பதம்</th><th>பதார்த்த உரை</th></tr></thead>';
+            html += '          <tbody>';
+            v.padavurai.forEach(function(p) {
+              html += '            <tr><td class="padavurai-word">' + escapeHtml(p.word) + '</td><td class="padavurai-meaning">' + escapeHtml(p.meaning) + '</td></tr>';
+            });
+            html += '          </tbody>';
+            html += '        </table>';
+            html += '      </div>';
+            html += '    </div>';
+          }
+
+          if (v.bhavartha) {
+            html += '    <div class="bhavartha-box">';
+            html += '      <div class="bhavartha-title">பொழிப்புரை &amp; தத்துவப் பொருள்</div>';
+            html += '      <p class="bhavartha-text">' + escapeHtml(v.bhavartha) + '</p>';
+            html += '    </div>';
+          }
+
+          if (v.notes) {
+            html += '    <div class="bhashya-note-box"><strong>பாஷ்யக் குறிப்பு:</strong> ' + escapeHtml(v.notes) + '</div>';
+          }
+
+          html += '  </article>';
+        });
+
+        if (totalVPages > 1) {
+          html += '  <div class="gkd-subpage-turn-bar" style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:16px; padding:12px 16px;">';
+          html += '    <button type="button" class="sec-tab-btn" onclick="goMoolaVersePage(' + (currentMoolaVersePage - 1) + ')" ' + (currentMoolaVersePage <= 1 ? 'disabled style="opacity:0.4;"' : '') + '>&larr; முந்தைய பக்கம்</button>';
+          html += '    <span style="color:#ffd700; font-weight:800; font-size:0.88rem;">பக்கம் ' + currentMoolaVersePage + ' / ' + totalVPages + '</span>';
+          html += '    <button type="button" class="sec-tab-btn active" onclick="goMoolaVersePage(' + (currentMoolaVersePage + 1) + ')" ' + (currentMoolaVersePage >= totalVPages ? 'disabled style="opacity:0.4;"' : '') + '>அடுத்த பக்கம் &rarr;</button>';
+          html += '  </div>';
+        }
+        html += '</div>';
+      }
+
+      html += '</div>'; // Close readableContentBlock
+      container.innerHTML = html;
+    }
+
+    window.goMoolaVersePage = function(pg) {
+      currentMoolaVersePage = pg;
+      renderScripture(currentScriptureId, currentSectionId);
+      var viewer = document.getElementById('readableContentBlock') || document.getElementById('canonViewer');
+      if (viewer) viewer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    function filterSection(secId) {
+      currentSectionId = secId;
+      currentMoolaVersePage = 1;
+      renderScripture(currentScriptureId, currentSectionId);
+    }
+
+    function togglePadavurai(id) {
+      var el = document.getElementById(id);
+      var icon = document.getElementById('icon_' + id);
+      if (!el) return;
+      if (el.style.display === 'none') {
+        el.style.display = 'block';
+        if (icon) icon.textContent = '▾';
+      } else {
+        el.style.display = 'none';
+        if (icon) icon.textContent = '▸';
+      }
+    }
+
+    function copyVerseText(cardId) {
+      var card = document.getElementById(cardId);
+      if (!card) return;
+      var text = card.innerText || card.textContent;
+      navigator.clipboard.writeText(text).then(function() {
+        alert('சுலோகம் & உரை நகலெடுக்கப்பட்டது!');
+      }).catch(function() {
+        // Fallback
+      });
+    }
+
+    function handleMoolaSearch(query) {
+      var q = query.trim().toLowerCase();
+      var container = document.getElementById('scriptureContainer');
+      if (!container) return;
+
+      if (!q) {
+        renderScripture(currentScriptureId, currentSectionId);
+        return;
+      }
+
+      var matches = window.findMoolaVerses(q);
+      if (matches.length === 0) {
+        container.innerHTML = '<div style="text-align:center; padding:40px 20px; color:#94a3b8;">' +
+                              '  <div style="font-size:2rem; margin-bottom:10px;">🔍</div>' +
+                              '  <h3>\"' + escapeHtml(query) + '\" காணப்படவில்லை</h3>' +
+                              '  <p>வேறு சொல் அல்லது சூத்திர எண்ணைத் தேடிப் பாருங்கள்.</p>' +
+                              '</div>';
+        return;
+      }
+
+      var html = '<div style="margin-bottom:20px; color:var(--gold-bright); font-size:1.1rem; font-weight:700;">' +
+                 '  தேடல் முடிவுகள்: \"' + escapeHtml(query) + '\" (' + matches.length + ' பொருத்தங்கள்)' +
+                 '</div>';
+
+      matches.forEach(function(m) {
+        html += '<article class="verse-card">';
+        html += '  <div class="verse-badge-row">';
+        html += '    <span class="verse-number-badge">' + m.scriptureTitle.split('(')[0] + ' • ' + m.verse.num + '</span>';
+        html += '  </div>';
+        if (m.verse.rootSanskrit) html += '<div class="root-sanskrit-block">' + escapeHtml(m.verse.rootSanskrit) + '</div>';
+        if (m.verse.rootTamilTranslit) html += '<div class="root-tamil-translit">' + escapeHtml(m.verse.rootTamilTranslit) + '</div>';
+        if (m.verse.bhavartha) {
+          html += '  <div class="bhavartha-box">';
+          html += '    <div class="bhavartha-title">பொருள் விளக்கம்</div>';
+          html += '    <p class="bhavartha-text">' + escapeHtml(m.verse.bhavartha) + '</p>';
+          html += '  </div>';
+        }
+        html += '</article>';
+      });
+
+      html += '</div>'; // Close readableContentBlock
+      container.innerHTML = html;
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    document.addEventListener('DOMContentLoaded', initMoolaPortal);
+  </script>
 </body>
 </html>

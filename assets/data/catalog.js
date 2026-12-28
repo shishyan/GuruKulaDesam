@@ -8433,6 +8433,30 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "Ew6OCeKB2UY",
+      "title": "Saraswati Namastubhyam | Saraswati Namastubhyam",
+      "type": "film",
+      "is_short": false,
+      "duration": 292,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "Saraswati Namastubhyam | Saraswati Namastubhyam\n\nOfficial YouTube: https://www.youtube.com/watch?v=Ew6OCeKB2UY\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "Hs7jcZXjFww",
       "title": "Specialties of the Month of Margazhi",
       "type": "film",
@@ -9956,6 +9980,31 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "tNvOv84R_EM",
+      "title": "அமர்நீதி நாயனார்! பொன்னையும் வென்ற ஒரு கோவணத்தின் எடை #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics",
+        "YouTube Shorts"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "அமர்நீதி நாயனார்! பொன்னையும் வென்ற ஒரு கோவணத்தின் எடை #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=tNvOv84R_EM\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "AJUpvAvjXvU",
       "title": "அர்ச்சகரின் தோளில் கருவறை சென்ற திருப்பாணாழ்வார்! பணிவின் வெற்றி #Shorts",
       "type": "short",
@@ -10244,6 +10293,31 @@ window.GKD_SITE_CATALOG = {
       "category": "dharma_ethics",
       "home_page": "virtues.html",
       "description": "இளையான்குடி மாறநாயனார்! நாளைக்கான விதையைத் தந்த விருந்தோம்பல் #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=00mg2ld5Ezg\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "6vSwvqFUFMQ",
+      "title": "உக்கிரகுமாரனுக்கு வேல் வளை செண்டு! அறம் தாங்கிய அதிகாரம் #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics",
+        "YouTube Shorts"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "உக்கிரகுமாரனுக்கு வேல் வளை செண்டு! அறம் தாங்கிய அதிகாரம் #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=6vSwvqFUFMQ\n#GuruKulaDesam",
       "author": "குரு குல தேசம் ஆசிரமம்",
       "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
       "lyrics": "",
@@ -20047,6 +20121,31 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "GRR1ucBkS7w",
+      "title": "கந்தல் துணியில் கொண்டு வந்த பிடி அவல்! குசேலனுக்குக் கண்ணன் தந்த பாடம் #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "Lord Vishnu & Krishna Songs",
+        "YouTube Shorts"
+      ],
+      "category": "vishnu_krishna",
+      "home_page": "vaishnava.html",
+      "description": "கந்தல் துணியில் கொண்டு வந்த பிடி அவல்! குசேலனுக்குக் கண்ணன் தந்த பாடம் #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=GRR1ucBkS7w\n#GuruKulaDesam",
+      "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+      "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
+      "lyrics": "",
+      "meaning": "ஸ்ரீமந் நாராயணன், ஸ்ரீ ராமபிரான் மற்றும் ஸ்ரீ கிருஷ்ணரின் சரணாகதி தத்துவத்தைப் போற்றும் வைணவப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.4",
+      "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "6gxgk8QYSRc",
       "title": "சிற்றஞ்சிறு காலே | திருப்பாவை | Thiruppaavai [பாடல் வரிகள்]",
       "type": "short",
@@ -20210,6 +20309,31 @@ window.GKD_SITE_CATALOG = {
       "category": "vishnu_krishna",
       "home_page": "vaishnava.html",
       "description": "திருப்பாவை | மூன்றாம் பாசுரம் | ஓங்கி உலகளந்த! [பாடல் வரிகள்]\n\nOfficial YouTube: https://www.youtube.com/watch?v=_tISSeDa7Js\n#GuruKulaDesam",
+      "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+      "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
+      "lyrics": "",
+      "meaning": "ஸ்ரீமந் நாராயணன், ஸ்ரீ ராமபிரான் மற்றும் ஸ்ரீ கிருஷ்ணரின் சரணாகதி தத்துவத்தைப் போற்றும் வைணவப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.4",
+      "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "bbt1rb0681w",
+      "title": "பக்தனுக்காகப் பாய் சுருட்டிப் பின்னால் சென்ற பெருமாள்! திருமழிசையாழ்வார் #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "Lord Vishnu & Krishna Songs",
+        "YouTube Shorts"
+      ],
+      "category": "vishnu_krishna",
+      "home_page": "vaishnava.html",
+      "description": "பக்தனுக்காகப் பாய் சுருட்டிப் பின்னால் சென்ற பெருமாள்! திருமழிசையாழ்வார் #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=bbt1rb0681w\n#GuruKulaDesam",
       "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
       "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
       "lyrics": "",

@@ -1,25 +1,1025 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ta">
 <head>
-  <meta charset="utf-8">
-  <title>Redirecting to Guru Kula Desam (gurukuladesam.org)...</title>
-  <link rel="canonical" href="https://gurukuladesam.org/">
-  <meta http-equiv="refresh" content="0; url=https://gurukuladesam.org/">
-  <script>
-    (function() {
-      var target = "https://gurukuladesam.org" + (window.location.pathname && window.location.pathname !== "/index.html" ? window.location.pathname : "/") + (window.location.search || "") + (window.location.hash || "");
-      window.location.replace(target);
-    })();
-  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>இல்லற தர்மம் &amp; மாண்புறு குடும்ப சாசனம் (Grihastha Dharma &amp; Noble Living Charter) | குரு குல தேசம்</title>
+  <meta name="application-name" content="குரு குல தேசம்">
+  <meta property="og:site_name" content="குரு குல தேசம்">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <meta name="description" content="குரு குல தேசம் தினசரி பஞ்ச மகா யக்ஞ சாதனை, இல்லற நற்பண்புகள் டிராக்கர் மற்றும் மாண்புறு குடும்ப அறநெறி சாசனம்.">
+  <link rel="stylesheet" href="assets/css/style.css?v=6.0">
+  <link rel="manifest" href="manifest.json">
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #0d0a1a; color: #f7e7c4; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; text-align: center; }
-    a { color: #f5c542; text-decoration: underline; }
+    /* Grihastha Tracker & Family Charter Styles (Zero-Wrapper & Zero-Border Architecture) */
+    .dharma-hub-card {
+      background: transparent !important;
+      border: none !important;
+      border-radius: 0 !important;
+      padding: 10px 0 28px 0 !important;
+      margin-bottom: 28px !important;
+      box-shadow: none !important;
+    }
+    .dharma-hub-card:hover {
+      border: none !important;
+    }
+    .yajna-checkbox-card {
+      background: transparent !important;
+      border: none !important;
+      border-radius: 0 !important;
+      padding: 10px 4px !important;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .yajna-checkbox-card:hover {
+      background: transparent !important;
+      border: none !important;
+      transform: translateY(-1px);
+    }
+    .yajna-checkbox-card.completed {
+      background: transparent !important;
+      border: none !important;
+    }
+    .yajna-checkbox-card input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      accent-color: #2dd4bf;
+      cursor: pointer;
+      margin-top: 3px;
+    }
+    .charter-preview-frame {
+      background: transparent !important;
+      border: none !important;
+      border-radius: 0 !important;
+      padding: 24px 0 !important;
+      position: relative;
+      box-shadow: none !important;
+      color: #f1f5f9;
+      overflow: hidden;
+    }
+    .charter-preview-frame::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 18rem;
+      color: rgba(212, 175, 55, 0.035);
+      pointer-events: none;
+      font-family: serif;
+      user-select: none;
+    }
+    .charter-corner-emblem {
+      position: absolute;
+      font-size: 1.25rem;
+      color: #d4af37;
+      opacity: 0.85;
+      user-select: none;
+    }
+    .corner-tl { top: 10px; left: 12px; }
+    .corner-tr { top: 10px; right: 12px; }
+    .corner-bl { bottom: 10px; left: 12px; }
+    .corner-br { bottom: 10px; right: 12px; }
+
+    @media print {
+      body * {
+        visibility: hidden !important;
+      }
+      #printableCharterArea, #printableCharterArea * {
+        visibility: visible !important;
+      }
+      #printableCharterArea {
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 30px !important;
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border: 5px double #854d0e !important;
+        box-shadow: none !important;
+        page-break-inside: avoid !important;
+      }
+      #printableCharterArea * {
+        color: #0f172a !important;
+        text-shadow: none !important;
+      }
+      #printableCharterArea .charter-title {
+        color: #854d0e !important;
+      }
+      #printableCharterArea .charter-motto-box {
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        color: #0f172a !important;
+      }
+      #printableCharterArea .charter-vow-card {
+        background: #f8fafc !important;
+        border: 1px solid #e2e8f0 !important;
+      }
+      #printableCharterArea .charter-verse-box {
+        background: #f1f5f9 !important;
+        border-color: #cbd5e1 !important;
+      }
+      .no-print, .left-strip-bar, .context-top-bar, .site-footer {
+        display: none !important;
+      }
+    }
   </style>
 </head>
-<body>
-  <main>
-    <h1>Guru Kula Desam has moved to gurukuladesam.org</h1>
-    <p>Redirecting automatically... If you are not redirected, <a href="https://gurukuladesam.org/">click here to visit gurukuladesam.org</a>.</p>
-  </main>
+<body class="gkd-unified-page">
+  <!-- UNIFIED SANCTUARY TOP NAVIGATION BAR -->
+  <header class="gkd-site-nav no-print">
+    <div class="gkd-site-nav-inner">
+      <a href="index.html" class="gkd-site-brand">
+        <img src="assets/images/icon-192.png" alt="குரு குல தேசம்">
+        <div>
+          <div class="gkd-site-brand-title">குரு குல தேசம்</div>
+          <div class="gkd-site-brand-sub">வித்யா குடீரம் • இணையப் பள்ளி</div>
+        </div>
+      </a>
+
+      <nav class="gkd-nav-menu" aria-label="முதன்மை வழிகாட்டல்">
+        <div class="gkd-nav-item">
+          <a href="index.html" class="gkd-nav-link">முகப்பு</a>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="books.html" class="gkd-nav-link">4 வேத நெறிகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="books.html?neri=illara_neri">🏠 1. இல்லற நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=dharma_neri">⚖️ 2. தர்ம நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=bhakti_neri">🪔 3. பக்தி நெறி (7 உட்பிரிவுகள்)</a>
+            <a href="books.html?neri=gnana_neri">☸️ 4. ஞான நெறி (7 உட்பிரிவுகள்)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="school.html" class="gkd-nav-link">வகுப்புகள் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="school.html">🏛️ பள்ளி போர்டல் (தரம் 1–12)</a>
+            <a href="tharam-1.html">🌱 தொடக்கப் பள்ளி (தரம் 1–4)</a>
+            <a href="tharam-5.html">🌿 நடுநிலைப் பள்ளி (தரம் 5–8)</a>
+            <a href="tharam-9.html">🛡️ உயர்நிலைப் பள்ளி (தரம் 9–10)</a>
+            <a href="tharam-11.html">🏹 மேல்நிலைப் பள்ளி (தரம் 11–12)</a>
+            <a href="higher-studies.html">🎓 உயர்கல்வி (B.A. / M.A. / Ph.D.)</a>
+            <a href="syllabus.html">📋 பாடத்திட்ட வரைபடம் (Syllabus)</a>
+            <a href="kalvi.html">🧭 குருகுலக் கல்வி நெறி</a>
+            <a href="classes.html">⏰ தினசரி வகுப்பு முறை</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="puranas.html" class="gkd-nav-link">நூலகம் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="puranas.html">📚 23 புராண இதிகாசக் கதைகள்</a>
+            <a href="moola-nool.html">📜 15 மூல சாத்திர நூலகம்</a>
+            <a href="thirukkural.html">📖 திருக்குறள் பொதுமறை</a>
+            <a href="who-we-are.html">👑 யார் நாம்? (சனாதன வம்சாவளி)</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="youtube.html" class="gkd-nav-link">இசை &amp; காணொளி &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="youtube.html">🎬 அனைத்துக் காணொளிகள்</a>
+            <a href="saiva-neri.html">🔱 சைவ நெறி &amp; திருமுறை</a>
+            <a href="murugan.html">🦚 முருக நெறி &amp; திருப்புகழ்</a>
+            <a href="vinayagar.html">🐘 விநாயகர் வழிபாடு</a>
+            <a href="vaishnava.html">🪷 வைணவ நெறி &amp; திவ்யப் பிரபந்தம்</a>
+            <a href="sakthi.html">🌺 சக்தி நெறி &amp; அம்பிகை</a>
+            <a href="thala-varalaru.html">🛕 திருக்கோயில் தல வரலாறு</a>
+            <a href="sanmargam.html">🔥 வள்ளலார் சுத்த சன்மார்க்கம்</a>
+            <a href="vedanta-yoga.html">☸️ உபநிடத &amp; யோக தியானம்</a>
+            <a href="irai-isai-virundhu.html">🎵 இறை இசை விருந்து</a>
+          </div>
+        </div>
+
+        <div class="gkd-nav-item">
+          <a href="grihastha.html" class="gkd-nav-link active">வாழ்வியல் &#9662;</a>
+          <div class="gkd-nav-drop">
+            <a href="grihastha.html">🏠 இல்லற தர்மம் &amp; சாசனம்</a>
+            <a href="virtues.html">🌱 அகர வரிசை நற்பண்புகள்</a>
+            <a href="siddha.html">🌿 சித்த மருத்துவ நல்வாழ்வு</a>
+            <a href="panpaadu.html">🎉 தமிழர் பண்பாடு &amp; விழாக்கள்</a>
+            <a href="sannidhis.html">🛕 ஆசிரம மகா சந்நிதிகள்</a>
+            <a href="help.html">❓ உதவி வழிகாட்டி</a>
+            <a href="about.html">🕉️ தத்துவ தரிசனம்</a>
+          </div>
+        </div>
+      </nav>
+
+      <a href="school.html" class="gkd-nav-cta">வகுப்பறை &rarr;</a>
+    </div>
+  </header>
+  <main class="main-content">
+    <div class="gkd-clean-header">
+      <div>
+        <h1>🏠 இல்லற தர்மம் &amp; மாண்புறு குடும்ப சாசனம்</h1>
+        <p>இல்லற நெறி (1.1–1.7) • பஞ்ச மகா யக்ஞ தினசரி டிராக்கர், குடும்ப சாசனம் &amp; இல்லற இசைப் பாடல்கள்.</p>
+      </div>
+      <span class="item-count-badge" id="itemCountBadge" style="font-size:0.84rem;"></span>
+    </div>
+
+    <div class="gkd-mode-tabs no-print" role="tablist">
+      <button type="button" class="gkd-mode-tab active" onclick="switchGkdModeTab('grih', 'grihPracticePane', this)">🏠 1. பஞ்ச மகா யக்ஞ டிராக்கர் &amp; குடும்ப சாசனம்</button>
+      <button type="button" class="gkd-mode-tab" onclick="switchGkdModeTab('grih', 'grihVideosPane', this)">🎬 2. இல்லற நெறி &amp; தாலாட்டுப் பாடல்கள்</button>
+    </div>
+
+    <section id="grihVideosPane" data-mode-group="grih" class="gkd-mode-pane no-print">
+      <div class="controls-panel" style="margin-bottom:16px; padding:12px 16px;">
+        <div class="search-box">
+          <input type="text" placeholder="சம்சாரம் என்பது வீணை, தாலாட்டு, இல்லறப் பாடல்கள் தேடுக..." oninput="onSearchInput(this.value)">
+        </div>
+        <div class="filter-actions">
+          <button class="filter-btn active" id="filter-all" onclick="setTypeFilter('all')">அனைத்தும்</button>
+          <button class="filter-btn" id="filter-film" onclick="setTypeFilter('film')">🎬 படங்கள்</button>
+          <button class="filter-btn" id="filter-audio" onclick="setTypeFilter('audio')">🎵 இசை</button>
+          <button class="filter-btn" id="filter-short" onclick="setTypeFilter('short')">⚡ Shorts</button>
+        </div>
+      </div>
+      <div class="cards-grid" id="cardsGrid"></div>
+    </section>
+
+    <section id="grihPracticePane" data-mode-group="grih" class="gkd-mode-pane active">
+    <div class="hero-banner" id="grihasthaHero">
+      <div class="sacred-tag"><svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;margin-right:6px;vertical-align:middle;"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg> உன்னத இல்லற தர்ம சாதனா மையம் • GRIHASTHA DHARMA</div>
+      <h1>இல்லற தர்மம் &amp; மாண்புறு குடும்ப சாசனம்</h1>
+      <h2>Pancha Maha Yagna Habit Tracker &amp; Noble Family Living Charter</h2>
+      <div class="verse-quote">"அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை பண்பும் பயனும் அது" — திருக்குறள் 45</div>
+      <p class="hero-desc">
+        இல்லறம் என்பது வெறும் குடும்ப வாழ்வு மட்டுமல்ல; நாள்தோறும் இறைவனுக்கும், முன்னோருக்கும், சக மனிதருக்கும், அனைத்து உயிர்களுக்கும் ஆற்ற வேண்டிய 5 உன்னத வேள்விகள் (யக்ஞங்கள்). இவற்றை முறைப்படி ஆற்றி சான்றாண்மையோடு வாழ்வதே அதிவேக முக்திப் பாதை!
+      </p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 18px;">
+        <a href="#grihasthaTracker" class="sheet-btn" style="background: linear-gradient(135deg, #059669, #0d9488); color: #fff; font-weight: 800; padding: 10px 22px; border-radius: 10px; text-decoration: none;">
+          தினசரி 5 யக்ஞங்கள் செய்க
+        </a>
+        <a href="#familyCharter" class="sheet-btn sheet-btn-view" style="padding: 10px 20px; font-weight: 700; text-decoration: none; border-radius: 10px; color: var(--gold-bright);">
+          குடும்ப சாசனம் உருவாக்குக
+        </a>
+        <a href="kalvi.html" class="sheet-btn sheet-btn-view" style="padding: 10px 20px; font-weight: 700; text-decoration: none; border-radius: 10px;">
+          &larr; வாழ்வியல் நெறி முதன்மை தளம்
+        </a>
+      </div>
+    </div>
+
+
+    <!-- 50/50 SACRED VISUAL HERITAGE & DETAILED EXPOSITION SECTION -->
+    
+
+<!-- 1. DAILY GRIHASTHA DHARMA & PANCHA MAHA YAGNA HABIT TRACKER    -->
+    <!-- ============================================================== -->
+    <div id="grihasthaTracker" class="dharma-hub-card">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 16px; margin-bottom: 20px;">
+        <div>
+          <div style="display: inline-flex; align-items: center; gap: 6px; color: #2dd4bf; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; text-shadow: 0 1px 4px #000;">
+            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg> இல்லற தர்ம சாதனா மையம் • DAILY GRIHASTHA HABIT TRACKER
+          </div>
+          <h2 style="color: #ffffff; font-size: 1.5rem; font-weight: 800; margin: 8px 0 6px 0;">
+            தினசரி பஞ்ச மகா யக்ஞம் &amp; சான்றாண்மை நற்பண்பு டிராக்கர்
+          </h2>
+          <p style="color: #cbd5e1; font-size: 0.94rem; margin: 0; max-width: 820px; line-height: 1.6;">
+            இல்லறம் என்பது குடும்ப வாழ்வு மட்டுமல்ல; நாள்தோறும் இறைவனுக்கும், முன்னோருக்கும், சக மனிதருக்கும், அனைத்து உயிர்களுக்கும் ஆற்ற வேண்டிய 5 உன்னத வேள்விகள் (யக்ஞங்கள்). இவற்றைக் கடைப்பிடிப்பதே அதிவேக முக்தி தரும் உன்னத இல்லற சாதனை!
+          </p>
+        </div>
+
+        <!-- Metric Counter Badges -->
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+          <div style="background: transparent; border: none; padding: 6px 12px; text-align: center; min-width: 100px;">
+            <div style="font-size: 0.72rem; color: #94a3b8; text-transform: uppercase; font-weight: 700;">இன்றைய தர்ம நிறைவு</div>
+            <div id="dharmaScoreDisplay" style="font-size: 1.6rem; font-weight: 800; color: #2dd4bf;">0%</div>
+          </div>
+          <div style="background: transparent; border: none; padding: 6px 12px; text-align: center; min-width: 100px;">
+            <div style="font-size: 0.72rem; color: #94a3b8; text-transform: uppercase; font-weight: 700;">தொடர் சாதனை</div>
+            <div id="dharmaStreakDisplay" style="font-size: 1.6rem; font-weight: 800; color: #fbbf24;">🔥 1 நாள்</div>
+          </div>
+          <div style="background: transparent; border: none; padding: 6px 12px; text-align: center; min-width: 100px;">
+            <div style="font-size: 0.72rem; color: #94a3b8; text-transform: uppercase; font-weight: 700;">இல்லறப் பட்டயம்</div>
+            <div id="dharmaBadgeDisplay" style="font-size: 0.95rem; font-weight: 700; color: #c084fc; margin-top: 4px;">📜 தர்ம சாதகர்</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Progress Bar -->
+      <div style="background: rgba(255,255,255,0.08); border-radius: 8px; height: 10px; width: 100%; overflow: hidden; margin-bottom: 24px;">
+        <div id="dharmaProgressBar" style="width: 0%; height: 100%; background: linear-gradient(90deg, #2dd4bf, #38bdf8, #a855f7); transition: width 0.4s ease; border-radius: 8px;"></div>
+      </div>
+
+      <!-- Grid: 5 Yajnas on Left, 2 Grihastha Virtues on Right -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;">
+        <!-- Left: Pancha Maha Yajna Checklist -->
+        <div>
+          <h3 style="color: #38bdf8; font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+            <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-.8 2-1.5 3.5-1.5 5a1.5 1.5 0 0 0 3 0c0-1.5-.7-3-1.5-5z" fill="currentColor"/><path d="M5 13c0 4 3 6 7 6s7-2 7-6H5z"/><path d="M10 19v2h4v-2"/></svg></span><span>தினசரி 5 மகா யக்ஞங்கள் (5 Sacred Domestic Offerings)</span>
+          </h3>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            
+            <label class="yajna-checkbox-card" id="yajnaCard_brahma">
+              <input type="checkbox" id="yajna_brahma" onchange="updateDharmaTracker()">
+              <div>
+                <strong style="color: #f8fafc; font-size: 0.95rem; display: block;">1. பிரம்ம யக்ஞம் (Brahma / Rishi Yajna)</strong>
+                <span style="color: #cbd5e1; font-size: 0.84rem; line-height: 1.45; display: block; margin-top: 2px;">
+                  தினசரி திருக்குறள், தேவாரம், திருவாசகம் அல்லது ஆன்மீக மெய்ஞ்ஞான நூல்களை ஓதுதல், ஆழ்ந்து சிந்தித்தல்.
+                </span>
+              </div>
+            </label>
+
+            <label class="yajna-checkbox-card" id="yajnaCard_deva">
+              <input type="checkbox" id="yajna_deva" onchange="updateDharmaTracker()">
+              <div>
+                <strong style="color: #f8fafc; font-size: 0.95rem; display: block;">2. தேவ யக்ஞம் (Deva Yajna)</strong>
+                <span style="color: #cbd5e1; font-size: 0.84rem; line-height: 1.45; display: block; margin-top: 2px;">
+                  இல்லத்தில் காலை/மாலை மங்கள தீபமேற்றி இறைவனை வணங்குதல், பஞ்சபூத இயற்கைக்கும் சூரியனுக்கும் உளமார்ந்த நன்றி செலுத்துதல்.
+                </span>
+              </div>
+            </label>
+
+            <label class="yajna-checkbox-card" id="yajnaCard_pitru">
+              <input type="checkbox" id="yajna_pitru" onchange="updateDharmaTracker()">
+              <div>
+                <strong style="color: #f8fafc; font-size: 0.95rem; display: block;">3. பித்ரு யக்ஞம் (Pitru Yajna)</strong>
+                <span style="color: #cbd5e1; font-size: 0.84rem; line-height: 1.45; display: block; margin-top: 2px;">
+                  பெற்றோருக்கும் இல்லத்துப் பெரியோர்களுக்கும் பணிவிடை செய்து ஆசி பெறுதல்; முன்னோர்களை நன்றியோடு போற்றுதல்.
+                </span>
+              </div>
+            </label>
+
+            <label class="yajna-checkbox-card" id="yajnaCard_manushya">
+              <input type="checkbox" id="yajna_manushya" onchange="updateDharmaTracker()">
+              <div>
+                <strong style="color: #f8fafc; font-size: 0.95rem; display: block;">4. மனுஷ்ய யக்ஞம் (Manushya / Atithi Yajna)</strong>
+                <span style="color: #cbd5e1; font-size: 0.84rem; line-height: 1.45; display: block; margin-top: 2px;">
+                  இல்லம் நாடி வரும் விருந்தினரை இன்முகத்தோடு உபசரித்தல், பசித்த ஒருவருக்காவது ஒருபிடி உணவு அல்லது இயன்ற உதவி அளித்தல்.
+                </span>
+              </div>
+            </label>
+
+            <label class="yajna-checkbox-card" id="yajnaCard_bhuta">
+              <input type="checkbox" id="yajna_bhuta" onchange="updateDharmaTracker()">
+              <div>
+                <strong style="color: #f8fafc; font-size: 0.95rem; display: block;">5. பூத யக்ஞம் (Bhuta Yajna)</strong>
+                <span style="color: #cbd5e1; font-size: 0.84rem; line-height: 1.45; display: block; margin-top: 2px;">
+                  வாயில்லா ஜீவராசிகளுக்கு (பறவைகள், அணில்கள், பசு, எறும்புகள், நாய்) தானியம்/நீர் வழங்குதல், மரஞ்செடிகளைப் பேணி வளர்த்தல்.
+                </span>
+              </div>
+            </label>
+
+          </div>
+        </div>
+
+        <!-- Right: 2 Grihastha Virtues & Action Center -->
+        <div>
+          <h3 style="color: #fbbf24; font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+            <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h18"/></svg></span><span>சான்றாண்மை இல்லறப் பண்புகள் (Domestic Virtues Assessment)</span>
+          </h3>
+          <div style="background: transparent; border: none; padding: 6px 0; margin-bottom: 16px;">
+            
+            <!-- Virtue 1: Non-anger -->
+            <div style="margin-bottom: 18px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                <label for="virtueAnger" style="color: #f1f5f9; font-weight: 700; font-size: 0.92rem;">
+                  <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c-1.5 3-2 6-2 9 1 0 2-1 2-2 0 1 1 2 2 2 0-3-.5-6-2-9z"/><path d="M7 10c0 3 1.5 5 3 6-2 0-4-1.5-4.5-4 .5-.7 1-1.3 1.5-2z"/><path d="M17 10c0 3-1.5 5-3 6 2 0 4-1.5 4.5-4-.5-.7-1-1.3-1.5-2z"/><path d="M4 15c2 3 5 4 8 4s6-1 8-4c-2.5 0-4.5 1-8 1s-5.5-1-8-1z"/></svg> சினமின்மை &amp; சாந்தம் (Non-Anger &amp; Forbearance):
+                </label>
+                <span id="angerScoreVal" style="color: #2dd4bf; font-weight: 800; font-size: 1rem;">5 / 5</span>
+              </div>
+              <p style="color: #94a3b8; font-size: 0.8rem; margin: 0 0 8px 0; line-height: 1.4;">
+                "இன்று இல்லத்திலோ வெளி இடங்களிலோ சினத்தைத் தவிர்த்து, பொறுமையோடும் சாந்தத்தோடும் பேசினேனா?"
+              </p>
+              <input type="range" id="virtueAnger" min="1" max="5" value="5" oninput="updateDharmaTracker()" style="width: 100%; accent-color: #2dd4bf; cursor: pointer;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.72rem; color: #64748b; margin-top: 3px;">
+                <span>1 (சினம் உண்டானது)</span>
+                <span>3 (கட்டுப்படுத்தினேன்)</span>
+                <span>5 (முழு சாந்தம்)</span>
+              </div>
+            </div>
+
+            <!-- Virtue 2: Family Harmony -->
+            <div style="margin-bottom: 14px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                <label for="virtueHarmony" style="color: #f1f5f9; font-weight: 700; font-size: 0.92rem;">
+                  <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> இல்லற நல்லிணக்கம் &amp; இன்சொல் (Family Harmony):
+                </label>
+                <span id="harmonyScoreVal" style="color: #fbbf24; font-weight: 800; font-size: 1rem;">5 / 5</span>
+              </div>
+              <p style="color: #94a3b8; font-size: 0.8rem; margin: 0 0 8px 0; line-height: 1.4;">
+                "குடும்ப உறுப்பினர்களிடம் கடுஞ்சொல் தவிர்த்து, அன்பான இன்சொல் பேசி, ஒருவருக்கொருவர் விட்டுக் கொடுத்தோமா?"
+              </p>
+              <input type="range" id="virtueHarmony" min="1" max="5" value="5" oninput="updateDharmaTracker()" style="width: 100%; accent-color: #fbbf24; cursor: pointer;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.72rem; color: #64748b; margin-top: 3px;">
+                <span>1 (சிறு முரண்)</span>
+                <span>3 (பரஸ்பர சமரசம்)</span>
+                <span>5 (பேரன்பும் ஒற்றுமையும்)</span>
+              </div>
+            </div>
+
+            <!-- Personal Dharmic Note -->
+            <div>
+              <label for="dailyDharmaNote" style="color: #e2e8f0; font-size: 0.85rem; font-weight: 600; display: block; margin-bottom: 5px;">
+                <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg> இன்றைய இல்லற நற்செய்கை குறிப்பு (Daily Virtue Note):
+              </label>
+              <textarea id="dailyDharmaNote" rows="2" placeholder="இன்று ஆற்றிய சிறப்பு தர்மம், உதவி அல்லது கற்ற பாடம்..." style="width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; padding: 8px 12px; font-family: inherit; font-size: 0.84rem; resize: vertical; box-sizing: border-box;"></textarea>
+            </div>
+
+          </div>
+
+          <!-- Action buttons & feedback -->
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button type="button" onclick="saveDharmaDailyLog()" style="flex: 1; min-width: 180px; background: linear-gradient(135deg, #059669, #0d9488); color: #fff; font-weight: 800; font-size: 0.9rem; padding: 12px 18px; border: none; border-radius: 10px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 14px rgba(5,150,105,0.35);">
+              <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg></span><span>இன்றைய தர்மப் பதிவைச் சேமிக்க</span>
+            </button>
+            <button type="button" onclick="resetDharmaToday()" style="background: rgba(255,255,255,0.08); color: #94a3b8; font-weight: 600; font-size: 0.84rem; padding: 12px 16px; border: 1px solid rgba(255,255,255,0.15); border-radius: 10px; cursor: pointer;">
+              <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg></span><span>மீளமை</span>
+            </button>
+          </div>
+          <div id="dharmaSaveFeedback" style="margin-top: 10px; font-size: 0.86rem; color: #4ade80; display: none; text-align: center; font-weight: 600;">
+            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> இன்றைய சாதனா வெற்றிகரமாகப் பதிவானது! வாழ்க உன்னத இல்லறம்!
+          </div>
+        </div>
+      </div>
+
+      <!-- 30-Day Visual Sadhana Streak Calendar -->
+      <div style="margin-top: 24px; padding-top: 20px; ">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span style="font-size: 1.1rem;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+            <strong style="color: #f8fafc; font-size: 0.95rem;">கடந்த 30 நாட்கள் இல்லற சாதனா நாட்காட்டி (30-Day Dharma Streak Calendar)</strong>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; font-size: 0.78rem; color: #94a3b8;">
+            <span style="display: flex; align-items: center; gap: 4px;"><span style="display:inline-block; width:12px; height:12px; background:#2dd4bf; border-radius:3px;"></span> 100% நிறைவு</span>
+            <span style="display: flex; align-items: center; gap: 4px;"><span style="display:inline-block; width:12px; height:12px; background:#fbbf24; border-radius:3px;"></span> பகுதி சாதனா</span>
+            <span style="display: flex; align-items: center; gap: 4px;"><span style="display:inline-block; width:12px; height:12px; background:rgba(255,255,255,0.08); border-radius:3px;"></span> விடுபட்டவை</span>
+          </div>
+        </div>
+
+        <div id="dharmaCalendarGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(32px, 1fr)); gap: 8px; margin-bottom: 10px;">
+          <!-- Dynamically populated 30 days -->
+        </div>
+        <div id="calendarDayDetail" style="background: transparent; border: none; padding: 10px 0; font-size: 0.82rem; color: #cbd5e1; display: none;">
+          <!-- Dynamic details on click -->
+        </div>
+      </div>
+    </div>
+
+    <!-- TVA Dharmic Living Ethics & Asarakkovai Gateway Card -->
+    <div style="background: transparent; border: none; padding: 16px 0; margin-bottom: 30px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; box-shadow: none;">
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <div style="width: 52px; height: 52px; border: none; display: flex; align-items: center; justify-content: center; color: #2dd4bf; flex-shrink: 0; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.8));">
+          <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 28px; height: 28px;"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div>
+          <div style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.76rem; color: #5eead4; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">
+            தமிழ் இணையக் கல்விக்கழக (TVA) நீதி நெறி ஆய்வு • தர்ம வாழ்வியல்
+          </div>
+          <h3 style="color: #ffffff; font-size: 1.15rem; font-weight: 800; margin: 0 0 4px 0;">
+            ஆசாரக்கோவை அன்றாட ஒழுக்கம் &amp; பிற்கால நீதி இலக்கியக் களஞ்சியம்
+          </h3>
+          <p style="color: #cbd5e1; font-size: 0.85rem; margin: 0; max-width: 680px; line-height: 1.5;">
+            அறம் என்பது இயற்கையானது (Virtue is Natural) — இயற்கைக்கு முரணான எதனாலும் பயனளிக்க முடியாது; பிரபஞ்சமே சகஜ தர்மத்தில் இயங்குகிறது. 8 அன்றாட இயற்கை அறங்கள், ஆசாரக்கோவை 8 ஒழுக்க விதைகள் &amp; நாலடியார் நீதிப் பேழை.
+          </p>
+        </div>
+      </div>
+      <a href="virtues.html#virtueIsNatural" class="sheet-btn" style="background: linear-gradient(135deg, #0d9488, #059669); color: #ffffff; font-weight: 700; font-size: 0.88rem; padding: 10px 20px; border-radius: 10px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(13,148,136,0.35); flex-shrink: 0;">
+        <span>அறம் இயற்கையானது (Virtue is Natural) காண்க</span>
+        <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+    <!-- ============================================================== -->
+        
+
+<!-- 2. PRINTABLE NOBLE FAMILY LIVING CHARTER (குடும்ப அறநெறி சாசனம்) -->
+    <!-- ============================================================== -->
+    <div id="familyCharter" class="dharma-hub-card">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px; margin-bottom: 22px;">
+        <div>
+          <div style="display: inline-flex; align-items: center; gap: 6px; color: #d4af37; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; text-shadow: 0 1px 4px #000;">
+            <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H4a2 2 0 0 0-2 2v13a3 3 0 0 0 3 3h13a3 3 0 0 0 3-3V5a2 2 0 0 0-2-2h-7"/><path d="M19 18a3 3 0 0 0 0-6H6a2 2 0 0 0 0 4h12"/><line x1="8" y1="7" x2="14" y2="7"/><line x1="8" y1="11" x2="12" y2="11"/></svg> தலைமுறை சான்றாண்மைச் சாசனம் • NOBLE LIVING CHARTER
+          </div>
+          <h2 style="color: #ffffff; font-size: 1.5rem; font-weight: 800; margin: 8px 0 6px 0;">
+            மாண்புறு குடும்ப அறநெறி சாசனம் (Noble Family Living Charter)
+          </h2>
+          <p style="color: #cbd5e1; font-size: 0.94rem; margin: 0; max-width: 820px; line-height: 1.6;">
+            உங்கள் இல்லத்தின் திருநாமத்தையும், குடும்ப உறுப்பினர்களின் பெயர்களையும் உள்ளிட்டு இச்சாசனத்தை உருவாக்கி, இல்லத்தின் வரவேற்பறையில் சட்டமிட்டு மாட்டுக. இது உங்கள் குடும்பத்தை தலைமுறை தலைமுறையாக தர்மப் பாதையில் நிலைநிறுத்தும்!
+          </p>
+        </div>
+
+        <button type="button" onclick="printNobleCharter()" class="no-print" style="background: linear-gradient(135deg, #d4af37, #996515); color: #000; font-weight: 800; font-size: 0.92rem; padding: 12px 24px; border: none; border-radius: 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 6px 20px rgba(212,175,55,0.35);">
+          <span><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span><span>சாசனத்தை அச்சிடுக / PDF ஆகப் பெறுக</span>
+        </button>
+      </div>
+
+      <!-- Charter Customization Input Form -->
+      <div class="no-print" style="background: transparent; border: none; padding: 8px 0; margin-bottom: 24px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+          <div>
+            <label for="charterHomeName" style="color: #fbbf24; font-size: 0.84rem; font-weight: 700; display: block; margin-bottom: 4px;">
+              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg> இல்லத்தின் பெயர் (Family / House Title):
+            </label>
+            <input type="text" id="charterHomeName" value="ஸ்ரீ சிவகாமசுந்தரி அற இல்லம்" oninput="renderCharterLive()" style="width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #fff; padding: 8px 12px; font-family: inherit; font-size: 0.9rem; box-sizing: border-box;">
+          </div>
+          <div>
+            <label for="charterParents" style="color: #fbbf24; font-size: 0.84rem; font-weight: 700; display: block; margin-bottom: 4px;">
+              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20v2H2z"/><path d="M3 18l2-11 5 5 4-7 4 7 5-5 2 11H3z"/></svg> இல்லத்தலைவர் &amp; இல்லத்தரசி பெயர்கள் (Parents / Guardians):
+            </label>
+            <input type="text" id="charterParents" value="பெற்றோர்கள் (இல்லத்துத் தலைவர்கள்)" oninput="renderCharterLive()" style="width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #fff; padding: 8px 12px; font-family: inherit; font-size: 0.9rem; box-sizing: border-box;">
+          </div>
+          <div>
+            <label for="charterChildren" style="color: #fbbf24; font-size: 0.84rem; font-weight: 700; display: block; margin-bottom: 4px;">
+              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13a8.9 8.9 0 0 1 8.2-8.9 7 7 0 0 1 7.8 7.8A8.9 8.9 0 0 1 11 20z"/><path d="M12.5 4.5c.5 4.5-1 7.5-5 9.5"/></svg> புதல்வர்கள் / அடுத்த தலைமுறை (Children / Descendants):
+            </label>
+            <input type="text" id="charterChildren" value="புதல்வர்கள் (அறவழிப் பிள்ளைகள்)" oninput="renderCharterLive()" style="width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #fff; padding: 8px 12px; font-family: inherit; font-size: 0.9rem; box-sizing: border-box;">
+          </div>
+          <div>
+            <label for="charterMotto" style="color: #fbbf24; font-size: 0.84rem; font-weight: 700; display: block; margin-bottom: 4px;">
+              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 3 4.5 4.5 7 1.5 2.5 1.5 5.5 0 8s-4 4-6.5 4c-3 0-5.5-2.5-5.5-6 0-3.5 2-6 4-8.5.5 1.5 1.5 2.5 2.5 2.5.5-2 .5-4.5 1-7z"/></svg> குடும்ப தர்ம முழக்கம் (Family Sacred Motto):
+            </label>
+            <input type="text" id="charterMotto" value="அன்பே சிவம் • வாய்மையே செல்வம் • உன்னத இல்லறமே அதிவேக முக்தி" oninput="renderCharterLive()" style="width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #fff; padding: 8px 12px; font-family: inherit; font-size: 0.9rem; box-sizing: border-box;">
+          </div>
+          <div>
+            <label for="charterKulaDeivam" style="color: #fbbf24; font-size: 0.84rem; font-weight: 700; display: block; margin-bottom: 4px;">
+              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-.8 2-1.5 3.5-1.5 5a1.5 1.5 0 0 0 3 0c0-1.5-.7-3-1.5-5z" fill="currentColor"/><path d="M5 13c0 4 3 6 7 6s7-2 7-6H5z"/><path d="M10 19v2h4v-2"/></svg> குலதெய்வம் &amp; பூர்வீகம் (Ancestral Deity &amp; Native Place):
+            </label>
+            <input type="text" id="charterKulaDeivam" value="ஸ்ரீ அருள்மிகு குலதெய்வம் அருளாசி • தமிழ்நாடு" oninput="renderCharterLive()" style="width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #fff; padding: 8px 12px; font-family: inherit; font-size: 0.9rem; box-sizing: border-box;">
+          </div>
+          <div>
+            <label for="charterBorderTheme" style="color: #fbbf24; font-size: 0.84rem; font-weight: 700; display: block; margin-bottom: 4px;">
+              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg> சாசன அலங்கார பார்டர் (Framing Border Theme):
+            </label>
+            <select id="charterBorderTheme" onchange="renderCharterLive()" style="width: 100%; background: #0f172a; border: 1px solid rgba(212,175,55,0.4); border-radius: 8px; color: #fff; padding: 8px 12px; font-family: inherit; font-size: 0.9rem; box-sizing: border-box; cursor: pointer;">
+              <option value="charter-theme-gold" selected><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 3 4.5 4.5 7 1.5 2.5 1.5 5.5 0 8s-4 4-6.5 4c-3 0-5.5-2.5-5.5-6 0-3.5 2-6 4-8.5.5 1.5 1.5 2.5 2.5 2.5.5-2 .5-4.5 1-7z"/></svg> பொன்னிறத் திருச்சரிகை (Golden Filigree)</option>
+              <option value="charter-theme-emerald"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13a8.9 8.9 0 0 1 8.2-8.9 7 7 0 0 1 7.8 7.8A8.9 8.9 0 0 1 11 20z"/><path d="M12.5 4.5c.5 4.5-1 7.5-5 9.5"/></svg> மரகதப் பச்சை ஆலயம் (Temple Emerald)</option>
+              <option value="charter-theme-copper"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 3 4.5 4.5 7 1.5 2.5 1.5 5.5 0 8s-4 4-6.5 4c-3 0-5.5-2.5-5.5-6 0-3.5 2-6 4-8.5.5 1.5 1.5 2.5 2.5 2.5.5-2 .5-4.5 1-7z"/></svg> செப்புத் திருப்பட்டயம் (Ancient Copper / Bronze)</option>
+              <option value="charter-theme-indigo">நீலக் கடல் வானம் (Celestial Indigo)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- The Live Printable Charter Frame -->
+      <div id="printableCharterArea" class="charter-preview-frame">
+        <span class="charter-corner-emblem corner-tl"><svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor" style="width:24px;height:24px;vertical-align:middle;"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg></span>
+        <span class="charter-corner-emblem corner-tr"><svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor" style="width:24px;height:24px;vertical-align:middle;"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg></span>
+        <span class="charter-corner-emblem corner-bl"><svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor" style="width:24px;height:24px;vertical-align:middle;"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg></span>
+        <span class="charter-corner-emblem corner-br"><svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor" style="width:24px;height:24px;vertical-align:middle;"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg></span>
+
+        <!-- Charter Header -->
+        <div style="text-align: center; margin-bottom: 24px; position: relative; z-index: 2;">
+          <div style="color: #d4af37; font-size: 1rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;">
+            <svg class="gkd-icon gkd-om-icon" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;margin-right:6px;vertical-align:middle;"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.5c-.3-.7-.2-1.5.3-2.1.8-.9 2.2-.9 3 .1.4.5.5 1.2.2 1.8-.4.7-1.1 1.2-1.7 1.7.9.3 1.7.9 2 1.7.4 1.1 0 2.4-1 3.1-1.2.9-2.9.7-3.9-.4-.4-.5-.6-1.1-.6-1.7h1.4c0 .4.2.8.5 1 .6.5 1.5.4 2-.1.4-.4.5-1 .2-1.5-.4-.7-1.2-1-2-1v-1.2c.6 0 1.2-.2 1.5-.7.3-.4.3-.9 0-1.3-.4-.5-1.1-.6-1.6-.2-.3.2-.5.6-.5 1H8.2zm6.3-2.5c.8 0 1.5.5 1.8 1.2l-1.2.5c-.2-.4-.5-.6-.8-.6-.6 0-1 .4-1 1s.4 1 1 1c.5 0 .9-.3 1.1-.7l1.1.6c-.4.8-1.2 1.3-2.2 1.3-1.4 0-2.4-1-2.4-2.4 0-1.3 1-2.4 2.4-2.4zm1.5-1.5c.3 0 .5.2.5.5s-.2.5-.5.5-.5-.2-.5-.5.2-.5.5-.5z"/></svg> ஸ்ரீ குருப்யோ நமஹ • சனாதன வேத தர்மம்
+          </div>
+          <h1 class="charter-title" style="color: #fbbf24; font-size: 2.1rem; font-weight: 900; margin: 10px 0 6px; letter-spacing: 0.5px;">
+            மாண்புறு குடும்ப அறநெறி சாசனம்
+          </h1>
+          <div class="charter-subtitle" style="color: #94a3b8; font-size: 0.95rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">
+            THE SACRED COVENANT OF NOBLE DOMESTIC LIVING &amp; HIGHER DHARMA
+          </div>
+          
+          <div style="display: inline-block; background: rgba(212,175,55,0.12); border: 1.5px solid rgba(212,175,55,0.45); border-radius: 12px; padding: 8px 26px; margin-top: 14px;">
+            <div id="previewHomeName" style="color: #fef08a; font-size: 1.35rem; font-weight: 800;">
+              ஸ்ரீ சிவகாமசுந்தரி அற இல்லம்
+            </div>
+            <div id="previewKulaDeivam" style="color: #38bdf8; font-size: 0.85rem; font-weight: 700; margin-top: 3px;">
+              <svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-.8 2-1.5 3.5-1.5 5a1.5 1.5 0 0 0 3 0c0-1.5-.7-3-1.5-5z" fill="currentColor"/><path d="M5 13c0 4 3 6 7 6s7-2 7-6H5z"/><path d="M10 19v2h4v-2"/></svg> ஸ்ரீ அருள்மிகு குலதெய்வம் அருளாசி • தமிழ்நாடு
+            </div>
+            <div style="color: #cbd5e1; font-size: 0.86rem; margin-top: 3px;">
+              தலைவர்கள்: <span id="previewParents" style="color: #fff; font-weight: 700;">பெற்றோர்கள் (இல்லத்துத் தலைவர்கள்)</span> | 
+              வாரிசுகள்: <span id="previewChildren" style="color: #fff; font-weight: 700;">புதல்வர்கள் (அறவழிப் பிள்ளைகள்)</span>
+            </div>
+          </div>
+
+          <div class="charter-motto-box" style="margin: 14px auto 0; max-width: 650px; background: rgba(0,0,0,0.3); border-radius: 8px; padding: 8px 16px; border: 1px dashed rgba(212,175,55,0.4); color: #fbbf24; font-size: 0.92rem; font-weight: 700;">
+            " <span id="previewMotto">அன்பே சிவம் • வாய்மையே செல்வம் • உன்னத இல்லறமே அதிவேக முக்தி</span> "
+          </div>
+        </div>
+
+        <!-- 5 Sacred Family Pledges (ஐம்பெரும் குடும்பச் சூளுரைகள்) -->
+        <div style="position: relative; z-index: 2; margin-bottom: 24px;">
+          <div style="color: #38bdf8; font-size: 1.05rem; font-weight: 800; text-align: center; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 1px;">
+            <svg class="gkd-icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> எங்கள் இல்லத்தின் ஐம்பெரும் தர்மச் சூளுரைகள் (Five Sacred Household Vows) <svg class="gkd-icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;">
+            
+            <div class="charter-vow-card" style="background: transparent; border: none; padding: 10px 0;">
+              <strong style="color: #2dd4bf; font-size: 0.9rem; display: block; margin-bottom: 3px;">1. வாய்மையும் இன்சொல்லும்</strong>
+              <div style="color: #e2e8f0; font-size: 0.82rem; line-height: 1.45;">
+                எங்கள் இல்லத்தினுள் எப்போதும் பொய்மையும் கடுஞ்சொற்களும் புகாது; அனைவரிடமும் இன்முகத்தோடு கூடிய உண்மையும் கனிவுமே எங்கள் சொல்லாக இருக்கும்.
+              </div>
+            </div>
+
+            <div class="charter-vow-card" style="background: transparent; border: none; padding: 10px 0;">
+              <strong style="color: #38bdf8; font-size: 0.9rem; display: block; margin-bottom: 3px;">2. விருந்தோம்பலும் பசிப்பிணி போக்கலும்</strong>
+              <div style="color: #e2e8f0; font-size: 0.82rem; line-height: 1.45;">
+                எங்கள் இல்லம் நாடி வருவோருக்கு இனிய உணவும் அடைக்கலமும் வழங்குவோம். பசித்தவருக்கு உணவளித்து மகிழ்வதே எங்கள் இல்லத்தின் தலையாய செல்வம்.
+              </div>
+            </div>
+
+            <div class="charter-vow-card" style="background: transparent; border: none; padding: 10px 0;">
+              <strong style="color: #fbbf24; font-size: 0.9rem; display: block; margin-bottom: 3px;">3. சினமின்மையும் பரஸ்பர மன்னிப்பும்</strong>
+              <div style="color: #e2e8f0; font-size: 0.82rem; line-height: 1.45;">
+                கோபம் என்னும் கொடுந்தீயை எங்கள் உள்ளத்திலும் இல்லத்திலும் எரிய விடமாட்டோம். ஒருவருக்கொருவர் விட்டுக் கொடுத்து அமைதிப் பூங்காவாய் வாழ்வோம்.
+              </div>
+            </div>
+
+            <div class="charter-vow-card" style="background: transparent; border: none; padding: 10px 0;">
+              <strong style="color: #c084fc; font-size: 0.9rem; display: block; margin-bottom: 3px;">4. பெற்றோர் போற்றுதலும் சால்பும்</strong>
+              <div style="color: #e2e8f0; font-size: 0.82rem; line-height: 1.45;">
+                பெற்றோருக்கும் முதியோருக்கும் வாழ்நாள் முழுவதும் பக்தியோடு பணிவிடை ஆற்றுவோம். சான்றாண்மை நற்பண்புகளால் எங்கள் குலப் பெருமையை உலகிற்கு உயர்த்துவோம்.
+              </div>
+            </div>
+
+            <div class="charter-vow-card" style="background: transparent; border: none; padding: 10px 0;">
+              <strong style="color: #2dd4bf; font-size: 0.9rem; display: block; margin-bottom: 3px;">5. இல்லறத்தின் வழியே நிர்வாணம்</strong>
+              <div style="color: #e2e8f0; font-size: 0.82rem; line-height: 1.45;">
+                சுயநலமற்ற தியாக அன்பால் குடும்பக் கடமைகளை ஈஸ்வர அர்ப்பணமாய் ஆற்றி, இல்லறத்தின் வழியே மிகவேகமாக ஆன்ம முக்தியையும் பேரின்பத்தையும் அடைவோம்!
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Sacred Thirukkural Inscription -->
+        <div class="charter-verse-box" style="position: relative; z-index: 2; background: transparent; border: none; padding: 10px 0; margin-bottom: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px;">
+          <div>
+            <div style="color: #d4af37; font-size: 0.82rem; font-weight: 700; text-transform: uppercase;">திருக்குறள் 49 (அதிகாரம் 5: இல்வாழ்க்கை)</div>
+            <div style="color: #ffffff; font-size: 0.94rem; font-weight: 700; margin-top: 3px; font-style: italic;">
+              "அறன்எனப் பட்டதே இல்வாழ்க்கை அஃதும்<br>பிறன்பழிப்ப தில்லாயின் நன்று."
+            </div>
+          </div>
+          <div>
+            <div style="color: #d4af37; font-size: 0.82rem; font-weight: 700; text-transform: uppercase;">திருக்குறள் 50 (அதிகாரம் 5: இல்வாழ்க்கை)</div>
+            <div style="color: #ffffff; font-size: 0.94rem; font-weight: 700; margin-top: 3px; font-style: italic;">
+              "வையத்துள் வாழ்வாங்கு வாழ்பவன் வான்உறையும்<br>தெய்வத்துள் வைக்கப் படும்."
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature Block -->
+        <div style="position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; border-top: 1px dashed rgba(212,175,55,0.4); padding-top: 18px;">
+          <div style="text-align: center; min-width: 170px;">
+            <div style="height: 35px;  margin-bottom: 6px;"></div>
+            <div style="font-size: 0.82rem; color: #cbd5e1; font-weight: 600;">இல்லத்தலைவர் / தலைவி கையொப்பம்</div>
+          </div>
+          <div style="text-align: center; min-width: 170px;">
+            <div style="height: 35px;  margin-bottom: 6px;"></div>
+            <div style="font-size: 0.82rem; color: #cbd5e1; font-weight: 600;">புதல்வர்கள் கையொப்பம்</div>
+          </div>
+          <div style="text-align: center; min-width: 150px;">
+            <div id="charterDateDisplay" style="height: 35px; display: flex; align-items: flex-end; justify-content: center; font-size: 0.9rem; color: #fbbf24; font-weight: 700;  margin-bottom: 6px;"></div>
+            <div style="font-size: 0.82rem; color: #cbd5e1; font-weight: 600;">சாசனப் பிரகடன நாள்</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    </section>
+    </section>
+
+</main>
+
+  <div class="player-modal no-print" id="playerModal" onclick="if(event.target === this) closePlayer()">
+    <div class="player-modal-box" id="playerModalBox">
+      <div class="modal-header">
+        <div class="modal-title" id="modalTitle">இப்போது ஒலிக்கிறது</div>
+        <div class="modal-header-actions">
+          <button type="button" class="modal-fullscreen-btn" onclick="toggleModalFullscreen()">முழுத்திரை</button>
+          <button type="button" class="modal-scroll-btn" onclick="scrollToModalDetails()">வரிகள் &amp; பொருள்</button>
+          <button type="button" class="modal-close-btn" onclick="closePlayer()">மூடுக &#10005;</button>
+        </div>
+      </div>
+      <div class="modal-iframe-wrapper" id="modalIframeWrapper">
+        <iframe id="modalIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <div class="modal-details" id="modalDetails"></div>
+    </div>
+  </div>
+
+            <!-- UNIFIED WHISPER-QUIET 1-LINE FOOTER -->
+  <footer class="gkd-site-footer no-print" id="siteFooter">
+    <div class="gkd-site-footer-inner">
+      <span>&copy; குரு குல தேசம் • வித்யா குடீரம் இணையப் பள்ளி, கோவைப்புதூர்</span>
+      <div class="gkd-site-footer-links">
+        <a href="index.html">முகப்பு</a>
+        <a href="books.html">4 வேத நெறிகள்</a>
+        <a href="school.html">பள்ளி போர்டல்</a>
+        <a href="puranas.html">புராணக் கதைகள்</a>
+        <a href="moola-nool.html">மூல நூல்கள்</a>
+        <a href="syllabus.html">பாடத்திட்டம்</a>
+        <a href="who-we-are.html">யார் நாம்?</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data/vedic_taxonomy.js"></script>
+  <script src="assets/data/catalog.js"></script>
+  <script src="assets/js/main.js?v=6.0"></script>
+  <script>
+    const PAGE_ITEMS = [{"id": "b-FcuF06jHI", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 1) | Periyazhvar Lullaby Part 1", "type": "film", "is_short": false, "duration": 296, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 1) | Periyazhvar Lullaby Part 1\n\nOfficial YouTube: https://www.youtube.com/watch?v=b-FcuF06jHI\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "LBcuDwnrypQ", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 2) | Periyazhvar Lullaby Part 2", "type": "film", "is_short": false, "duration": 253, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 2) | Periyazhvar Lullaby Part 2\n\nOfficial YouTube: https://www.youtube.com/watch?v=LBcuDwnrypQ\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "wCyrA4Be7cE", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 3) | Periyazhvar Lullaby Part 3", "type": "film", "is_short": false, "duration": 327, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு (பகுதி 3) | Periyazhvar Lullaby Part 3\n\nOfficial YouTube: https://www.youtube.com/watch?v=wCyrA4Be7cE\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "JGslKeAreOE", "title": "சம்சாரம் என்பது வீணை (REMIX) 2026 | Samsaram Enbathu Veenai", "type": "film", "is_short": false, "duration": 304, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "சம்சாரம் என்பது வீணை (REMIX) 2026 | Samsaram Enbathu Veenai\n\nOfficial YouTube: https://www.youtube.com/watch?v=JGslKeAreOE\n#GuruKulaDesam", "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்", "source": "திருவருட்பா / தேசிய ஆன்மீகப் பனுவல்", "lyrics": "அருட்பெருஞ் சோதி அருட்பெருஞ் சோதி\nதனிப்பெருங் கருணை அருட்பெருஞ் சோதி!\nஎல்லா உயிர்களும் இன்புற்று வாழ்க!", "meaning": "உயிர்களிடத்தில் காட்டும் இரக்கமே கடவுள் நிலை என்னும் சுத்த சன்மார்க்க நெறியும், ஆன்ம நேய ஒருமைப்பாடும் விளக்கும் அருள் பனுவல்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.3", "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்", "age_band": "16-18", "age_label": "16–18 வயது • மேல்நிலை"}, {"id": "dUYaclHH6Tk", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (I)", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (I)\n\nOfficial YouTube: https://www.youtube.com/watch?v=dUYaclHH6Tk\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "GCea1CAcjl8", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (II)", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (II)\n\nOfficial YouTube: https://www.youtube.com/watch?v=GCea1CAcjl8\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "0W1FqHOYwDc", "title": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (III)", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "பெரியாழ்வார் திருமொழி தாலாட்டு 2026 (III)\n\nOfficial YouTube: https://www.youtube.com/watch?v=0W1FqHOYwDc\n#GuruKulaDesam", "author": "பெரியாழ்வார்", "source": "பெரியாழ்வார் திருமொழி (கண்ணன் தாலாட்டு)", "lyrics": "மாணிக்கம் கட்டி வைரம் இடை கட்டி\nஆணிப்பொன்னால் செய்த வண்ணச் சிறு தொட்டில்\nபேணி உனக்கு பிரமன் பணித்தந்தான்\nமாணிக்கக் கூத்தா தாலேலோ!", "meaning": "குழந்தைக் கண்ணனை மாணிக்கத் தொட்டிலிலிட்டுப் போற்றி, பரம்பொருளையே தன் குழந்தையாகப் பாவித்து அன்போடு தாலாட்டும் வாத்சல்ய பக்திப் பெருவெள்ளம்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.1", "sub_neri_ta": "1.1 மழலைப் பண்பு, தாலாட்டு & அன்பு வளர்ப்பு", "age_band": "4-6", "age_label": "4–6 வயது • மழலை"}, {"id": "28Xnfhctf0I", "title": "சம்சாரம் என்பது வீணை (REMIX) 2026", "type": "audio", "is_short": false, "duration": null, "playlists": ["Discography", "இல்லற நெறி & தாலாட்டு | Family & Lullabies"], "category": "illara_family", "home_page": "grihastha.html", "description": "சம்சாரம் என்பது வீணை (REMIX) 2026\n\nOfficial YouTube: https://www.youtube.com/watch?v=28Xnfhctf0I\n#GuruKulaDesam", "author": "வள்ளலார் இராமலிங்க அடிகளார் / மகாகவி பாரதியார்", "source": "திருவருட்பா / தேசிய ஆன்மீகப் பனுவல்", "lyrics": "அருட்பெருஞ் சோதி அருட்பெருஞ் சோதி\nதனிப்பெருங் கருணை அருட்பெருஞ் சோதி!\nஎல்லா உயிர்களும் இன்புற்று வாழ்க!", "meaning": "உயிர்களிடத்தில் காட்டும் இரக்கமே கடவுள் நிலை என்னும் சுத்த சன்மார்க்க நெறியும், ஆன்ம நேய ஒருமைப்பாடும் விளக்கும் அருள் பனுவல்.", "neri": "illara_neri", "neri_ta": "இல்லற நெறி", "sub_neri": "1.3", "sub_neri_ta": "1.3 வாழ்க்கைத் துணை & இல்லற நல்லறம்", "age_band": "16-18", "age_label": "16–18 வயது • மேல்நிலை"}];
+    initPage(PAGE_ITEMS);
+    // --- Daily Grihastha Dharma Habit Tracker Logic ---
+    function updateDharmaTracker() {
+      const yajnas = ['brahma', 'deva', 'pitru', 'manushya', 'bhuta'];
+      let checkedCount = 0;
+      yajnas.forEach(function(id) {
+        const cb = document.getElementById('yajna_' + id);
+        const card = document.getElementById('yajnaCard_' + id);
+        if (cb && cb.checked) {
+          checkedCount++;
+          if (card) card.classList.add('completed');
+        } else {
+          if (card) card.classList.remove('completed');
+        }
+      });
+
+      const anger = parseInt(document.getElementById('virtueAnger') ? document.getElementById('virtueAnger').value : 5);
+      const harmony = parseInt(document.getElementById('virtueHarmony') ? document.getElementById('virtueHarmony').value : 5);
+
+      const angerDisplay = document.getElementById('angerScoreVal');
+      if (angerDisplay) angerDisplay.textContent = anger + ' / 5';
+
+      const harmonyDisplay = document.getElementById('harmonyScoreVal');
+      if (harmonyDisplay) harmonyDisplay.textContent = harmony + ' / 5';
+
+      // 5 Yajnas = 70% max (14% each), 2 Virtues = 30% max (15% each => 3% per point)
+      const yajnaScore = (checkedCount / 5) * 70;
+      const virtueScore = ((anger + harmony) / 10) * 30;
+      const totalScore = Math.round(yajnaScore + virtueScore);
+
+      const scoreDisplay = document.getElementById('dharmaScoreDisplay');
+      if (scoreDisplay) scoreDisplay.textContent = totalScore + '%';
+
+      const progressBar = document.getElementById('dharmaProgressBar');
+      if (progressBar) progressBar.style.width = totalScore + '%';
+
+      const badgeDisplay = document.getElementById('dharmaBadgeDisplay');
+      if (badgeDisplay) {
+        if (totalScore >= 85) {
+          badgeDisplay.innerHTML = "🪔 உன்னத இல்லறம்";
+          badgeDisplay.style.color = '#fbbf24';
+        } else if (totalScore >= 50) {
+          badgeDisplay.innerHTML = "🌿 சான்றோன் இல்லறத்தார்";
+          badgeDisplay.style.color = '#2dd4bf';
+        } else {
+          badgeDisplay.innerHTML = "📜 தர்ம சாதகர்";
+          badgeDisplay.style.color = '#c084fc';
+        }
+      }
+    }
+
+    function getDharmaHistory() {
+      try {
+        return JSON.parse(localStorage.getItem('gkd_dharma_history') || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveDharmaDailyLog() {
+      const yajnas = ['brahma', 'deva', 'pitru', 'manushya', 'bhuta'];
+      const yajnaState = {};
+      let checkedCount = 0;
+      yajnas.forEach(function(id) {
+        const cb = document.getElementById('yajna_' + id);
+        const val = cb ? cb.checked : false;
+        yajnaState[id] = val;
+        if (val) checkedCount++;
+      });
+
+      const anger = parseInt(document.getElementById('virtueAnger') ? document.getElementById('virtueAnger').value : 5);
+      const harmony = parseInt(document.getElementById('virtueHarmony') ? document.getElementById('virtueHarmony').value : 5);
+      const note = document.getElementById('dailyDharmaNote') ? document.getElementById('dailyDharmaNote').value : '';
+      const today = new Date().toISOString().split('T')[0];
+
+      const yajnaScore = (checkedCount / 5) * 70;
+      const virtueScore = ((anger + harmony) / 10) * 30;
+      const totalScore = Math.round(yajnaScore + virtueScore);
+
+      let streak = parseInt(localStorage.getItem('gkd_dharma_streak') || '1');
+      const lastLogDate = localStorage.getItem('gkd_dharma_last_date');
+      if (lastLogDate) {
+        const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0];
+        if (lastLogDate === yesterday) {
+          streak += 1;
+        } else if (lastLogDate !== today) {
+          streak = 1;
+        }
+      }
+
+      const logData = {
+        date: today,
+        score: totalScore,
+        yajnas: yajnaState,
+        anger: anger,
+        harmony: harmony,
+        note: note,
+        streak: streak
+      };
+
+      try {
+        localStorage.setItem('gkd_dharma_today', JSON.stringify(logData));
+        localStorage.setItem('gkd_dharma_streak', streak.toString());
+        localStorage.setItem('gkd_dharma_last_date', today);
+
+        const history = getDharmaHistory();
+        history[today] = logData;
+        localStorage.setItem('gkd_dharma_history', JSON.stringify(history));
+      } catch (e) {
+        console.error(e);
+      }
+
+      const streakDisplay = document.getElementById('dharmaStreakDisplay');
+      if (streakDisplay) streakDisplay.innerHTML = "🔥 " + streak + " நாள்" + (streak > 1 ? "கள்" : "");
+
+      render30DayStreakCalendar();
+
+      const feedback = document.getElementById('dharmaSaveFeedback');
+      if (feedback) {
+        feedback.style.display = 'block';
+        setTimeout(function() { feedback.style.display = 'none'; }, 4000);
+      }
+    }
+
+    function render30DayStreakCalendar() {
+      const grid = document.getElementById('dharmaCalendarGrid');
+      if (!grid) return;
+      const history = getDharmaHistory();
+      const today = new Date();
+      let html = '';
+
+      for (let i = 29; i >= 0; i--) {
+        const d = new Date(today);
+        d.setDate(today.getDate() - i);
+        const dateStr = d.toISOString().split('T')[0];
+        const dayNum = d.getDate();
+        const monthNum = d.getMonth() + 1;
+        const entry = history[dateStr];
+
+        let bg = 'rgba(255,255,255,0.06)';
+        let border = 'rgba(255,255,255,0.12)';
+        let title = dateStr + ': சாதனை பதிவாகவில்லை';
+
+        if (entry) {
+          const score = entry.score || 0;
+          if (score >= 90) {
+            bg = 'linear-gradient(135deg, rgba(5,150,105,0.85), rgba(45,212,191,0.85))';
+            border = '#2dd4bf';
+            title = dateStr + ': ' + score + '% முழு நிறைவு (' + (entry.streak || 1) + ' நாள் தொடர்)';
+          } else if (score > 0) {
+            bg = 'linear-gradient(135deg, rgba(217,119,6,0.85), rgba(251,191,36,0.85))';
+            border = '#fbbf24';
+            title = dateStr + ': ' + score + '% பகுதி சாதனை';
+          }
+          if (entry.note) {
+            title += ' | குறிப்பு: ' + entry.note;
+          }
+        }
+
+        const isToday = i === 0;
+        const todayStyle = isToday ? 'box-shadow: 0 0 12px rgba(56,189,248,0.9);' : '';
+
+        html += '<div onclick="showDayDharmaDetail(\'' + dateStr + '\')" title="' + title + '" style="background: ' + bg + '; border: none; ' + todayStyle + ' border-radius: 8px; padding: 6px 2px; text-align: center; cursor: pointer; transition: transform 0.15s ease;" onmouseover="this.style.transform=\'scale(1.08)\'" onmouseout="this.style.transform=\'scale(1)\'">' +
+          '<div style="font-size: 0.65rem; color: #94a3b8;">' + monthNum + '/' + dayNum + '</div>' +
+          '<div style="font-size: 0.78rem; font-weight: 800; color: #ffffff; margin-top: 2px;">' + (entry ? (entry.score >= 90 ? '<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>' : entry.score + '%') : '·') + '</div>' +
+        '</div>';
+      }
+      grid.innerHTML = html;
+    }
+
+    function showDayDharmaDetail(dateStr) {
+      const history = getDharmaHistory();
+      const entry = history[dateStr];
+      const detail = document.getElementById('calendarDayDetail');
+      if (!detail) return;
+      if (!entry) {
+        detail.style.display = 'block';
+        detail.innerHTML = '<span style="color:#94a3b8;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <strong>' + dateStr + '</strong>: இந்த நாளில் சாதனைப் பதிவுகள் எதுவும் சேமிக்கப்படவில்லை. இன்றைய சாதனையைப் பதிவு செய்யுங்கள்!</span>';
+        return;
+      }
+      detail.style.display = 'block';
+      const yajnaList = [];
+      if (entry.yajnas) {
+        if (entry.yajnas.brahma) yajnaList.push('பிரம்ம');
+        if (entry.yajnas.deva) yajnaList.push('தேவ');
+        if (entry.yajnas.pitru) yajnaList.push('பித்ரு');
+        if (entry.yajnas.manushya) yajnaList.push('மனுஷ்ய');
+        if (entry.yajnas.bhuta) yajnaList.push('பூத');
+      }
+      detail.innerHTML = '<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">' +
+        '<div><strong style="color: #38bdf8;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> ' + dateStr + '</strong> — தர்ம நிறைவு: <strong style="color: #2dd4bf;">' + (entry.score || 0) + '%</strong></div>' +
+        '<span style="color: #fbbf24; font-size: 0.8rem; font-weight: 700;"><svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 3 4.5 4.5 7 1.5 2.5 1.5 5.5 0 8s-4 4-6.5 4c-3 0-5.5-2.5-5.5-6 0-3.5 2-6 4-8.5.5 1.5 1.5 2.5 2.5 2.5.5-2 .5-4.5 1-7z"/></svg> தொடர்: ' + (entry.streak || 1) + ' நாள்</span>' +
+      '</div>' +
+      '<div style="margin-top: 6px; font-size: 0.82rem; color: #cbd5e1;">' +
+        '<strong>ஆற்றிய யக்ஞங்கள்:</strong> ' + (yajnaList.length ? yajnaList.join(', ') + ' யக்ஞங்கள்' : 'எதுவுமில்லை') + ' | ' +
+        '<strong>சாந்தம்:</strong> ' + (entry.anger || 5) + '/5 | ' +
+        '<strong>இல்லற ஒற்றுமை:</strong> ' + (entry.harmony || 5) + '/5' +
+      '</div>' +
+      (entry.note ? '<div style="margin-top: 8px; font-size: 0.84rem; color: #f8fafc; background: rgba(255,255,255,0.06); padding: 8px 12px; border-radius: 6px; border-left: 3px solid #2dd4bf;"><em>" ' + entry.note + ' "</em></div>' : '');
+    }
+
+    function resetDharmaToday() {
+      const yajnas = ['brahma', 'deva', 'pitru', 'manushya', 'bhuta'];
+      yajnas.forEach(function(id) {
+        const cb = document.getElementById('yajna_' + id);
+        if (cb) cb.checked = false;
+      });
+      if (document.getElementById('virtueAnger')) document.getElementById('virtueAnger').value = 5;
+      if (document.getElementById('virtueHarmony')) document.getElementById('virtueHarmony').value = 5;
+      if (document.getElementById('dailyDharmaNote')) document.getElementById('dailyDharmaNote').value = '';
+      updateDharmaTracker();
+    }
+
+    function loadSavedDharmaData() {
+      const streak = localStorage.getItem('gkd_dharma_streak') || '1';
+      const streakDisplay = document.getElementById('dharmaStreakDisplay');
+      if (streakDisplay) streakDisplay.innerHTML = "🔥 " + streak + " நாள்" + (parseInt(streak) > 1 ? "கள்" : "");
+
+      const saved = localStorage.getItem('gkd_dharma_today');
+      if (saved) {
+        try {
+          const data = JSON.parse(saved);
+          const today = new Date().toISOString().split('T')[0];
+          if (data.date === today && data.yajnas) {
+            Object.keys(data.yajnas).forEach(function(id) {
+              const cb = document.getElementById('yajna_' + id);
+              if (cb) cb.checked = data.yajnas[id];
+            });
+            if (document.getElementById('virtueAnger') && data.anger) document.getElementById('virtueAnger').value = data.anger;
+            if (document.getElementById('virtueHarmony') && data.harmony) document.getElementById('virtueHarmony').value = data.harmony;
+            if (document.getElementById('dailyDharmaNote') && data.note) document.getElementById('dailyDharmaNote').value = data.note;
+          }
+        } catch (e) {
+          console.error(e);
+        }
+      }
+      updateDharmaTracker();
+      render30DayStreakCalendar();
+    }
+
+    // --- Noble Family Charter Logic ---
+    function renderCharterLive() {
+      const homeName = (document.getElementById('charterHomeName') ? document.getElementById('charterHomeName').value.trim() : '') || 'ஸ்ரீ சிவகாமசுந்தரி அற இல்லம்';
+      const parents = (document.getElementById('charterParents') ? document.getElementById('charterParents').value.trim() : '') || 'பெற்றோர்கள் (இல்லத்துத் தலைவர்கள்)';
+      const children = (document.getElementById('charterChildren') ? document.getElementById('charterChildren').value.trim() : '') || 'புதல்வர்கள் (அறவழிப் பிள்ளைகள்)';
+      const motto = (document.getElementById('charterMotto') ? document.getElementById('charterMotto').value.trim() : '') || 'அன்பே சிவம் • வாய்மையே செல்வம் • உன்னத இல்லறமே அதிவேக முக்தி';
+      const kulaDeivam = (document.getElementById('charterKulaDeivam') ? document.getElementById('charterKulaDeivam').value.trim() : '') || 'ஸ்ரீ அருள்மிகு குலதெய்வம் அருளாசி • தமிழ்நாடு';
+      const borderTheme = (document.getElementById('charterBorderTheme') ? document.getElementById('charterBorderTheme').value : '') || 'charter-theme-gold';
+
+      if (document.getElementById('previewHomeName')) document.getElementById('previewHomeName').textContent = homeName;
+      if (document.getElementById('previewParents')) document.getElementById('previewParents').textContent = parents;
+      if (document.getElementById('previewChildren')) document.getElementById('previewChildren').textContent = children;
+      if (document.getElementById('previewMotto')) document.getElementById('previewMotto').textContent = motto;
+      if (document.getElementById('previewKulaDeivam')) document.getElementById('previewKulaDeivam').innerHTML = '<svg class="gkd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-.8 2-1.5 3.5-1.5 5a1.5 1.5 0 0 0 3 0c0-1.5-.7-3-1.5-5z" fill="currentColor"/><path d="M5 13c0 4 3 6 7 6s7-2 7-6H5z"/><path d="M10 19v2h4v-2"/></svg> ' + kulaDeivam;
+
+      const frame = document.getElementById('printableCharterArea');
+      if (frame) {
+        frame.classList.remove('charter-theme-gold', 'charter-theme-emerald', 'charter-theme-copper', 'charter-theme-indigo');
+        frame.classList.add(borderTheme);
+      }
+
+      try {
+        localStorage.setItem('gkd_charter_data', JSON.stringify({
+          homeName: homeName, parents: parents, children: children, motto: motto, kulaDeivam: kulaDeivam, borderTheme: borderTheme
+        }));
+      } catch (e) {
+        console.error(e);
+      }
+    }
+
+    function loadSavedCharterData() {
+      const saved = localStorage.getItem('gkd_charter_data');
+      if (saved) {
+        try {
+          const data = JSON.parse(saved);
+          if (data.homeName && document.getElementById('charterHomeName')) document.getElementById('charterHomeName').value = data.homeName;
+          if (data.parents && document.getElementById('charterParents')) document.getElementById('charterParents').value = data.parents;
+          if (data.children && document.getElementById('charterChildren')) document.getElementById('charterChildren').value = data.children;
+          if (data.motto && document.getElementById('charterMotto')) document.getElementById('charterMotto').value = data.motto;
+          if (data.kulaDeivam && document.getElementById('charterKulaDeivam')) document.getElementById('charterKulaDeivam').value = data.kulaDeivam;
+          if (data.borderTheme && document.getElementById('charterBorderTheme')) document.getElementById('charterBorderTheme').value = data.borderTheme;
+        } catch (e) {
+          console.error(e);
+        }
+      }
+      const dateDisplay = document.getElementById('charterDateDisplay');
+      if (dateDisplay) {
+        const now = new Date();
+        dateDisplay.textContent = now.toLocaleDateString('ta-IN', { year: 'numeric', month: 'long', day: 'numeric' });
+      }
+      renderCharterLive();
+    }
+
+    function printNobleCharter() {
+      renderCharterLive();
+      window.print();
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      loadSavedDharmaData();
+      loadSavedCharterData();
+    });
+  </script>
 </body>
 </html>
