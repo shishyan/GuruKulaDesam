@@ -1,0 +1,70 @@
+name: Daily Cloud Maintenance & Health Digest (Zero PC Dependency)
+
+on:
+  schedule:
+    # Daily at 01:30 UTC (7:00 AM IST)
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: gkd-cloud-daily-health
+  cancel-in-progress: false
+
+jobs:
+  cloud-health-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Google API client
+        run: python -m pip install -q google-api-python-client google-auth google-auth-oauthlib
+
+      - name: Restore YouTube OAuth Secrets for Health Validation
+        env:
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          GKD_SOURCE_OAUTH_TOKEN: ${{ secrets.GKD_SOURCE_OAUTH_TOKEN }}
+          GURUKULAARAM_OAUTH_TOKEN: ${{ secrets.GURUKULAARAM_OAUTH_TOKEN }}
+          GURUKULADESAM_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM_OAUTH_TOKEN }}
+          GURUKULADESAM2_OAUTH_TOKEN: ${{ secrets.GURUKULADESAM2_OAUTH_TOKEN }}
+          TAMILDAILYLIFE_OAUTH_TOKEN: ${{ secrets.TAMILDAILYLIFE_OAUTH_TOKEN }}
+          KARMICGENIE_OAUTH_TOKEN: ${{ secrets.KARMICGENIE_OAUTH_TOKEN }}
+          INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
+          LOTUSNAGA_OAUTH_TOKEN: ${{ secrets.LOTUSNAGA_OAUTH_TOKEN }}
+        run: |
+          mkdir -p data/credentials
+          write_tok() { [ -n "$2" ] && printf "%s" "$2" > "data/credentials/$1" || true; }
+          write_tok token_flagship_1.json "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN"
+          write_tok token_flagship_2.json "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2"
+          write_tok token_gkd_source.json "$GKD_SOURCE_OAUTH_TOKEN"
+          write_tok token_gurukulaaram.json "$GURUKULAARAM_OAUTH_TOKEN"
+          write_tok token_gurukuladesam.json "$GURUKULADESAM_OAUTH_TOKEN"
+          write_tok token_gurukuladesam2.json "$GURUKULADESAM2_OAUTH_TOKEN"
+          write_tok token_tamildailylife.json "$TAMILDAILYLIFE_OAUTH_TOKEN"
+          write_tok token_karmicgenie.json "$KARMICGENIE_OAUTH_TOKEN"
+          write_tok token_influenzian.json "$INFLUENZIAN_OAUTH_TOKEN"
+          write_tok token_lotusnaga.json "$LOTUSNAGA_OAUTH_TOKEN"
+
+      - name: Run Daily Cloud Maintenance & Email Digest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_SMTP_HOST }}
+          YPP_AUDIT_SMTP_PORT: ${{ secrets.YPP_AUDIT_SMTP_PORT }}
+          YPP_AUDIT_SMTP_USER: ${{ secrets.YPP_AUDIT_SMTP_USER }}
+          YPP_AUDIT_SMTP_PASSWORD: ${{ secrets.YPP_AUDIT_SMTP_PASSWORD }}
+          YPP_AUDIT_EMAIL_FROM: ${{ secrets.YPP_AUDIT_EMAIL_FROM }}
+          YPP_AUDIT_EMAIL_TO: ${{ secrets.YPP_AUDIT_EMAIL_TO }}
+        run: python3 tools/cloud_daily_health_maintenance.py
