@@ -2,9 +2,10 @@ name: Regional Daily Community Posts 31-Day Cloud Scheduler (@gurukuladesh Hindi
 
 on:
   schedule:
-    # Runs 4x/day (05:45, 11:45, 17:45, 23:45 IST) to maintain a full 31-day rolling buffer
+    # Runs every 3 hours (8x/day) to smoothly respect YouTube's per-window post pacing while
+    # draining the Margazhi 1 (2026-12-16) backfill and maintaining a full 31-day rolling buffer
     # in YouTube's native Cloud SCHEDULED queue across @gurukuladesh (Hindi) & @gurukuladesham (Telugu)!
-    - cron: '15 0,6,12,18 * * *'
+    - cron: '15 */3 * * *'
   workflow_dispatch:
     inputs:
       lang:
