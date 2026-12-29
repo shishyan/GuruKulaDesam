@@ -88,16 +88,19 @@ jobs:
             python tools/refresh_yt_community_secrets.py --check-cloud --channel DESHAM --storage-state /tmp/gurukuladesham_storage_state.json || rm -f /tmp/gurukuladesham_storage_state.json
           fi
 
-      - name: Maintain 31-Day Ahead Rolling Community Post Buffer (3/Day per Channel @ 6:00, 6:30 AM & 5:30 PM IST)
+      - name: Drain Margazhi Backfill (2026-12-16..Today) & Maintain 31-Day Ahead Rolling Community Post Buffer (3/Day per Channel)
         run: |
           LANG_ARG="${{ github.event.inputs.lang || 'all' }}"
           DAYS="${{ github.event.inputs.days_ahead || '31' }}"
           MAX_OPS="${{ github.event.inputs.max_ops || '18' }}"
+          TODAY_IST=$(TZ=Asia/Kolkata date +%Y-%m-%d)
           python tools/regional_daily_community_posts.py \
             --lang "$LANG_ARG" \
+            --publish-start 2026-12-16 \
+            --publish-end "$TODAY_IST" \
             --schedule-future-days "$DAYS" \
             --max-ops "$MAX_OPS" \
             --cloud-headless \
             --storage-state-hi /tmp/gurukuladesh_storage_state.json \
             --storage-state-te /tmp/gurukuladesham_storage_state.json \
-            --delay-sec 10.0
+            --delay-sec 12.0

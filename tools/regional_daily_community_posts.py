@@ -1390,7 +1390,13 @@ def publish_post_live(page: Any, post: dict[str, Any], allow_switch: bool) -> st
             new_href = cand
 
     if not new_href:
-        raise RuntimeError("RATE_LIMITED: Rolling-24h cap or silent drop (top feed href unchanged)")
+        toasts = page.evaluate(
+            """() => Array.from(document.querySelectorAll('tp-yt-paper-toast, ytd-backstage-post-dialog-renderer #error-message, yt-formatted-string.error-message'))
+                .map(e => (e.innerText || '').trim()).filter(Boolean)"""
+        )
+        raise RuntimeError(
+            f"RATE_LIMITED: Rolling-24h cap or silent drop (top feed href unchanged; toasts={toasts})"
+        )
 
     return f"https://www.youtube.com{new_href}" if new_href.startswith("/") else new_href
 
