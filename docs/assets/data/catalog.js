@@ -9953,6 +9953,31 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "FMJaqgq73x0",
+      "title": "The Fall of Vali Due to Hasty Anger! A Lesson from Kamba Ramayanam #Shorts",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "தர்ம நெறி & தமிழ் நீதிப் பாடல்கள் | Dharma & Ethics",
+        "YouTube Shorts"
+      ],
+      "category": "dharma_ethics",
+      "home_page": "virtues.html",
+      "description": "The Fall of Vali Due to Hasty Anger! A Lesson from Kamba Ramayanam #Shorts\n\nOfficial YouTube: https://www.youtube.com/watch?v=FMJaqgq73x0\n#GuruKulaDesam",
+      "author": "குரு குல தேசம் ஆசிரமம்",
+      "source": "வேத-தமிழ் அறநெறி வாழ்வியல்",
+      "lyrics": "",
+      "meaning": "சனாதன வேத தர்மத்தையும் தமிழ் அறநெறியையும் வாழ்வியலோடு இணைக்கும் குரு குல தேசம் படைப்பு.",
+      "neri": "dharma_neri",
+      "neri_ta": "தர்ம நெறி",
+      "sub_neri": "2.1",
+      "sub_neri_ta": "2.1 வாய்மை, நேர்மை & உள்ளத்தூய்மை",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "OQgx9J2_-MI",
       "title": "The Growing Light of Wisdom | Thirumurai #Shorts",
       "type": "short",
@@ -14954,6 +14979,30 @@ window.GKD_SITE_CATALOG = {
       "age_label": "10–13 வயது • இளம்"
     },
     {
+      "id": "_nHpuTiZiWQ",
+      "title": "மார்கழி நாள் 15 | திருவெம்பாவை 15: ஓரொருகால் எம்பெருமான் — பாடலும் எளிய பொருளும்",
+      "type": "film",
+      "is_short": false,
+      "duration": 178,
+      "playlists": [
+        "Discography",
+        "Lord Shiva Songs"
+      ],
+      "category": "shiva",
+      "home_page": "saiva-neri.html",
+      "description": "மார்கழி நாள் 15 | திருவெம்பாவை 15: ஓரொருகால் எம்பெருமான் — பாடலும் எளிய பொருளும்\n\nOfficial YouTube: https://www.youtube.com/watch?v=_nHpuTiZiWQ\n#GuruKulaDesam",
+      "author": "சமயக் குரவர் நால்வர் (சம்பந்தர் • அப்பர் • சுந்தரர் • மாணிக்கவாசகர்) / சேந்தனார்",
+      "source": "பன்னிரு திருமுறை — தமிழ்ப் பண்ணிசை மறை",
+      "lyrics": "",
+      "meaning": "முழுமுதற் பரம்பொருள் சிவபெருமானின் திருவருளையும் பன்னிரு திருமுறைப் பண்ணிசை மரபையும் போற்றும் சைவ நெறிப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.2",
+      "sub_neri_ta": "3.2 பன்னிரு திருமுறை, சாமவேத பண்ணிசை & சிவ பக்தி",
+      "age_band": "10-13",
+      "age_label": "10–13 வயது • இளம்"
+    },
+    {
       "id": "VCTJPGDZKVM",
       "title": "அமர்நீதி நாயனார் வரலாறும் இல்லற தர்மமும்! | பெரியபுராணம் • அறுபத்து மூவர் | @guru-kula-desam",
       "type": "film",
@@ -14966,6 +15015,30 @@ window.GKD_SITE_CATALOG = {
       "category": "shiva",
       "home_page": "saiva-neri.html",
       "description": "அமர்நீதி நாயனார் வரலாறும் இல்லற தர்மமும்! | பெரியபுராணம் • அறுபத்து மூவர் | @guru-kula-desam\n\nOfficial YouTube: https://www.youtube.com/watch?v=VCTJPGDZKVM\n#GuruKulaDesam",
+      "author": "தெய்வச் சேக்கிழார் பெருமான்",
+      "source": "பன்னிரண்டாம் திருமுறை — திருத்தொண்டர் பெரியபுராணம்",
+      "lyrics": "",
+      "meaning": "முழுமுதற் பரம்பொருள் சிவபெருமானின் திருவருளையும் பன்னிரு திருமுறைப் பண்ணிசை மரபையும் போற்றும் சைவ நெறிப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.6",
+      "sub_neri_ta": "3.6 இரு இதிகாசங்கள், 18 மகாபுராணங்கள் & அடியார் சரிதம்",
+      "age_band": "10-13",
+      "age_label": "10–13 வயது • இளம்"
+    },
+    {
+      "id": "PHW329eQnHU",
+      "title": "அரிவாட்டாய நாயனார் வரலாறும் இல்லற தர்மமும்! | பெரியபுராணம் • அறுபத்து மூவர் | @guru-kula-desam",
+      "type": "film",
+      "is_short": false,
+      "duration": 921,
+      "playlists": [
+        "Discography",
+        "Lord Shiva Songs"
+      ],
+      "category": "shiva",
+      "home_page": "saiva-neri.html",
+      "description": "அரிவாட்டாய நாயனார் வரலாறும் இல்லற தர்மமும்! | பெரியபுராணம் • அறுபத்து மூவர் | @guru-kula-desam\n\nOfficial YouTube: https://www.youtube.com/watch?v=PHW329eQnHU\n#GuruKulaDesam",
       "author": "தெய்வச் சேக்கிழார் பெருமான்",
       "source": "பன்னிரண்டாம் திருமுறை — திருத்தொண்டர் பெரியபுராணம்",
       "lyrics": "",
@@ -18696,6 +18769,31 @@ window.GKD_SITE_CATALOG = {
       "age_label": "6–9 வயது • பாலம்"
     },
     {
+      "id": "F2BQ_4hbhcU",
+      "title": "Did Lord Murugan really renounce everything because he didn't get the fruit of wisdom? The deep s...",
+      "type": "short",
+      "is_short": true,
+      "duration": null,
+      "playlists": [
+        "Discography",
+        "Lord Murugar Songs",
+        "YouTube Shorts"
+      ],
+      "category": "murugan",
+      "home_page": "murugan.html",
+      "description": "Did Lord Murugan really renounce everything because he didn't get the fruit of wisdom? The deep s...\n\nOfficial YouTube: https://www.youtube.com/watch?v=F2BQ_4hbhcU\n#GuruKulaDesam",
+      "author": "அருணகிரிநாதர் / நக்கீரர் / கச்சியப்ப சிவாச்சாரியார் / பாம்பன் சுவாமிகள்",
+      "source": "திருப்புகழ், கந்தர் அநுபூதி & கௌமாரத் திருமுறை",
+      "lyrics": "",
+      "meaning": "தமிழ்க் கடவுள் முருகப்பெருமானின் ஞானவேல் அருளையும் கௌமார நெறியையும் போற்றும் தெய்வீகப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.3",
+      "sub_neri_ta": "3.3 கௌமார நெறி, திருப்புகழ் & கவசப் பாராயணம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
       "id": "rnCsy6g9c3Y",
       "title": "கார்த்திகைப் பெண்களுக்கு வானில் இடம் தந்த முருகன்! நன்றியின் உச்சம் #Shorts",
       "type": "short",
@@ -19947,6 +20045,30 @@ window.GKD_SITE_CATALOG = {
       "category": "vishnu_krishna",
       "home_page": "vaishnava.html",
       "description": "மார்கழி நாள் 14 | திருப்பாவை: உங்கள் புழக்கடை — பாசுரமும் எளிய பொருளும்\n\nOfficial YouTube: https://www.youtube.com/watch?v=tNZw43xkubs\n#GuruKulaDesam",
+      "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
+      "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
+      "lyrics": "",
+      "meaning": "ஸ்ரீமந் நாராயணன், ஸ்ரீ ராமபிரான் மற்றும் ஸ்ரீ கிருஷ்ணரின் சரணாகதி தத்துவத்தைப் போற்றும் வைணவப் பண்ணிசைப் படைப்பு.",
+      "neri": "bhakti_neri",
+      "neri_ta": "பக்தி நெறி",
+      "sub_neri": "3.4",
+      "sub_neri_ta": "3.4 வைணவ சரணாகதி & நாலாயிர திவ்வியப் பிரபந்தம்",
+      "age_band": "6-9",
+      "age_label": "6–9 வயது • பாலம்"
+    },
+    {
+      "id": "pap-E56pJIU",
+      "title": "மார்கழி நாள் 15 | திருப்பாவை: எல்லே இளங்கிளியே — பாசுரமும் எளிய பொருளும்",
+      "type": "film",
+      "is_short": false,
+      "duration": 154,
+      "playlists": [
+        "Discography",
+        "Lord Vishnu & Krishna Songs"
+      ],
+      "category": "vishnu_krishna",
+      "home_page": "vaishnava.html",
+      "description": "மார்கழி நாள் 15 | திருப்பாவை: எல்லே இளங்கிளியே — பாசுரமும் எளிய பொருளும்\n\nOfficial YouTube: https://www.youtube.com/watch?v=pap-E56pJIU\n#GuruKulaDesam",
       "author": "பன்னிரு ஆழ்வார்கள் / வைணவ ஆச்சாரியர்கள்",
       "source": "நாலாயிர திவ்வியப் பிரபந்தம் & நாம சங்கீர்த்தனம்",
       "lyrics": "",
