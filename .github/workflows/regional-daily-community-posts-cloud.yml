@@ -1,0 +1,103 @@
+name: Regional Daily Community Posts 31-Day Cloud Scheduler (@gurukuladesh Hindi & @gurukuladesham Telugu)
+
+on:
+  schedule:
+    # Runs 4x/day (05:45, 11:45, 17:45, 23:45 IST) to maintain a full 31-day rolling buffer
+    # in YouTube's native Cloud SCHEDULED queue across @gurukuladesh (Hindi) & @gurukuladesham (Telugu)!
+    - cron: '15 0,6,12,18 * * *'
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Channel language to process (all, hi, te)'
+        required: false
+        default: 'all'
+      days_ahead:
+        description: 'Rolling days ahead to pre-schedule in YouTube Cloud (1 month = 31)'
+        required: false
+        default: '31'
+      max_ops:
+        description: 'Max new scheduled posts per channel per run before yielding'
+        required: false
+        default: '18'
+
+concurrency:
+  group: "gkd-regional-daily-community-posts"
+  cancel-in-progress: false
+
+jobs:
+  regional-daily-community-31day-buffer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone, Devanagari & Telugu Fonts, Pillow, Requests & Playwright Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone fonts-noto-core fonts-deva fonts-telu fonts-indic libraqm0
+          python -m pip install --upgrade pip -q
+          python -m pip install -q pillow requests playwright
+          playwright install --with-deps chromium
+
+      - name: Restore rclone Config & Regional Headless YouTube Sessions (Gzip B64)
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          GURUKULADESH_YT_STORAGE_STATE_B64: ${{ secrets.GURUKULADESH_YT_STORAGE_STATE_B64 }}
+          GURUKULADESHAM_YT_STORAGE_STATE_B64: ${{ secrets.GURUKULADESHAM_YT_STORAGE_STATE_B64 }}
+        run: |
+          mkdir -p ~/.config/rclone
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          python - <<'PY'
+          import base64, gzip, os
+          for env_k, out_p in [
+              ("GURUKULADESH_YT_STORAGE_STATE_B64", "/tmp/gurukuladesh_storage_state.json"),
+              ("GURUKULADESHAM_YT_STORAGE_STATE_B64", "/tmp/gurukuladesham_storage_state.json"),
+          ]:
+              val = (os.environ.get(env_k) or "").strip()
+              if val:
+                  raw = base64.b64decode(val)
+                  raw = gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
+                  open(out_p, "wb").write(raw)
+                  print(f"Restored {out_p}: {len(raw)} bytes")
+          PY
+
+      - name: Verify @gurukuladesh (HI) & @gurukuladesham (TE) Session Health
+        env:
+          YPP_AUDIT_EMAIL_TO: ${{ secrets.YPP_AUDIT_EMAIL_TO }}
+          YPP_AUDIT_EMAIL_FROM: ${{ secrets.YPP_AUDIT_EMAIL_FROM }}
+          YPP_AUDIT_SMTP_HOST: ${{ secrets.YPP_AUDIT_SMTP_HOST }}
+          YPP_AUDIT_SMTP_PORT: ${{ secrets.YPP_AUDIT_SMTP_PORT }}
+          YPP_AUDIT_SMTP_USER: ${{ secrets.YPP_AUDIT_SMTP_USER }}
+          YPP_AUDIT_SMTP_PASSWORD: ${{ secrets.YPP_AUDIT_SMTP_PASSWORD }}
+        run: |
+          if [ -f /tmp/gurukuladesh_storage_state.json ]; then
+            python tools/refresh_yt_community_secrets.py --check-cloud --channel DESH --storage-state /tmp/gurukuladesh_storage_state.json || rm -f /tmp/gurukuladesh_storage_state.json
+          fi
+          if [ -f /tmp/gurukuladesham_storage_state.json ]; then
+            python tools/refresh_yt_community_secrets.py --check-cloud --channel DESHAM --storage-state /tmp/gurukuladesham_storage_state.json || rm -f /tmp/gurukuladesham_storage_state.json
+          fi
+
+      - name: Maintain 31-Day Ahead Rolling Community Post Buffer (3/Day per Channel @ 6:00, 6:30 AM & 5:30 PM IST)
+        run: |
+          LANG_ARG="${{ github.event.inputs.lang || 'all' }}"
+          DAYS="${{ github.event.inputs.days_ahead || '31' }}"
+          MAX_OPS="${{ github.event.inputs.max_ops || '18' }}"
+          python tools/regional_daily_community_posts.py \
+            --lang "$LANG_ARG" \
+            --schedule-future-days "$DAYS" \
+            --max-ops "$MAX_OPS" \
+            --cloud-headless \
+            --storage-state-hi /tmp/gurukuladesh_storage_state.json \
+            --storage-state-te /tmp/gurukuladesham_storage_state.json \
+            --delay-sec 10.0

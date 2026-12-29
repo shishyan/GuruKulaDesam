@@ -41,6 +41,8 @@ CHANNEL_URLS = {
     "TDL": ("@TamilDailyLife", "https://www.youtube.com/channel/UCDdEZ6CPCr6tIzWdDY9mzxg/posts", "TAMILDAILYLIFE_YT_STORAGE_STATE_B64"),
     "INF": ("@influenzian", "https://studio.youtube.com/channel/UCcJFqC7z0f-ARNcJadKiKpQ", "INFLUENZIAN_YT_STORAGE_STATE_B64"),
     "KG": ("@karmicgenie", "https://www.youtube.com/channel/UCmixCKV4uTv3wIp634IRLXg/posts", "KARMICGENIE_YT_STORAGE_STATE_B64"),
+    "DESH": ("@gurukuladesh", "https://www.youtube.com/channel/UCcXkGJTnuIt6vvxLuHHnvSw/posts", "GURUKULADESH_YT_STORAGE_STATE_B64"),
+    "DESHAM": ("@gurukuladesham", "https://www.youtube.com/channel/UClZW0b1C8ff-ripxIkxmAkw/posts", "GURUKULADESHAM_YT_STORAGE_STATE_B64"),
 }
 
 
@@ -189,10 +191,49 @@ def refresh_local_secrets(repo: str = "shishyan/GuruKulaDesam") -> None:
         tdl_tmp.unlink(missing_ok=True)
 
 
+def refresh_regional_local_secrets(repo: str = "shishyan/GuruKulaDesam") -> None:
+    """Headlessly export fresh storage_state cookies for @gurukuladesh (HI) & @gurukuladesham (TE) from profile_nagaraj957."""
+    import shutil
+    from playwright.sync_api import sync_playwright
+    from regional_daily_community_posts import ensure_regional_brand_account, launch_local_nagaraj957_cdp
+
+    proc, cdp, tmp_prof = launch_local_nagaraj957_cdp()
+    hi_tmp = Path("/tmp/_refresh_gurukuladesh_state.json")
+    te_tmp = Path("/tmp/_refresh_gurukuladesham_state.json")
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.connect_over_cdp(cdp)
+            ctx = b.contexts[0]
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+
+            ensure_regional_brand_account(page, "hi", allow_switch=True)
+            ctx.storage_state(path=str(hi_tmp))
+
+            ensure_regional_brand_account(page, "te", allow_switch=True)
+            ctx.storage_state(path=str(te_tmp))
+
+        for secret_name, tmp_p in [
+            ("GURUKULADESH_YT_STORAGE_STATE_B64", hi_tmp),
+            ("GURUKULADESHAM_YT_STORAGE_STATE_B64", te_tmp),
+        ]:
+            payload = _pack_lean_gzip_b64(tmp_p)
+            subprocess.run(["gh", "secret", "set", secret_name, "-R", repo], input=payload, check=True)
+            print(f"[Refreshed] Updated {secret_name} in {repo} ({len(payload)} b64 bytes).", flush=True)
+    finally:
+        proc.terminate()
+        try:
+            proc.wait(timeout=5)
+        except Exception:
+            proc.kill()
+        shutil.rmtree(tmp_prof, ignore_errors=True)
+        hi_tmp.unlink(missing_ok=True)
+        te_tmp.unlink(missing_ok=True)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-cloud", action="store_true", help="Verify restored session in CI and email alert if expired")
-    ap.add_argument("--channel", choices=["GKD", "TDL", "INF", "KG"], default="GKD")
+    ap.add_argument("--channel", choices=["GKD", "TDL", "INF", "KG", "DESH", "DESHAM", "REGIONAL", "ALL"], default="GKD")
     ap.add_argument("--storage-state", default="/tmp/gkd_storage_state.json")
     ap.add_argument("--refresh-local", action="store_true", help="Export fresh cookies headlessly & update GitHub secrets")
     ap.add_argument("--repo", default="shishyan/GuruKulaDesam")
@@ -200,7 +241,13 @@ def main() -> None:
 
     if args.check_cloud:
         raise SystemExit(check_cloud_session(args.channel, args.storage_state))
-    refresh_local_secrets(repo=args.repo)
+    if args.channel in ("DESH", "DESHAM", "REGIONAL"):
+        refresh_regional_local_secrets(repo=args.repo)
+    elif args.channel == "ALL":
+        refresh_local_secrets(repo=args.repo)
+        refresh_regional_local_secrets(repo=args.repo)
+    else:
+        refresh_local_secrets(repo=args.repo)
 
 
 if __name__ == "__main__":
