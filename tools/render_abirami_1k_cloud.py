@@ -361,7 +361,7 @@ def main():
     out_dur = ffprobe_dur(final_mp4)
     print(f"[{ver_name}] MASTER READY: {out_name} | {out_dur/60:.2f} min | {sz_mb:.1f} MB | mux={time.time()-t_mux:.1f}s | total={(time.time()-t0)/60:.1f}m", flush=True)
 
-    sh(f"rclone copy '{final_mp4}' '{GDRIVE_ROOT}/' --drive-use-trash=false --transfers 2")
+    sh(f"rclone copy '{final_mp4}' '{GDRIVE_ROOT}/' --drive-use-trash=false --transfers 1 --drive-chunk-size 64M --tpslimit 4 --retries 12 --retries-sleep 45s --low-level-retries 10")
     link = subprocess.check_output(f"rclone link '{GDRIVE_ROOT}/{out_name}'", shell=True).decode().strip()
     print(f"VIDEO_DRIVE_LINK {out_name} => {link}", flush=True)
     print(f"ABIRAMI_CLOUD_VIDEO_DONE_{ver_name}", flush=True)
