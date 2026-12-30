@@ -115,8 +115,8 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: NotchTitle,Noto Sans Tamil,26,&H00160D09,&H00160D09,&H55FFFFFF,&H00000000,-1,0,0,0,100,100,0.4,0,1,1.0,0.0,8,40,40,9,1
-Style: GoldLyric,Noto Sans Tamil,40,&H0038D5FF,&H00F8FAFC,&H00081838,&HA0000000,-1,0,0,0,100,100,0.3,0,1,3.2,3.5,2,90,90,34,1
+Style: NotchTitle,Noto Sans Tamil,26,&H00160D09,&H00160D09,&H55FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,0.0,8,40,40,9,1
+Style: GoldLyric,Noto Sans Tamil,40,&H0038D5FF,&H00F8FAFC,&H00081838,&HA0000000,-1,0,0,0,100,100,0,0,1,3.2,3.5,2,90,90,34,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -193,6 +193,10 @@ def main():
     fl = subprocess.check_output("fc-list :lang=ta family", shell=True).decode()
     print("TAMIL_FONTS:", fl[:300].strip(), flush=True)
     assert "Tamil" in fl, "FATAL: Tamil fonts missing!"
+    # Also assert libass complex shaping flag is supported in this ffmpeg build
+    ass_help = subprocess.check_output("ffmpeg -hide_banner -h filter=ass", shell=True).decode()
+    assert "shaping" in ass_help and "complex" in ass_help, f"FATAL: ffmpeg ass filter missing shaping=complex: {ass_help[:300]}"
+    print("Verified ffmpeg ass filter supports shaping=complex (HarfBuzz)", flush=True)
 
     # 2. Pull 44 bespoke Wife+Bala-Matha+Abirami scenes + 8 pure-divine motion bridges + FLAC + JSON + Logo Video
     sh(f"rclone copy '{GDRIVE_SCENES}' '{IMG_DIR}' --transfers 16")
@@ -305,7 +309,7 @@ def main():
         if idx == 0 and logo_clip and logo_clip.exists():
             fcomplex = (
                 f"{base_vf};"
-                f"[bg][1:v]overlay=0:0,subtitles='{seg_ass}':fontsdir='/usr/local/share/fonts'[main];"
+                f"[bg][1:v]overlay=0:0,ass='{seg_ass}':shaping=complex:fontsdir='/usr/local/share/fonts'[main];"
                 f"[2:v]trim=0:2.8,setpts=PTS-STARTPTS,fps=30,scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,"
                 f"format=yuva420p,fade=t=out:st=2.0:d=0.8:alpha=1[logo];"
                 f"[main][logo]overlay=0:0:eof_action=pass,format=yuv420p[vout]"
@@ -321,7 +325,7 @@ def main():
         else:
             fcomplex = (
                 f"{base_vf};"
-                f"[bg][1:v]overlay=0:0,subtitles='{seg_ass}':fontsdir='/usr/local/share/fonts',format=yuv420p[vout]"
+                f"[bg][1:v]overlay=0:0,ass='{seg_ass}':shaping=complex:fontsdir='/usr/local/share/fonts',format=yuv420p[vout]"
             )
             cmd = [
                 "ffmpeg", "-y", "-v", "error", "-threads", "2",
