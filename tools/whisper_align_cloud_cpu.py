@@ -83,12 +83,13 @@ def main():
             arr,
             language="ta",
             task="transcribe",
-            vad_filter=True,
-            vad_parameters={"min_silence_duration_ms": 400, "speech_pad_ms": 200},
+            vad_filter=False,
             word_timestamps=True,
             beam_size=1,
             condition_on_previous_text=False,
-            no_speech_threshold=0.6,
+            no_speech_threshold=0.95,
+            log_prob_threshold=-2.0,
+            compression_ratio_threshold=2.8,
         )
         out = []
         for seg in segs_iter:
@@ -114,6 +115,8 @@ def main():
         for chunk_segs in ex.map(transcribe_chunk, jobs):
             all_segs.extend(chunk_segs)
     all_segs.sort(key=lambda s: s["start"])
+    print(f"[{ver}] TOTAL_WHISPER_SEGS={len(all_segs)} span={all_segs[0]['start'] if all_segs else 0:.1f}..{all_segs[-1]['end'] if all_segs else 0:.1f}s", flush=True)
+    assert len(all_segs) >= 120, f"FATAL: too few Whisper segments ({len(all_segs)}) for {dur/60:.1f}m song!"
 
     payload = {
         "version": ver,

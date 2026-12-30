@@ -244,7 +244,8 @@ def build(ver: str, md_path: Path, whisper_path: Path, out_json: Path):
         })
 
     out_json.write_text(json.dumps(cards, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"[{ver}] DONE: {len(cards)} stanza cards | anchored={stanza_anchors}/{n} | chorus_resets={chorus_resets}")
+    print(f"[{ver}] DONE: {len(cards)} stanza cards | anchored={stanza_anchors}/{n} ({100*stanza_anchors/max(1,n):.1f}%) | chorus_resets={chorus_resets}", flush=True)
+    assert stanza_anchors >= max(10, int(n * 0.35)), f"FATAL: too few real stanza anchors ({stanza_anchors}/{n}) — refusing to render misaligned video!"
     for c in cards[:10]:
         print(f"  #{c['idx']:3d} [{c['start']:7.2f} -> {c['end']:7.2f}] ({c['mode']:13s} h={c['head_score']:.2f} t={c['tail_score']:.2f}) {c['label']} | {c['lines'][0][:40]}")
     print("  --- Around 135..200s (Clip 2 window) ---")
