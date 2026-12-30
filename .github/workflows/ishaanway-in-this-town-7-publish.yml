@@ -1,0 +1,53 @@
+name: IshaanWay In This Town (7 Kids Shorts Auto-Publish & Schedule)
+
+on:
+  schedule:
+    # Check every 6 hours until all 7 episodes are published/scheduled
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ishaanway-in-this-town-7-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-and-schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install rclone and Google API dependencies
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+          pip install -q google-api-python-client google-auth-oauthlib google-auth-httplib2
+
+      - name: Materialize secrets
+        env:
+          ISHAANWAY_OAUTH_TOKEN: ${{ secrets.ISHAANWAY_OAUTH_TOKEN }}
+          ISHAANWAY_RCLONE_CONF: ${{ secrets.ISHAANWAY_RCLONE_CONF }}
+        run: |
+          test -n "$ISHAANWAY_OAUTH_TOKEN" || { echo "Missing ISHAANWAY_OAUTH_TOKEN"; exit 1; }
+          test -n "$ISHAANWAY_RCLONE_CONF" || { echo "Missing ISHAANWAY_RCLONE_CONF"; exit 1; }
+          printf '%s' "$ISHAANWAY_OAUTH_TOKEN" > /tmp/token_isaanway.json
+          printf '%s' "$ISHAANWAY_RCLONE_CONF" > /tmp/rclone.conf
+          chmod 600 /tmp/token_isaanway.json /tmp/rclone.conf
+
+      - name: Publish Ep 01 & schedule Ep 02-07 daily at 5:00 PM IST
+        env:
+          ISHAANWAY_TOKEN_FILE: /tmp/token_isaanway.json
+          RCLONE_CONF_FILE: /tmp/rclone.conf
+        run: python3 -u tools/ishaanway_in_this_town_7_cloud_publish.py
+
+      - name: Clean up secrets
+        if: always()
+        run: rm -f /tmp/token_isaanway.json /tmp/rclone.conf
