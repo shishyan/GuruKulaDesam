@@ -7,6 +7,10 @@ on:
         description: "Versions to render (both, Version1, or Version2)"
         required: false
         default: "both"
+      reuse_stanzas:
+        description: "Reuse pre-verified stanzas_*_whisper_aligned.json on Drive (true/false)"
+        required: false
+        default: "true"
       whisper_model:
         description: "faster-whisper model size (small or base or medium)"
         required: false
@@ -35,15 +39,18 @@ jobs:
         if: steps.filter.outputs.run == 'true'
         uses: actions/checkout@v4
 
-      - name: Install Tamil fonts + FFmpeg + rclone + Pillow + faster-whisper
+      - name: Install Tamil fonts + FFmpeg + rclone + Pillow
         if: steps.filter.outputs.run == 'true'
         run: |
           sudo apt-get update -qq
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic fonts-deva fonts-noto-hinted
           sudo fc-cache -f -v
           fc-list :lang=ta family | grep -i tamil
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg rclone python3-pil python3-pip
-          pip3 install --break-system-packages -q faster-whisper numpy
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg rclone python3-pil
+          if [ "${{ github.event.inputs.reuse_stanzas }}" != "true" ]; then
+            sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq python3-pip
+            pip3 install --break-system-packages -q faster-whisper numpy
+          fi
 
       - name: Restore rclone Google Drive config
         if: steps.filter.outputs.run == 'true'
@@ -55,15 +62,15 @@ jobs:
           chmod 600 ~/.config/rclone/rclone.conf
           rclone listremotes
 
-      - name: Step 1 — Cloud Whisper word-level alignment (reuses Colab GPU output if present)
-        if: steps.filter.outputs.run == 'true'
+      - name: Step 1 — Cloud Whisper (skipped when reuse_stanzas=true)
+        if: steps.filter.outputs.run == 'true' && github.event.inputs.reuse_stanzas != 'true'
         run: |
           python3 -u tools/whisper_align_cloud_cpu.py \
             --version "${{ matrix.version }}" \
             --model "${{ github.event.inputs.whisper_model || 'small' }}"
 
-      - name: Step 2 — Build ONE-STANZA-AT-A-TIME chorus-reset alignment
-        if: steps.filter.outputs.run == 'true'
+      - name: Step 2 — Build stanza alignment (skipped when reuse_stanzas=true)
+        if: steps.filter.outputs.run == 'true' && github.event.inputs.reuse_stanzas != 'true'
         run: |
           VER="${{ matrix.version }}"
           VLOW=$(echo "$VER" | tr '[:upper:]' '[:lower:]')
