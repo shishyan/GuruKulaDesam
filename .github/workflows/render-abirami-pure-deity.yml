@@ -1,0 +1,87 @@
+name: Render Abirami Anthathi 1K Pure-Deity One-Stanza Masters
+
+on:
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: "Versions to render (both, Version1, or Version2)"
+        required: false
+        default: "both"
+      whisper_model:
+        description: "faster-whisper model size (small or base or medium)"
+        required: false
+        default: "small"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        version: [Version1, Version2]
+    steps:
+      - name: Check version filter
+        id: filter
+        run: |
+          REQ="${{ github.event.inputs.versions || 'both' }}"
+          if [ "$REQ" = "both" ] || [ "$REQ" = "${{ matrix.version }}" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.filter.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Install Tamil fonts + FFmpeg + rclone + Pillow + faster-whisper
+        if: steps.filter.outputs.run == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic fonts-deva fonts-noto-hinted
+          sudo fc-cache -f -v
+          fc-list :lang=ta family | grep -i tamil
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg rclone python3-pil python3-pip
+          pip3 install --break-system-packages -q faster-whisper numpy
+
+      - name: Restore rclone Google Drive config
+        if: steps.filter.outputs.run == 'true'
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p ~/.config/rclone
+          printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          chmod 600 ~/.config/rclone/rclone.conf
+          rclone listremotes
+
+      - name: Step 1 — Cloud Whisper word-level alignment (reuses Colab GPU output if present)
+        if: steps.filter.outputs.run == 'true'
+        run: |
+          python3 -u tools/whisper_align_cloud_cpu.py \
+            --version "${{ matrix.version }}" \
+            --model "${{ github.event.inputs.whisper_model || 'small' }}"
+
+      - name: Step 2 — Build ONE-STANZA-AT-A-TIME chorus-reset alignment
+        if: steps.filter.outputs.run == 'true'
+        run: |
+          VER="${{ matrix.version }}"
+          VLOW=$(echo "$VER" | tr '[:upper:]' '[:lower:]')
+          rclone copyto "gdrive:GuruKulaDesam/Assets/Devotional_Abhirami_Anthadhi/Masters_1K_Golden/${VLOW}_lyrics.md" "/tmp/${VLOW}_lyrics.md"
+          python3 -u tools/build_stanza_alignment.py \
+            --version "$VER" \
+            --md "/tmp/${VLOW}_lyrics.md" \
+            --whisper "/tmp/whisper_${VER}/whisper_${VLOW}.json" \
+            --out "/tmp/stanzas_${VLOW}_whisper_aligned.json"
+          rclone copyto "/tmp/stanzas_${VLOW}_whisper_aligned.json" \
+            "gdrive:GuruKulaDesam/Assets/Devotional_Abhirami_Anthadhi/Masters_1K_Golden/stanzas_${VLOW}_whisper_aligned.json" \
+            --drive-use-trash=false
+
+      - name: Step 3 — Render Pure-Abirami 1080p30 Master (One Stanza at a Time) & Upload
+        if: steps.filter.outputs.run == 'true'
+        run: |
+          python3 -u tools/render_abirami_1k_pure_deity.py --version "${{ matrix.version }}"
+
+      - name: Clean rclone credentials
+        if: always()
+        run: rm -f ~/.config/rclone/rclone.conf
