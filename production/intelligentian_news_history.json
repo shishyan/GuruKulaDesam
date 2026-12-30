@@ -32,7 +32,8 @@
     "1a780f0daaef5063",
     "e6c52b04de862c87",
     "40acae1325caf635",
-    "c9ed1581ba87f9a6"
+    "c9ed1581ba87f9a6",
+    "18ac875d1fa0e48f"
   ],
   "urls": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
@@ -66,7 +67,8 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczVOSXl2RUpydG1lSFBFRUJTbWJXOHJ6QXZRS3V5SEVCWEc0RHUtWW1nUldwTXRxbzRvbjQwM2Y5VjlDTExQR0M2YVA4SXBsSHRzeTg4SVQwd0FTUWJPT2E3VUp0OTlEZmdNb1FLWm1jS05oZHRFRFV2XzdndDdfNFFVeWxBSll0cU9wVHFib3Q?oc=5",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZE9PYkVJOG5VTVpYZFpKeTFrbDhXWllzWl9LSFFCWkxhRk1fUW51VXRKOFdXR0NPTHNycFM3aDUxb0pBeENRZFZxQ1Qxb044QkdVMkZENGpMMDQwMkxVVWlVazlzSjFQTkZVOWhvVjJJUm9Hd3ZRNWtRU1RhX19ybHlXeVNWdmliLTNFMjg3YXdubWNseHhPQktwYlcwWEVKNTBmT3pJek50NGRmNmxPVmlTNloxTjB5dkRmQy0zbGlianZScVVmSGZnWUVQb25pSlV3?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3A2aXBfbTFsdlpqcG1GdDVnT1ExbndGeGh4Y0FXQ2dGMzhWRnZmVjdNN2k4cjF4UVhWTE1JRHdhZkdDLW04TGgxT3k3dDlrLVlRMHZpaGVRd3ZqLTZLem5LdC1UNFZQVUt2MWhXVXFmZ3kwUlFGX2tVRnltZXk3NXRJSnB0blRRbUhDaEdGRVRpQmNhUlZ3REN5Wnpzb29CNllCcDNzSExfcXdzM2NGR1ZDc9IBuAFBVV95cUxNcGZtbDgzUHpFTTZnVE5kX09SVEFoTktTZ1drdEhRSmhSZ0xwaGVJSGJyckRmeTFlWTJtajlBNF92SU1IdEQ3dzdGQk5OdDlxX0JCMVZXaHdubGFaX0xOX0otTUNfU1BNaDZyTjFtYkxodGk2a0kzVnVNV1JQaHBZakRoNm5SQV9MRFBvWGppaE9zc3Ria2FOVFJOMXFLWUExTFJoWUlYNENYcHVOdl8yV0hCajJqVm5V?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTlpnNlBteHJ5NFhaWENULTk4WXhTUzBEQVpRb2xJRzFPNFFpTTZGSDlRbFRpeGpmREF5T0ZLRkl2YXUydENBVlJDQVY5akVjNGpjSHZ0Y0FXS0FnWmZQb2xHN1Vnb1k1VW9EbWV1WGc1cllqdFVaVEV1SHhvb0NKeVBtdTIxWTFCRlpUWkNWUVk4cEdKMGJUc0I4clVhSlJtVzVsM3dNWU1iVFpQS2U3Rk1FUkh4UWJncldHRS13WFp2cnlpaS0wOFFqck14YjhOSUE?oc=5"
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTlpnNlBteHJ5NFhaWENULTk4WXhTUzBEQVpRb2xJRzFPNFFpTTZGSDlRbFRpeGpmREF5T0ZLRkl2YXUydENBVlJDQVY5akVjNGpjSHZ0Y0FXS0FnWmZQb2xHN1Vnb1k1VW9EbWV1WGc1cllqdFVaVEV1SHhvb0NKeVBtdTIxWTFCRlpUWkNWUVk4cEdKMGJUc0I4clVhSlJtVzVsM3dNWU1iVFpQS2U3Rk1FUkh4UWJncldHRS13WFp2cnlpaS0wOFFqck14YjhOSUE?oc=5",
+    "https://openai.com/index/unify"
   ],
   "stories": [
     {
@@ -388,6 +390,16 @@
       "publishedAt": "2026-12-28T15:54:13+00:00",
       "harvestedAt": "2026-12-29T09:55:33.591188+00:00",
       "fingerprint": "c9ed1581ba87f9a6"
+    },
+    {
+      "episodeId": "NEWS_20261230_OPENAI_Driving_scalable_growth_with_OpenAI_o3",
+      "company": "OPENAI",
+      "title": "Driving scalable growth with OpenAI o3, GPT-4.1, and CUA",
+      "publisher": "OpenAI Official Blog",
+      "url": "https://openai.com/index/unify",
+      "publishedAt": "2025-06-24T00:00:00+00:00",
+      "harvestedAt": "2026-12-30T09:46:42.206824+00:00",
+      "fingerprint": "18ac875d1fa0e48f"
     }
   ]
 }
