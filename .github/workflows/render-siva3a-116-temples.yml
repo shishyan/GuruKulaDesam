@@ -1,0 +1,30 @@
+name: Render Namachivaya Vaazhga 3A Golden — 108 Mountain Shiva Temples
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Tamil fonts, FFmpeg, rclone, Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq fonts-noto-core fonts-taml fonts-indic fonts-deva fonts-noto-hinted
+          sudo fc-cache -f -v
+          fc-list :lang=ta family | grep -i tamil
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg rclone python3-pil
+      - name: Restore rclone config
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p ~/.config/rclone
+          printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          chmod 600 ~/.config/rclone/rclone.conf
+      - name: Render 1080p30 Master & Upload to Google Drive
+        run: python3 -u tools/render_siva3a_116_temples_cloud.py
+      - name: Wipe rclone config
+        if: always()
+        run: rm -f ~/.config/rclone/rclone.conf
