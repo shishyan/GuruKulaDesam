@@ -1310,7 +1310,7 @@
       "youtube_url": "https://youtube.com/shorts/vP6EXLqH14A",
       "publish_date_ist": "2027-01-01T17:30:00+05:30",
       "publish_at_utc": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "token_used": "token_472322435541.json"
     },
     "S09E14": {
@@ -1318,7 +1318,7 @@
       "youtube_url": "https://youtube.com/shorts/DWIUhQd0qRc",
       "publish_date_ist": "2027-01-01T18:20:00+05:30",
       "publish_at_utc": "2027-01-01T12:50:00Z",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "token_used": "token_472322435541.json"
     },
     "S06E14": {
@@ -1326,7 +1326,7 @@
       "youtube_url": "https://youtube.com/shorts/dSRb4UqtS04",
       "publish_date_ist": "2027-01-01T19:05:00+05:30",
       "publish_at_utc": "2027-01-01T13:35:00Z",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "token_used": "token_472322435541.json"
     },
     "S07E12": {
@@ -1352,7 +1352,7 @@
     "S08E14": {
       "drive_url": "https://drive.google.com/open?id=1Bhpg9DP3bZGAvo-5pXsaOOZAopC66PXe",
       "out_mp4": "GKD_SoulShort_S08E14_Ramayana.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "Iw9bBQKIlPM",
       "youtube_url": "https://youtube.com/shorts/Iw9bBQKIlPM",
       "publish_date_ist": "2027-01-01T20:15:00+05:30",
@@ -1362,7 +1362,7 @@
     "S10E14": {
       "drive_url": "https://drive.google.com/open?id=1_X3mfDLb-S7GeuNME4JNocAuxkcPWBSD",
       "out_mp4": "GKD_SoulShort_S10E14_KandaPurana.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "MsO4dGlsafE",
       "youtube_url": "https://youtube.com/shorts/MsO4dGlsafE",
       "publish_date_ist": "2027-01-01T21:05:00+05:30",
@@ -3088,5 +3088,5 @@
       "token_used": "token_gkd_839236964216.json"
     }
   },
-  "updated_at_ist": "2027-01-01T15:40:18+05:30"
+  "updated_at_ist": "2027-01-01T23:58:22+05:30"
 }
