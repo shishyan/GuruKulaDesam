@@ -1,0 +1,109 @@
+name: YPP Audit Remediation (Duplicates, Title Hygiene & Low-Reach Shorts)
+
+on:
+  schedule:
+    # Runs daily at 08:45 UTC (14:15 IST — 45m after YouTube 10,000-unit Midnight PT quota reset)
+    - cron: '45 8 * * *'
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: 'Channel key (all, guru-kula-desam, tamildailylife, karmicgenie, influenzian)'
+        required: false
+        default: 'all'
+        type: string
+      dry_run:
+        description: 'Dry run without modifying YouTube (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ypp-audit-remediation
+  cancel-in-progress: false
+
+jobs:
+  remediate_ypp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set Up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Remediation Dependencies & rclone
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+          python -m pip install --upgrade pip -q
+          python -m pip install -q yt-dlp google-api-python-client google-auth google-auth-oauthlib
+
+      - name: Restore rclone Config & YouTube OAuth Token Pool
+        env:
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN }}
+          GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2: ${{ secrets.GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2 }}
+          TAMILDAILYLIFE_OAUTH_TOKEN: ${{ secrets.TAMILDAILYLIFE_OAUTH_TOKEN }}
+          TAMILDAILYLIFE_OAUTH_TOKEN_2: ${{ secrets.TAMILDAILYLIFE_OAUTH_TOKEN_2 }}
+          KARMICGENIE_OAUTH_TOKEN: ${{ secrets.KARMICGENIE_OAUTH_TOKEN }}
+          KARMICGENIE_OAUTH_TOKEN_2: ${{ secrets.KARMICGENIE_OAUTH_TOKEN_2 }}
+          KARMICGENIE_OAUTH_TOKEN_3: ${{ secrets.KARMICGENIE_OAUTH_TOKEN_3 }}
+          INFLUENZIAN_OAUTH_TOKEN: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN }}
+          INFLUENZIAN_OAUTH_TOKEN_2: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_2 }}
+          INFLUENZIAN_OAUTH_TOKEN_3: ${{ secrets.INFLUENZIAN_OAUTH_TOKEN_3 }}
+        run: |
+          mkdir -p ~/.config/rclone data/credentials/tokens data/credentials/tokens_karmicgenie data/credentials/tokens_influenzian
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s\n" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+          [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN" > data/credentials/token_gurukuladesam_flagship.json
+          [ -n "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" ] && printf "%s" "$GURU_KULA_DESAM_FLAGSHIP_OAUTH_TOKEN_2" > data/credentials/token_472322435541.json
+          [ -n "$TAMILDAILYLIFE_OAUTH_TOKEN" ] && printf "%s" "$TAMILDAILYLIFE_OAUTH_TOKEN" > data/credentials/token_tamildailylife.json
+          [ -n "$KARMICGENIE_OAUTH_TOKEN" ] && printf "%s" "$KARMICGENIE_OAUTH_TOKEN" > data/credentials/token_karmicgenie.json
+          [ -n "$KARMICGENIE_OAUTH_TOKEN_2" ] && printf "%s" "$KARMICGENIE_OAUTH_TOKEN_2" > data/credentials/tokens_karmicgenie/token_839236964216.json
+          [ -n "$KARMICGENIE_OAUTH_TOKEN_3" ] && printf "%s" "$KARMICGENIE_OAUTH_TOKEN_3" > data/credentials/tokens_karmicgenie/token_472322435541.json
+          [ -n "$INFLUENZIAN_OAUTH_TOKEN" ] && printf "%s" "$INFLUENZIAN_OAUTH_TOKEN" > data/credentials/token_influenzian.json
+          [ -n "$INFLUENZIAN_OAUTH_TOKEN_2" ] && printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_2" > data/credentials/tokens_influenzian/token_839236964216.json
+          [ -n "$INFLUENZIAN_OAUTH_TOKEN_3" ] && printf "%s" "$INFLUENZIAN_OAUTH_TOKEN_3" > data/credentials/tokens_influenzian/token_623794382117.json
+
+      - name: Pull Latest YPP Audit JSON from Google Drive
+        run: |
+          mkdir -p /tmp/ypp_remediation
+          YM_FOLDER="$(date -u +%Y-%m)"
+          YM_UNDER="$(date -u +%Y_%m)"
+          if rclone copyto "gdrive:GuruKulaDesam/Reports/YPP_Monthly_Audits/${YM_FOLDER}/ypp_audit_${YM_UNDER}.json" /tmp/ypp_remediation/ypp_audit_latest.json 2>/dev/null; then
+            echo "Loaded ypp_audit_${YM_UNDER}.json from Google Drive."
+          else
+            echo "Falling back to latest available report on Drive..."
+            LATEST_PATH="$(rclone lsf -R --files-only gdrive:GuruKulaDesam/Reports/YPP_Monthly_Audits/ | grep '\.json$' | sort | tail -n 1)"
+            echo "Downloading $LATEST_PATH"
+            rclone copyto "gdrive:GuruKulaDesam/Reports/YPP_Monthly_Audits/${LATEST_PATH}" /tmp/ypp_remediation/ypp_audit_latest.json
+          fi
+
+      - name: Run YPP Audit Remediation
+        run: |
+          CH="${{ inputs.channel || 'all' }}"
+          APPLY_FLAG="--apply"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            APPLY_FLAG=""
+          fi
+          python3 tools/youtube/remediate_ypp_audit.py \
+            --channel "$CH" \
+            --audit-json /tmp/ypp_remediation/ypp_audit_latest.json \
+            --report-out /tmp/ypp_remediation/remediation_report.json \
+            $APPLY_FLAG
+
+      - name: Upload Remediation Report Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ypp-remediation-report
+          path: /tmp/ypp_remediation/remediation_report.json
+          retention-days: 30
