@@ -34,7 +34,8 @@
     "40acae1325caf635",
     "c9ed1581ba87f9a6",
     "18ac875d1fa0e48f",
-    "2922bcd38d343b43"
+    "2922bcd38d343b43",
+    "46dfeb94543db67f"
   ],
   "urls": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0Nyejl6UC03emxVZ21EQmdVbVo5aFBRSHRtMEk2cXZBSkdDOWMyRUZZWm9ZWmU3ampwQ0VzbmFmQnlWWFFwQWZCeU1PdGJDV3RkZU1acEUzU1pKeTZ3cTBnRGVscWU1SW9HdmUtVldzOHYwSlQyZFRXb0RabkNwY1c5aS1yd1U2cVpTdG5yTk9fWlVfaHc?oc=5",
@@ -70,7 +71,8 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3A2aXBfbTFsdlpqcG1GdDVnT1ExbndGeGh4Y0FXQ2dGMzhWRnZmVjdNN2k4cjF4UVhWTE1JRHdhZkdDLW04TGgxT3k3dDlrLVlRMHZpaGVRd3ZqLTZLem5LdC1UNFZQVUt2MWhXVXFmZ3kwUlFGX2tVRnltZXk3NXRJSnB0blRRbUhDaEdGRVRpQmNhUlZ3REN5Wnpzb29CNllCcDNzSExfcXdzM2NGR1ZDc9IBuAFBVV95cUxNcGZtbDgzUHpFTTZnVE5kX09SVEFoTktTZ1drdEhRSmhSZ0xwaGVJSGJyckRmeTFlWTJtajlBNF92SU1IdEQ3dzdGQk5OdDlxX0JCMVZXaHdubGFaX0xOX0otTUNfU1BNaDZyTjFtYkxodGk2a0kzVnVNV1JQaHBZakRoNm5SQV9MRFBvWGppaE9zc3Ria2FOVFJOMXFLWUExTFJoWUlYNENYcHVOdl8yV0hCajJqVm5V?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTlpnNlBteHJ5NFhaWENULTk4WXhTUzBEQVpRb2xJRzFPNFFpTTZGSDlRbFRpeGpmREF5T0ZLRkl2YXUydENBVlJDQVY5akVjNGpjSHZ0Y0FXS0FnWmZQb2xHN1Vnb1k1VW9EbWV1WGc1cllqdFVaVEV1SHhvb0NKeVBtdTIxWTFCRlpUWkNWUVk4cEdKMGJUc0I4clVhSlJtVzVsM3dNWU1iVFpQS2U3Rk1FUkh4UWJncldHRS13WFp2cnlpaS0wOFFqck14YjhOSUE?oc=5",
     "https://openai.com/index/unify",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRklreEY1TWpEUkFEenc3UlY0UVRzc0I5Z3czRG5obkhBR0hfM1dVeDd1VGF2QWROaEZZN3JieWxhZzlLQmgxamJOTWdQc0xRYUc1bkxWT1pNd09mR0xZYmpIWFA5SGVxdTFFdGxTOFdiV0VJTEtibWFjRW1vaEVRVDJ5QXVkTTdmQkM3N1R4Y1ZROXF3OFlNWg?oc=5"
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRklreEY1TWpEUkFEenc3UlY0UVRzc0I5Z3czRG5obkhBR0hfM1dVeDd1VGF2QWROaEZZN3JieWxhZzlLQmgxamJOTWdQc0xRYUc1bkxWT1pNd09mR0xZYmpIWFA5SGVxdTFFdGxTOFdiV0VJTEtibWFjRW1vaEVRVDJ5QXVkTTdmQkM3N1R4Y1ZROXF3OFlNWg?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTDBDSDMyb0MzcGRtZktjZGF1RWUzemlWMFB6S21GMkRjWjA2NTB4LUZMSWNmeHhlcFZzdnp0MVF3QlRYdE1kRHNEMF9VNE45elNHSGZfWjBUVDNCWEk5VllkOHduYjRwNjNBdDB0dkVkNFZzUG1EeTR4M3RBdkg1WFVBaXF5eTY2OWM1bDNNclBGS25Tb0swTkhVMl8xOGJCZkg1YnBIc0dzWW9tQk1TamgzU0JHWmNuM3N0YjJFNEh5YUpfVDljY2lPME9uZzJlM1Y0?oc=5"
   ],
   "stories": [
     {
@@ -412,6 +414,16 @@
       "publishedAt": "2026-12-30T15:13:23+00:00",
       "harvestedAt": "2026-12-31T09:47:04.305325+00:00",
       "fingerprint": "2922bcd38d343b43"
+    },
+    {
+      "episodeId": "NEWS_20270101_ANTHROPIC_Anthropic_Ends_Automatic_Zero_Data_Ret",
+      "company": "ANTHROPIC",
+      "title": "Anthropic Ends Automatic Zero Data Retention On Claude Opus 5.6, Some Enterprise Customers Say They Can't Use It",
+      "publisher": "OfficeChai",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTDBDSDMyb0MzcGRtZktjZGF1RWUzemlWMFB6S21GMkRjWjA2NTB4LUZMSWNmeHhlcFZzdnp0MVF3QlRYdE1kRHNEMF9VNE45elNHSGZfWjBUVDNCWEk5VllkOHduYjRwNjNBdDB0dkVkNFZzUG1EeTR4M3RBdkg1WFVBaXF5eTY2OWM1bDNNclBGS25Tb0swTkhVMl8xOGJCZkg1YnBIc0dzWW9tQk1TamgzU0JHWmNuM3N0YjJFNEh5YUpfVDljY2lPME9uZzJlM1Y0?oc=5",
+      "publishedAt": "2026-12-30T14:51:30+00:00",
+      "harvestedAt": "2027-01-01T10:06:27.569538+00:00",
+      "fingerprint": "46dfeb94543db67f"
     }
   ]
 }
