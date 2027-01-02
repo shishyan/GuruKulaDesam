@@ -458,11 +458,53 @@ function openPlayer(videoId, title) {
     `;
   }
 
-  // Resolve item details
+  // Resolve item details (with bounded-memory LRU chunk loader for youtube.html)
   let item = (window.GURUKULA_ITEMS_BY_ID && window.GURUKULA_ITEMS_BY_ID[videoId]) ||
              (window.pageItems && window.pageItems.find(x => x.id === videoId)) ||
              { id: videoId, title: title };
   item = enrichItem(item);
+
+  // Lazy-fetch only the single 30-video detail chunk containing this videoId (max 2 chunks in RAM)
+  if (!item.lyrics && window.GKD_VIDEO_CHUNK_MAP && window.GKD_VIDEO_CHUNK_MAP[videoId] !== undefined) {
+    const chunkIdx = window.GKD_VIDEO_CHUNK_MAP[videoId];
+    if (!window._gkdChunkCache) {
+      window._gkdChunkCache = new Map();
+    }
+    const cache = window._gkdChunkCache;
+    const applyChunk = function(chunkData) {
+      if (!chunkData || !chunkData[videoId]) return;
+      const merged = enrichItem(Object.assign({}, item, chunkData[videoId]));
+      const modalEl = document.getElementById('modalDetails');
+      if (!modalEl) return;
+      const lyrEl = modalEl.querySelector('.modal-lyrics-body, .lyrics-text');
+      if (lyrEl && merged.lyrics) {
+        lyrEl.innerHTML = escapeHtml(merged.lyrics).replace(/\n/g, '<br>');
+      }
+      const meanEl = modalEl.querySelector('.modal-meaning-body, .meaning-text');
+      if (meanEl && merged.meaning) {
+        meanEl.textContent = merged.meaning;
+      }
+    };
+    if (cache.has(chunkIdx)) {
+      const data = cache.get(chunkIdx);
+      cache.delete(chunkIdx);
+      cache.set(chunkIdx, data);
+      setTimeout(function() { applyChunk(data); }, 0);
+    } else {
+      fetch(`assets/data/video_chunks/chunk_${chunkIdx}.json`)
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(data) {
+          if (!data) return;
+          if (cache.size >= 2) {
+            const oldestKey = cache.keys().next().value;
+            cache.delete(oldestKey);
+          }
+          cache.set(chunkIdx, data);
+          applyChunk(data);
+        })
+        .catch(function() {});
+    }
+  }
 
   // Render modal details section below the video
   let detailsEl = document.getElementById('modalDetails');

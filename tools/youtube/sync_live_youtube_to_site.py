@@ -55,8 +55,85 @@ CHANNEL_RSS_URLS = [
 DOCS_DIR = os.path.join(ROOT_DIR, "docs")
 CATALOG_JSON_PATH = os.path.join(DOCS_DIR, "assets", "data", "catalog.json")
 CATALOG_JS_PATH = os.path.join(DOCS_DIR, "assets", "data", "catalog.js")
+CATALOG_INDEX_JS_PATH = os.path.join(DOCS_DIR, "assets", "data", "catalog_index.js")
+VIDEO_CHUNKS_DIR = os.path.join(DOCS_DIR, "assets", "data", "video_chunks")
 VALIDATOR_PATH = os.path.join(ROOT_DIR, "tools", "website_architecture", "scripts", "validate_taxonomy_hierarchy.py")
 SYNC_TRIFOLDER_PATH = os.path.join(ROOT_DIR, "tools", "sync", "sync_trifolder.py")
+
+INDEX_FIELDS = (
+    "id", "title", "type", "is_short", "duration", "category",
+    "home_page", "adhikaram", "neri", "neri_ta", "sub_neri",
+    "sub_neri_ta", "age_band", "age_label",
+)
+DETAIL_CHUNK_SIZE = 30
+
+
+def build_lightweight_catalog_index(catalog: dict) -> dict:
+    """
+    Build a lightweight index (`catalog_index.js`) without heavy lyrics/meanings/descriptions,
+    plus chunked detail JSON files (`video_chunks/chunk_<n>.json`, 30 items/chunk) so
+    `youtube.html` keeps only a bounded slice of video details in memory at a time.
+    """
+    os.makedirs(VIDEO_CHUNKS_DIR, exist_ok=True)
+    # Remove stale chunk files
+    for fname in os.listdir(VIDEO_CHUNKS_DIR):
+        if fname.startswith("chunk_") and fname.endswith(".json"):
+            os.remove(os.path.join(VIDEO_CHUNKS_DIR, fname))
+
+    slim_catalog = {}
+    chunk_map = {}
+    all_details = []
+    seen = set()
+
+    for ck, arr in catalog.items():
+        if not isinstance(arr, list):
+            continue
+        slim_arr = []
+        for it in arr:
+            if not isinstance(it, dict) or not it.get("id"):
+                continue
+            vid = it["id"]
+            slim_arr.append({k: it[k] for k in INDEX_FIELDS if k in it and it[k] not in (None, "")})
+            if vid not in seen:
+                seen.add(vid)
+                all_details.append(it)
+        slim_catalog[ck] = slim_arr
+
+    num_chunks = 0
+    for start in range(0, len(all_details), DETAIL_CHUNK_SIZE):
+        chunk_items = all_details[start : start + DETAIL_CHUNK_SIZE]
+        chunk_obj = {}
+        for it in chunk_items:
+            vid = it["id"]
+            chunk_map[vid] = num_chunks
+            chunk_obj[vid] = {
+                "author": it.get("author", ""),
+                "source": it.get("source", ""),
+                "description": it.get("description", ""),
+                "lyrics": it.get("lyrics", ""),
+                "meaning": it.get("meaning", ""),
+            }
+        chunk_path = os.path.join(VIDEO_CHUNKS_DIR, f"chunk_{num_chunks}.json")
+        with open(chunk_path, "w", encoding="utf-8") as cf:
+            json.dump(chunk_obj, cf, ensure_ascii=False, separators=(",", ":"))
+        num_chunks += 1
+
+    with open(CATALOG_INDEX_JS_PATH, "w", encoding="utf-8") as f:
+        f.write("// Auto-generated Lightweight Video Index (no heavy lyrics/meanings in RAM)\n")
+        f.write("window.GKD_SITE_CATALOG = ")
+        json.dump(slim_catalog, f, ensure_ascii=False, separators=(",", ":"))
+        f.write(";\nwindow.GURUKULA_CATALOG = window.GKD_SITE_CATALOG;\n")
+        f.write("window.GKD_VIDEO_CHUNK_MAP = ")
+        json.dump(chunk_map, f, ensure_ascii=False, separators=(",", ":"))
+        f.write(";\nwindow.GURUKULA_ITEMS_BY_ID = {};\n")
+        f.write(
+            "Object.values(window.GKD_SITE_CATALOG).forEach(function(arr){ "
+            "if(Array.isArray(arr)) arr.forEach(function(it){ window.GURUKULA_ITEMS_BY_ID[it.id] = it; }); });\n"
+        )
+
+    size_kb = os.path.getsize(CATALOG_INDEX_JS_PATH) / 1024.0
+    print(f"[Sync] Wrote lightweight catalog_index.js ({size_kb:.1f} KB) + {num_chunks} video detail chunks ({len(all_details)} videos).")
+    return {"videos": len(all_details), "chunks": num_chunks, "index_kb": round(size_kb, 1)}
 
 MASTER_CATALOG_PATHS = [
     os.path.join(ROOT_DIR, "master_all_598_songs_catalog.json"),
@@ -218,6 +295,9 @@ def rebuild_site_catalog(force_reclassify: bool = False) -> bool:
             "Object.values(window.GKD_SITE_CATALOG).forEach(function(arr){ "
             "if(Array.isArray(arr)) arr.forEach(function(it){ window.GURUKULA_ITEMS_BY_ID[it.id] = it; }); });\n"
         )
+
+    # 2b. Build lightweight catalog_index.js + bounded-memory video_chunks/
+    build_lightweight_catalog_index(rebuilt)
 
     # 3. Rebuild PAGE_ITEMS across all 11 dedicated pages deterministically
     for ck, rel_page in tr.CATEGORY_HOME_PAGES.items():
