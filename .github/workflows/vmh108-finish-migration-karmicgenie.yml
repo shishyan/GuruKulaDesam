@@ -1,0 +1,89 @@
+name: VMH108 Finish Migration to Karmic Genie
+
+on:
+  schedule:
+    # Runs every 6 hours to upload the remaining EP094..EP108 episodes once YouTube's rolling 24h limit clears
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      max_uploads:
+        description: 'Max episodes to upload in this run'
+        required: false
+        default: '5'
+        type: string
+      dry_run:
+        description: 'Dry run without uploading (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vmh108-finish-migration-karmicgenie
+  cancel-in-progress: false
+
+jobs:
+  finish_vmh108_migration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install rclone & YouTube Data API v3 Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+          python -m pip install --upgrade pip
+          pip install -q google-api-python-client google-auth-oauthlib google-auth-httplib2
+
+      - name: Restore @karmicgenie OAuth Token & rclone Drive Remote
+        env:
+          KARMICGENIE_OAUTH_TOKEN: ${{ secrets.KARMICGENIE_OAUTH_TOKEN }}
+          GURUKULADESAM_RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+        run: |
+          mkdir -p data/credentials ~/.config/rclone
+          if [ -n "$KARMICGENIE_OAUTH_TOKEN" ]; then
+            printf "%s" "$KARMICGENIE_OAUTH_TOKEN" > data/credentials/token_karmicgenie.json
+          fi
+          if [ -n "$GURUKULADESAM_RCLONE_CONF" ]; then
+            printf "%s" "$GURUKULADESAM_RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          fi
+
+      - name: Upload Pending VMH108 Episodes to @karmicgenie
+        run: |
+          MAX_UP="${{ github.event.inputs.max_uploads || '5' }}"
+          DRY="${{ github.event.inputs.dry_run || 'false' }}"
+          DRY_FLAG=""
+          if [ "$DRY" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          python tools/vmh108_finish_migration_cloud.py \
+            --registry production/vmh108_migration_registry.json \
+            --token data/credentials/token_karmicgenie.json \
+            --max-uploads "$MAX_UP" \
+            $DRY_FLAG || true
+
+      - name: Commit & Push Updated Migration Registry
+        run: |
+          git config --global user.name "Karmic Genie Autonomous Publisher"
+          git config --global user.email "bot@gurukuladesam.org"
+          REG="production/vmh108_migration_registry.json"
+          if [ -f "$REG" ]; then
+            git add "$REG"
+            if [ -n "$(git status --porcelain "$REG")" ]; then
+              git commit -m "chore(karmicgenie): update VMH108 migration registry [skip ci]"
+              git pull --rebase --autostash origin HEAD || true
+              git push origin HEAD:master || git push origin HEAD:main || true
+            fi
+          fi
