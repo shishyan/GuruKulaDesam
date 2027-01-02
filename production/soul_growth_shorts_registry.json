@@ -1372,7 +1372,7 @@
     "S04E14": {
       "drive_url": "https://drive.google.com/open?id=1edWbK5fstTqrXgoSBBcpFaU8tSxu4G9b",
       "out_mp4": "GKD_SoulShort_S04E14_Nayanmar.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "UzYy8t08-SM",
       "youtube_url": "https://youtube.com/shorts/UzYy8t08-SM",
       "publish_date_ist": "2027-01-02T08:30:00+05:30",
@@ -1392,7 +1392,7 @@
     "S02E15": {
       "drive_url": "https://drive.google.com/open?id=1bLjXsypClTPhi4QbBOzLdo530iiVQBnP",
       "out_mp4": "GKD_SoulShort_S02E15_Azhwar.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "__zdzqFSfi0",
       "youtube_url": "https://youtube.com/shorts/__zdzqFSfi0",
       "publish_date_ist": "2027-01-02T06:50:00+05:30",
@@ -1404,13 +1404,13 @@
       "youtube_url": "https://youtube.com/shorts/RDECjfiIBRo",
       "publish_date_ist": "2027-01-02T07:40:00+05:30",
       "publish_at_utc": "2027-01-02T02:10:00Z",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "token_used": "token_gkd_839236964216.json"
     },
     "S07E14": {
       "drive_url": "https://drive.google.com/open?id=1ahSdvU0AVaMV_ecRbXZRQgjRGIJx7Wf9",
       "out_mp4": "GKD_SoulShort_S07E14_Purana.mp4",
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "video_id": "rRKnvWRhLKo",
       "youtube_url": "https://youtube.com/shorts/rRKnvWRhLKo",
       "publish_date_ist": "2027-01-02T09:20:00+05:30",
@@ -3088,5 +3088,5 @@
       "token_used": "token_gkd_839236964216.json"
     }
   },
-  "updated_at_ist": "2027-01-02T06:25:45+05:30"
+  "updated_at_ist": "2027-01-02T11:17:40+05:30"
 }
